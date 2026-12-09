@@ -1,0 +1,202 @@
+{
+  "AT": {
+    "nazwa": "Austria",
+    "flaga": "🇦🇹",
+    "ue": true
+  },
+  "BE": {
+    "nazwa": "Belgia",
+    "flaga": "🇧🇪",
+    "ue": true
+  },
+  "BG": {
+    "nazwa": "Bułgaria",
+    "flaga": "🇧🇬",
+    "ue": true
+  },
+  "CN": {
+    "nazwa": "Chiny",
+    "flaga": "🇨🇳",
+    "ue": false
+  },
+  "HR": {
+    "nazwa": "Chorwacja",
+    "flaga": "🇭🇷",
+    "ue": true
+  },
+  "CY": {
+    "nazwa": "Cypr",
+    "flaga": "🇨🇾",
+    "ue": true
+  },
+  "CZ": {
+    "nazwa": "Czechy",
+    "flaga": "🇨🇿",
+    "ue": true
+  },
+  "DK": {
+    "nazwa": "Dania",
+    "flaga": "🇩🇰",
+    "ue": true
+  },
+  "EE": {
+    "nazwa": "Estonia",
+    "flaga": "🇪🇪",
+    "ue": true
+  },
+  "FI": {
+    "nazwa": "Finlandia",
+    "flaga": "🇫🇮",
+    "ue": true
+  },
+  "FR": {
+    "nazwa": "Francja",
+    "flaga": "🇫🇷",
+    "ue": true
+  },
+  "GR": {
+    "nazwa": "Grecja",
+    "flaga": "🇬🇷",
+    "ue": true
+  },
+  "ES": {
+    "nazwa": "Hiszpania",
+    "flaga": "🇪🇸",
+    "ue": true
+  },
+  "NL": {
+    "nazwa": "Holandia",
+    "flaga": "🇳🇱",
+    "ue": true
+  },
+  "IN": {
+    "nazwa": "Indie",
+    "flaga": "🇮🇳",
+    "ue": false
+  },
+  "IE": {
+    "nazwa": "Irlandia",
+    "flaga": "🇮🇪",
+    "ue": true
+  },
+  "IS": {
+    "nazwa": "Islandia",
+    "flaga": "🇮🇸",
+    "ue": false
+  },
+  "IL": {
+    "nazwa": "Izrael",
+    "flaga": "🇮🇱",
+    "ue": false
+  },
+  "JP": {
+    "nazwa": "Japonia",
+    "flaga": "🇯🇵",
+    "ue": false
+  },
+  "CA": {
+    "nazwa": "Kanada",
+    "flaga": "🇨🇦",
+    "ue": false
+  },
+  "KR": {
+    "nazwa": "Korea Południowa",
+    "flaga": "🇰🇷",
+    "ue": false
+  },
+  "LT": {
+    "nazwa": "Litwa",
+    "flaga": "🇱🇹",
+    "ue": true
+  },
+  "LU": {
+    "nazwa": "Luksemburg",
+    "flaga": "🇱🇺",
+    "ue": true
+  },
+  "MT": {
+    "nazwa": "Malta",
+    "flaga": "🇲🇹",
+    "ue": true
+  },
+  "DE": {
+    "nazwa": "Niemcy",
+    "flaga": "🇩🇪",
+    "ue": true
+  },
+  "NO": {
+    "nazwa": "Norwegia",
+    "flaga": "🇳🇴",
+    "ue": false
+  },
+  "PL": {
+    "nazwa": "Polska",
+    "flaga": "🇵🇱",
+    "ue": true
+  },
+  "PT": {
+    "nazwa": "Portugalia",
+    "flaga": "🇵🇹",
+    "ue": true
+  },
+  "RO": {
+    "nazwa": "Rumunia",
+    "flaga": "🇷🇴",
+    "ue": true
+  },
+  "US": {
+    "nazwa": "Stany Zjednoczone",
+    "flaga": "🇺🇸",
+    "ue": false
+  },
+  "CH": {
+    "nazwa": "Szwajcaria",
+    "flaga": "🇨🇭",
+    "ue": false
+  },
+  "SE": {
+    "nazwa": "Szwecja",
+    "flaga": "🇸🇪",
+    "ue": true
+  },
+  "SK": {
+    "nazwa": "Słowacja",
+    "flaga": "🇸🇰",
+    "ue": true
+  },
+  "SI": {
+    "nazwa": "Słowenia",
+    "flaga": "🇸🇮",
+    "ue": true
+  },
+  "TR": {
+    "nazwa": "Turcja",
+    "flaga": "🇹🇷",
+    "ue": false
+  },
+  "UA": {
+    "nazwa": "Ukraina",
+    "flaga": "🇺🇦",
+    "ue": false
+  },
+  "GB": {
+    "nazwa": "Wielka Brytania",
+    "flaga": "🇬🇧",
+    "ue": false
+  },
+  "HU": {
+    "nazwa": "Węgry",
+    "flaga": "🇭🇺",
+    "ue": true
+  },
+  "IT": {
+    "nazwa": "Włochy",
+    "flaga": "🇮🇹",
+    "ue": true
+  },
+  "LV": {
+    "nazwa": "Łotwa",
+    "flaga": "🇱🇻",
+    "ue": true
+  }
+}

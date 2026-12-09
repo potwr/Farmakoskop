@@ -1,0 +1,48 @@
+[
+  {
+    "typ": "Nowość",
+    "tytul": "Zasady pobierania moczu na posiew",
+    "data": "2026-12-09T01:41:00+01:00",
+    "opis": "Nowy materiał dla pacjentów do wydruku: jak prawidłowo pobrać mocz na&nbsp;posiew.",
+    "link": {
+      "href": "#/k/antybiotyki?tab=materialy&material=posiew-moczu",
+      "tekst": "Otwórz materiał"
+    }
+  },
+  {
+    "typ": "Nowość",
+    "tytul": "Materiały dla pacjentów",
+    "data": "2026-12-09T01:40:00+01:00",
+    "opis": "Nowa sekcja z&nbsp;materiałami dla pacjentów do wydruku. Materiały znajdziesz też w&nbsp;zakładkach kategorii.",
+    "link": {
+      "href": "#/materialy",
+      "tekst": "Przejdź do sekcji"
+    }
+  },
+  {
+    "typ": "Nowość",
+    "tytul": "Kalkulator dawek paracetamolu i ibuprofenu",
+    "data": "2026-12-09T01:30:00+01:00",
+    "opis": "W&nbsp;narzędziu „Dobór leczenia przeziębienia u&nbsp;dzieci” dodano kalkulator dawek paracetamolu i&nbsp;ibuprofenu.",
+    "link": {
+      "href": "#/narzedzia?narzedzie=przeziebienie-dzieci",
+      "tekst": "Otwórz narzędzie"
+    }
+  },
+  {
+    "typ": "Korekta",
+    "tytul": "Lozap i Lozap HCT",
+    "data": "2026-12-09T01:00:00+01:00",
+    "opis": "Zaktualizowano dane leku <b>Lozap</b> (losartan). Do bazy dodano <b>Lozap HCT</b> (losartan + hydrochlorotiazyd) w&nbsp;grupie ARB + diuretyk tiazydowy.",
+    "link": {
+      "href": "#/k/leki-hipotensyjne/arb-d/losartan-hct",
+      "tekst": "Zobacz Lozap HCT"
+    }
+  },
+  {
+    "typ": "Nowość",
+    "tytul": "Panel „Co nowego”",
+    "data": "2026-12-09T00:00:00+01:00",
+    "opis": "W&nbsp;tym miejscu znajdziesz informacje o&nbsp;nowych funkcjach, aktualizacjach danych i&nbsp;korektach. Czerwona kropka przy dzwonku oznacza nowe wpisy."
+  }
+]

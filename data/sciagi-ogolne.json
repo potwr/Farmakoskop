@@ -1,0 +1,156 @@
+{
+  "sciagi": [
+    {
+      "tytul": "PChN - strategia postępowania",
+      "podtytul": "Strategie postępowania w przewlekłej chorobie nerek w zależności od stadium",
+      "kolumny": [
+        "",
+        "",
+        "A1\n<30 mg/g",
+        "A2\n30–300 mg/g",
+        "A3\n>300 mg/g"
+      ],
+      "wiersze": [
+        [
+          "**G1**",
+          "≥90 ml/min",
+          {
+            "tekst": "Monitoruj",
+            "dopisek": "1 kontrola w roku",
+            "kolor": "niebieski"
+          },
+          {
+            "tekst": "Lecz",
+            "dopisek": "1 kontrola w roku",
+            "kolor": "zolty"
+          },
+          {
+            "tekst": "Lecz i skieruj",
+            "dopisek": "3 kontrole w roku",
+            "kolor": "pomaranczowy"
+          }
+        ],
+        [
+          "**G2**",
+          "60–89 ml/min",
+          {
+            "tekst": "Monitoruj",
+            "dopisek": "1 kontrola w roku",
+            "kolor": "niebieski"
+          },
+          {
+            "tekst": "Lecz",
+            "dopisek": "1 kontrola w roku",
+            "kolor": "zolty"
+          },
+          {
+            "tekst": "Lecz i skieruj",
+            "dopisek": "3 kontrole w roku",
+            "kolor": "pomaranczowy"
+          }
+        ],
+        [
+          "**G3a**",
+          "45–59 ml/min",
+          {
+            "tekst": "Lecz",
+            "dopisek": "1 kontrola w roku",
+            "kolor": "zolty"
+          },
+          {
+            "tekst": "Lecz",
+            "dopisek": "2 kontrole w roku",
+            "kolor": "pomaranczowy"
+          },
+          {
+            "tekst": "Lecz i skieruj",
+            "dopisek": "3 kontrole w roku",
+            "kolor": "rozowy"
+          }
+        ],
+        [
+          "**G3b**",
+          "30–44 ml/min",
+          {
+            "tekst": "Lecz",
+            "dopisek": "2 kontrole w roku",
+            "kolor": "pomaranczowy"
+          },
+          {
+            "tekst": "Lecz i skieruj",
+            "dopisek": "3 kontrole w roku",
+            "kolor": "rozowy"
+          },
+          {
+            "tekst": "Lecz i skieruj",
+            "dopisek": "3 kontrole w roku",
+            "kolor": "rozowy"
+          }
+        ],
+        [
+          "**G4**",
+          "15–29 ml/min",
+          {
+            "tekst": "Lecz i skieruj",
+            "dopisek": "3 kontrole w roku",
+            "kolor": "rozowy"
+          },
+          {
+            "tekst": "Lecz i skieruj",
+            "dopisek": "3 kontrole w roku",
+            "kolor": "rozowy"
+          },
+          {
+            "tekst": "Lecz i skieruj",
+            "dopisek": "≥4 kontrole w roku",
+            "kolor": "czerwony"
+          }
+        ],
+        [
+          "**G5**",
+          "<15 ml/min",
+          {
+            "tekst": "Lecz i skieruj",
+            "dopisek": "≥4 kontrole w roku",
+            "kolor": "czerwony"
+          },
+          {
+            "tekst": "Lecz i skieruj",
+            "dopisek": "≥4 kontrole w roku",
+            "kolor": "czerwony"
+          },
+          {
+            "tekst": "Lecz i skieruj",
+            "dopisek": "≥4 kontrole w roku",
+            "kolor": "czerwony"
+          }
+        ]
+      ],
+      "kolumnyNaglowkowe": 2,
+      "panel": {
+        "tytul": "Czynniki progresji PChN",
+        "opis": "Zidentyfikuj czynniki zwiększające ryzyko progresji choroby:",
+        "elementy": [
+          "eGFR i albuminuria",
+          "Nadciśnienie tętnicze",
+          "Wiek",
+          "Cukrzyca",
+          "Płeć",
+          "Dyslipidemia",
+          "Palenie tytoniu",
+          "Otyłość",
+          "Choroby sercowo-naczyniowe",
+          "Substancje nefrotoksyczne"
+        ]
+      }
+    }
+  ],
+  "narzedzia": [
+    {
+      "id": "egfr",
+      "tytul": "Kalkulator eGFR (CKD-EPI, Cockcroft-Gault)",
+      "opis": "Szacowanie przesączania kłębuszkowego i kategoria G",
+      "zrodlo": "Inker i wsp., CKD-EPI 2021 (N Engl J Med); Cockcroft i Gault, 1976 (Nephron); klasyfikacja G wg KDIGO 2024, grudzień 2026 r."
+    }
+  ]
+}

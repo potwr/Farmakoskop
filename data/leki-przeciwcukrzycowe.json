@@ -1,0 +1,2063 @@
+{
+  "id": "leki-przeciwcukrzycowe",
+  "nazwa": "Przeciwcukrzycowe",
+  "skrot": "Cukrzyca",
+  "grupy": [
+    {
+      "id": "biguanidy",
+      "nazwa": "Pochodne biguanidu",
+      "skrot": "Biguanidy",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Cukrzyca",
+          "tekst": "Cukrzyca",
+          "tagi": [
+            "Cukrzyca"
+          ]
+        },
+        {
+          "nr": 2,
+          "etykieta": "Insulinooporność (poza cukrzycą)",
+          "tekst": "Zespoły insulinooporności w przypadkach innych niż w przebiegu cukrzycy",
+          "tagi": [
+            "Insulinooporność"
+          ],
+          "pozaChPL": true
+        },
+        {
+          "nr": 3,
+          "etykieta": "Stan przedcukrzycowy (nieprawidłowa tolerancja glukozy)",
+          "tekst": "Nieprawidłowa tolerancja glukozy (stan przedcukrzycowy), gdy za pomocą ściśle przestrzeganej diety i ćwiczeń fizycznych nie można uzyskać prawidłowego stężenia glukozy we krwi",
+          "tagi": [
+            "Stan przedcukrzycowy"
+          ]
+        },
+        {
+          "nr": 4,
+          "etykieta": "Zespół policystycznych jajników",
+          "tekst": "Zespół policystycznych jajników",
+          "tagi": [
+            "PCOS"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "metformina",
+          "nazwa": "Metformina",
+          "dawkowanie": "0,5 – 3 g/d",
+          "nerki": {
+            "korekta": "tak",
+            "opis": "eGFR 59-45: maks. 2000 mg/dl\neGFR 30-44: maks. 1000 mg/dl\neGFR <30: p/wskazane"
+          },
+          "leki": [
+            {
+              "nazwa": "Avamina",
+              "producent": "bioton",
+              "dawki": [
+                "500 mg",
+                "850 mg",
+                "1 g"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 5,
+                "max": 8
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22300/characteristic",
+                "tekst": "Leczenie cukrzycy typu 2, zwłaszcza u pacjentów z nadwagą, gdy za pomocą przestrzeganej diety i ćwiczeń fizycznych nie można uzyskać właściwego stężenia glukozy we krwi.\n- U dorosłych produkt leczniczy Avamina można stosować w monoterapii lub w skojarzeniu z innymi doustnymi lekami przeciwcukrzycowymi lub insuliną.\n- U dzieci w wieku powyżej 10 lat i młodzieży produkt leczniczy Avamina może być stosowany w monoterapii lub w skojarzeniu z insuliną.\nU pacjentów z cukrzycą typu 2 i nadwagą leczonych metforminą, stosowaną jako lek pierwszego rzutu, w razie nieskuteczności diety, wykazano zmniejszenie powikłań cukrzycy (patrz punkt 5.1).",
+                "tytul": "DM2"
+              }
+            },
+            {
+              "nazwa": "Avamina SR",
+              "producent": "bioton",
+              "dawki": [
+                "500 mg",
+                "750 mg",
+                "1 g"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 9,
+                "max": 15
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/36354/characteristic",
+                "tekst": "Leczenie cukrzycy typu 2 u dorosłych, zwłaszcza u pacjentów z nadwagą. Metforminę w postaci tabletek o przedłużonym uwalnianiu można stosować w monoterapii lub w skojarzeniu z innymi doustnymi lekami przeciwcukrzycowymi lub z insuliną.\nU dorosłych pacjentów z cukrzycą typu 2 i nadwagą leczonych metforminą, stosowaną jako lek pierwszego rzutu w razie nieskuteczności diety, wykazano zmniejszenie ilości powikłań cukrzycy (patrz punkt 5.1).\nW zapobieganiu cukrzycy typu 2 u pacjentów ze stanem przedcukrzycowym.\nZespół policystycznych jajników (ang. Polycystic Ovary Syndrome - PCOS).",
+                "tytul": "DM2; stan przedcukrzycowy; PCOS"
+              }
+            },
+            {
+              "nazwa": "Diabufor XR",
+              "producent": "farmak",
+              "dawki": [
+                "500 mg",
+                "750 mg",
+                "1 g"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 11,
+                "max": 21
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42919/characteristic",
+                "tekst": "- Zmniejszenie ryzyka lub opóźnienie wystąpienia cukrzycy typu 2 u dorosłych pacjentów z nadwagą i nieprawidłową tolerancją glukozy (IGT) i/lub nieprawidłową glikemią na czczo (IFG) i/lub podwyższoną wartością HbA1C, którzy mają:\n- duże ryzyko wystąpienia jawnej cukrzycy typu 2 (patrz punkt 5.1) i\n- progresję w kierunku cukrzycy typu 2 pomimo wprowadzenia intensywnej zmiany stylu życia przez okres od 3 do 6 miesięcy.\nLeczenie tym produktem leczniczym musi być oparte na wyniku oceny ryzyka uwzględniającym odpowiednie pomiary kontroli glikemii, jak też dowody na podwyższone ryzyko sercowo-naczyniowe (patrz punkt 5.1).\nPo rozpoczęciu leczenia metforminą należy kontynuować zmianę stylu życia, chyba że pacjent nie będzie w stanie jej nadal stosować ze względów medycznych.\n- Leczenie cukrzycy typu 2 u dorosłych, szczególnie u pacjentów z nadwagą, u których stosowanie diety i samych ćwiczeń fizycznych nie zapewnia odpowiedniej kontroli glikemii. Produkt Diabufor XR w postaci tabletek o przedłużonym uwalnianiu można stosować w monoterapii lub w skojarzeniu z innymi doustnymi lekami przeciwcukrzycowymi lub insuliną.",
+                "tytul": "DM2; stan przedcukrzycowy"
+              }
+            },
+            {
+              "nazwa": "Formetic",
+              "producent": "polpharma",
+              "dawki": [
+                "500 mg",
+                "850 mg",
+                "1 g"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    3,
+                    4
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 5,
+                "max": 9
+              },
+              "uwagi": "Wskazanie 3 (stan przedcukrzycowy): tylko opakowania 120 tabl. (500, 850 i 1000 mg).\nWskazanie 4 (PCOS): tylko 500 mg i 1000 mg.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/18127/characteristic",
+                "tekst": "- Leczenie cukrzycy typu 2, zwłaszcza u pacjentów z nadwagą, gdy za pomocą ściśle przestrzeganej diety i ćwiczeń fizycznych nie można uzyskać właściwej kontroli glikemii.\n- U dorosłych metforminy chlorowodorek może być stosowany w monoterapii lub w skojarzeniu z innymi doustnymi lekami przeciwcukrzycowymi lub insuliną.\n- U dzieci w wieku powyżej 10 lat i młodzieży metforminy chlorowodorek może być stosowany w monoterapii lub w skojarzeniu z insuliną.\nWykazano zmniejszenie powikłań cukrzycowych u dorosłych pacjentów z nadwagą z cukrzycą typu 2, leczonych metforminy chlorowodorkiem jako lekiem pierwszego rzutu, u których leczenie dietą nie przyniosło oczekiwanych rezultatów (patrz punkt 5.1).\n- Stan przedcukrzycowy: nieprawidłowa glikemia na czczo (ang. IFG - Impaired Fasting Glycaemia) i (lub) nieprawidłowa tolerancja glukozy (ang. IGT - Impaired Glucose Tolerance), gdy za pomocą ściśle przestrzeganej diety i ćwiczeń fizycznych nie można uzyskać właściwej kontroli glikemii.\n- Zespół policystycznych jajników (ang. Polycystic Ovary Syndrome - PCOS).",
+                "tytul": "DM2; stan przedcukrzycowy; PCOS"
+              }
+            },
+            {
+              "nazwa": "Glucophage",
+              "producent": "merck",
+              "dawki": [
+                "500 mg",
+                "850 mg",
+                "1 g"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 13,
+                "max": 18
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22922/characteristic",
+                "tekst": "Leczenie cukrzycy typu 2, zwłaszcza u pacjentów z nadwagą, gdy za pomocą ściśle przestrzeganej diety i ćwiczeń fizycznych nie można uzyskać prawidłowego stężenia glukozy we krwi.\n- U dorosłych produkt leczniczy Glucophage można stosować w monoterapii lub w skojarzeniu z innymi doustnymi lekami przeciwcukrzycowymi lub insuliną.\n- U dzieci w wieku od 10 lat i młodzieży produkt leczniczy Glucophage może być stosowany w monoterapii lub w skojarzeniu z insuliną.\nU dorosłych pacjentów z cukrzycą typu 2 i nadwagą leczonych metforminą, stosowaną jako lek pierwszego rzutu w razie nieskuteczności diety, wykazano zmniejszenie powikłań cukrzycy (patrz punkt 5.1).",
+                "tytul": "DM2"
+              }
+            },
+            {
+              "nazwa": "Glucophage XR",
+              "producent": "merck",
+              "dawki": [
+                "500 mg",
+                "750 mg",
+                "1 g"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 9,
+                "max": 35
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/16164/characteristic",
+                "tekst": "Leczenie cukrzycy typu 2 u dorosłych, zwłaszcza u pacjentów z nadwagą.\nGlucophage XR można stosować w monoterapii lub w skojarzeniu z innymi doustnymi lekami przeciwcukrzycowymi lub insuliną.\nU dorosłych pacjentów z cukrzycą typu 2 i nadwagą leczonych metforminą, stosowaną jako lek pierwszego rzutu w razie nieskuteczności diety, wykazano zmniejszenie ilości powikłań cukrzycy (patrz punkt 5.1).\nW zapobieganiu cukrzycy typu 2 u pacjentów ze stanem przedcukrzycowym.\nZespół policystycznych jajników (ang. Polycystic Ovary Syndrome - PCOS).",
+                "tytul": "DM2; stan przedcukrzycowy; PCOS"
+              }
+            },
+            {
+              "nazwa": "Metformax",
+              "producent": "teva",
+              "dawki": [
+                "500 mg",
+                "850 mg",
+                "1 g"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    3
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 8,
+                "max": 9
+              },
+              "uwagi": "Wskazanie 3 (stan przedcukrzycowy): tylko Metformax 500 mg (op. 30 i 60 tabl.).",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/4300/characteristic",
+                "tekst": "Leczenie cukrzycy typu 2, zwłaszcza u pacjentów otyłych, gdy za pomocą ściśle przestrzeganej diety i ćwiczeń fizycznych nie można uzyskać prawidłowego stężenia glukozy we krwi.\nMetformax 500 można stosować w monoterapii lub w skojarzeniu z innymi doustnymi lekami przeciwcukrzycowymi lub insuliną.\nMetformax 500 stosuje się w nieprawidłowej tolerancji glukozy (stanie przedcukrzycowym) gdy za pomocą ściśle przestrzeganej diety i ćwiczeń fizycznych nie można uzyskać prawidłowego stężenia glukozy we krwi.\nMetformax 500 stosuje się w leczeniu zespołu policystycznych jajników (ang. Polycystic Ovary Syndrome - PCOS).",
+                "tytul": "DM2; stan przedcukrzycowy; PCOS"
+              }
+            },
+            {
+              "nazwa": "Metformax SR",
+              "producent": "teva",
+              "dawki": [
+                "500 mg",
+                "850 mg",
+                "1 g"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 9,
+                "max": 15
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19570/characteristic",
+                "tekst": "Leczenie cukrzycy typu 2 u dorosłych, zwłaszcza u pacjentów z nadwagą, gdy za pomocą diety i ćwiczeń fizycznych nie można uzyskać prawidłowego stężenia glukozy we krwi. Metformax SR 500 może być stosowany w monoterapii lub w leczeniu skojarzonym z innymi doustnymi lekami przeciwcukrzycowymi lub z insuliną.\nU dorosłych pacjentów z cukrzycą typu 2 i nadwagą leczonych metforminą, stosowaną jako lek pierwszego rzutu w razie nieskuteczności diety, wykazano zmniejszenie ilości powikłań cukrzycy (patrz punkt 5.1).",
+                "tytul": "DM2"
+              }
+            },
+            {
+              "nazwa": "Siofor",
+              "producent": "berlin-chemie",
+              "dawki": [
+                "500 mg",
+                "850 mg",
+                "1 g"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 9,
+                "max": 10
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/9101/characteristic",
+                "tekst": "Leczenie cukrzycy typu 2, zwłaszcza u pacjentów z nadwagą, w celu właściwej kontroli stężenia glukozy we krwi.\n- U dorosłych z cukrzycą typu 2 Siofor 500 można stosować w monoterapii lub w skojarzeniu z innymi lekami przeciwcukrzycowymi, w tym z insuliną.\n- U dzieci w wieku powyżej 10 lat i młodzieży z cukrzycą typu 2 Siofor 500 może być stosowany w monoterapii lub w skojarzeniu z insuliną.\nU dorosłych pacjentów z cukrzycą typu 2 i nadwagą leczonych metforminą jako lekiem pierwszego rzutu w razie nieskuteczności diety wykazano zmniejszenie powikłań cukrzycy (patrz punkt 5.1).\nW zapobieganiu cukrzycy typu 2 u pacjentów ze stanem przedcukrzycowym.\nW czasie leczenia produktem leczniczym Siofor 500 należy przestrzegać diety i podejmować wysiłek fizyczny.",
+                "tytul": "DM2; stan przedcukrzycowy"
+              }
+            },
+            {
+              "nazwa": "Siofor XR",
+              "producent": "berlin-chemie",
+              "dawki": [
+                "500 mg",
+                "750 mg",
+                "1 g"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 8,
+                "max": 14
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/39807/characteristic",
+                "tekst": "Leczenie cukrzycy typu 2 u dorosłych, w szczególności u pacjentów z nadwagą, gdy za pomocą ściśle przestrzeganej diety i ćwiczeń fizycznych nie można uzyskać właściwej kontroli stężenia glukozy we krwi. Siofor XR 500 mg można stosować w monoterapii lub w skojarzeniu z innymi doustnymi lekami przeciwcukrzycowymi lub z insuliną."
+              }
+            },
+            {
+              "nazwa": "Symformin",
+              "producent": "farmak",
+              "dawki": [
+                "500 mg",
+                "850 mg",
+                "1 g"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 8,
+                "max": 15
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/33082/characteristic",
+                "tekst": "Leczenie cukrzycy typu 2 u dorosłych, zwłaszcza u pacjentów z nadwagą.\nSymformin XR można stosować w monoterapii lub w skojarzeniu z innymi doustnymi lekami przeciwcukrzycowymi lub z insuliną.\nU dorosłych pacjentów z cukrzycą typu 2 i nadwagą leczonych metforminą, stosowaną jako lek pierwszego rzutu w razie nieskuteczności diety, wykazano zmniejszenie ilości powikłań cukrzycy (patrz punkt 5.1).\nW zapobieganiu cukrzycy typu 2 u pacjentów ze stanem przedcukrzycowym.\nZespół policystycznych jajników (ang. Polycystic Ovary Syndrome - PCOS).",
+                "tytul": "DM2; stan przedcukrzycowy; PCOS"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "glitazony",
+      "nazwa": "Pochodne tiazolidynodionu",
+      "skrot": "Glitazony",
+      "typ": "mono",
+      "wskazania": [],
+      "substancje": [
+        {
+          "id": "pioglitazon",
+          "nazwa": "Pioglitazon",
+          "dawkowanie": "15-45 mg/d",
+          "nerki": {
+            "korekta": "nie"
+          },
+          "leki": [
+            {
+              "nazwa": "Pioglitazon Bioton",
+              "producent": "bioton",
+              "dawki": [
+                "15 mg",
+                "30 mg",
+                "45 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 34,
+                "max": 52
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/28244/characteristic",
+                "tekst": "Pioglitazon wskazany jest jako lek drugiego lub trzeciego rzutu w leczeniu cukrzycy typu 2 tak jak przedstawiono poniżej:\nw monoterapii\n- u dorosłych pacjentów (zwłaszcza u pacjentów z nadwagą) z niedostateczną kontrolą glikemii za pomocą diety i aktywności fizycznej, i u których nie można stosować metforminy ze względu na przeciwwskazania lub nietolerancję.\nw dwulekowej terapii doustnej w skojarzeniu z:\n- metforminą u dorosłych pacjentów (zwłaszcza u pacjentów z nadwagą), u których glikemia nie jest wystarczająco kontrolowana, pomimo stosowania w monoterapii maksymalnych tolerowanych dawek metforminy, IB-015\n- pochodną sulfonylomocznika, tylko u dorosłych pacjentów z nietolerancją metforminy lub u których metformina jest przeciwwskazana; u pacjentów, u których glikemia nie jest wystarczająco kontrolowana, pomimo stosowania w monoterapii maksymalnych tolerowanych dawek sulfonylomocznika.\nw trzylekowej terapii doustnej w skojarzeniu z\n- metforminą i pochodną sulfonylomocznika, u dorosłych pacjentów (zwłaszcza u pacjentów z nadwagą), u których glikemia nie jest wystarczająco kontrolowana, pomimo stosowania dwulekowej terapii doustnej.\nPioglitazon jest również wskazany w leczeniu skojarzonym z insuliną w cukrzycy typu 2 u dorosłych pacjentów z niedostateczną kontrolą glikemii za pomocą insuliny, którzy nie mogą stosować metforminy ze względu na przeciwwskazania lub nietolerancję (patrz punkt 4.4).\nPo rozpoczęciu leczenia pioglitazonem należy kontrolować pacjentów po 3 do 6 miesiącach, w celu oceny odpowiedzi pacjenta na leczenie (np. zmniejszenie stężenia HbA1c). U pacjentów, u których nie stwierdza się wystarczającej odpowiedzi leczenie, pioglitazonem należy przerwać.\nZe względu na potencjalne ryzyko związane z przedłużonym leczeniem, w trakcie kolejnych rutynowych wizyt, lekarze przepisujący lek powinni oceniać czy leczenie pioglitazonem jest nadal korzystne (patrz punkt 4.4).",
+                "tytul": "DM2"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dpp-4",
+      "nazwa": "Inhibitory DPP-4",
+      "skrot": "Gliptyny",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Cukrzyca"
+          ]
+        },
+        {
+          "nr": 2,
+          "etykieta": "DM2 + metformina, HbA1c >7%",
+          "tekst": "W doustnej terapii, w skojarzeniu z metforminą: cukrzyca typu 2 u pacjentów u których zastosowanie metforminy w maksymalnie tolerowanej dawce w monoterapii nie pozwala osiągnąć dobrej kontroli glikemii, wartość HbA1c>7% (przez co najmniej 3 miesiące)",
+          "tagi": [
+            "Cukrzyca"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "linagliptyna",
+          "nazwa": "Linagliptyna",
+          "dawkowanie": "5 mg 1 × dz.",
+          "nerki": {
+            "korekta": "nie"
+          },
+          "leki": [
+            {
+              "nazwa": "Trajenta",
+              "producent": "boehringer-ingelheim",
+              "dawki": [
+                "5 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 219,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/trajenta-epar-product-information_pl.pdf",
+                "tekst": "Produkt leczniczy Trajenta jest wskazany do stosowania u dorosłych z cukrzycą typu 2 jako uzupełnienie diety i aktywności fizycznej w celu poprawy kontroli glikemii:\nw monoterapii\n- kiedy nie można stosować metforminy z powodu jej nietolerancji lub jest ona przeciwwskazana z powodu zaburzenia czynności nerek.\nw skojarzeniu\n- w skojarzeniu z innymi produktami leczniczymi stosowanymi w leczeniu cukrzycy, w tym z insuliną, jeżeli nie zapewniają one odpowiedniej kontroli glikemii (dostępne dane dotyczące różnych skojarzeń, patrz punkty 4.4, 4.5 i 5.1).",
+                "tytul": "DM2"
+              }
+            }
+          ]
+        },
+        {
+          "id": "sitagliptyna",
+          "nazwa": "Sitagliptyna",
+          "dawkowanie": "100 mg 1 × dz.",
+          "nerki": {
+            "korekta": "tak",
+            "opis": "eGFR 44-30: maks. 50 mg\neGFR <30: maks. 25 mg"
+          },
+          "leki": [
+            {
+              "nazwa": "Lonamo",
+              "producent": "egis",
+              "dawki": [
+                "100 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 20,
+                "max": 50
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43432/characteristic",
+                "tekst": "Produkt leczniczy Lonamo jest wskazany do stosowania u dorosłych z cukrzycą typu 2 w celu poprawy kontroli glikemii.\nW monoterapii\n- u pacjentów nieodpowiednio kontrolowanych wyłącznie dietą i ćwiczeniami fizycznymi, u których stosowanie metforminy jest niewłaściwe z powodu przeciwwskazań lub nietolerancji.\nW dwuskładnikowej terapii doustnej w skojarzeniu z\n- metforminą w przypadku, gdy dieta i ćwiczenia fizyczne oraz stosowanie jedynie metforminy nie zapewniają odpowiedniej kontroli glikemii;\n- pochodną sulfonylomocznika w przypadku, gdy dieta i ćwiczenia fizyczne oraz stosowanie jedynie maksymalnej tolerowanej dawki pochodnej sulfonylomocznika nie zapewniają odpowiedniej kontroli glikemii oraz w przypadku, gdy stosowanie metforminy jest niewłaściwe z powodu przeciwwskazań lub nietolerancji;\n- agonistą receptora aktywowanego przez proliferatory peroksysomów typu gamma (PPAR[γ]gamma) (tj. tiazolidynedionem), jeśli zastosowanie agonisty receptora PPAR[γ]gamma jest wskazane i kiedy stosowanie diety i ćwiczeń fizycznych w połączeniu z agonistą receptora PPAR[γ]gamma w monoterapii nie zapewnia odpowiedniej kontroli glikemii.\nW trójskładnikowej terapii doustnej w skojarzeniu z\n- pochodną sulfonylomocznika i metforminą, gdy dieta i ćwiczenia fizyczne oraz dwuskładnikowa terapia tymi produktami leczniczymi nie zapewnia odpowiedniej kontroli glikemii;\n- agonistą receptora PPAR[γ]gamma i metforminą, kiedy zastosowanie agonisty receptora PPAR[γ]gamma jest wskazane i kiedy stosowanie diety i ćwiczeń fizycznych oraz dwuskładnikowa terapia tymi produktami leczniczymi nie zapewnia odpowiedniej kontroli glikemii.\nProdukt leczniczy Lonamo jest także wskazany do stosowania jako lek uzupełniający w stosunku do insuliny (z metforminą lub bez), kiedy dieta i ćwiczenia fizyczne w połączeniu ze stałą dawką insuliny nie zapewniają odpowiedniej kontroli glikemii.",
+                "tytul": "DM2"
+              }
+            },
+            {
+              "nazwa": "Maysiglu",
+              "producent": "krka",
+              "dawki": [
+                "25 mg",
+                "50 mg",
+                "100 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 19,
+                "max": 37
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/41550/characteristic",
+                "tekst": "Produkt leczniczy Maysiglu jest wskazany do stosowania u dorosłych z cukrzycą typu 2 w celu poprawy kontroli glikemii:\nw monoterapii:\n- u pacjentów nieodpowiednio kontrolowanych wyłącznie dietą i ćwiczeniami fizycznymi, u których stosowanie metforminy jest niewłaściwe z powodu przeciwwskazań lub nietolerancji.\nw dwuskładnikowej terapii doustnej w skojarzeniu z:\n- metforminą w przypadku, gdy dieta i ćwiczenia fizyczne oraz stosowanie jedynie metforminy nie wystarczają do odpowiedniej kontroli glikemii;\n- pochodną sulfonylomocznika w przypadku, gdy dieta i ćwiczenia fizyczne oraz stosowanie jedynie maksymalnej tolerowanej dawki pochodnej sulfonylomocznika nie wystarczają do odpowiedniej kontroli glikemii oraz w przypadku, gdy stosowanie metforminy jest niewłaściwe z powodu przeciwwskazań lub nietolerancji;\n- agonistą receptora aktywowanego przez proliferatory peroksysomów typu gamma (PPARγ) (tj.\ntiazolidynedionem), jeśli zastosowanie agonisty receptora PPARγ jest wskazane i kiedy stosowanie diety i ćwiczeń fizycznych w połączeniu z agonistą receptora PPARγ w monoterapii nie zapewnia odpowiedniej kontroli glikemii.\nw trójskładnikowej terapii doustnej w skojarzeniu z:\n- pochodną sulfonylomocznika i metforminą w przypadku, gdy dieta i ćwiczenia fizyczne oraz stosowanie tych produktów leczniczych nie wystarczają do odpowiedniej kontroli glikemii;\n- agonistą receptora PPARγ i metforminą, kiedy zastosowanie agonisty receptora PPARγ jest wskazane i kiedy stosowanie diety i ćwiczeń fizycznych w połączeniu z tymi produktami leczniczymi nie wystarczają do odpowiedniej kontroli glikemii.\nProdukt leczniczy Maysiglu jest także wskazany do stosowania jako lek uzupełniający w stosunku do insuliny (z metforminą lub bez), kiedy dieta i ćwiczenia fizyczne w połączeniu ze stałą dawką insuliny nie zapewniają odpowiedniej kontroli glikemii.",
+                "tytul": "DM2"
+              }
+            },
+            {
+              "nazwa": "Sigletic",
+              "producent": "polpharma",
+              "dawki": [
+                "100 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 30,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/40241/characteristic",
+                "tekst": "Produkt leczniczy Sigletic jest wskazany do stosowania u dorosłych z cukrzycą typu 2 w celu poprawy kontroli glikemii:\nw monoterapii:\n- u pacjentów nieodpowiednio kontrolowanych wyłącznie dietą i ćwiczeniami fizycznymi, u których stosowanie metforminy jest niewłaściwe z powodu przeciwwskazań lub nietolerancji.\nw dwuskładnikowej terapii doustnej w skojarzeniu z:\n- metforminą w przypadku, gdy dieta i ćwiczenia fizyczne oraz stosowanie jedynie metforminy nie wystarczają do odpowiedniej kontroli glikemii;\n- pochodną sulfonylomocznika w przypadku, gdy dieta i ćwiczenia fizyczne oraz stosowanie jedynie maksymalnej tolerowanej dawki pochodnej sulfonylomocznika nie wystarczają do odpowiedniej kontroli glikemii oraz w przypadku, gdy stosowanie metforminy jest niewłaściwe z powodu przeciwwskazań lub nietolerancji;\n- agonistą receptora aktywowanego przez proliferatory peroksysomów typu gamma (PPARγ) (tj.\ntiazolidynedionem), jeśli zastosowanie agonisty receptora PPARγ jest wskazane i kiedy stosowanie diety i ćwiczeń fizycznych w połączeniu z agonistą receptora PPARγ w monoterapii nie zapewnia odpowiedniej kontroli glikemii.\nw trójskładnikowej terapii doustnej w skojarzeniu z:\n- pochodną sulfonylomocznika i metforminą w przypadku, gdy dieta i ćwiczenia fizyczne oraz stosowanie tych produktów leczniczych nie wystarczają do odpowiedniej kontroli glikemii;\n- agonistą receptora PPARγ i metforminą, kiedy zastosowanie agonisty receptora PPARγ jest wskazane i kiedy stosowanie diety i ćwiczeń fizycznych w połączeniu z tymi produktami leczniczymi nie wystarczają do odpowiedniej kontroli glikemii.\nProdukt leczniczy Sigletic jest także wskazany do stosowania jako lek uzupełniający w stosunku do insuliny (z metforminą lub bez), kiedy dieta i ćwiczenia fizyczne w połączeniu ze stałą dawką insuliny nie zapewniają odpowiedniej kontroli glikemii.",
+                "tytul": "DM2"
+              }
+            },
+            {
+              "nazwa": "Sitagliptin Adamed",
+              "producent": "adamed",
+              "dawki": [
+                "50 mg",
+                "100 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 16,
+                "max": 30
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/41262/characteristic",
+                "tekst": "Produkt leczniczy Sitagliptin Adamed jest wskazany do stosowania u dorosłych z cukrzycą typu 2 w celu poprawy kontroli glikemii:\nw monoterapii\n- u pacjentów nieodpowiednio kontrolowanych wyłącznie dietą i ćwiczeniami fizycznymi, u których stosowanie metforminy jest niewłaściwe z powodu przeciwwskazań lub nietolerancji.\nw dwuskładnikowej terapii doustnej w skojarzeniu z\n- metforminą w przypadku, gdy dieta i ćwiczenia fizyczne oraz stosowanie jedynie metforminy nie wystarczają do odpowiedniej kontroli glikemii;\n- pochodną sulfonylomocznika w przypadku, gdy dieta i ćwiczenia fizyczne oraz stosowanie jedynie maksymalnej tolerowanej dawki pochodnej sulfonylomocznika nie wystarczają do odpowiedniej kontroli glikemii oraz w przypadku, gdy stosowanie metforminy jest niewłaściwe z powodu przeciwwskazań lub nietolerancji;\n- agonistą receptora aktywowanego przez proliferatory peroksysomów typu gamma (PPAR- ) (tj. tiazolidynedionem), jeśli zastosowanie agonisty receptora PPAR- jest wskazane i kiedy stosowanie diety i ćwiczeń fizycznych w połączeniu z agonistą receptora PPAR- w monoterapii nie zapewnia odpowiedniej kontroli glikemii.\nw trójskładnikowej terapii doustnej w skojarzeniu z\n- pochodną sulfonylomocznika i metforminą w przypadku, gdy dieta i ćwiczenia fizyczne oraz stosowanie tych produktów leczniczych nie wystarczają do odpowiedniej kontroli glikemii;\n- agonistą receptora PPAR- i metforminą, kiedy zastosowanie agonisty receptora PPAR- jest wskazane i kiedy stosowanie diety i ćwiczeń fizycznych w połączeniu z tymi produktami leczniczymi nie wystarczają do odpowiedniej kontroli glikemii.\nProdukt leczniczy Sitagliptin Adamed jest także wskazany do stosowania jako lek uzupełniający w stosunku do insuliny (z metforminą lub bez), kiedy dieta i ćwiczenia fizyczne w połączeniu ze stałą dawką insuliny nie zapewniają odpowiedniej kontroli glikemii.",
+                "tytul": "DM2"
+              }
+            },
+            {
+              "nazwa": "Symgliptin",
+              "producent": "farmak",
+              "dawki": [
+                "100 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 30,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43833/characteristic",
+                "tekst": "Produkt leczniczy Symgliptin jest wskazany do stosowania u dorosłych z cukrzycą typu 2 w celu poprawy kontroli glikemii:\nw monoterapii:\n- u pacjentów nieodpowiednio kontrolowanych wyłącznie dietą i ćwiczeniami fizycznymi, u których stosowanie metforminy jest niewłaściwe z powodu przeciwwskazań lub nietolerancji;\n- metforminą w przypadku, gdy dieta i ćwiczenia fizyczne oraz stosowanie jedynie metforminy nie wystarczają do odpowiedniej kontroli glikemii;\n- pochodną sulfonylomocznika w przypadku, gdy dieta i ćwiczenia fizyczne oraz stosowanie jedynie maksymalnej tolerowanej dawki pochodnej sulfonylomocznika nie wystarczają do odpowiedniej kontroli glikemii oraz w przypadku, gdy stosowanie metforminy jest niewłaściwe z powodu przeciwwskazań lub nietolerancji;\n- agonistą receptora aktywowanego przez proliferatory peroksysomów typu gamma (PPAR- ) (tj.\ntiazolidynedionem), jeśli zastosowanie agonisty receptora PPAR- jest wskazane i kiedy stosowanie diety i ćwiczeń fizycznych w połączeniu z agonistą receptora PPAR- w monoterapii nie zapewnia odpowiedniej kontroli glikemii;\nw trójskładnikowej terapii doustnej w skojarzeniu z:\n- pochodną sulfonylomocznika i metforminą w przypadku, gdy dieta i ćwiczenia fizyczne oraz stosowanie tych produktów leczniczych nie wystarczają do odpowiedniej kontroli glikemii;\n- agonistą receptora PPAR- i metforminą, kiedy zastosowanie agonisty receptora PPAR- jest wskazane i kiedy stosowanie diety i ćwiczeń fizycznych w połączeniu z tymi produktami leczniczymi nie wystarczają do odpowiedniej kontroli glikemii.\nProdukt leczniczy Symgliptin jest także wskazany do stosowania jako lek uzupełniający w stosunku do insuliny (z metforminą lub bez), kiedy dieta i ćwiczenia fizyczne w połączeniu ze stałą dawką insuliny nie zapewniają odpowiedniej kontroli glikemii.",
+                "tytul": "DM2"
+              }
+            }
+          ]
+        },
+        {
+          "id": "wildagliptyna",
+          "nazwa": "Wildagliptyna",
+          "dawkowanie": "50 mg 2 × dz.",
+          "nerki": {
+            "korekta": "tak",
+            "opis": "eGFR <50: maks. 50 mg/d"
+          },
+          "leki": [
+            {
+              "nazwa": "Anvildis",
+              "producent": "vipharm",
+              "dawki": [
+                "50 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 15,
+                "max": 50
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42520/characteristic",
+                "tekst": "Wildagliptyna jest wskazana w leczeniu cukrzycy typu 2 u osób dorosłych:\nw monoterapii:\n- u pacjentów niedostatecznie kontrolowanych za pomocą diety i aktywności fizycznej oraz u których stosowanie metforminy jest niewłaściwe ze względu na przeciwwskazania lub nietolerancję.\nw dwulekowej terapii doustnej, w skojarzeniu z:\n- metforminą u pacjentów, u których glikemia jest niewystarczająco kontrolowana, pomimo podawania maksymalnej tolerowanej dawki metforminy w monoterapii,\n- sulfonylomocznikiem, u pacjentów, u których glikemia jest niewystarczająco kontrolowana, pomimo podawania maksymalnej tolerowanej dawki sulfonylomocznika w monoterapii, oraz u których nie można stosować metforminy z powodu przeciwwskazań lub nietolerancji,\n- tiazolidynodionem u pacjentów, u których glikemia jest niewystarczająco kontrolowana oraz u których można stosować tiazolidynodion.\nw trzylekowej terapii doustnej, w skojarzeniu z:\n- sylfonylomocznikiem i metforminą w przypadku, gdy dieta i ćwiczenia fizyczne oraz stosowanie dwulekowej terapii tymi produktami leczniczymi nie zapewniają odpowiedniej kontroli glikemii.\nWildagliptyna jest również wskazana do stosowania w skojarzeniu z insuliną (z metforminą lub bez niej) w przypadku, gdy dieta i ćwiczenia fizyczne oraz insulina w ustalonej dawce nie zapewniają odpowiedniej kontroli glikemii.",
+                "tytul": "DM2"
+              }
+            },
+            {
+              "nazwa": "Glypvilo",
+              "producent": "krka",
+              "dawki": [
+                "50 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 41,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/37836/characteristic",
+                "tekst": "Wildagliptyna jest wskazana do stosowania jako uzupełnienie diety i ćwiczeń fizycznych w celu poprawy kontroli glikemii u osób dorosłych z cukrzycą typu 2:\n- w monoterapii u pacjentów, u których metformina jest nieodpowiednia z powodu występowania przeciwwskazań lub nietolerancji.\n- w skojarzeniu z innymi produktami leczniczymi stosowanymi w leczeniu cukrzycy, w tym z insuliną, gdy produkty te nie zapewniają wystarczającej kontroli glikemii (dostępne dane o różnych terapiach skojarzonych, patrz punkty 4.4, 4.5 i 5.1).",
+                "tytul": "DM2"
+              }
+            },
+            {
+              "nazwa": "Viglita",
+              "producent": "zentiva",
+              "dawki": [
+                "50 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 16,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/39265/characteristic",
+                "tekst": "Wildagliptyna jest wskazana do stosowania jako uzupełnienie diety i ćwiczeń fizycznych w celu poprawy kontroli glikemii u osób dorosłych z cukrzycą typu 2:\n- w monoterapii u pacjentów, u których metformina jest nieodpowiednia z powodu występowania przeciwwskazań lub nietolerancji.\n- w skojarzeniu z innymi produktami leczniczymi stosowanymi w leczeniu cukrzycy, w tym z insuliną, gdy produkty te nie zapewniają wystarczającej kontroli glikemii (dostępne dane o różnych terapiach skojarzonych, patrz punkty 4.4, 4.5 i 5.1)",
+                "tytul": "DM2"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "glp-1-ra",
+      "nazwa": "Agoniści receptora GLP-1",
+      "skrot": "GLP-1 RA",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "DM2, ≥2 leki, HbA1c ≥7,5%, BMI ≥30, b. duże ryzyko SN",
+          "tekst": "Cukrzyca typu 2 u pacjentów leczonych co najmniej dwoma lekami hipoglikemizującymi, z HbA1c ≥ 7,5%, z otyłością definiowaną jako BMI ≥30 kg/m2 oraz bardzo wysokim ryzykiem sercowo-naczyniowym rozumianym jako:\n1) potwierdzona choroba sercowo-naczyniowa, lub\n2) uszkodzenie innych narządów objawiające się poprzez:\n- białkomocz lub\n- przerost lewej komory lub\n- retinopatię, lub\n3) obecność 2 lub więcej głównych czynników ryzyka spośród wymienionych poniżej:\n- wiek ≥ 55 lat dla mężczyzn, ≥60 lat dla kobiet,\n- dyslipidemia,\n- nadciśnienie tętnicze,\n- palenie tytoniu",
+          "tagi": [
+            "Cukrzyca",
+            "Otyłość"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "dulaglutyd",
+          "nazwa": "Dulaglutyd",
+          "dawkowanie": "0,75 mg 1 ×/tydz. (monoterapia)\n1,5 mg 1 ×/tydz. (leczenie skojarz.)",
+          "nerki": {
+            "korekta": "tak",
+            "opis": "p/wsk. przy eGFR <15"
+          },
+          "leki": [
+            {
+              "nazwa": "Trulicity",
+              "producent": "eli-lilly",
+              "dawki": [
+                "0,75 mg",
+                "1,5 mg",
+                "3 mg",
+                "4,5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 197,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/trulicity-epar-product-information_pl.pdf",
+                "tekst": "**Cukrzyca typu 2**\nProdukt leczniczy Trulicity jest wskazany w leczeniu pacjentów w wieku 10 lat i powyżej z niedostatecznie kontrolowaną cukrzycą typu 2 jako uzupełnienie diety i ćwiczeń\n- w monoterapii, gdy stosowanie metforminy uważa się za niewłaściwe z powodu nietolerancji lub przeciwwskazań,\n- w skojarzeniu z innymi produktami leczniczymi stosowanymi w leczeniu cukrzycy.",
+                "tytul": "DM2"
+              }
+            }
+          ]
+        },
+        {
+          "id": "liraglutyd",
+          "nazwa": "Liraglutyd",
+          "dawkowanie": "pocz. 0,6 mg;\n1,2 – 1,8 mg/tydz.",
+          "nerki": {
+            "korekta": "nie"
+          },
+          "leki": [
+            {
+              "nazwa": "Plyzari",
+              "producent": "zentiva",
+              "dawki": [
+                "6 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 290,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47725/characteristic",
+                "tekst": "**Dorośli**\nProdukt leczniczy Plyzari jest wskazany do stosowania wraz z dietą o obniżonej wartości kalorycznej i zwiększonym wysiłkiem fizycznym w celu kontroli masy ciała u dorosłych pacjentów, u których początkowa wartość wskaźnika masy ciała (ang. Body Mass Index, BMI) wynosi:\n- ≥30 kg/m² (otyłość), lub\n- ≥27 kg/m² do <30 kg/m² (nadwaga) z przynajmniej jedną chorobą współistniejącą związaną z nieprawidłową masą ciała, taką jak zaburzenia gospodarki węglowodanowej (stan przedcukrzycowy lub cukrzyca typu 2), nadciśnienie tętnicze, dyslipidemia lub obturacyjny bezdech senny.\nNależy przerwać leczenie, jeżeli po 12 tygodniach stosowania produktu leczniczego Plyzari w dawce 3,0 mg na dobę u pacjenta nie stwierdzono zmniejszenia początkowej masy ciała o co najmniej 5%.\nMłodzież (≥ 12 lat) Produkt leczniczy Plyzari może być stosowany jako uzupełnienie zdrowego sposobu odżywiania i zwiększonego wysiłku fizycznego w celu kontroli masy ciała u młodzieży w wieku 12 lat i powyżej z:\n- otyłością (wskaźnik masy ciała (ang. Body Mass Index, BMI) odpowiadający ≥30 kg/m2 u osób dorosłych z uwzględnieniem punktów odcięcia określonych w standardzie międzynarodowym)* oraz\n- masą ciała powyżej 60 kg.\nNależy przerwać i poddać ocenie efekty leczenia, jeżeli nie stwierdzono zmniejszenia wartości wskaźnika BMI lub BMI z jednym odchyleniem standardowym o co najmniej 4% po 12 tygodniach stosowania produktu leczniczego Plyzari w dawce 3,0 mg na dobę lub w maksymalnej dawce tolerowanej przez pacjenta.\n*Punkty odcięcia BMI określone przez międzynarodowy standard IOTF (ang. International Obesity Task Force) dla otyłości według płci w przedziale wiekowym 12–18 lat (patrz tabela 1), zgodnie z projektem badania 4180, patrz punkt 5.1:\nTabela 1. Punkty odcięcia BMI określone przez międzynarodowy standard IOTF dla otyłości według płci w przedziale wiekowym 12–18 lat Wiek (lata) Wskaźnik BMI odpowiadający 30 kg/m2 u osób dorosłych z uwzględnieniem punktów odcięcia określonych w standardzie międzynarodowym.\nPłeć męska Płeć żeńska 12 26,02 26,67 12,5 26,43 27,24 13 26,84 27,76 13,5 27,25 28,20 14 27,63 28,57 14,5 27,98 28,87 15 28,30 29,11 15,5 28,60 29,29 16 28,88 29,43 16,5 29,14 29,56 17 29,41 29,69 17,5 29,70 29,84 18 30,00 30,00 Dzieci (6 do < 12 lat) Produkt leczniczy Plyzari jest wskazany jako uzupełnienie zdrowego sposobu odżywiania i zwiększonego wysiłku fizycznego w celu kontroli masy ciała u dzieci w wieku od 6 do < 12 lat z:\n- otyłością (BMI ≥ 95 percentyla)* i\n- masą ciała ≥ 45 kg.\nLeczenie produktem Plyzari należy przerwać i poddać ocenie, jeżeli u pacjentów nie stwierdzono zmniejszenia wartości wskaźnika BMI lub Z-score BMI o co najmniej 4% po 12 tygodniach stosowania produktu w dawce 3,0 mg na dobę lub w maksymalnej dawce tolerowanej przez pacjenta.\n*Punkty odcięcia BMI określone przez CDC (ang. Centers for Disease Control and Prevention) dla otyłości (≥ 95 percentyla) według płci w przedziale wiekowym 6 do < 12 lat (patrz tabela 2) zgodnie z projektem badania 4392, patrz punkt 5.1.\nTabela 2. Punkty odcięcia BMI (Masa ciała w kg/Wzrost w m2) dla otyłości (≥ 95 percentyla) według płci u dzieci w wieku od 6 do < 12 lat Wiek (lata) Otyłość BMI ≥ 95 percentyla Płeć męska Płeć żeńska 6 18,41 18,84 6,5 18,76 19,23 7 19,15 19,68 7,5 19,59 20,17 8 20,07 20,70 8,5 20,57 21,25 9 21,09 21,82 9,5 21,62 22,40 10 22,15 22,98 10,5 22,69 23,57 11 23,21 24,14 11,5 23,73 24,71",
+                "tytul": "kontrola masy ciała"
+              }
+            },
+            {
+              "nazwa": "Polidia",
+              "producent": "polpharma",
+              "dawki": [
+                "6 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 319,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/51839/characteristic",
+                "tekst": "**Dorośli**\nProdukt leczniczy Polidia jest wskazany do stosowania wraz z dietą o obniżonej wartości kalorycznej i zwiększonym wysiłkiem fizycznym w celu kontroli masy ciała u dorosłych pacjentów, u których początkowa wartość wskaźnika masy ciała (ang. BMI, Body Mass Index) wynosi:\n- ≥30 kg/m² (otyłość), lub\n- ≥27 kg/m² do <30 kg/m² (nadwaga) z przynajmniej jedną chorobą współistniejącą związaną z nieprawidłową masą ciała, taką jak zaburzenia gospodarki węglowodanowej (stan przedcukrzycowy lub cukrzyca typu 2), nadciśnienie tętnicze, dyslipidemia lub obturacyjny bezdech senny.\nNależy przerwać leczenie, jeżeli po 12 tygodniach stosowania produktu leczniczego Polidia w dawce 3,0 mg na dobę u pacjenta nie stwierdzono zmniejszenia początkowej masy ciała o co najmniej 5%.\nMłodzież (w wieku ≥12 lat) Produkt leczniczy Polidia może być stosowany jako uzupełnienie zdrowego sposobu odżywiania i zwiększonego wysiłku fizycznego w celu kontroli masy ciała u młodzieży w wieku 12 lat i powyżej z:\n- otyłością (wskaźnik masy ciała (ang. BMI, Body Mass Index) odpowiadający ≥30 kg/m2 u dorosłych z uwzględnieniem punktów odcięcia określonych w standardzie międzynarodowym)* i\n- masą ciała powyżej 60 kg.\nNależy przerwać i poddać ocenie efekty leczenia, jeżeli nie stwierdzono zmniejszenia wartości wskaźnika BMI lub BMI z jednym odchyleniem standardowym o co najmniej 4% po 12 tygodniach stosowania produktu leczniczego Polidia w dawce 3,0 mg na dobę lub w maksymalnej dawce tolerowanej przez pacjenta.\n*Punkty odcięcia BMI określone przez międzynarodowy standard IOTF (ang. International Obesity Task Force) dla otyłości według płci w przedziale wiekowym 12-18 lat (patrz tabela 1), zgodnie z metodyką Badania 4180, patrz punkt 5.1.\nTabela 1. Punkty odcięcia BMI określone przez międzynarodowy standard IOTF dla otyłości według płci w przedziale wiekowym 12-18 lat Wiek (lata) BMI odpowiadający 30 kg/m2 u dorosłych z uwzględnieniem punktów odcięcia określonych w standardzie międzynarodowym Płeć męska Płeć żeńska 12 26,02 26,67 12,5 26,43 27,24 13 26,84 27,76 13,5 27,25 28,20 14 27,63 28,57 14,5 27,98 28,87 15 28,30 29,11 15,5 28,60 29,29 16 28,88 29,43 16,5 29,14 29,56 17 29,41 29,69 17,5 29,70 29,84 18 30,00 30,00 Dzieci (w wieku od 6 do <12 lat) Produkt leczniczy Polidia jest wskazany jako uzupełnienie zdrowego sposobu odżywiania i zwiększonego wysiłku fizycznego w celu kontroli masy ciała u dzieci w wieku od 6 do <12 lat z:\n- otyłością (BMI ≥95 percentyla)* i\n- masą ciała ≥45 kg.\nLeczenie produktem leczniczym Polidia należy przerwać i poddać ocenie, jeżeli u pacjentów nie stwierdzono zmniejszenia wartości wskaźnika BMI lub BMI z jednym odchyleniem standardowym o co najmniej 4% po 12 tygodniach stosowania produktu leczniczego w dawce 3,0 mg na dobę lub w maksymalnej dawce tolerowanej przez pacjenta.\n* Punkty odcięcia BMI określone przez CDC (ang. Centers for Disease Control and Prevention) dla otyłości (≥95 percentyla) według płci w przedziale wiekowym od 6 do <12 lat (patrz tabela 2) zgodnie z metodyką Badania 4392, patrz punkt 5.1.\nTabela 2. Punkty odcięcia BMI (Masa ciała w kg/Wzrost w m2) dla otyłości (≥ 95 percentyla) według płci u dzieci w wieku od 6 do <12 lat Wiek (lata) Otyłość BMI ≥95 percentyla Płeć męska Płeć żeńska 6 18,41 18,84 6,5 18,76 19,23 7 19,15 19,68 7,5 19,59 20,17 8 20,07 20,70 8,5 20,57 21,25 9 21,09 21,82 9,5 21,62 22,40 10 22,15 22,98 10,5 22,69 23,57 11 23,21 24,14 11,5 23,73 24,71",
+                "tytul": "kontrola masy ciała"
+              }
+            },
+            {
+              "nazwa": "Saxenda",
+              "producent": "novo-nordisk",
+              "dawki": [
+                "6 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 300,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/saxenda-epar-product-information_pl.pdf",
+                "tekst": "**Dorośli**\nProdukt leczniczy Saxenda jest wskazany do stosowania wraz z dietą o obniżonej wartości kalorycznej i zwiększonym wysiłkiem fizycznym w celu kontroli masy ciała u dorosłych pacjentów, u których początkowa wartość wskaźnika masy ciała (ang. BMI, Body Mass Index) wynosi:\n- ≥ 30 kg/m² (otyłość), lub\n- ≥ 27 kg/m² do < 30 kg/m² (nadwaga) z przynajmniej jedną chorobą współistniejącą związaną z nieprawidłową masą ciała, taką jak zaburzenia gospodarki węglowodanowej (stan przedcukrzycowy lub cukrzyca typu 2), nadciśnienie tętnicze, dyslipidemia lub obturacyjny bezdech senny.\nNależy przerwać leczenie, jeżeli po 12 tygodniach stosowania produktu Saxenda w dawce 3,0 mg na dobę u pacjenta nie stwierdzono zmniejszenia początkowej masy ciała o co najmniej 5%.\nMłodzież (≥ 12 lat) Produkt leczniczy Saxenda może być stosowany jako uzupełnienie zdrowego sposobu odżywiania i zwiększonego wysiłku fizycznego w celu kontroli masy ciała u młodzieży w wieku 12 lat i powyżej z:\n- otyłością (wskaźnik masy ciała (ang. BMI, Body Mass Index) odpowiadający ≥ 30 kg/m2 u dorosłych z uwzględnieniem punktów odcięcia określonych w standardzie międzynarodowym)*,\n- masą ciała powyżej 60 kg.\nNależy przerwać i poddać ocenie efekty leczenia, jeżeli nie stwierdzono zmniejszenia wartości wskaźnika BMI lub BMI z jednym odchyleniem standardowym o co najmniej 4% po 12 tygodniach stosowania produktu Saxenda w dawce 3,0 mg na dobę lub w maksymalnej dawce tolerowanej przez pacjenta.\n*Punkty odcięcia BMI określone przez międzynarodowy standard IOTF (ang. International Obesity Task Force) dla otyłości według płci w przedziale wiekowym 12-18 lat (patrz tabela 1), zgodnie z projektem badania 4180, patrz punkt 5.1:\nTabela 1 Punkty odcięcia BMI określone przez międzynarodowy standard IOTF dla otyłości według płci w przedziale wiekowym 12–18 lat Wiek (lata) BMI odpowiadający 30 kg/m2 u dorosłych z uwzględnieniem punktów odcięcia określonych w standardzie międzynarodowym.\nPłeć męska Płeć żeńska 12 26,02 26,67 12,5 26,43 27,24 13 26,84 27,76 13,5 27,25 28,20 14 27,63 28,57 14,5 27,98 28,87 15 28,30 29,11 15,5 28,60 29,29 16 28,88 29,43 16,5 29,14 29,56 17 29,41 29,69 17,5 29,70 29,84 18 30,00 30,00 Dzieci (6 do < 12 lat) Produkt leczniczy Saxenda jest wskazany jako uzupełnienie zdrowego sposobu odżywiania i zwiększonego wysiłku fizycznego w celu kontroli masy ciała u dzieci w wieku od 6 do < 12 lat z:\n- otyłością (BMI ≥ 95 percentyla)* i\n- masą ciała ≥ 45 kg.\nLeczenie produktem Saxenda należy przerwać i poddać ocenie, jeżeli u pacjentów nie stwierdzono zmniejszenia wartości wskaźnika BMI lub Z-score BMI o co najmniej 4% po 12 tygodniach stosowania produktu w dawce 3,0 mg na dobę lub w maksymalnej dawce tolerowanej przez pacjenta.\n*Punkty odcięcia BMI określone przez CDC (ang. Centers for Disease Control and Prevention) dla otyłości (≥ 95 percentyla) według płci w przedziale wiekowym 6 do < 12 lat (patrz tabela 2) zgodnie z projektem badania 4392, patrz punkt 5.1.\nTabela 2 Punkty odcięcia BMI (Masa ciała w kg/Wzrost w m2) dla otyłości (≥ 95 percentyla) według płci u dzieci w wieku od 6 do < 12 lat Wiek (lata) Otyłość BMI ≥ 95 percentyla Płeć męska Płeć żeńska 6 18,41 18,84 6,5 18,76 19,23 7 19,15 19,68 7,5 19,59 20,17 8 20,07 20,70 8,5 20,57 21,25 9 21,09 21,82 Wiek (lata) Otyłość BMI ≥ 95 percentyla Płeć męska Płeć żeńska 9,5 21,62 22,40 10 22,15 22,98 10,5 22,69 23,57 11 23,21 24,14 11,5 23,73 24,71",
+                "tytul": "kontrola masy ciała"
+              }
+            },
+            {
+              "nazwa": "Victoza",
+              "producent": "novo-nordisk",
+              "dawki": [
+                "6 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 300,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/victoza-epar-product-information_pl.pdf",
+                "tekst": "Produkt leczniczy Victoza jest wskazany do stosowania u dorosłych, młodzieży i dzieci w wieku 10 lat i powyżej z niedostatecznie kontrolowaną cukrzycą typu 2 jako uzupełnienie odpowiedniej diety i wysiłku fizycznego\n- w monoterapii, u pacjentów, u których stosowanie metforminy jest niewskazane ze względu na nietolerancję lub istniejące przeciwwskazania,\n- jako leczenie dodane do terapii cukrzycy innymi produktami leczniczymi.",
+                "tytul": "DM2"
+              }
+            }
+          ]
+        },
+        {
+          "id": "semaglutyd-s-c",
+          "nazwa": "Semaglutyd s.c.",
+          "dawkowanie": "0,25 – 2,0 mg/tydz.;\n0,25 – 7,2 mg/tydz.",
+          "nerki": {
+            "korekta": "nie"
+          },
+          "leki": [
+            {
+              "nazwa": "Ozempic",
+              "producent": "novo-nordisk",
+              "dawki": [
+                "0,25 mg",
+                "0,5 mg",
+                "1 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 404,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/ozempic-epar-product-information_pl.pdf",
+                "tekst": "Produkt leczniczy Ozempic jest wskazany do stosowania u dorosłych z niedostatecznie kontrolowaną cukrzycą typu 2 łącznie z odpowiednią dietą i wysiłkiem fizycznym:\n- w monoterapii, u pacjentów, u których stosowanie metforminy jest niewskazane ze względu na nietolerancję lub istniejące przeciwwskazania,\n- w skojarzeniu z innymi produktami leczniczymi stosowanymi w leczeniu cukrzycy.",
+                "tytul": "DM2"
+              }
+            },
+            {
+              "nazwa": "Wegovy",
+              "producent": "novo-nordisk",
+              "dawki": [
+                "0,25 mg",
+                "0,5 mg",
+                "1 mg",
+                "1,7 mg",
+                "2,4 mg",
+                "7,2 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 529,
+                "max": 839
+              },
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/wegovy-epar-product-information_pl.pdf",
+                "tekst": "**Dorośli**\nProdukt leczniczy Wegovy jest wskazany do stosowania wraz z dietą o obniżonej wartości kalorycznej i zwiększonym wysiłkiem fizycznym w celu kontroli masy ciała, w tym w celu zmniejszenia i utrzymania masy ciała u dorosłych pacjentów, u których początkowa wartość wskaźnika masy ciała (ang. BMI, Body Mass Index) wynosi:\n- ≥ 30 kg/m2 (otyłość) lub\n- ≥ 27 kg/m2 do < 30 kg/m2 (nadwaga) z co najmniej jednym współistniejącym schorzeniem związanym z nieprawidłową masą ciała, np. zaburzenia gospodarki węglowodanowej (stan przedcukrzycowy lub cukrzyca typu 2), nadciśnienie tętnicze, dyslipidemia, obturacyjny bezdech senny lub choroba sercowo-naczyniowa.\nMłodzież (w wieku 12 lat i powyżej) Produkt leczniczy Wegovy jest wskazany do stosowania wraz z dietą o obniżonej wartości kalorycznej i zwiększonym wysiłkiem fizycznym w celu kontroli masy ciała u młodzieży w wieku 12 lat i powyżej z:\n- otyłością* oraz\n- masą ciała powyżej 60 kg.\nLeczenie produktem Wegovy należy przerwać i poddać ocenie, jeżeli u nastoletnich pacjentów nie stwierdzono zmniejszenia wartości wskaźnika BMI o co najmniej 5% po 12 tygodniach stosowania produktu w dawce 2,4 mg lub w maksymalnej dawce tolerowanej przez pacjenta.\n*Otyłość (BMI ≥ 95 percentyla) zgodnie z siatką centylową BMI dla danej płci i wieku (CDC.gov) (patrz Tabela 1).\nTabela 1 Punkty odcięcia BMI dla otyłości (≥ 95 percentyla) według płci i wieku dla dzieci i młodzieży w wieku 12 lat i powyżej (kryteria CDC) Wiek (lata) BMI (kg/m2) – percentyl 95 Płeć męska Płeć żeńska 12 24,2 25,2 12,5 24,7 25,7 13 25,1 26,3 13,5 25,6 26,8 14 26,0 27,2 14,5 26,4 27,7 Wiek (lata) BMI (kg/m2) – percentyl 95 Płeć męska Płeć żeńska 15 26,8 28,1 15,5 27,2 28,5 16 27,5 28,9 16,5 27,9 29,3 17 28,2 29,6 17,5 28,6 30,0",
+                "tytul": "kontrola masy ciała"
+              }
+            }
+          ]
+        },
+        {
+          "id": "semaglutyd-p-o",
+          "nazwa": "Semaglutyd p.o.",
+          "dawkowanie": "pocz. 1,5 mg/dz.;\n4 – 9 mg/dz.;\n1,5 – 25 mg/dz.",
+          "nerki": {
+            "korekta": "nie"
+          },
+          "leki": [
+            {
+              "nazwa": "Rybelsus",
+              "producent": "novo-nordisk",
+              "dawki": [
+                "1,5 mg",
+                "4 mg",
+                "9 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 589,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/rybelsus-epar-product-information_pl.pdf",
+                "tekst": "Produkt leczniczy Rybelsus jest wskazany do stosowania u dorosłych z niedostatecznie kontrolowaną cukrzycą typu 2 w celu poprawy kontroli glikemii, łącznie z odpowiednią dietą i wysiłkiem fizycznym:\n- w monoterapii, u pacjentów, u których stosowanie metforminy jest niewskazane;\n- w skojarzeniu z innymi produktami leczniczymi stosowanymi w leczeniu cukrzycy.",
+                "tytul": "DM2"
+              }
+            },
+            {
+              "nazwa": "Wegovy",
+              "producent": "novo-nordisk",
+              "dawki": [
+                "1,5 mg",
+                "4 mg",
+                "9 mg",
+                "25 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 529,
+                "max": 860
+              },
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/wegovy-epar-product-information_pl.pdf",
+                "tekst": "**Dorośli**\nProdukt leczniczy Wegovy jest wskazany do stosowania wraz z dietą o obniżonej wartości kalorycznej i zwiększonym wysiłkiem fizycznym w celu kontroli masy ciała, w tym w celu zmniejszenia i utrzymania masy ciała u dorosłych pacjentów, u których początkowa wartość wskaźnika masy ciała (ang. BMI, Body Mass Index) wynosi:\n- ≥ 30 kg/m2 (otyłość) lub\n- ≥ 27 kg/m2 do < 30 kg/m2 (nadwaga) z co najmniej jednym współistniejącym schorzeniem związanym z nieprawidłową masą ciała, np. zaburzenia gospodarki węglowodanowej (stan przedcukrzycowy lub cukrzyca typu 2), nadciśnienie tętnicze, dyslipidemia, obturacyjny bezdech senny lub choroba sercowo-naczyniowa.\nMłodzież (w wieku 12 lat i powyżej) Produkt leczniczy Wegovy jest wskazany do stosowania wraz z dietą o obniżonej wartości kalorycznej i zwiększonym wysiłkiem fizycznym w celu kontroli masy ciała u młodzieży w wieku 12 lat i powyżej z:\n- otyłością* oraz\n- masą ciała powyżej 60 kg.\nLeczenie produktem Wegovy należy przerwać i poddać ocenie, jeżeli u nastoletnich pacjentów nie stwierdzono zmniejszenia wartości wskaźnika BMI o co najmniej 5% po 12 tygodniach stosowania produktu w dawce 2,4 mg lub w maksymalnej dawce tolerowanej przez pacjenta.\n*Otyłość (BMI ≥ 95 percentyla) zgodnie z siatką centylową BMI dla danej płci i wieku (CDC.gov) (patrz Tabela 1).\nTabela 1 Punkty odcięcia BMI dla otyłości (≥ 95 percentyla) według płci i wieku dla dzieci i młodzieży w wieku 12 lat i powyżej (kryteria CDC) Wiek (lata) BMI (kg/m2) – percentyl 95 Płeć męska Płeć żeńska 12 24,2 25,2 12,5 24,7 25,7 13 25,1 26,3 13,5 25,6 26,8 14 26,0 27,2 14,5 26,4 27,7 Wiek (lata) BMI (kg/m2) – percentyl 95 Płeć męska Płeć żeńska 15 26,8 28,1 15,5 27,2 28,5 16 27,5 28,9 16,5 27,9 29,3 17 28,2 29,6 17,5 28,6 30,0",
+                "tytul": "kontrola masy ciała"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gip-glp-1",
+      "nazwa": "Podwójni agoniści receptorów GIP i GLP-1",
+      "skrot": "GIP/GLP-1",
+      "typ": "mono",
+      "wskazania": [],
+      "substancje": [
+        {
+          "id": "tirzepatyd",
+          "nazwa": "Tirzepatyd",
+          "dawkowanie": "2,5 – 15 mg/tydz.",
+          "nerki": {
+            "korekta": "nie"
+          },
+          "leki": [
+            {
+              "nazwa": "Mounjaro",
+              "producent": "eli-lilly",
+              "dawki": [
+                "5 mg",
+                "7,5 mg",
+                "10 mg",
+                "12,5 mg",
+                "15 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 1099,
+                "max": 1938
+              },
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/mounjaro-epar-product-information_pl.pdf",
+                "tekst": "**Cukrzyca typu 2**\nProdukt leczniczy Mounjaro jest wskazany w leczeniu osób dorosłych, młodzieży i dzieci w wieku 10 lat i starszych z niedostatecznie kontrolowaną cukrzycą typu 2 jako uzupełnienie diety i ćwiczeń fizycznych\n- w monoterapii, gdy stosowanie metforminy uważa się za niewłaściwe z powodu nietolerancji lub przeciwwskazań,\n- w skojarzeniu z innymi produktami leczniczymi stosowanymi w leczeniu cukrzycy.\n**Kontrola masy ciała**\nProdukt leczniczy Mounjaro jest wskazany w uzupełnieniu diety o obniżonej wartości kalorycznej i zwiększonej aktywności fizycznej w celu kontroli masy ciała, w tym utraty i utrzymania masy ciała, u osób dorosłych z początkowym wskaźnikiem masy ciała (BMI) wynoszącym\n- ≥30 kg/m2 (otyłość) lub\n- od ≥27 kg/m2 do <30 kg/m2 (nadwaga) z współistniejącą co najmniej jedną chorobą związaną z nieprawidłową masą ciała (np. nadciśnienie tętnicze, dyslipidemia, obturacyjny bezdech senny, choroba układu sercowo-naczyniowego, stan przedcukrzycowy lub cukrzyca typu 2).",
+                "tytul": "DM2; kontrola masy ciała"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sglt2",
+      "nazwa": "Inhibitory SGLT2",
+      "skrot": "Flozyny",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "DM2, ≥1 lek, HbA1c ≥7%, b. duże ryzyko SN",
+          "tekst": "Cukrzyca typu 2, u pacjentów stosujących co najmniej jeden lek hipoglikemizujący, z HbA1c ≥7% oraz bardzo wysokim ryzykiem sercowo-naczyniowym rozumianym jako:\n1. potwierdzona choroba sercowo-naczyniowa, lub\n2. uszkodzenie innych narządów objawiające się poprzez:\n     białkomocz lub przerost lewej komory lub retinopatię, lub\n3. obecność 3 lub więcej głównych czynników ryzyka spośród wymienionych poniżej:\n- wiek ≥55 lat dla mężczyzn i ≥60 lat dla kobiet,\n- dyslipidemia,\n- nadciśnienie tętnicze,\n- palenie tytoniu,\n- otyłość",
+          "tagi": [
+            "Cukrzyca"
+          ]
+        },
+        {
+          "nr": 2,
+          "etykieta": "PChN eGFR <60 + albuminuria",
+          "tekst": "Przewlekła choroba nerek u dorosłych pacjentów z\n- eGFR <60 ml/min/1.73m2,\n- albuminurią lub białkomoczem oraz\n- leczonych terapią opartą na ACE-i/ARB nie krócej niż 4 tygodnie lub z przeciwskazaniami do tych terapii",
+          "tagi": [
+            "Niewydolność nerek"
+          ]
+        },
+        {
+          "nr": 3,
+          "etykieta": "PChN eGFR 20–45 lub 45–90 + albuminuria",
+          "tekst": "Przewlekła choroba nerek u dorosłych pacjentów z:\n- eGFR w zakresie od ≥ 20 ml/min/1,73 m2 do < 45 ml/min/1,73 m2, stosujących leczenie oparte na ACEi/ARB co najmniej 4 tygodnie lub z przeciwwskazaniem do stosowania takiej terapii, lub\n- eGFR w zakresie od ≥ 45 ml/min/1,73 m2 do < 90 ml/min/1,73 m2 oraz albuminurią lub białkomoczem, stosujących leczenie oparte na ACEi/ARB co najmniej 4 tygodnie lub z przeciwwskazaniem do stosowania takiej terapii",
+          "tagi": [
+            "Niewydolność nerek"
+          ]
+        },
+        {
+          "nr": 4,
+          "etykieta": "HF NYHA II–IV",
+          "tekst": "Przewlekła niewydolność serca u dorosłych pacjentów w pełnym zakresie LVEF oraz utrzymującymi się objawami choroby w klasie II-IV NYHA:\n- pomimo zastosowania terapii opartej na ACEi (lub ARB/ARNi) i lekach z grupy betaadrenolityków oraz jeśli wskazane antagonistach receptora mineralokortykoidów (z frakcją wyrzutową z LVEF ≤40%) lub\n- pomimo zastosowania terapii opartej na ACEi (lub ARB/ARNi) i lekach z grupy betaadrenolityków oraz jeśli wskazane diuretykach (z frakcją wyrzutową z LVEF>40%)",
+          "tagi": [
+            "Niewydolność serca"
+          ]
+        },
+        {
+          "nr": 5,
+          "etykieta": "DM2, ≥2 leki, HbA1c ≥7,5%, b. duże ryzyko SN",
+          "tekst": "Cukrzyca typu 2 u pacjentów leczonych co najmniej dwoma lekami hipoglikemizującymi, z HbA1c ≥ 7,5% oraz bardzo wysokim ryzykiem sercowo-naczyniowym rozumianym jako:\n1) potwierdzona choroba sercowo-naczyniowa, lub\n2) uszkodzenie innych narządów objawiające się poprzez: białkomocz lub przerost lewej komory lub retinopatię, lub\n3) obecność 3 lub więcej głównych czynników ryzyka spośród wymienionych poniżej:\n- wiek ≥ 55 lat dla mężczyzn, ≥60 lat dla kobiet,\n- dyslipidemia,\n- nadciśnienie tętnicze,\n- palenie tytoniu,\n- otyłość",
+          "tagi": [
+            "Cukrzyca"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "dapagliflozyna",
+          "nazwa": "Dapagliflozyna",
+          "dawkowanie": "10 mg 1 × dz.",
+          "nerki": {
+            "korekta": "zalezy",
+            "opis": "- można rozpocząć przy eGFR >= 25\n- kontynuuj przy eGFR <30 przy dobrej tolerancji"
+          },
+          "leki": [
+            {
+              "nazwa": "Daforbis",
+              "producent": "viatris",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 70,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/46502/characteristic"
+              }
+            },
+            {
+              "nazwa": "Dalzior",
+              "producent": "teva",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 65,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/50071/characteristic"
+              }
+            },
+            {
+              "nazwa": "Dapazyna",
+              "producent": "hasco",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 68,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/49364/characteristic"
+              }
+            },
+            {
+              "nazwa": "Diaflix",
+              "producent": "polpharma",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 73,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45838/characteristic"
+              }
+            },
+            {
+              "nazwa": "Forxiga",
+              "producent": "astrazeneca",
+              "dawki": [
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2,
+                    4
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 145,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/forxiga-epar-product-information_pl.pdf",
+                "tytul": "DM2 od 10 r.ż.; przewlekła niewydolność serca; przewlekła choroba nerek",
+                "tekst": "**Cukrzyca typu 2**\nProdukt Forxiga jest wskazany do stosowania u dorosłych pacjentów i dzieci w wieku 10 lat i starszych w leczeniu niewystarczająco kontrolowanej cukrzycy typu 2, jako leczenie wspomagające dietę i ćwiczenia fizyczne:\n- w monoterapii, gdy stosowanie metforminy nie jest właściwe ze względu na brak tolerancji.\n- w skojarzeniu z innymi produktami leczniczymi przyjmowanymi w leczeniu cukrzycy typu 2.\n**Niewydolność serca**\nProdukt Forxiga jest wskazany do stosowania u osób dorosłych w leczeniu objawowej przewlekłej niewydolności serca.\n**Przewlekła choroba nerek**\nProdukt Forxiga jest wskazany do stosowania u osób dorosłych w leczeniu przewlekłej choroby nerek."
+              }
+            }
+          ],
+          "chpl": {
+            "tytul": "DM2 od 10 r.ż. – monoterapia (gdy metformina nietolerowana) lub w skojarzeniu",
+            "tekst": "**Cukrzyca typu 2**\nLek jest wskazany do stosowania u dorosłych pacjentów i dzieci w wieku 10 lat i starszych w leczeniu niewystarczająco kontrolowanej cukrzycy typu 2, jako leczenie wspomagające dietę i ćwiczenia fizyczne:\n- w monoterapii, gdy stosowanie metforminy nie jest właściwe ze względu na brak tolerancji.\n- w skojarzeniu z innymi produktami leczniczymi przyjmowanymi w leczeniu cukrzycy typu 2."
+          }
+        },
+        {
+          "id": "empagliflozyna",
+          "nazwa": "Empagliflozyna",
+          "dawkowanie": "10 mg 1 × dz. (do 25 mg)",
+          "nerki": {
+            "korekta": "zalezy",
+            "opis": "- możesz rozpocząć przy eGFR >= 20\n- możesz kontynuować przy eGFR <15 przy dobrej tolerancji"
+          },
+          "leki": [
+            {
+              "nazwa": "Jardiance",
+              "producent": "boehringer-ingelheim",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    3,
+                    4
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 145,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/jardiance-epar-product-information_pl.pdf"
+              }
+            }
+          ],
+          "chpl": {
+            "tytul": "DM2 od 10 r.ż.; przewlekła niewydolność serca; przewlekła choroba nerek",
+            "tekst": "**Cukrzyca typu 2**\nLek jest wskazany do stosowania u dorosłych i dzieci w wieku 10 lat i starszych w leczeniu niewystarczająco kontrolowanej cukrzycy typu 2 łącznie z dietą i aktywnością fizyczną:\n- w monoterapii, kiedy nie można stosować metforminy z powodu jej nietolerancji,\n- w skojarzeniu z innymi produktami leczniczymi stosowanymi w leczeniu cukrzycy.\n**Niewydolność serca**\nLek jest wskazany do stosowania u dorosłych w leczeniu objawowej przewlekłej niewydolności serca.\n**Przewlekła choroba nerek**\nLek jest wskazany do stosowania u dorosłych w leczeniu przewlekłej choroby nerek."
+          }
+        },
+        {
+          "id": "kanagliflozyna",
+          "nazwa": "Kanagliflozyna",
+          "dawkowanie": "100 mg 1 × dz.",
+          "nerki": {
+            "korekta": "tak",
+            "opis": "przy eGFR <30 kontynuuj leczenie (100 mg), ale nie rozpoczynaj leczenia; odstaw przy dializach"
+          },
+          "leki": [
+            {
+              "nazwa": "Invokana",
+              "producent": "mundipharma",
+              "dawki": [
+                "100 mg",
+                "300 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    5
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 160,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/invokana-epar-product-information_pl.pdf"
+              }
+            }
+          ],
+          "chpl": {
+            "tytul": "DM2 od 10 r.ż. – monoterapia (gdy metformina nietolerowana lub przeciwwskazana) lub w skojarzeniu",
+            "tekst": "Lek jest wskazany do stosowania u dorosłych i dzieci w wieku 10 lat oraz starszych z niewystarczającą kontrolą cukrzycy typu 2 jako terapia wspomagająca dietę i ćwiczenia fizyczne:\n- w monoterapii, gdy nie można zastosować metforminy z powodu braku tolerancji lub przeciwwskazań.\n- w leczeniu skojarzonym z innymi produktami leczniczymi stosowanymi w leczeniu cukrzycy."
+          }
+        }
+      ]
+    },
+    {
+      "id": "su",
+      "nazwa": "Pochodne sulfonylomocznika",
+      "skrot": "SU",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Cukrzyca",
+          "tekst": "Cukrzyca",
+          "tagi": [
+            "Cukrzyca"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "gliklazyd",
+          "nazwa": "Gliklazyd",
+          "dawkowanie": "30 – 120 mg 1 × dz.",
+          "nerki": {
+            "korekta": "tak",
+            "opis": "eGFR <60: ryzyko hipoglikemii\n\neGFR <30: p/wsk\n\npreferowany w PChN, bo metabolizowany w wątrobie"
+          },
+          "leki": [
+            {
+              "nazwa": "Diaprel MR",
+              "producent": "servier",
+              "dawki": [
+                "30 mg",
+                "60 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 32,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8947/characteristic",
+                "tekst": "Cukrzyca insulinoniezależna (typ 2) u dorosłych, kiedy leczenie dietetyczne i wysiłek fizyczny oraz zmniejszenie masy ciała nie wystarczają do utrzymania prawidłowego stężenia glukozy we krwi."
+              }
+            },
+            {
+              "nazwa": "Gliclada",
+              "producent": "krka",
+              "dawki": [
+                "30 mg",
+                "60 mg",
+                "90 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 15,
+                "max": 24
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19419/characteristic",
+                "tekst": "Nieinsulinozależna cukrzyca (typu 2) u dorosłych, w przypadkach, gdy właściwego stężenia glukozy we krwi nie można uzyskać za pomocą diety, aktywności fizycznej i zmniejszenia masy ciała."
+              }
+            },
+            {
+              "nazwa": "Symazide MR",
+              "producent": "farmak",
+              "dawki": [
+                "30 mg",
+                "60 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 13,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/34839/characteristic",
+                "tekst": "Cukrzyca insulinoniezależna (typ 2) u osób dorosłych, kiedy przestrzeganie diety, ćwiczenia fizyczne oraz zmniejszenie masy ciała nie wystarczają do utrzymania prawidłowego stężenia glukozy we krwi."
+              }
+            }
+          ]
+        },
+        {
+          "id": "glimepiryd",
+          "nazwa": "Glimepiryd",
+          "dawkowanie": "1 – 6 mg 1 × dz.",
+          "nerki": {
+            "korekta": "tak",
+            "opis": "eGFR <60: ryzyko hipoglikemii\n\neGFR <30: p/wsk\n\npreferuj gliklazyd, bo metabolizowany w wątrobie"
+          },
+          "leki": [
+            {
+              "nazwa": "Amaryl",
+              "producent": "sanofi",
+              "dawki": [
+                "1 mg",
+                "2 mg",
+                "3 mg",
+                "4 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 7,
+                "max": 18
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/7832/characteristic",
+                "tekst": "Amaryl stosuje się w leczeniu cukrzycy typu 2, gdy same ograniczenia dietetyczne, ćwiczenia fizyczne i redukcja masy ciała nie są wystarczająco skuteczne.\nAmaryl może być również stosowany w leczeniu skojarzonym z metforminą lub insuliną."
+              }
+            },
+            {
+              "nazwa": "Glibetic",
+              "producent": "polpharma",
+              "dawki": [
+                "1 mg",
+                "2 mg",
+                "3 mg",
+                "4 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 6,
+                "max": 20
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12922/characteristic",
+                "tekst": "Glibetic stosuje się w leczeniu cukrzycy typu 2, gdy dieta, ćwiczenia fizyczne oraz zmniejszenie masy ciała nie są wystarczająco skuteczne."
+              }
+            },
+            {
+              "nazwa": "GlimeHexal",
+              "producent": "sandoz",
+              "dawki": [
+                "1 mg",
+                "2 mg",
+                "3 mg",
+                "4 mg",
+                "6 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 5,
+                "max": 26
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/14512/characteristic",
+                "tekst": "Leczenie cukrzycy typu 2, gdy samo zastosowanie diety, ćwiczeń fizycznych i zmniejszenie masy ciała jest niewystarczające.\n2 NL/H/xxxx/WS/1148"
+              }
+            },
+            {
+              "nazwa": "Symglic",
+              "producent": "farmak",
+              "dawki": [
+                "1 mg",
+                "2 mg",
+                "3 mg",
+                "4 mg",
+                "6 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 5,
+                "max": 26
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/15937/characteristic",
+                "tekst": "Symglic stosuje się w leczeniu cukrzycy typu 2, gdy same ograniczenia dietetyczne, ćwiczenia fizyczne oraz zmniejszenie masy ciała nie są wystarczająco skuteczne."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-glukozydaza",
+      "nazwa": "Inhibitory α-glukozydazy",
+      "skrot": "Inhibitory α-glukozydazy",
+      "typ": "mono",
+      "wskazania": [],
+      "substancje": [
+        {
+          "id": "akarboza",
+          "nazwa": "Akarboza",
+          "dawkowanie": "stopniowo\ndo 100 mg 3 × dz.",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Adeksa",
+              "producent": "polfarmex",
+              "dawki": [
+                "50 mg",
+                "100 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 13,
+                "max": 19
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/25269/characteristic",
+                "tekst": "Cukrzyca typu 2 (insulinoniezależna), zwłaszcza u osób otyłych, u których stosowanie samej diety i wysiłku fizycznego okazało się nieskuteczne."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "insuliny-bazalne",
+      "nazwa": "Insuliny długo działające",
+      "skrot": "Insuliny bazalne",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Cukrzyca >2 r.ż.",
+          "tekst": "Leczenie cukrzycy u dorosłych, młodzieży i dzieci w wieku powyżej 2 lat",
+          "tagi": [
+            "Cukrzyca"
+          ]
+        },
+        {
+          "nr": 2,
+          "etykieta": "Cukrzyca >6 r.ż.",
+          "tekst": "Leczenie cukrzycy u dorosłych, młodzieży i dzieci w wieku powyżej 6 roku życia",
+          "tagi": [
+            "Cukrzyca"
+          ]
+        },
+        {
+          "nr": 3,
+          "etykieta": "Cukrzyca >1 r.ż.",
+          "tekst": "Leczenie cukrzycy u dorosłych, młodzieży i dzieci w wieku powyżej 1 roku życia",
+          "tagi": [
+            "Cukrzyca"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "glargine",
+          "nazwa": "Glargine",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Abasaglar",
+              "producent": "eli-lilly",
+              "dawki": [
+                "wkłady; 100 j./ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": 310,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/abasaglar-epar-product-information_pl.pdf",
+                "tekst": "Leczenie cukrzycy u dorosłych, młodzieży i dzieci w wieku od 2 lat i starszych."
+              }
+            },
+            {
+              "nazwa": "Lantus",
+              "producent": "sanofi",
+              "dawki": [
+                "wkłady; 100 j./ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": 196,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/lantus-epar-product-information_pl.pdf",
+                "tekst": "Leczenie cukrzycy u dorosłych, młodzieży i dzieci w wieku od 2 lat i starszych."
+              }
+            },
+            {
+              "nazwa": "Lantus SoloStar",
+              "producent": "sanofi",
+              "dawki": [
+                "wstrzykiwacze; 100 j./ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": 196,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/lantus-epar-product-information_pl.pdf",
+                "tekst": "Leczenie cukrzycy u dorosłych, młodzieży i dzieci w wieku od 2 lat i starszych."
+              }
+            },
+            {
+              "nazwa": "Toujeo",
+              "producent": "sanofi",
+              "dawki": [
+                "wstrzykiwacze; 300 j./ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    2
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": 535,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/toujeo-epar-product-information_pl.pdf",
+                "tekst": "Leczenie cukrzycy u dorosłych, młodzieży i dzieci w wieku powyżej 6 lat."
+              }
+            }
+          ]
+        },
+        {
+          "id": "detemir",
+          "nazwa": "Detemir",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Levemir",
+              "producent": "novo-nordisk",
+              "dawki": [
+                "wkłady; 100 j./ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    3
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": 207,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/levemir-epar-product-information_pl.pdf",
+                "tekst": "Levemir jest wskazany w leczeniu cukrzycy u dorosłych, młodzieży i dzieci powyżej 1. roku życia."
+              }
+            }
+          ]
+        },
+        {
+          "id": "degludec",
+          "nazwa": "Degludec",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Tresiba",
+              "producent": "novo-nordisk",
+              "dawki": [
+                "wkłady i wstrzykiwacze; 100 j./ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    3
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": 402,
+              "uwagi": "Refundowane tylko opakowanie 10 wkładów.",
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/tresiba-epar-product-information_pl.pdf",
+                "tekst": "Leczenie cukrzycy u dorosłych, młodzieży i dzieci powyżej 1. roku życia."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "met-sglt2",
+      "nazwa": "Metformina + flozyna",
+      "skrot": "MET + SGLT2",
+      "typ": "zlozone",
+      "wskazania": [],
+      "substancje": [
+        {
+          "id": "metformina-dapagliflozyna",
+          "nazwa": "Metformina + Dapagliflozyna",
+          "sklad": [
+            "metformina",
+            "dapagliflozyna"
+          ],
+          "leki": [
+            {
+              "nazwa": "Diaflix Combo",
+              "producent": "polpharma",
+              "dawki": [
+                "5 + 850 mg",
+                "5 + 1000 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 75,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47626/characteristic",
+                "tekst": "Produkt leczniczy Diaflix Combo jest wskazany w leczeniu cukrzycy typu 2 u osób dorosłych jako leczenie uzupełniające do diety i wysiłku fizycznego:\n- u pacjentów, u których nie uzyskano wystarczającej kontroli podczas stosowania maksymalnej tolerowanej dawki metforminy w monoterapii;\n- w terapii skojarzonej z innymi produktami leczniczymi w leczeniu cukrzycy, u pacjentów, u których nie uzyskano wystarczającej kontroli podczas stosowania metforminy w skojarzeniu z tymi produktami leczniczymi;\n- u pacjentów już leczonych dapagliflozyną w skojarzeniu z metforminą podawanymi w postaci osobnych tabletek.",
+                "tytul": "DM2"
+              }
+            },
+            {
+              "nazwa": "Xigduo",
+              "producent": "astrazeneca",
+              "dawki": [
+                "6 + 850 mg",
+                "5 + 1000 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 140,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/xigduo-epar-product-information_pl.pdf",
+                "tekst": "Produkt Xigduo jest wskazany w leczeniu cukrzycy typu 2 u osób dorosłych jako leczenie uzupełniające do diety i wysiłku fizycznego:\n- u pacjentów, u których nie uzyskano wystarczającej kontroli podczas stosowania maksymalnej tolerowanej dawki metforminy w monoterapii\n- w terapii skojarzonej z innymi produktami leczniczymi w leczeniu cukrzycy, u pacjentów, u których nie uzyskano wystarczającej kontroli podczas stosowania metforminy w skojarzeniu z tymi produktami leczniczymi\n- u pacjentów już leczonych dapagliflozyną w skojarzeniu z metforminą podawanymi w postaci osobnych tabletek.",
+                "tytul": "DM2"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "met-dpp-4",
+      "nazwa": "Metformina + gliptyna",
+      "skrot": "MET + DPP-4",
+      "typ": "zlozone",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Cukrzyca"
+          ]
+        },
+        {
+          "nr": 2,
+          "etykieta": "DM2 + metformina, HbA1c >7%",
+          "tekst": "W doustnej terapii, w skojarzeniu z metforminą: cukrzyca typu 2 u pacjentów u których zastosowanie metforminy w maksymalnie tolerowanej dawce w monoterapii nie pozwala osiągnąć dobrej kontroli glikemii, wartość HbA1c>7% (przez co najmniej 3 miesiące)",
+          "tagi": [
+            "Cukrzyca"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "metformina-sitagliptyna",
+          "nazwa": "Metformina + Sitagliptyna",
+          "sklad": [
+            "metformina",
+            "sitagliptyna"
+          ],
+          "leki": [
+            {
+              "nazwa": "Depepsit Met",
+              "producent": "adamed",
+              "dawki": [
+                "50 + 500 mg",
+                "50 + 1000 mg",
+                "100 + 1000 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 60,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44115/characteristic",
+                "tekst": "Depepsit Met jest wskazany do stosowania u dorosłych z cukrzycą typu 2:\nDepepsit Met jest wskazany do stosowania, oprócz diety i ćwiczeń fizycznych w celu poprawy kontroli glikemii u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy w monoterapii lub u pacjentów już leczonych sytagliptyną w skojarzeniu z metforminą.\nDepepsit Met wskazany jest do stosowania w skojarzeniu z pochodną sulfonylomocznika (tj. w leczeniu potrójnie skojarzonym), oprócz diety i ćwiczeń fizycznych, u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy i pochodnej sulfonylomocznika.\nDepepsit Met jest wskazany w leczeniu potrójnie skojarzonym z agonistą receptora aktywowanego przez proliferatory peroksysomów typu gamma (PPARγ) (tj. tiazolidynedionem), oprócz diety i ćwiczeń fizycznych, u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy i agonisty receptora PPARγ.\nDepepsit Met jest także wskazany do stosowania, jako lek uzupełniający podanie insuliny (tj. w leczeniu potrójnie skojarzonym) pomocniczo wraz z dietą i ćwiczeniami fizycznymi w celu poprawy kontroli glikemii u pacjentów, u których stosowanie stałej dawki insuliny i metforminy nie zapewnia odpowiedniej kontroli glikemii.",
+                "tytul": "DM2"
+              }
+            },
+            {
+              "nazwa": "Jamesi",
+              "producent": "zentiva",
+              "dawki": [
+                "50 + 850 mg",
+                "50 + 1000 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 31,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43753/characteristic",
+                "tekst": "U dorosłych pacjentów z cukrzycą typu 2:\nJamesi wskazany jest do stosowania, oprócz diety i ćwiczeń fizycznych, w celu poprawy kontroli glikemii u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy w monoterapii, lub u pacjentów już leczonych sytagliptyną w skojarzeniu z metforminą.\nJamesi wskazany jest do stosowania w skojarzeniu z pochodną sulfonylomocznika (tj. w leczeniu potrójnie skojarzonym), oprócz diety i ćwiczeń fizycznych, u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy i pochodnej sulfonylomocznika.\nJamesi jest wskazany w leczeniu potrójnie skojarzonym z agonistą receptora aktywowanego przez proliferatory peroksysomów typu gamma (PPARγ) (tj. tiazolidynedionem) oprócz diety i ćwiczeń fizycznych u pacjentów z glikemią niedostatecznie wyrównaną, podczas stosowania maksymalnej tolerowanej dawki metforminy i agonisty receptora PPARγ.\nJamesi jest także wskazany do stosowania, jako lek uzupełniający podanie insuliny (tj. w leczeniu potrójnie skojarzonym), pomocniczo wraz z dietą i ćwiczeniami fizycznymi w celu poprawy kontroli glikemii u pacjentów, gdy stała dawka insuliny i metforminy nie zapewnia odpowiedniej kontroli glikemii.",
+                "tytul": "DM2"
+              }
+            },
+            {
+              "nazwa": "Lonamo Duo",
+              "producent": "egis",
+              "dawki": [
+                "50 + 850 mg",
+                "50 + 1000 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 42,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43433/characteristic",
+                "tekst": "U dorosłych pacjentów z cukrzycą typu 2:\nLonamo Duo wskazany jest do stosowania, oprócz diety i ćwiczeń fizycznych, w celu poprawy kontroli glikemii u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy w monoterapii, lub u pacjentów już leczonych sytagliptyną w skojarzeniu z metforminą.\nLonamo Duo wskazany jest do stosowania w skojarzeniu z pochodną sulfonylomocznika (tj. w leczeniu potrójnie skojarzonym), oprócz diety i ćwiczeń fizycznych, u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy i pochodnej sulfonylomocznika.\nLonamo Duo jest wskazany w leczeniu potrójnie skojarzonym z agonistą receptora aktywowanego przez proliferatory peroksysomów typu gamma (PPARγ) (np. tiazolidynedionem) oprócz diety i ćwiczeń fizycznych, u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy i agonisty receptora PPARγ.\nLonamo Duo jest także wskazany do stosowania, jako lek uzupełniający podanie insuliny (tj. w leczeniu potrójnie skojarzonym), pomocniczo wraz z dietą i ćwiczeniami fizycznymi w celu poprawy kontroli glikemii u pacjentów, u których stosowanie stałej dawki insuliny i metforminy nie zapewnia odpowiedniej kontroli glikemii.",
+                "tytul": "DM2"
+              }
+            },
+            {
+              "nazwa": "Maymetsi",
+              "producent": "krka",
+              "dawki": [
+                "50 + 850 mg",
+                "50 + 1000 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 39,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42867/characteristic",
+                "tekst": "U dorosłych pacjentów z cukrzycą typu 2:\nMaymetsi wskazany jest do stosowania, oprócz diety i ćwiczeń fizycznych, w celu poprawy kontroli glikemii u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy w monoterapii lub u pacjentów już leczonych sitagliptyną w skojarzeniu z metforminą.\nMaymetsi wskazany jest do stosowania w skojarzeniu z pochodną sulfonylomocznika (tj. w leczeniu potrójnie skojarzonym), oprócz diety i ćwiczeń fizycznych, u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy i pochodnej sulfonylomocznika.\nMaymetsi jest wskazany w leczeniu potrójnie skojarzonym z agonistą receptora aktywowanego przez proliferatory peroksysomów typu gamma (PPARγ) (np. tiazolidynedionem), oprócz diety i ćwiczeń fizycznych, u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy i agonisty receptora PPARγ.\nMaymetsi jest także wskazany do stosowania, jako lek uzupełniający podanie insuliny (tj. w leczeniu potrójnie skojarzonym), pomocniczo wraz z dietą i ćwiczeniami fizycznymi, w celu poprawy kontroli glikemii u pacjentów, u których stosowanie stałej dawki insuliny i metforminy nie zapewnia odpowiedniej kontroli glikemii.",
+                "tytul": "DM2"
+              }
+            },
+            {
+              "nazwa": "Metformax Combi",
+              "producent": "teva",
+              "dawki": [
+                "50 + 850 mg",
+                "50 + 1000 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 42,
+                "max": 46
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43407/characteristic",
+                "tekst": "U dorosłych pacjentów z cukrzycą typu 2:\nMetformax Combi wskazany jest do stosowania, oprócz diety i ćwiczeń fizycznych, w celu poprawy kontroli glikemii u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy w monoterapii, lub u pacjentów już leczonych sytagliptyną w skojarzeniu z metforminą.\nMetformax Combi wskazany jest do stosowania w skojarzeniu z pochodną sulfonylomocznika (tj. w leczeniu potrójnie skojarzonym), oprócz diety i ćwiczeń fizycznych, u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy i pochodnej sulfonylomocznika.\nMetformax Combi jest wskazany w leczeniu potrójnie skojarzonym z agonistą receptora aktywowanego przez proliferatory peroksysomów typu gamma (PPAR- ) (np. tiazolidynedionem) oprócz diety i ćwiczeń fizycznych, u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy i agonisty receptora PPAR- .\nMetformax Combi jest także wskazany do stosowania, jako lek uzupełniający podanie insuliny (tj. w leczeniu potrójnie skojarzonym), pomocniczo wraz z dietą i ćwiczeniami fizycznymi w celu poprawy kontroli glikemii u pacjentów, u których stosowanie stałej dawki insuliny i metforminy nie zapewnia odpowiedniej kontroli glikemii.",
+                "tytul": "DM2"
+              }
+            },
+            {
+              "nazwa": "Metsigletic",
+              "producent": "polpharma",
+              "dawki": [
+                "50 + 850 mg",
+                "50 + 1000 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 31,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/41024/characteristic",
+                "tekst": "U dorosłych pacjentów z cukrzycą typu 2:\nMetsigletic wskazany jest do stosowania, oprócz diety i ćwiczeń fizycznych, w celu poprawy kontroli glikemii u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy w monoterapii, lub u pacjentów już leczonych sytagliptyną w skojarzeniu z metforminą.\nMetsigletic wskazany jest do stosowania w skojarzeniu z pochodną sulfonylomocznika (tj. w leczeniu potrójnie skojarzonym), oprócz diety i ćwiczeń fizycznych, u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy i pochodnej sulfonylomocznika.\nMetsigletic jest wskazany w leczeniu potrójnie skojarzonym z agonistą receptora aktywowanego przez proliferatory peroksysomów typu gamma (PPARγ) (np. tiazolidynedionem) oprócz diety i ćwiczeń fizycznych, u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy i agonisty receptora PPARγ.\nMetsigletic jest także wskazany do stosowania, jako lek uzupełniający podanie insuliny (tj. w leczeniu potrójnie skojarzonym), pomocniczo wraz z dietą i ćwiczeniami fizycznymi w celu poprawy kontroli glikemii u pacjentów, u których stosowanie stałej dawki insuliny i metforminy nie zapewnia odpowiedniej kontroli glikemii.",
+                "tytul": "DM2"
+              }
+            }
+          ]
+        },
+        {
+          "id": "metformina-wildagliptyna",
+          "nazwa": "Metformina + Wildagliptyna",
+          "sklad": [
+            "metformina",
+            "wildagliptyna"
+          ],
+          "leki": [
+            {
+              "nazwa": "Anvildis Duo",
+              "producent": "vipharm",
+              "dawki": [
+                "50 + 850 mg",
+                "50 + 1000 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 33,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45328/characteristic",
+                "tekst": "Produkt leczniczy Anvildis Duo jest wskazany do stosowania jako uzupełnienie diety i ćwiczeń fizycznych w celu poprawy kontroli glikemii u osób dorosłych z cukrzycą typu 2:\n- u pacjentów, u których nie uzyskano wystarczającej kontroli glikemii po zastosowaniu chlorowodorku metforminy w monoterapii.\n- u pacjentów już leczonych wildagliptyną w skojarzeniu z chlorowodorkiem metforminy, w postaci oddzielnych tabletek.\n- w skojarzeniu z innymi produktami leczniczymi stosowanymi w leczeniu cukrzycy, w tym z insuliną, gdy produkty te nie zapewniają wystarczającej kontroli glikemii (dostępne dane o różnych terapiach skojarzonych, patrz punkty 4.4, 4.5 i 5.1).",
+                "tytul": "DM2"
+              }
+            },
+            {
+              "nazwa": "Vimetso",
+              "producent": "krka",
+              "dawki": [
+                "50 + 850 mg",
+                "50 + 1000 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 41,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42863/characteristic",
+                "tekst": "Produkt leczniczy Vimetso jest wskazany do stosowania jako uzupełnienie diety i ćwiczeń fizycznych w celu poprawy kontroli glikemii u osób dorosłych z cukrzycą typu 2:\n- u pacjentów, u których nie uzyskano wystarczającej kontroli glikemii po zastosowaniu chlorowodorku metforminy w monoterapii.\n- u pacjentów już leczonych wildagliptyną w skojarzeniu z chlorowodorkiem metforminy, w postaci oddzielnych tabletek.\n- w skojarzeniu z innymi produktami leczniczymi stosowanymi w leczeniu cukrzycy, w tym z insuliną, gdy produkty te nie zapewniają wystarczającej kontroli glikemii (dostępne dane o różnych terapiach skojarzonych, patrz punkty 4.4, 4.5 i 5.1).",
+                "tytul": "DM2"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "insulina-glp-1",
+      "nazwa": "Insulina długo działająca + agonista GLP-1",
+      "skrot": "Insulina + GLP-1",
+      "typ": "zlozone",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "DM2, ≥2 leki, HbA1c ≥7,5%, BMI ≥30, b. duże ryzyko SN",
+          "tekst": "Cukrzyca typu 2 u pacjentów leczonych co najmniej dwoma lekami hipoglikemizującymi, z HbA1c ≥ 7,5%, z otyłością definiowaną jako BMI ≥30 kg/m2 oraz bardzo wysokim ryzykiem sercowo-naczyniowym rozumianym jako:\n1) potwierdzona choroba sercowo-naczyniowa, lub\n2) uszkodzenie innych narządów objawiające się poprzez:\n- białkomocz lub\n- przerost lewej komory lub\n- retinopatię, lub\n3) obecność 2 lub więcej głównych czynników ryzyka spośród wymienionych poniżej:\n- wiek ≥ 55 lat dla mężczyzn, ≥60 lat dla kobiet,\n- dyslipidemia,\n- nadciśnienie tętnicze,\n- palenie tytoniu",
+          "tagi": [
+            "Cukrzyca",
+            "Otyłość"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "glargine-liksysenatyd",
+          "nazwa": "Glargine + Liksysenatyd",
+          "sklad": [
+            "glargine",
+            "liksysenatyd"
+          ],
+          "leki": [
+            {
+              "nazwa": "Suliqua",
+              "producent": "sanofi",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 316,
+                "max": 406
+              },
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/suliqua-epar-product-information_pl.pdf",
+                "tekst": "Produkt leczniczy Suliqua jest wskazany w leczeniu dorosłych pacjentów z niedostatecznie kontrolowaną cukrzycą typu 2 w celu poprawy kontroli glikemii, wspomagająco z dietą i ćwiczeniami fizycznymi, w uzupełnieniu leczenia metforminą lub metforminą stosowaną z inhibitorami kotransportera sodowo-glukozowego 2 (SGLT-2)."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sciagi": [
+    {
+      "tytul": "Cele terapeutyczne HbA1c",
+      "podtytul": "Cele terapeutyczne hemoglobiny glikowanej w cukrzycy typu 2",
+      "kolumny": [
+        "Docelowa wartość HbA1c",
+        "Grupa pacjentów"
+      ],
+      "wiersze": [
+        [
+          "**<6,5%**",
+          "Kobiety z cukrzycą przedciążową lub planujące ciążę"
+        ],
+        [
+          "**<6,0%**",
+          "Kobiety w II i III trymestrze ciąży, jeżeli nie wiąże się to z większym ryzykiem hipoglikemii"
+        ],
+        [
+          "**≤6,5%**",
+          "Chorzy na cukrzycę typu 2 trwającą krótko (<5 lat)"
+        ],
+        [
+          "**8,0–8,5%**",
+          "Osoby w zaawansowanym wieku z wieloletnią cukrzycą i istotnymi powikłaniami (przebyty zawał serca i/lub udar mózgu) i/lub licznymi chorobami towarzyszącymi, gdy przewidywany czas przeżycia jest krótszy niż 10 lat"
+        ],
+        [
+          "**≤7,0%**",
+          "Pozostali pacjenci, w tym osoby z cukrzycą w wieku >65. roku życia, u których przewiduje się przeżycie dłuższe niż 10 lat"
+        ]
+      ]
+    },
+    {
+      "tytul": "Kategorie ryzyka sercowo-naczyniowego i docelowe LDL-C",
+      "podtytul": "Kryteria kategorii ryzyka i docelowe stężenie cholesterolu LDL",
+      "kolumny": [
+        "Kategoria ryzyka",
+        "Kryteria",
+        "Docelowe stężenie LDL-C"
+      ],
+      "szerokosci": [
+        "16%",
+        "62%",
+        "22%"
+      ],
+      "wiersze": [
+        [
+          "**Ekstremalne**",
+          "– {{ChSN|choroba sercowo-naczyniowa}} na podłożu miażdżycy z nawracającymi zdarzeniami naczyniowymi przy przyjmowaniu statyny w maksymalnej tolerowanej dawce\n– miażdżyca w wielu łożyskach tętniczych (np. choroba wieńcowa i choroba tętnic obwodowych)",
+          {
+            "tekst": "**<40 mg/dl**\n(1,0 mmol/l)",
+            "kolor": "czerwony"
+          }
+        ],
+        [
+          "**{{Bardzo duże|Dotyczy prewencji pierwotnej i wtórnej.}}**",
+          "– {{ChSN|choroba sercowo-naczyniowa}} na podłożu miażdżycy {{udokumentowana klinicznie|- przebyty ostry zespół wieńcowy (**zawał serca** lub **niestabilna dławica piersiowa**)\n- przewlekły zespół wieńcowy\n- rewaskularyzacja wieńcowa lub zabieg rewaskularyzacji innych tętnic\n- udar mózgu lub napad {{TIA|przemijające niedokrwienie mózgu}}\n- choroba tętnic obwodowych}} lub {{udokumentowana jednoznacznie na podstawie badań obrazowych|- istotne blaszki miażdżycowe (zwężające światło o **>50%**) w:\n  - koronarografii\n  - USG tętnic szyjnych lub udowych\n  - angio-TK tętnic wieńcowych\n- znacznie zwiększony wskaźnik uwapnienia tętnic wieńcowych (**>300**)\n\nNie obejmuje wskaźników takich jak grubość kompleksu błony wewnętrznej i środkowej tętnicy szyjnej.}}\n– cukrzyca z {{uszkodzeniem narządowym|- mikroalbuminuria\n- retinopatia\n- neuropatia}} lub z ≥3 głównymi czynnikami ryzyka s-n (palenie tytoniu, dyslipidemia lub nadciśnienie tętnicze) lub cukrzyca typu 1 o wczesnym początku (trwająca >20 lat)\n– hipercholesterolemia rodzinna z {{ChSN|choroba sercowo-naczyniowa}} na podłożu miażdżycy lub z innym głównym czynnikiem ryzyka\n– ciężka PChN (GFR <30 ml/min/1,73 m²)\n– ryzyko bardzo duże w skali SCORE2, SCORE2-OP lub innej skali ryzyka",
+          {
+            "tekst": "**<55 mg/dl**\n(1,4 mmol/l)",
+            "kolor": "rozowy"
+          }
+        ],
+        [
+          "**Duże**",
+          "– znacznie nasilony pojedynczy czynnik ryzyka, szczególnie stężenie cholesterolu całkowitego >310 mg/dl (8 mmol/l) lub LDL-C >190 mg/dl (4,9 mmol/l), lub ciśnienie tętnicze ≥180/110 mm Hg\n– chorzy na cukrzycę bez {{uszkodzenia narządowego|- mikroalbuminuria\n- retinopatia\n- neuropatia}}, z cukrzycą od ≥10 lat lub z dodatkowym czynnikiem ryzyka\n– hipercholesterolemia rodzinna bez innych głównych czynników ryzyka\n– umiarkowana PChN (GFR 30–59 ml/min/1,73 m²)\n– ryzyko duże w skali SCORE2, SCORE2-OP lub innej skali ryzyka",
+          {
+            "tekst": "**<70 mg/dl**\n(1,8 mmol/l)\ni zmniejszenie {{stężenia wyjściowego|Stężenie wyjściowe to LDL-C u osoby **nieprzyjmującej leków hipolipemizujących**.\n\nU osoby leczonej oszacuj wyjściowe LDL-C (bez leczenia) na podstawie średniej skuteczności przyjmowanego leku lub skojarzenia leków zmniejszających LDL-C.}} o ≥50%",
+            "kolor": "pomaranczowy"
+          }
+        ],
+        [
+          "**Umiarkowane**",
+          "– ryzyko umiarkowane w skali SCORE2, SCORE2-OP lub innej skali ryzyka\n– młodzi chorzy na cukrzycę (<35. rż. w cukrzycy typu 1 i <50. rż. w cukrzycy typu 2) od <10 lat, bez innych czynników ryzyka",
+          {
+            "tekst": "**<100 mg/dl**\n(2,6 mmol/l)",
+            "kolor": "zolty"
+          }
+        ],
+        [
+          "**Małe**",
+          "wynik w skali SCORE2 lub SCORE2-OP <2%",
+          {
+            "tekst": "**<116 mg/dl**\n(3,0 mmol/l)",
+            "kolor": "zielony"
+          }
+        ]
+      ],
+      "uwagi": "**Uwaga:** zobacz dodatkowe czynniki modyfikujące ryzyko sercowo-naczyniowe: [Stany nieuwzględniane w SCORE2 i SCORE2-OP](#/k/leki-hipolipemizujace?tab=sciagi&sciaga=5).\nW przypadku obecności tych czynników u pacjenta z ryzykiem na granicy dwóch kategorii przydziel go do wyższej kategorii ryzyka sercowo-naczyniowego.",
+      "zrodlo": "Medycyna Praktyczna (mp.pl), tabela 2.3-1, na podstawie wytycznych ESC i EAS (2025), grudzień 2026 r."
+    }
+  ]
+}

@@ -1,0 +1,477 @@
+[
+  {
+    "id": "actavis",
+    "nazwa": "Actavis",
+    "kraj": "IL"
+  },
+  {
+    "id": "adamed",
+    "nazwa": "Adamed",
+    "kraj": "PL"
+  },
+  {
+    "id": "aflofarm",
+    "nazwa": "Aflofarm",
+    "kraj": "PL"
+  },
+  {
+    "id": "alfasigma",
+    "nazwa": "Alfasigma",
+    "kraj": "IT"
+  },
+  {
+    "id": "almirall-hermal",
+    "nazwa": "Almirall Hermal",
+    "kraj": "DE"
+  },
+  {
+    "id": "angelini",
+    "nazwa": "Angelini",
+    "kraj": "IT"
+  },
+  {
+    "id": "aristo-pharma",
+    "nazwa": "Aristo Pharma",
+    "kraj": "DE"
+  },
+  {
+    "id": "astrazeneca",
+    "nazwa": "AstraZeneca",
+    "kraj": "GB"
+  },
+  {
+    "id": "aurovitas",
+    "nazwa": "Aurovitas",
+    "kraj": "IN"
+  },
+  {
+    "id": "bausch",
+    "nazwa": "Bausch",
+    "kraj": "CA"
+  },
+  {
+    "id": "bavarian-nordic",
+    "nazwa": "Bavarian Nordic",
+    "kraj": "DK"
+  },
+  {
+    "id": "bayer",
+    "nazwa": "Bayer",
+    "kraj": "DE"
+  },
+  {
+    "id": "berlin-chemie",
+    "nazwa": "Berlin-Chemie",
+    "kraj": "IT"
+  },
+  {
+    "id": "biofarm",
+    "nazwa": "Biofarm",
+    "kraj": "PL"
+  },
+  {
+    "id": "biomed",
+    "nazwa": "Biomed",
+    "kraj": "PL"
+  },
+  {
+    "id": "bioton",
+    "nazwa": "Bioton",
+    "kraj": "PL"
+  },
+  {
+    "id": "bluefish",
+    "nazwa": "Bluefish",
+    "kraj": "SE"
+  },
+  {
+    "id": "boehringer-ingelheim",
+    "nazwa": "Boehringer Ingelheim",
+    "kraj": "DE"
+  },
+  {
+    "id": "celon",
+    "nazwa": "Celon",
+    "kraj": "PL"
+  },
+  {
+    "id": "chema-elektromet",
+    "nazwa": "Chema-Elektromet",
+    "kraj": "PL"
+  },
+  {
+    "id": "cheplapharm",
+    "nazwa": "Cheplapharm",
+    "kraj": "DE"
+  },
+  {
+    "id": "dr-max-pharma",
+    "nazwa": "Dr. Max Pharma",
+    "kraj": "CZ"
+  },
+  {
+    "id": "egis",
+    "nazwa": "EGIS",
+    "kraj": "HU"
+  },
+  {
+    "id": "eli-lilly",
+    "nazwa": "Eli Lilly",
+    "kraj": "US"
+  },
+  {
+    "id": "ennogen-healthcare",
+    "nazwa": "Ennogen Healthcare",
+    "kraj": "GB"
+  },
+  {
+    "id": "eumedica",
+    "nazwa": "Eumedica",
+    "kraj": "BE"
+  },
+  {
+    "id": "exeltis",
+    "nazwa": "Exeltis",
+    "kraj": "ES"
+  },
+  {
+    "id": "farmak",
+    "nazwa": "Farmak",
+    "kraj": "UA"
+  },
+  {
+    "id": "farmina",
+    "nazwa": "Farmina",
+    "kraj": "PL"
+  },
+  {
+    "id": "g-l-pharma",
+    "nazwa": "G.L. Pharma",
+    "kraj": "AT"
+  },
+  {
+    "id": "gedeon-richter",
+    "nazwa": "Gedeon Richter",
+    "kraj": "HU"
+  },
+  {
+    "id": "grunenthal",
+    "nazwa": "Grünenthal",
+    "kraj": "DE"
+  },
+  {
+    "id": "gsk",
+    "nazwa": "GSK",
+    "kraj": "GB"
+  },
+  {
+    "id": "hasco",
+    "nazwa": "Hasco",
+    "kraj": "PL"
+  },
+  {
+    "id": "holsten",
+    "nazwa": "Holsten",
+    "kraj": "DE"
+  },
+  {
+    "id": "johnson-johnson",
+    "nazwa": "Johnson & Johnson",
+    "kraj": "US"
+  },
+  {
+    "id": "karo-pharma",
+    "nazwa": "Karo Pharma",
+    "kraj": "SE"
+  },
+  {
+    "id": "krka",
+    "nazwa": "Krka",
+    "kraj": "SI"
+  },
+  {
+    "id": "laboratori-guidotti",
+    "nazwa": "Laboratori Guidotti",
+    "kraj": "IT"
+  },
+  {
+    "id": "lek-am",
+    "nazwa": "LEK-AM",
+    "kraj": "PL"
+  },
+  {
+    "id": "lg-chem",
+    "nazwa": "LG Chem",
+    "kraj": "KR"
+  },
+  {
+    "id": "lundbeck",
+    "nazwa": "Lundbeck",
+    "kraj": "DK"
+  },
+  {
+    "id": "medreg",
+    "nazwa": "Medreg",
+    "kraj": "CZ"
+  },
+  {
+    "id": "menarini",
+    "nazwa": "Menarini",
+    "kraj": "IT"
+  },
+  {
+    "id": "merck",
+    "nazwa": "Merck",
+    "kraj": "US"
+  },
+  {
+    "id": "molteni",
+    "nazwa": "Molteni",
+    "kraj": "IT"
+  },
+  {
+    "id": "msn-labs",
+    "nazwa": "MSN Labs",
+    "kraj": "IN"
+  },
+  {
+    "id": "mundipharma",
+    "nazwa": "Mundipharma",
+    "kraj": "GB"
+  },
+  {
+    "id": "mylan",
+    "nazwa": "Mylan",
+    "kraj": "US"
+  },
+  {
+    "id": "neuraxpharm",
+    "nazwa": "Neuraxpharm",
+    "kraj": "DE"
+  },
+  {
+    "id": "novartis",
+    "nazwa": "Novartis",
+    "kraj": "CH"
+  },
+  {
+    "id": "novo-nordisk",
+    "nazwa": "Novo Nordisk",
+    "kraj": "DK"
+  },
+  {
+    "id": "orion",
+    "nazwa": "Orion",
+    "kraj": "FI"
+  },
+  {
+    "id": "perrigo",
+    "nazwa": "Perrigo",
+    "kraj": "US"
+  },
+  {
+    "id": "pfizer",
+    "nazwa": "Pfizer",
+    "kraj": "US"
+  },
+  {
+    "id": "pharm-supply",
+    "nazwa": "Pharm Supply",
+    "kraj": "PL"
+  },
+  {
+    "id": "pharma",
+    "nazwa": "+pharma",
+    "kraj": "AT"
+  },
+  {
+    "id": "pharmaswiss",
+    "nazwa": "PharmaSwiss",
+    "kraj": "CH"
+  },
+  {
+    "id": "polfa-tarchomin",
+    "nazwa": "Polfa Tarchomin",
+    "kraj": "PL"
+  },
+  {
+    "id": "polfarmex",
+    "nazwa": "Polfarmex",
+    "kraj": "PL"
+  },
+  {
+    "id": "polpharma",
+    "nazwa": "Polpharma",
+    "kraj": "PL"
+  },
+  {
+    "id": "polski-lek",
+    "nazwa": "Polski Lek",
+    "kraj": "PL"
+  },
+  {
+    "id": "pro-med-cs",
+    "nazwa": "Pro. Med. CS",
+    "kraj": "CZ"
+  },
+  {
+    "id": "proterapia",
+    "nazwa": "Proterapia",
+    "kraj": "PL"
+  },
+  {
+    "id": "ranbaxy",
+    "nazwa": "Ranbaxy",
+    "kraj": "IN"
+  },
+  {
+    "id": "reckitt-benckiser",
+    "nazwa": "Reckitt Benckiser",
+    "kraj": "GB"
+  },
+  {
+    "id": "recordati",
+    "nazwa": "Recordati",
+    "kraj": "IT"
+  },
+  {
+    "id": "roche",
+    "nazwa": "Roche",
+    "kraj": "CH"
+  },
+  {
+    "id": "s-lab",
+    "nazwa": "S-LAB",
+    "kraj": "PL"
+  },
+  {
+    "id": "sandoz",
+    "nazwa": "Sandoz",
+    "kraj": "CH"
+  },
+  {
+    "id": "sanofi",
+    "nazwa": "Sanofi",
+    "kraj": "FR"
+  },
+  {
+    "id": "servier",
+    "nazwa": "Servier",
+    "kraj": "FR"
+  },
+  {
+    "id": "sifi",
+    "nazwa": "Sifi",
+    "kraj": "IT"
+  },
+  {
+    "id": "solinea",
+    "nazwa": "Solinea",
+    "kraj": "PL"
+  },
+  {
+    "id": "sopharma",
+    "nazwa": "Sopharma",
+    "kraj": "BG"
+  },
+  {
+    "id": "stada",
+    "nazwa": "Stada",
+    "kraj": "DE"
+  },
+  {
+    "id": "synoptis",
+    "nazwa": "Synoptis",
+    "kraj": "PL"
+  },
+  {
+    "id": "tactica",
+    "nazwa": "Tactica",
+    "kraj": "PL"
+  },
+  {
+    "id": "takeda-pharma",
+    "nazwa": "Takeda Pharma",
+    "kraj": "JP"
+  },
+  {
+    "id": "taro",
+    "nazwa": "Taro",
+    "kraj": "IL"
+  },
+  {
+    "id": "teva",
+    "nazwa": "Teva",
+    "kraj": "IL"
+  },
+  {
+    "id": "upsa",
+    "nazwa": "UPSA",
+    "kraj": "FR"
+  },
+  {
+    "id": "viatris",
+    "nazwa": "Viatris",
+    "kraj": "US"
+  },
+  {
+    "id": "vipharm",
+    "nazwa": "Vipharm",
+    "kraj": "PL"
+  },
+  {
+    "id": "zentiva",
+    "nazwa": "Zentiva",
+    "kraj": "CZ"
+  },
+  {
+    "id": "ziaja",
+    "nazwa": "Ziaja",
+    "kraj": "PL"
+  },
+  {
+    "id": "espefa",
+    "nazwa": "Espefa",
+    "kraj": "PL"
+  },
+  {
+    "id": "sun-farm",
+    "nazwa": "Sun-Farm",
+    "kraj": "PL"
+  },
+  {
+    "id": "upjohn",
+    "nazwa": "Upjohn",
+    "kraj": "US"
+  },
+  {
+    "id": "chiesi",
+    "nazwa": "Chiesi",
+    "kraj": "IT"
+  },
+  {
+    "id": "noucor",
+    "nazwa": "Noucor",
+    "kraj": "ES"
+  },
+  {
+    "id": "ucb-pharma",
+    "nazwa": "UCB Pharma",
+    "kraj": "BE"
+  },
+  {
+    "id": "vedim",
+    "nazwa": "Vedim",
+    "kraj": "BE"
+  },
+  {
+    "id": "pg-health",
+    "nazwa": "P&G Health",
+    "kraj": "US"
+  },
+  {
+    "id": "worwag",
+    "nazwa": "Wörwag Pharma",
+    "kraj": "DE"
+  }
+]

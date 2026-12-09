@@ -1,0 +1,114 @@
+[
+  {
+    "id": "szczepionki",
+    "nazwa": "Szczepionki",
+    "skrot": "Szczep.",
+    "plik": "szczepionki.json",
+    "domyslnyTag": "Szczepienia"
+  },
+  {
+    "id": "leki-hipotensyjne",
+    "nazwa": "Hipotensyjne",
+    "skrot": "NT",
+    "plik": "leki-hipotensyjne.json",
+    "domyslnyTag": "NT"
+  },
+  {
+    "id": "leki-przeciwcukrzycowe",
+    "nazwa": "Przeciwcukrzycowe",
+    "skrot": "Cukrzyca",
+    "plik": "leki-przeciwcukrzycowe.json",
+    "domyslnyTag": "Cukrzyca"
+  },
+  {
+    "id": "leki-hipolipemizujace",
+    "nazwa": "Normolipemizujące",
+    "skrot": "Lipidy",
+    "plik": "leki-hipolipemizujace.json",
+    "domyslnyTag": "Dyslipidemia"
+  },
+  {
+    "id": "leki-przeciwkrzepliwe",
+    "nazwa": "Przeciwkrzepliwe",
+    "skrot": "Antykoag.",
+    "plik": "leki-przeciwkrzepliwe.json",
+    "domyslnyTag": null
+  },
+  {
+    "id": "leki-przeciwdepresyjne",
+    "nazwa": "Przeciwdepresyjne",
+    "skrot": "Depresja",
+    "plik": "leki-przeciwdepresyjne.json",
+    "domyslnyTag": "Depresja"
+  },
+  {
+    "id": "antybiotyki",
+    "nazwa": "Antybiotyki",
+    "skrot": "Antybiotyki",
+    "plik": "antybiotyki.json",
+    "domyslnyTag": "Zakażenia"
+  },
+  {
+    "id": "nlpz",
+    "nazwa": "Przeciwbólowe",
+    "skrot": "Przeciwbólowe",
+    "plik": "nlpz.json",
+    "domyslnyTag": null
+  },
+  {
+    "id": "miorelaksanty",
+    "nazwa": "Miorelaksanty i koanalgetyki",
+    "skrot": "Miorelaksanty",
+    "plik": "miorelaksanty.json",
+    "domyslnyTag": null
+  },
+  {
+    "id": "ipp-i-leki-zoladkowe",
+    "nazwa": "IPP i leki żołądkowe",
+    "skrot": "Żołądkowe",
+    "plik": "ipp-i-leki-zoladkowe.json",
+    "domyslnyTag": "Choroba refluksowa"
+  },
+  {
+    "id": "astma-i-pochp",
+    "nazwa": "Astma i POChP",
+    "skrot": "Astma/POChP",
+    "plik": "astma-i-pochp.json",
+    "domyslnyTag": "Astma"
+  },
+  {
+    "id": "przeciwhistaminowe",
+    "nazwa": "Przeciwalergiczne",
+    "skrot": "Alergia",
+    "plik": "przeciwhistaminowe.json",
+    "domyslnyTag": "Alergia"
+  },
+  {
+    "id": "przeziebienie",
+    "nazwa": "Przeziębienie",
+    "skrot": "Przeziębienie",
+    "plik": "przeziebienie.json",
+    "domyslnyTag": null
+  },
+  {
+    "id": "przeciwgrzybicze-i-przeciwwirusowe",
+    "nazwa": "Przeciwgrzybicze i przeciwwirusowe",
+    "skrot": "Grzyby/wirusy",
+    "plik": "przeciwgrzybicze-i-przeciwwirusowe.json",
+    "domyslnyTag": null
+  },
+  {
+    "id": "zelazo-b12-kwas-foliowy",
+    "nazwa": "Suplementy",
+    "skrot": "Niedobory",
+    "plik": "zelazo-b12-kwas-foliowy.json",
+    "domyslnyTag": "Niedokrwistość"
+  },
+  {
+    "id": "dermatologiczne-miejscowe",
+    "nazwa": "Sterydy",
+    "skrot": "Sterydy",
+    "plik": "dermatologiczne-miejscowe.json",
+    "domyslnyTag": "Choroby skóry"
+  }
+]

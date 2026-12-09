@@ -1,0 +1,270 @@
+{
+  "id": "zelazo-b12-kwas-foliowy",
+  "nazwa": "Suplementy",
+  "skrot": "Niedobory",
+  "grupy": [
+    {
+      "id": "zelazo",
+      "nazwa": "Preparaty żelaza",
+      "skrot": "Żelazo",
+      "typ": "mono",
+      "wskazania": [],
+      "substancje": []
+    },
+    {
+      "id": "witamina-b12",
+      "nazwa": "Witamina B12",
+      "skrot": "Witamina B12",
+      "typ": "mono",
+      "wskazania": [],
+      "substancje": []
+    },
+    {
+      "id": "kwas-foliowy",
+      "nazwa": "Kwas foliowy",
+      "skrot": "Kwas foliowy",
+      "typ": "mono",
+      "wskazania": [],
+      "substancje": []
+    },
+    {
+      "id": "potas",
+      "nazwa": "Potas",
+      "skrot": "Potas",
+      "typ": "mono",
+      "wskazania": [],
+      "substancje": []
+    },
+    {
+      "id": "witamina-d",
+      "nazwa": "Witamina D",
+      "skrot": "Witamina D",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "Zapobieganie krzywicy u dzieci. Zapobieganie chorobom po stwierdzeniu ryzyka niedoboru wit. D. Leczenie krzywicy i osteomalacji wywołanych niedoborem wit. D.",
+          "tagi": []
+        },
+        {
+          "nr": 2,
+          "etykieta": "PChN",
+          "tekst": "Przewlekła choroba nerek",
+          "tagi": [
+            "Niewydolność nerek"
+          ],
+          "pozaChPL": true
+        },
+        {
+          "nr": 3,
+          "etykieta": "Profilaktyka osteoporozy posterydowej",
+          "tekst": "Profilaktyka osteoporozy posterydowej",
+          "tagi": [],
+          "pozaChPL": true
+        }
+      ],
+      "substancje": [
+        {
+          "id": "cholekalcyferol",
+          "nazwa": "Cholekalcyferol",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Calsus",
+              "producent": "teva",
+              "dawki": [
+                "25 000 j.m."
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 20,
+                "max": 49
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43574/characteristic",
+                "tekst": "- Leczenie początkowe niedoboru witaminy D (stężenie w surowicy < 25 nmol/l (< 10 ng/ml)) u dorosłych pacjentów i młodzieży.\n- Zapobieganie niedoborowi witaminy D u dorosłych pacjentów i młodzieży z grup dużego ryzyka.\n- Uzupełnienie właściwego leczenia osteoporozy u dorosłych pacjentów z niedoborem witaminy D lub zagrożonych niedoborem witaminy D, najlepiej w połączeniu z wapniem.",
+                "tytul": "Leczenie i zapobieganie niedoborowi wit. D, uzupełnienie leczenia osteoporozy"
+              }
+            },
+            {
+              "nazwa": "Dekristol Forte",
+              "producent": "sun-farm",
+              "dawki": [
+                "50 000 j.m."
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 50,
+                "max": 86
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44228/characteristic",
+                "tekst": "- Leczenie niedoboru witaminy D,\n- Zapobieganie niedoborowi witaminy D u dorosłych pacjentów z grupy wysokiego ryzyka.",
+                "tytul": "Leczenie i zapobieganie niedoborowi wit. D u dorosłych"
+              }
+            },
+            {
+              "nazwa": "Dekristol Pro",
+              "producent": "sun-farm",
+              "dawki": [
+                "25 000 j.m."
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 44,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/40544/characteristic",
+                "tekst": "- Leczenie niedoboru witaminy D (stężenie 25(OH)D w surowicy < 25 nmol/l)\n- Zapobieganie niedoborowi witaminy D u dorosłych pacjentów z grup ryzyka, gdy przestrzeganie zaleceń terapeutycznych nie jest osiągnięte po codziennym podawaniu małych dawek cholekalcyferolu.\nDekristol Pro jest wskazany u osób dorosłych.",
+                "tytul": "Leczenie i zapobieganie niedoborowi wit. D u dorosłych"
+              }
+            },
+            {
+              "nazwa": "Devikap",
+              "producent": "polpharma",
+              "dawki": [
+                "2000 j.m.",
+                "4000 j.m.",
+                "10 000 j.m.",
+                "20 000 j.m.",
+                "50 000 j.m.",
+                "krople 500 j.m./kroplę"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 22,
+                "max": 74
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/39743/characteristic",
+                "tekst": "Profilaktyka niedoboru witaminy D i stanów wynikających z niedoboru witaminy D u pacjentów z grupy wysokiego ryzyka.\nLeczenie niedoboru witaminy D i stanów wynikających z niedoboru witaminy D.\nNiedobór witaminy D definiuje się jako stężenie w surowicy 25-hydroksycholekalcyferolu (25(OH)D) < 20 ng/ml (< 50 nmol/l); docelowe stężenie dla optymalnego działania witaminy D definiuje się jako 30–50 ng/ml (75–125 nmol/l).",
+                "tytul": "Leczenie i profilaktyka niedoboru wit. D"
+              }
+            },
+            {
+              "nazwa": "Ibuvit D3",
+              "producent": "polpharma",
+              "dawki": [
+                "2000 j.m.",
+                "4000 j.m.",
+                "krople 500 j.m./kroplę"
+              ],
+              "otc": true,
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 20,
+                "max": 26
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/41388/characteristic",
+                "tekst": "Profilaktyka niedoboru witaminy D i stanów wynikających z niedoboru witaminy D (np. krzywica, osteomalacja) u dorosłych z prawidłową masą ciała oraz dzieci i młodzieży z prawidłową masą ciała, w wieku 11 lat i powyżej.\nLeczenie wspomagające w osteoporozie u dorosłych.\nProfilaktyka niedoboru witaminy D u kobiet planujących ciążę, w ciąży i karmiących piersią, w porozumieniu z lekarzem.",
+                "tytul": "Profilaktyka niedoboru wit. D, leczenie wspomagające osteoporozy"
+              }
+            },
+            {
+              "nazwa": "Ibuvit D3 Baby",
+              "producent": "polpharma",
+              "dawki": [
+                "krople 400 j.m./kroplę"
+              ],
+              "otc": true,
+              "refundacja": [],
+              "senior": false,
+              "cena": 20,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/48372/characteristic",
+                "tekst": "Profilaktyka niedoboru witaminy D i stanów wynikających z niedoboru witaminy D (np. krzywica).\nProfilaktyka niedoboru witaminy D u kobiet planujących ciążę, w ciąży i karmiących piersią.",
+                "tytul": "Profilaktyka niedoboru wit. D (krzywicy)"
+              }
+            },
+            {
+              "nazwa": "Juvit D3",
+              "producent": "hasco",
+              "dawki": [
+                "krople 500 j.m./kroplę"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 10,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12194/characteristic",
+                "tekst": "- zapobieganie krzywicy u dzieci,\n- zapobieganie schorzeniom, gdy stwierdzono ryzyko niedoboru witaminy D,\n- leczenie krzywicy i osteomalacji wywołanych niedoborem witaminy D.",
+                "tytul": "Zapobieganie krzywicy i niedoborowi wit. D, leczenie krzywicy i osteomalacji"
+              }
+            },
+            {
+              "nazwa": "Solderol",
+              "producent": "lek-am",
+              "dawki": [
+                "7000 j.m.",
+                "30 000 j.m."
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 31,
+                "max": 78
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/33148/characteristic",
+                "tekst": "- Leczenie niedoboru witaminy D (stężenie 25(OH)D w surowicy < 25 nmol/l)\n- Zapobieganie niedoborowi witaminy D u pacjentów z grup dużego ryzyka\n- Jako uzupełnienie swoistego leczenia osteoporozy u pacjentów z niedoborem witaminy D lub u pacjentów z ryzykiem niedoboru witaminy D",
+                "tytul": "Leczenie i zapobieganie niedoborowi wit. D, uzupełnienie leczenia osteoporozy"
+              }
+            },
+            {
+              "nazwa": "Soligamma",
+              "producent": "worwag",
+              "dawki": [
+                "10 000 j.m.",
+                "20 000 j.m."
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 23,
+                "max": 47
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44919/characteristic",
+                "tekst": "Wstępne leczenie objawów klinicznych niedoboru witaminy D (stężenie w surowicy < 25 nmol/l (10 ng/ml)) u osób dorosłych.",
+                "tytul": "Wstępne leczenie niedoboru wit. D u dorosłych"
+              }
+            },
+            {
+              "nazwa": "Vigantol",
+              "producent": "pg-health",
+              "dawki": [
+                "krople 500 j.m./kroplę"
+              ],
+              "otc": true,
+              "refundacja": [],
+              "senior": false,
+              "cena": 25,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/7051/characteristic",
+                "tekst": "- zapobieganie krzywicy u dzieci i osteomalacji u dorosłych,\n- zapobieganie krzywicy u wcześniaków,\n- zapobieganie schorzeniom w przypadku występowania ryzyka niedoboru witaminy D u dzieci i osób dorosłych,\n- zapobieganie niedoborom witaminy D u dzieci i osób dorosłych,\n- leczenie wspomagające w osteoporozie u osób dorosłych.",
+                "tytul": "Zapobieganie krzywicy, osteomalacji i niedoborowi wit. D, leczenie wspomagające osteoporozy"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sciagi": []
+}

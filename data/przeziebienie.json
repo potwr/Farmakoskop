@@ -1,0 +1,409 @@
+{
+  "id": "przeziebienie",
+  "nazwa": "Przeziębienie",
+  "skrot": "Przeziębienie",
+  "grupy": [],
+  "narzedzia": [
+    {
+      "id": "przeziebienie-dzieci",
+      "tytul": "Dobór leczenia przeziębienia u dzieci",
+      "opis": "Preparaty na katar, kaszel i gorączkę dobrane do wieku, masy ciała i postaci",
+      "zrodlo": "ulotki i ChPL (rejestr URPL, mp.pl, doz.pl), grudzień 2026 r."
+    }
+  ],
+  "preparaty": {
+    "katar": {
+      "Ksylometazolina": {
+        "krople": {
+          "3 mies.–1 rok": ["**Nasivin** Baby 0,01%"],
+          "2–11 lat": ["**Otrivin** 0,05%"],
+          "2–12 lat": ["**Xylometazolin WZF** 0,05%"]
+        },
+        "aerozol": {
+          "1–6 lat": ["**Nasivin** Kids 0,025%"],
+          "2–6 lat": [
+            "**Nasic** Kids",
+            "**Xylo-Pantenol** Kids",
+            "**Sudafed Spray** Extra Kids",
+            {"t": "**SeptaNazal** dla dzieci", "skladnik": "z dekspantenolem"}
+          ],
+          "2–11 lat": ["**Otrivin** dla dzieci 0,05%"],
+          "2–12 lat": ["**Sudafed XyloSpray** dla dzieci 0,05%"],
+          "> 6 lat": ["**Nasivin** Classic 0,05%", "**Nasic**", "**SeptaNazal** dla dorosłych"],
+          "> 12 lat": ["**Otrivin** 0,1%"]
+        },
+        "zel": {
+          "3–12 lat": ["**Xylogel** dla dzieci 0,05%"],
+          "> 12 lat": ["**Xylogel** 0,1%"]
+        }
+      }
+    },
+    "kaszel-suchy": {
+      "Butamirat": {
+        "krople": {
+          "od 2 mies.": [
+            {"t": "**Sinecod** krople", "uwaga": "do 2 l. na zlecenie lekarza"}
+          ]
+        },
+        "syrop": {
+          "od 2 lat": ["**Supremin**"],
+          "od 3 lat": ["**Sinecod** syrop", "**Supremin MAX**"]
+        }
+      },
+      "Dekstrometorfan": {
+        "tabletki": {
+          "od 12 lat": ["**Acodin** tabl."]
+        },
+        "syrop": {
+          "od 2 lat": [
+            {"t": "**Robitussin Junior**", "wiekDo": "12 lat"},
+            {"t": "**DexaPico**", "dodatek": "+ lipa", "wiekDo": "12 lat", "ograniczenie": "na zlecenie lekarza"}
+          ],
+          "od 6 lat": [
+            "**Tussi Drill**",
+            {"t": "**Acodin 150 Junior**", "dodatek": "+ sulfogwajakol", "wiekDo": "12 lat"}
+          ],
+          "od 12 lat": [
+            {"t": "**Acodin Duo**", "dodatek": "+ sulfogwajakol"}
+          ]
+        }
+      },
+      "Lewodropropizyna": {
+        "syrop": {
+          "od 2 lat": ["**Levopront**", "**LevoDril**", "**Unituss Junior**", "**Levofree** roztwór"]
+        },
+        "krople": {
+          "od 2 lat": ["**Levosol** krople"]
+        },
+        "tabletki": {
+          "od 6 lat": [
+            {"t": "**Levosol** tabl.", "masaOd": 30}
+          ],
+          "od 12 lat": ["**Levofree** tabl."]
+        }
+      },
+      "Porost islandzki": {
+        "pastylki": {
+          "od 4 lat": [
+            {"t": "**Isla-Moos** pastylki", "uwaga": "wyroby medyczne"},
+            {"t": "**Isla-Mint** pastylki", "uwaga": "wyroby medyczne"}
+          ],
+          "od 6 lat": [
+            {"t": "**Isla medic acute** pastylki", "uwaga": "wyrób medyczny"}
+          ]
+        }
+      },
+      "Inne roślinne": {
+        "syrop": {
+          "od 3 lat": [
+            {"t": "**PlantagoPharm**", "skladnik": "babka lancetowata"},
+            "**Syrop prawoślazowy**"
+          ],
+          "od 6 lat": ["**Plantagis**", "**Syrop z babki lancetowatej** Ziołowa Tradycja"]
+        }
+      }
+    },
+    "kaszel-mokry": {
+      "Ambroksol": {
+        "syrop": {
+          "od 1 roku": [
+            {"t": "**Mucosolvan Mini**", "uwaga": "1–2 l. pod nadzorem lekarza"},
+            {"t": "**Flavamed**", "uwaga": "1–2 l. pod nadzorem lekarza"},
+            {"t": "**Ambroksol Hasco Junior**", "uwaga": "1–2 l. pod nadzorem lekarza"},
+            {"t": "**Ambrolytin**", "uwaga": "1–2 l. pod nadzorem lekarza"}
+          ]
+        },
+        "tabletki": {
+          "od 12 lat": ["**Flavamed** tabl. 30 mg", "**Mucosolvan** tabl. 30 mg"]
+        }
+      },
+      "Bromheksyna": {
+        "syrop": {
+          "od 2 lat": ["**Flegamina Classic Junior**", "**Flegtac Kaszel**"]
+        }
+      },
+      "Acetylocysteina": {
+        "syrop": {
+          "od 3 lat": ["**ACC classic** 20 mg/ml", "**ACC mini** 100 mg"]
+        },
+        "tabletki": {
+          "od 12 lat": [
+            {"t": "**ACC optima** 600 mg", "wiekOd": "14 lat"}
+          ]
+        }
+      },
+      "Karbocysteina": {
+        "syrop": {
+          "od 2 lat": ["**Mucopect**", "**Pulnozin**"],
+          "od 6 lat": ["**Mucopect Kids**", "**Mukolina**", "**Auropect**"]
+        }
+      },
+      "Erdosteina": {
+        "syrop": {
+          "od 2 lat": [
+            {"t": "**Erdomed** zaw. 35 mg/ml", "uwaga": "dawka wg masy ciała"},
+            {"t": "**Erdosol** zaw.", "uwaga": "dawka wg masy ciała"}
+          ]
+        },
+        "kapsulki": {
+          "od 12 lat": ["**Erdomed** kaps. 300 mg"]
+        },
+        "saszetki": {
+          "od 12 lat": ["**Erdomed Muko** sasz. 225 mg"]
+        }
+      },
+      "Bluszcz": {
+        "syrop": {
+          "od 2 lat": [
+            "**Prospan**",
+            "**Hedelix**",
+            "**Hederasal**",
+            "**Herbion** na kaszel mokry",
+            "**Pectolvan**"
+          ]
+        },
+        "pastylki": {
+          "od 6 lat": ["**Prospan** pastylki"]
+        }
+      },
+      "Inne roślinne": {
+        "syrop": {
+          "od 2 lat": [
+            {"t": "**Bronchipret TE**", "skladnik": "tymianek + bluszcz"}
+          ],
+          "od 4 lat": [
+            {"t": "**Bronchicum N**", "skladnik": "tymianek"},
+            {"t": "**Bronchosol**", "skladnik": "tymianek + pierwiosnek"},
+            "**Herbapect**"
+          ],
+          "od 6 lat": ["**Syrop tymiankowy złożony**"]
+        }
+      }
+    },
+    "goraczka": {
+      "Paracetamol": {
+        "krople · krople 100 mg/ml": {
+          "od urodzenia": [
+            {"t": "**Pedicetamol**", "masaDo": 32, "uwaga": "< 3 mies. tylko na zlecenie lekarza"}
+          ]
+        },
+        "syrop · zaw. 120 mg/5 ml": {
+          "od urodzenia": [
+            {"t": "**Paracetamol Hasco**", "uwaga": "< 3 mies. tylko na zlecenie lekarza"}
+          ],
+          "od 3 mies.": [
+            "**Panadol dla dzieci**",
+            "**Paracetamol Aflofarm**"
+          ]
+        },
+        "syrop · zaw. 200 mg/5 ml": {
+          "od urodzenia": [
+            {"t": "**Apap dla dzieci Forte**", "uwaga": "< 3 mies. tylko na zlecenie lekarza"}
+          ]
+        },
+        "czopki": {
+          "od urodzenia": [
+            {"t": "**Paracetamol Farmina** czopki 50 mg", "masaOd": 3.3, "masaDo": 5, "uwaga": "< 3 mies. tylko na zlecenie lekarza"}
+          ],
+          "od 3 mies.": ["**Paracetamol Hasco** czopki 80 mg"]
+        },
+        "tabletki · 500 mg": {
+          "od 6 lat": ["**Panadol**", "**Paracetamol Aflofarm**"],
+          "od 12 lat": ["**Apap**"]
+        }
+      },
+      "Ibuprofen": {
+        "syrop · zaw. 100 mg/5 ml": {
+          "od 3 mies.": ["**Nurofen dla dzieci**", "**Ibuprom dla dzieci**"]
+        },
+        "syrop · zaw. 200 mg/5 ml": {
+          "od 3 mies.": [
+            "**Ibum Forte**",
+            "**Ibufen dla dzieci forte**",
+            "**Ibuprom dla dzieci Forte**"
+          ]
+        },
+        "syrop · zaw. 250 mg/5 ml": {
+          "od 3 mies.": ["**Kidofen Max**"]
+        },
+        "czopki · czopki 60 mg": {
+          "od 3 mies.": [
+            "**Nurofen dla dzieci**",
+            {"t": "**Ibum dla dzieci**", "masaOd": 6}
+          ]
+        },
+        "czopki · czopki 125 mg": {
+          "od 2 lat": [
+            {"t": "**Ibum dla dzieci**", "masaOd": 12.5}
+          ]
+        },
+        "tabletki · 200 mg": {
+          "od 6 lat": [
+            {"t": "**Ibufen Junior**", "masaOd": 20}
+          ],
+          "od 12 lat": ["**Ibuprom**", "**Nurofen**", "**Ibum**"]
+        },
+        "tabletki · 400 mg": {
+          "od 12 lat": [
+            "**Ibuprom Max**",
+            "**Nurofen Forte**",
+            {"t": "**Ibum Forte**", "masaOd": 40}
+          ]
+        }
+      }
+    }
+  },
+  "sciagi": [
+    {
+      "tytul": "Preparaty na katar dla dzieci",
+      "zRekordow": {"objaw": ["katar"]},
+      "kolumny": [
+        {"tekst": "Wiek"},
+        {"tekst": "Krople", "postac": "krople"},
+        {"tekst": "Aerozol", "postac": "aerozol"},
+        {"tekst": "Żel", "postac": "zel"}
+      ],
+      "szerokosci": ["18%", "27%", "33%", "22%"],
+      "wierszeDodatkowe": ["< 3 mies."],
+      "zrodlo": "ulotki i ChPL (mp.pl, doz.pl), grudzień 2026 r."
+    },
+    {
+      "tytul": "Preparaty na kaszel dla dzieci",
+      "zRekordow": {"objaw": ["kaszel-suchy", "kaszel-mokry"]},
+      "grupyKolumn": [
+        {"tekst": "", "span": 1},
+        {"tekst": "Kaszel suchy", "span": 5},
+        {"tekst": "Kaszel mokry", "span": 7}
+      ],
+      "kolumny": [
+        {"tekst": "Wiek"},
+        {"tekst": "Butamirat", "substancja": "Butamirat", "objaw": "kaszel-suchy"},
+        {"tekst": "Dekstrometorfan", "substancja": "Dekstrometorfan", "objaw": "kaszel-suchy"},
+        {"tekst": "Lewodropropizyna", "substancja": "Lewodropropizyna", "objaw": "kaszel-suchy"},
+        {"tekst": "Porost islandzki", "substancja": "Porost islandzki", "objaw": "kaszel-suchy"},
+        {"tekst": "Inne roślinne", "substancja": "Inne roślinne", "objaw": "kaszel-suchy"},
+        {"tekst": "Ambroksol", "substancja": "Ambroksol", "objaw": "kaszel-mokry"},
+        {"tekst": "Bromheksyna", "substancja": "Bromheksyna", "objaw": "kaszel-mokry"},
+        {"tekst": "Acetylocysteina", "substancja": "Acetylocysteina", "objaw": "kaszel-mokry"},
+        {"tekst": "Karbocysteina", "substancja": "Karbocysteina", "objaw": "kaszel-mokry"},
+        {"tekst": "Erdosteina", "substancja": "Erdosteina", "objaw": "kaszel-mokry"},
+        {"tekst": "Bluszcz", "substancja": "Bluszcz", "objaw": "kaszel-mokry"},
+        {"tekst": "Inne roślinne", "substancja": "Inne roślinne", "objaw": "kaszel-mokry"}
+      ],
+      "uwagi": "Preparat znajduje się w wierszu wieku, od którego jest zarejestrowany, i można go stosować także u starszych dzieci; górna granica (jeśli jest) w nawiasie. Bez dopisku postaci = syrop.",
+      "zrodlo": "ulotki i ChPL (rejestr URPL, mp.pl, doz.pl), grudzień 2026 r."
+    },
+    {
+      "tytul": "Leki przeciwgorączkowe dla dzieci",
+      "zRekordow": {"objaw": ["goraczka"]},
+      "kolumny": [
+        {"tekst": "Wiek"},
+        {"tekst": "Paracetamol", "substancja": "Paracetamol"},
+        {"tekst": "Ibuprofen", "substancja": "Ibuprofen"}
+      ],
+      "szerokosci": ["16%", "42%", "42%"],
+      "komorki": [
+        {
+          "wiek": "od urodzenia",
+          "kolumna": 1,
+          "info": "### Paracetamol · od urodzenia\n**10–15 mg/kg** co 4–6 h, maks. **60 mg/kg/d**\n- **Pedicetamol** 100 mg/ml: **0,1–0,15 ml/kg**\n  - do 4 kg: 0,6 ml (15 kropli)\n- **Paracetamol Hasco** zaw. 120 mg/5 ml: **0,4–0,6 ml/kg**\n- **Apap dla dzieci Forte** zaw. 200 mg/5 ml: **0,25–0,375 ml/kg**\n- **Paracetamol Farmina** czopki 50 mg (3,3–5 kg): **1 czopek** 3–4 × na dobę\n\n*Niemowlęta < 3 mies.: tylko na zlecenie lekarza.*"
+        },
+        {
+          "wiek": "od 3 mies.",
+          "kolumna": 1,
+          "info": "### Paracetamol · od 3 mies.\n**10–15 mg/kg** co 4–6 h, maks. **60 mg/kg/d**, do 4 dawek na dobę\n- **Zawiesina 120 mg/5 ml** (Panadol, Paracetamol Aflofarm): **0,4–0,6 ml/kg**\n  - 6 kg ≈ 3,5 ml · 10 kg ≈ 6 ml · 15 kg ≈ 9 ml · 20 kg ≈ 12 ml\n- **Paracetamol Hasco** czopki 80 mg (3 mies.–1 rok): **1 czopek** co 4–6 h\n- Starsze dzieci: czopki 125 mg lub 250 mg dobrane do masy ciała"
+        },
+        {
+          "wiek": "od 3 mies.",
+          "kolumna": 2,
+          "info": "### Ibuprofen · od 3 mies.\n**5–10 mg/kg** co 6–8 h, maks. **30 mg/kg/d**\nTylko dzieci ≥ 5 kg; 3–6 mies.: maks. 3 dawki na dobę.\n- **Zawiesina 100 mg/5 ml**: **0,25–0,5 ml/kg**\n- **Zawiesina 200 mg/5 ml** (Forte): **0,125–0,25 ml/kg**\n- **Kidofen Max** 250 mg/5 ml: **0,1–0,2 ml/kg**\n- **Czopki 60 mg** (≥ 6 kg):\n  - 6–8 kg: 1 czopek co 6–8 h, maks. 3 na dobę\n  - 8–12,5 kg: 1 czopek co 6 h, maks. 4 na dobę"
+        },
+        {
+          "wiek": "od 2 lat",
+          "kolumna": 2,
+          "info": "### Ibuprofen · od 2 lat\n**5–10 mg/kg** co 6–8 h, maks. **30 mg/kg/d**\n- **Ibum dla dzieci** czopki 125 mg (≥ 12,5 kg): **1 czopek** co 6–8 h\n\n*Dzieci < 12,5 kg: czopki 60 mg.*"
+        },
+        {
+          "wiek": "od 6 lat",
+          "kolumna": 1,
+          "info": "### Paracetamol · 6–11 lat\n- **Tabletki 500 mg**: **½–1 tabl.** (250–500 mg) nie częściej niż co 4 h\nMaks. 4 dawki na dobę i **60 mg/kg/d**."
+        },
+        {
+          "wiek": "od 6 lat",
+          "kolumna": 2,
+          "info": "### Ibuprofen · 6–9 lat\n- **Ibufen Junior** 200 mg (20–29 kg): **1 kaps.**, w razie potrzeby co 8 h\nMaks. **3 kaps. (600 mg)** na dobę.\n\n*Lżejsze dzieci: zawiesina wg masy ciała.*"
+        },
+        {
+          "wiek": "od 12 lat",
+          "kolumna": 1,
+          "info": "### Paracetamol · od 12 lat\n- **500–1000 mg** co 4–6 h\nMaks. **60 mg/kg/d**, nie więcej niż **4 g/d**.\n\n*Apap 500 mg jest przeciwwskazany < 12 lat.*"
+        },
+        {
+          "wiek": "od 12 lat",
+          "kolumna": 2,
+          "info": "### Ibuprofen · od 12 lat\n- **200–400 mg** co 4–6 h\nMaks. **1200 mg/d** bez zalecenia lekarza."
+        }
+      ],
+      "uwagi": "Preparat znajduje się w wierszu wieku, od którego jest zarejestrowany. Dawkę liczyć na masę ciała, nie na wiek; najedź na komórkę, aby zobaczyć dawkowanie.",
+      "zrodlo": "ulotki i ChPL (rejestr URPL, mp.pl, doz.pl), grudzień 2026 r."
+    }
+  ],
+  "postaci": [
+    ["krople", "Krople", ["krople"]],
+    ["aerozol", "Aerozol / żel", ["aerozol", "zel"]],
+    ["syrop", "Syrop / zawiesina / roztwór", ["syrop"]],
+    ["tabletki", "Tabletki / kapsułki", ["tabletki", "kapsulki"]],
+    ["saszetki", "Saszetki", ["saszetki"]],
+    ["pastylki", "Pastylki", ["pastylki"]],
+    ["czopki", "Czopki", ["czopki"]]
+  ],
+  "ostrzezenia": [
+    {
+      "objaw": ["kaszel-mokry"],
+      "tekst": "Mukolityków (ambroksol, bromheksyna, acetylocysteina, karbocysteina, erdosteina) nie podawać przed 2. r.ż., z wyjątkiem ambroksolu w syropie (od 1 r.ż.) i w nebulizacji."
+    },
+    {
+      "objaw": ["kaszel-suchy", "kaszel-mokry"],
+      "tekst": "Nie łączyć leków przeciwkaszlowych z wykrztuśnymi."
+    },
+    {
+      "objaw": ["goraczka"],
+      "tekst": "Innych leków nie dodano: kwas acetylosalicylowy jest przeciwwskazany u dzieci < 12 lat (zespół Reye’a), a metamizolu nie zaleca się u dzieci jako leku pierwszego wyboru."
+    }
+  ],
+  "dawki": {
+    "goraczka": {
+      "Paracetamol": {
+        "plynne": {"mgKg": [15, 15], "co": 6, "maksDawka": 1000},
+        "kolumny": [
+          {"klucz": "krople · krople 100 mg/ml", "postac": "Krople", "moc": "100 mg/ml", "mgMl": 100},
+          {"klucz": "syrop · zaw. 120 mg/5 ml", "postac": "Zawiesina", "moc": "120 mg/5 ml", "mgMl": 24},
+          {"klucz": "syrop · zaw. 200 mg/5 ml", "postac": "Zawiesina", "moc": "200 mg/5 ml", "mgMl": 40},
+          {"klucz": "tabletki · 500 mg", "postac": "Tabletki", "moc": "500 mg", "pasma": [
+            {"wiekOd": 6, "wiekDo": 11, "dawka": "½–1 tabl. co 6 h", "mg": "250–500 mg co 6 h", "maks": "maks. 2000 mg na dobę"},
+            {"wiekOd": 12, "dawka": "1–2 tabl. co 6 h", "mg": "500–1000 mg co 6 h", "maks": "maks. 4000 mg na dobę"}
+          ]}
+        ]
+      },
+      "Ibuprofen": {
+        "plynne": {"mgKg": [7, 10], "co": 8, "maksMgKgDoba": 30, "maksDoba": 1200},
+        "kolumny": [
+          {"klucz": "syrop · zaw. 100 mg/5 ml", "postac": "Zawiesina", "moc": "100 mg/5 ml", "mgMl": 20},
+          {"klucz": "syrop · zaw. 200 mg/5 ml", "postac": "Zawiesina", "moc": "200 mg/5 ml", "mgMl": 40},
+          {"klucz": "syrop · zaw. 250 mg/5 ml", "postac": "Zawiesina", "moc": "250 mg/5 ml", "mgMl": 50},
+          {"klucz": "tabletki · 200 mg", "postac": "Tabletki / kapsułki", "moc": "200 mg", "pasma": [
+            {"masaOd": 20, "masaDo": 30, "wiekOd": 6, "wiekDo": 9, "dawka": "1 tabl./kaps. co 8 h", "mg": "200 mg co 8 h", "maks": "maks. 3 na dobę (600 mg)"},
+            {"masaOd": 30, "masaDo": 40, "wiekOd": 10, "wiekDo": 11, "dawka": "1 tabl./kaps. co 6 h", "mg": "200 mg co 6 h", "maks": "maks. 4 na dobę (800 mg)"},
+            {"masaOd": 40, "wiekOd": 12, "dawka": "1–2 tabl./kaps. co 8 h", "mg": "200–400 mg co 8 h", "maks": "maks. 6 na dobę (1200 mg)"}
+          ]},
+          {"klucz": "tabletki · 400 mg", "postac": "Tabletki / kapsułki", "moc": "400 mg", "pasma": [
+            {"wiekOd": 12, "dawka": "1 tabl./kaps. co 8 h", "mg": "400 mg co 8 h", "maks": "maks. 3 na dobę (1200 mg)"}
+          ]}
+        ]
+      }
+    }
+  },
+  "dawkowanieObjawu": {
+    "katar": "2–3 razy dziennie 1 dawka do każdego otworu nosowego; kierować na boczną ścianę nosa. Nie stosować dłużej niż 7 dni."
+  }
+}

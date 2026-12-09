@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none">
+  <!-- Ikona Farmakoskopu: kapsułka w szkle lupy. Kolory dla jasnego i ciemnego paska kart. -->
+  <style>
+    .k { stroke: #2563eb; } .f { fill: #2563eb; } .t { fill: #ffffff; }
+    @media (prefers-color-scheme: dark) { .k { stroke: #6b9bff; } .f { fill: #6b9bff; } .t { fill: #1b1916; } }
+  </style>
+  <circle class="k t" cx="10" cy="10" r="7.25" stroke-width="2"/>
+  <path class="k" d="M15.4 15.4 21 21" stroke-width="2.75" stroke-linecap="round"/>
+  <g transform="rotate(-45 10 10)">
+    <path class="f" d="M10 8.25H7.75a1.75 1.75 0 0 0 0 3.5H10Z"/>
+    <rect class="k" x="6" y="8.25" width="8" height="3.5" rx="1.75" stroke-width="1.5"/>
+  </g>
+</svg>

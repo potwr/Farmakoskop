@@ -1,0 +1,1016 @@
+{
+  "id": "przeciwhistaminowe",
+  "nazwa": "Przeciwhistaminowe",
+  "skrot": "Alergia",
+  "grupy": [
+    {
+      "id": "h1",
+      "nazwa": "Doustne leki przeciwhistaminowe II generacji",
+      "skrot": "Doustne H1-blokery II generacji",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Alergia"
+          ]
+        },
+        {
+          "nr": 2,
+          "etykieta": "Alergia pokarmowa",
+          "tekst": "Alergia pokarmowa – u pacjentów powyżej 6. miesiąca życia (loratadyna: powyżej 2. roku życia)",
+          "tagi": [
+            "Alergia"
+          ],
+          "pozaChPL": true
+        },
+        {
+          "nr": 3,
+          "etykieta": "Anafilaksja z pokrzywką/obrzękiem Quinckego",
+          "tekst": "Reakcja anafilaktyczna objawiająca się pokrzywką lub obrzękiem naczynioruchowym Quinckego – u pacjentów powyżej 6. miesiąca życia",
+          "tagi": [
+            "Alergia",
+            "Anafilaksja"
+          ],
+          "pozaChPL": true
+        }
+      ],
+      "substancje": [
+        {
+          "id": "bilastyna",
+          "nazwa": "Bilastyna",
+          "dawkowanie": "20 mg 1 × dz.",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Adablix",
+              "producent": "adamed",
+              "dawki": [
+                "20 mg",
+                "ODT 10 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 31,
+                "max": 34
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43371/characteristic",
+                "tekst": "Objawowe leczenie alergicznego zapalenia błony śluzowej nosa i spojówek (sezonowego i całorocznego) oraz pokrzywki.\nLek ADABLIX jest wskazany do stosowania u osób dorosłych i młodzieży (w wieku od 12 lat).",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa i spojówek; pokrzywka"
+              }
+            },
+            {
+              "nazwa": "Bellix",
+              "producent": "aurovitas",
+              "dawki": [
+                "20 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": 13,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45189/characteristic",
+                "tekst": "Objawowe leczenie alergicznego zapalenia błony śluzowej nosa i spojówek (sezonowego i całorocznego) oraz pokrzywki.\nProdukt leczniczy Bellix jest wskazany do stosowania u dorosłych i młodzieży (w wieku 12 lat i powyżej).",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa i spojówek; pokrzywka"
+              }
+            },
+            {
+              "nazwa": "Bilagra",
+              "producent": "teva",
+              "dawki": [
+                "20 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 31,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42908/characteristic",
+                "tekst": "Objawowe leczenie alergicznego zapalenia błony śluzowej nosa i spojówek (sezonowego i całorocznego) oraz pokrzywki.\nBilagra jest wskazana do stosowania u dorosłych i młodzieży w wieku 12 lat i powyżej.",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa i spojówek; pokrzywka"
+              }
+            },
+            {
+              "nazwa": "Clatexo",
+              "producent": "polpharma",
+              "dawki": [
+                "20 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 35,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43730/characteristic",
+                "tekst": "Objawowe leczenie alergicznego zapalenia błony śluzowej nosa i spojówek (sezonowego i całorocznego) oraz pokrzywki.\nClatexo jest wskazany do stosowania u dorosłych i młodzieży (w wieku 12 lat i powyżej).",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa i spojówek; pokrzywka"
+              }
+            },
+            {
+              "nazwa": "Clatra",
+              "producent": "menarini",
+              "dawki": [
+                "20 mg",
+                "ODT 10 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 37,
+                "max": 41
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/24023/characteristic",
+                "tekst": "Objawowe leczenie uczuleniowego zapalenia błony śluzowej nosa i spojówek (sezonowego i całorocznego) oraz pokrzywki.\nClatra jest wskazana do stosowania u dorosłych i młodzieży w wieku 12 lat i powyżej.",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa i spojówek; pokrzywka"
+              }
+            }
+          ]
+        },
+        {
+          "id": "cetyryzyna",
+          "nazwa": "Cetyryzyna",
+          "dawkowanie": "10 mg 1 × dz.",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Allertec",
+              "producent": "polpharma",
+              "dawki": [
+                "10 mg",
+                "krople 10 mg/ml",
+                "syrop 5 mg/5 ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 15,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8923/characteristic",
+                "tekst": "U dorosłych i dzieci w wieku 6 lat i powyżej:\n- Cetyryzyna jest wskazana w łagodzeniu objawów dotyczących nosa i oczu, związanych z sezonowym i przewlekłym alergicznym zapaleniem błony śluzowej nosa.\n- Cetyryzyna jest wskazana w łagodzeniu objawów przewlekłej idiopatycznej pokrzywki.",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa; przewlekła pokrzywka idiopatyczna"
+              }
+            },
+            {
+              "nazwa": "Allertec WZF",
+              "producent": "polpharma",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 19,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12394/characteristic",
+                "tekst": "U dorosłych i dzieci w wieku 6 lat i powyżej:\n- Cetyryzyna jest wskazana w łagodzeniu objawów dotyczących nosa i oczu, związanych z sezonowym i przewlekłym alergicznym zapaleniem błony śluzowej nosa.\n- Cetyryzyna jest wskazana w łagodzeniu objawów przewlekłej idiopatycznej pokrzywki.",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa; przewlekła pokrzywka idiopatyczna"
+              }
+            },
+            {
+              "nazwa": "Amertil",
+              "producent": "biofarm",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 15,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8587/characteristic",
+                "tekst": "U dorosłych oraz dzieci w wieku 6 lat i starszych:\n- cetyryzyna jest wskazana w łagodzeniu objawów dotyczących nosa i oczu, związanych z sezonowym i przewlekłym alergicznym zapaleniem błony śluzowej nosa;\n- cetyryzyna jest wskazana w łagodzeniu objawów przewlekłej idiopatycznej pokrzywki.",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa; przewlekła pokrzywka idiopatyczna"
+              }
+            },
+            {
+              "nazwa": "Zyrtec",
+              "producent": "vedim",
+              "dawki": [
+                "10 mg",
+                "krople 10 mg/ml",
+                "roztw. 1 mg/ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 12,
+                "max": 15
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/7485/characteristic",
+                "tekst": "Zyrtec, 10 mg, tabletki powlekane jest wskazany u dorosłych i dzieci w wieku 6 lat i starszych:\n- w łagodzeniu objawów dotyczących nosa i oczu, związanych z sezonowym i przewlekłym alergicznym zapaleniem błony śluzowej nosa.\n- w łagodzeniu objawów przewlekłej idiopatycznej pokrzywki.",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa; przewlekła pokrzywka idiopatyczna"
+              }
+            }
+          ]
+        },
+        {
+          "id": "desloratydyna",
+          "nazwa": "Desloratydyna",
+          "dawkowanie": "5 mg 1 × dz.",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Delortan",
+              "producent": "polpharma",
+              "dawki": [
+                "5 mg",
+                "roztw. 0,5 mg/ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 14,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/27837/characteristic",
+                "tekst": "Delortan jest wskazany u dorosłych i młodzieży w wieku 12 lat i starszych w celu łagodzenia objawów związanych z:\n- alergicznym zapaleniem błony śluzowej nosa (patrz punkt 5.1),\n- pokrzywką (patrz punkt 5.1).",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa; pokrzywka"
+              }
+            },
+            {
+              "nazwa": "Hitaxa",
+              "producent": "adamed",
+              "dawki": [
+                "ODT 2,5 mg",
+                "ODT 5 mg",
+                "roztw. 0,5 mg/ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 10,
+                "max": 21
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/28065/characteristic",
+                "tekst": "Hitaxa jest wskazana u dorosłych, młodzieży w wieku od 12 lat i starszych oraz dzieci w wieku od 6 do 11 lat, w celu łagodzenia objawów związanych z:\n- alergicznym zapaleniem błony śluzowej nosa (patrz punkt 5.1),\n- pokrzywką (patrz punkt 5.1).",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa; pokrzywka"
+              }
+            },
+            {
+              "nazwa": "Jovesto",
+              "producent": "sandoz",
+              "dawki": [
+                "5 mg",
+                "roztw. 0,5 mg/ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 24,
+                "max": 40
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/28239/characteristic",
+                "tekst": "Produkt leczniczy Jovesto jest wskazany do stosowania u dorosłych i młodzieży w wieku co najmniej 12 lat w celu łagodzenia objawów związanych z:\n alergicznym zapaleniem błony śluzowej nosa (patrz punkt 5.1),  pokrzywką (patrz punkt 5.1).",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa; pokrzywka"
+              }
+            }
+          ]
+        },
+        {
+          "id": "feksofenadyna",
+          "nazwa": "Feksofenadyna",
+          "dawkowanie": "Alergia: 120 mg 1 × dz.\nPrzewlekła pokrzywka samoistna: 180 mg 1 × dz.",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Telfexo",
+              "producent": "polpharma",
+              "dawki": [
+                "120 mg",
+                "180 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 31,
+                "max": 35
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/18200/characteristic",
+                "tekst": "Produkt Telfexo 120 mg jest wskazany do stosowania u dorosłych i dzieci w wieku 12 lat i starszych w celu łagodzenia objawów sezonowego alergicznego zapalenia błony śluzowej nosa.",
+                "tytul": "Sezonowe alergiczne zapalenie błony śluzowej nosa"
+              }
+            }
+          ]
+        },
+        {
+          "id": "lewocetyryzyna",
+          "nazwa": "Lewocetyryzyna",
+          "dawkowanie": "5 mg 1 × dz.",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Cezera",
+              "producent": "krka",
+              "dawki": [
+                "5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 18,
+                "max": 20
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19716/characteristic",
+                "tekst": "Leczenie objawowe alergicznego zapalenia błony śluzowej nosa (w tym przewlekłego zapalenia błony śluzowej nosa) oraz pokrzywki u dorosłych oraz dzieci w wieku 6 lat i starszych.",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa; pokrzywka"
+              }
+            },
+            {
+              "nazwa": "Contrahist",
+              "producent": "adamed",
+              "dawki": [
+                "5 mg",
+                "roztw. 0,5 mg/ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 19,
+                "max": 25
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/25440/characteristic",
+                "tekst": "Objawowe leczenie alergicznego zapalenia błony śluzowej nosa (w tym przewlekłego zapalenia błony śluzowej nosa) i pokrzywki u dorosłych i dzieci w wieku od 6 lat.",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa; pokrzywka"
+              }
+            },
+            {
+              "nazwa": "Xyzal",
+              "producent": "vedim",
+              "dawki": [
+                "5 mg",
+                "roztw. 0,5 mg/ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 25,
+                "max": 41
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/14791/characteristic",
+                "tekst": "Xyzal, 5 mg, tabletki powlekane jest wskazany w objawowym leczeniu alergicznego zapalenia błony śluzowej nosa (w tym przewlekłego alergicznego zapalenia błony śluzowej nosa) i pokrzywki u dorosłych i dzieci w wieku od 6 lat.",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa; pokrzywka"
+              }
+            },
+            {
+              "nazwa": "Zyx",
+              "producent": "biofarm",
+              "dawki": [
+                "5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 19,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22289/characteristic",
+                "tekst": "Objawowe leczenie alergicznego zapalenia błony śluzowej nosa (w tym przewlekłego alergicznego zapalenia błony śluzowej nosa) i pokrzywki u dorosłych i dzieci w wieku powyżej 6 lat.",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa; pokrzywka"
+              }
+            }
+          ]
+        },
+        {
+          "id": "loratydyna",
+          "nazwa": "Loratydyna",
+          "dawkowanie": "10 mg 1 × dz.",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Flonidan",
+              "producent": "sandoz",
+              "dawki": [
+                "10 mg",
+                "zaw. 1 mg/ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 14,
+                "max": 17
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/7789/characteristic",
+                "tekst": " Objawy alergicznego (sezonowego i całorocznego) zapalenia błony śluzowej nosa.\n Objawy przewlekłej pokrzywki idiopatycznej.",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa; przewlekła pokrzywka idiopatyczna"
+              }
+            },
+            {
+              "nazwa": "Loratan",
+              "producent": "hasco",
+              "dawki": [
+                "10 mg",
+                "syrop 5 mg/5 ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 17,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10519/characteristic",
+                "tekst": "Objawowe leczenie alergicznego zapalenia błony śluzowej nosa i przewlekłej pokrzywki idiopatycznej.",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa; przewlekła pokrzywka idiopatyczna"
+              }
+            }
+          ]
+        },
+        {
+          "id": "rupatadyna",
+          "nazwa": "Rupatadyna",
+          "dawkowanie": "10 mg 1 × dz.",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Rupafin",
+              "producent": "noucor",
+              "dawki": [
+                "10 mg",
+                "roztw. 1 mg/ml"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 35,
+                "max": 51
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/18236/characteristic",
+                "tekst": "Objawowe leczenie alergicznego zapalenia błony śluzowej nosa i pokrzywki u dorosłych i młodzieży (w wieku powyżej 12 lat).",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa; pokrzywka"
+              }
+            },
+            {
+              "nazwa": "Rupaller",
+              "producent": "farmak",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 20,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/39258/characteristic",
+                "tekst": "Objawowe leczenie alergicznego zapalenia błony śluzowej nosa i pokrzywki u dorosłych i młodzieży (w wieku powyżej 12 lat).",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa; pokrzywka"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "doustne-leki-przeciwhistaminowe-i-generacji",
+      "nazwa": "Doustne leki przeciwhistaminowe I generacji",
+      "skrot": "Doustne H1-blokery I generacji",
+      "typ": "mono",
+      "wskazania": [],
+      "substancje": [
+        {
+          "id": "hydroksyzyna",
+          "nazwa": "Hydroksyzyna",
+          "dawkowanie": "Lęk: 50 mg/d w 2-3 dawkach podz.\nŚwiąd: 25 mg przed snem do 25 mg 3-4 × dz.",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Atarax",
+              "producent": "ucb-pharma",
+              "dawki": [
+                "10 mg",
+                "25 mg",
+                "syrop 2 mg/ml"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 15,
+                "max": 21
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/802/characteristic",
+                "tekst": "Atarax wskazany jest w:\n- objawowym leczeniu lęku u dorosłych;\n- objawowym leczeniu świądu;\n- premedykacji przed zabiegami chirurgicznymi.",
+                "tytul": "Lęk; świąd; premedykacja przed zabiegami"
+              }
+            },
+            {
+              "nazwa": "Hydroxyzinum Hasco",
+              "producent": "hasco",
+              "dawki": [
+                "10 mg",
+                "25 mg",
+                "syrop 10 mg/5 ml"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 12,
+                "max": 14
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/34274/characteristic",
+                "tekst": "- Objawowe leczenia lęku u osób dorosłych\n- Objawowe leczenie świądu\n- Premedykacja przed zabiegami chirurgicznymi",
+                "tytul": "Lęk; świąd; premedykacja przed zabiegami"
+              }
+            },
+            {
+              "nazwa": "Hydroxyzinum Polfarmex",
+              "producent": "polfarmex",
+              "dawki": [
+                "10 mg",
+                "25 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 10,
+                "max": 11
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/38548/characteristic",
+                "tekst": "Hydroxyzinum Polfarmex wskazany jest w:\n- objawowym leczeniu lęku u dorosłych;\n- objawowym leczeniu świądu;\n- premedykacji przed zabiegami chirurgicznymi.",
+                "tytul": "Lęk; świąd; premedykacja przed zabiegami"
+              }
+            },
+            {
+              "nazwa": "Hydroxyzinum PPH",
+              "producent": "polpharma",
+              "dawki": [
+                "10 mg",
+                "25 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 15,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44577/characteristic",
+                "tekst": "Hydroxyzinum PPH wskazany jest w:\n- objawowym leczeniu lęku u dorosłych,\n- objawowym leczeniu świądu,\n- premedykacji przed zabiegami chirurgicznymi.",
+                "tytul": "Lęk; świąd; premedykacja przed zabiegami"
+              }
+            }
+          ]
+        },
+        {
+          "id": "klemastyna",
+          "nazwa": "Klemastyna",
+          "dawkowanie": "1 mg 2 × d; dawka maks. 6 mg/d",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Clemastinum Aflofarm",
+              "producent": "aflofarm",
+              "dawki": [
+                "syrop 0,5 mg/5 ml"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 16,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10965/characteristic",
+                "tekst": "- Leczenie objawów związanych z alergicznym nieżytem nosa, takich jak: wodnista wydzielina z nosa, kichanie, łzawienie, świąd nosa.\n- Łagodzenie objawów niektórych alergii skórnych, takich jak: pokrzywka, zapalenie kontaktowe skóry, wyprysk atopowy, świąd, obrzęk Quinckego.",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa; alergie skórne (pokrzywka, świąd, obrzęk Quinckego)"
+              }
+            },
+            {
+              "nazwa": "Clemastinum Hasco",
+              "producent": "hasco",
+              "dawki": [
+                "1 mg",
+                "syrop 1 mg/10 ml"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 13,
+                "max": 15
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/13093/characteristic",
+                "tekst": "Produkt leczniczy zalecany do stosowania w celu łagodzenia objawów:\n- alergii skórnych (takich jak: zapalenie kontaktowe skóry, pokrzywka, świąd) oraz skórnych objawów obrzęku naczynioruchowego (obrzęku Quinckego);\n- alergicznego zapalenia błony śluzowej nosa, takich jak wodnista wydzielina z nosa, kichanie, łzawienie.",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa; alergie skórne (pokrzywka, świąd, obrzęk Quinckego)"
+              }
+            },
+            {
+              "nazwa": "Clemastinum WZF",
+              "producent": "polpharma",
+              "dawki": [
+                "1 mg",
+                "syrop 1 mg/10 ml"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 6,
+                "max": 7
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/1484/characteristic",
+                "tekst": " Alergiczne zapalenie błony śluzowej nosa\n Kontaktowe zapalenie skóry\n Świąd skóry\n Pokrzywka\n Wyprysk atopowy\n Obrzęk naczynioruchowy (obrzęk Quinckego)",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa; alergie skórne (pokrzywka, świąd, obrzęk Quinckego)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "donosowe-h1-blokery",
+      "nazwa": "Donosowe i dospojówkowe leki przeciwhistaminowe",
+      "skrot": "Inne H1-blokery",
+      "typ": "mono",
+      "wskazania": [],
+      "substancje": [
+        {
+          "id": "azelastyna",
+          "nazwa": "Azelastyna",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": []
+        },
+        {
+          "id": "olopatadyna",
+          "nazwa": "Olopatadyna",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": []
+        },
+        {
+          "id": "ketotifen",
+          "nazwa": "Ketotifen",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Ketotifen WZF",
+              "producent": "polpharma",
+              "dawki": [
+                "1 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 28,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/3333/characteristic",
+                "tekst": "Zapobieganie astmie oskrzelowej.\nObjawowe leczenie chorób alergicznych: alergicznego zapalenia błony śluzowej nosa i alergicznego zapalenia spojówek.\nUwaga: Produkt nie jest skuteczny w leczeniu ostrej reakcji alergicznej oraz w przerywaniu napadów duszności w przebiegu astmy.",
+                "tytul": "Zapobieganie astmie; alergiczne zapalenie nosa i spojówek"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gks-donosowe",
+      "nazwa": "Glikokortykosteroidy donosowe",
+      "skrot": "GKS donosowe",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Alergia"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "beklometazon",
+          "nazwa": "Beklometazon",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": []
+        },
+        {
+          "id": "budezonid",
+          "nazwa": "Budezonid",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Tafen Nasal",
+              "producent": "sandoz",
+              "dawki": [
+                "aerozol do nosa 32 µg/dawkę",
+                "aerozol do nosa 50 µg/dawkę",
+                "aerozol do nosa 64 µg/dawkę"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 32,
+                "max": 52
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19373/characteristic",
+                "tekst": "Tafen Nasal stosuje się w leczeniu:\n sezonowego i całorocznego alergicznego zapalenia błony śluzowej nosa oraz polipów nosa u dorosłych i dzieci w wieku powyżej 6 lat  niealergicznego zapalenia błony śluzowej nosa u dorosłych.",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa; polipy nosa"
+              }
+            }
+          ]
+        },
+        {
+          "id": "flutykazon",
+          "nazwa": "Flutykazon",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Fanipos",
+              "producent": "teva",
+              "dawki": [
+                "aerozol do nosa 50 µg/dawkę"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 16,
+                "max": 32
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/15957/characteristic",
+                "tekst": "Fanipos jest wskazany w zapobieganiu i leczeniu sezonowego alergicznego zapalenia błony śluzowej nosa (w tym kataru siennego) oraz całorocznego zapalenia błony śluzowej nosa u dorosłych i dzieci w wieku od 4 lat.",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa"
+              }
+            },
+            {
+              "nazwa": "Flixonase",
+              "producent": "gsk",
+              "dawki": [
+                "aerozol do nosa 50 µg/dawkę"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 16,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/2451/characteristic",
+                "tekst": "Zapobieganie i leczenie alergicznego, sezonowego zapalenia błony śluzowej nosa (w tym kataru siennego) oraz całorocznego zapalenia błony śluzowej nosa.\nObjawowe leczenie polipów nosa.",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa; polipy nosa"
+              }
+            }
+          ]
+        },
+        {
+          "id": "mometazon",
+          "nazwa": "Mometazon",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Metmin",
+              "producent": "adamed",
+              "dawki": [
+                "aerozol do nosa 50 µg/dawkę"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 17,
+                "max": 31
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/31744/characteristic",
+                "tekst": "Produkt leczniczy Metmin aerozol do nosa jest wskazany w leczeniu objawów sezonowego alergicznego zapalenia błony śluzowej nosa lub całorocznego zapalenia błony śluzowej nosa u osób dorosłych i dzieci w wieku 3 lat i starszych.\nProdukt leczniczy Metmin aerozol do nosa wskazany jest w leczeniu polipów nosa u osób dorosłych w wieku 18 lat i starszych.",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa; polipy nosa"
+              }
+            },
+            {
+              "nazwa": "Momester",
+              "producent": "polpharma",
+              "dawki": [
+                "aerozol do nosa 50 µg/dawkę"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 17,
+                "max": 32
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/32754/characteristic",
+                "tekst": "Produkt leczniczy Momester aerozol do nosa wskazany jest w leczeniu objawów sezonowego alergicznego zapalenia błony śluzowej nosa lub całorocznego zapalenia błony śluzowej nosa u osób dorosłych i dzieci w wieku 3 lat i starszych.\nProdukt leczniczy Momester aerozol do nosa wskazany jest w leczeniu polipów nosa u osób dorosłych w wieku 18 lat i starszych.",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa; polipy nosa"
+              }
+            },
+            {
+              "nazwa": "Nasometin",
+              "producent": "sandoz",
+              "dawki": [
+                "aerozol do nosa 50 µg/dawkę"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 15,
+                "max": 35
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/29093/characteristic",
+                "tekst": "Aerozol do nosa Nasometin wskazany jest w leczeniu objawów sezonowego alergicznego lub całorocznego zapalenia błony śluzowej nosa u dorosłych i u dzieci w wieku 3 lat i starszych.\nAerozol do nosa Nasometin jest wskazany w leczeniu polipów nosa u dorosłych w wieku co najmniej 18 lat.",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa; polipy nosa"
+              }
+            },
+            {
+              "nazwa": "Pronasal",
+              "producent": "teva",
+              "dawki": [
+                "aerozol do nosa 50 µg/dawkę"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 15,
+                "max": 34
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sciagi": []
+}

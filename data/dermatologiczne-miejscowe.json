@@ -1,0 +1,33 @@
+{
+  "id": "dermatologiczne-miejscowe",
+  "nazwa": "Sterydy",
+  "skrot": "Sterydy",
+  "grupy": [
+    {
+      "id": "gks-miejscowe",
+      "nazwa": "Glikokortykosteroidy miejscowe",
+      "skrot": "Miejscowe",
+      "typ": "mono",
+      "wskazania": [],
+      "substancje": [
+        {
+          "id": "hydrokortyzon",
+          "nazwa": "Hydrokortyzon",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": []
+        }
+      ]
+    },
+    {
+      "id": "emolienty",
+      "nazwa": "Glikokortykosteroidy ogólne",
+      "skrot": "Ogólne",
+      "typ": "mono",
+      "wskazania": [],
+      "substancje": []
+    }
+  ],
+  "sciagi": []
+}

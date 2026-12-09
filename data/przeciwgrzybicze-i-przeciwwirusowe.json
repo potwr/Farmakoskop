@@ -1,0 +1,74 @@
+{
+  "id": "przeciwgrzybicze-i-przeciwwirusowe",
+  "nazwa": "Przeciwgrzybicze i przeciwwirusowe",
+  "skrot": "Grzyby/wirusy",
+  "grupy": [
+    {
+      "id": "przeciwgrzybicze",
+      "nazwa": "Leki przeciwgrzybicze",
+      "skrot": "Przeciwgrzybicze",
+      "typ": "mono",
+      "wskazania": [],
+      "substancje": [
+        {
+          "id": "flukonazol",
+          "nazwa": "Flukonazol",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": []
+        },
+        {
+          "id": "itrakonazol",
+          "nazwa": "Itrakonazol",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": []
+        },
+        {
+          "id": "ketokonazol",
+          "nazwa": "Ketokonazol",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": []
+        }
+      ]
+    },
+    {
+      "id": "przeciwwirusowe",
+      "nazwa": "Leki przeciwwirusowe",
+      "skrot": "Przeciwwirusowe",
+      "typ": "mono",
+      "wskazania": [],
+      "substancje": [
+        {
+          "id": "oseltamiwir",
+          "nazwa": "Oseltamiwir",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": []
+        },
+        {
+          "id": "acyklowir",
+          "nazwa": "Acyklowir",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": []
+        }
+      ]
+    },
+    {
+      "id": "prep",
+      "nazwa": "Profilaktyka przedekspozycyjna zakażenia HIV",
+      "skrot": "PrEP",
+      "typ": "mono",
+      "wskazania": [],
+      "substancje": []
+    }
+  ],
+  "sciagi": []
+}

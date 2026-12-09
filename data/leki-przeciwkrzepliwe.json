@@ -1,0 +1,1611 @@
+{
+  "id": "leki-przeciwkrzepliwe",
+  "nazwa": "Przeciwkrzepliwe",
+  "skrot": "Antykoag.",
+  "grupy": [
+    {
+      "id": "doac",
+      "nazwa": "Doustne bezpośrednie antykoagulanty",
+      "skrot": "DOAC",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "ŻChZZ – leczenie i profilaktyka nawrotów",
+          "tekst": "**Apiksaban:** Leczenie zakrzepicy żył głębokich lub zatorowości płucnej oraz profilaktyka nawrotowej zakrzepicy żył głębokich i zatorowości płucnej\n\n**Dabigatran:** Leczenie zakrzepicy żył głębokich lub zatorowości płucnej - u osób powyżej 18 roku życia; Profilaktyka nawrotów zakrzepicy żył głębokich lub zatorowości płucnej - u osób powyżej 18 roku życia\n\n**Riwaroksaban:** Leczenie zakrzepicy żył głębokich u osób powyżej 18 roku życia; Profilaktyka nawrotów zakrzepicy żył głębokich lub zatorowości płucnej - po ostrej zakrzepicy żył głębokich u osób powyżej 18 roku życia; Leczenie zatorowości płucnej oraz profilaktyka nawrotowej zakrzepicy żył głębokich i zatorowości płucnej u dorosłych",
+          "tagi": [
+            "Żylna choroba zakrzepowo-zatorowa"
+          ]
+        },
+        {
+          "nr": 2,
+          "etykieta": "AF – profilaktyka udaru (≥1 czynnik ryzyka)",
+          "tekst": "**Apiksaban:** Zapobieganie udarom mózgu i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków z co najmniej jednym czynnikiem ryzyka, takim jak przebyty udar mózgu lub przemijający napad niedokrwienny; wiek ≥75 lat; nadciśnienie tętnicze; cukrzyca; objawowa niewydolność serca (klasa wg NYHA ≥II)\n\n**Dabigatran:** Profilaktyka udarów i zatorowości obwodowej u dorosłych pacjentów z migotaniem przedsionków niezwiązanym z wadą zastawkową, z jednym lub kilkoma czynnikami ryzyka, takimi jak wcześniejszy udar lub przemijający napad niedokrwienny, wiek ≥75 lat, nadciśnienie tętnicze, cukrzyca, niewydolność serca (klasa ≥II wg NYHA)\n\n**Riwaroksaban:** Profilaktyka udarów i zatorowości obwodowej u dorosłych pacjentów z migotaniem przedsionków niezwiązanym z wadą zastawkową, z jednym lub kilkoma czynnikami ryzyka, takimi jak wcześniejszy udar lub przemijający napad niedokrwienny, wiek ≥75 lat, nadciśnienie tętnicze, cukrzyca, zastoinowa niewydolność serca",
+          "tagi": [
+            "Migotanie przedsionków"
+          ]
+        },
+        {
+          "nr": 3,
+          "etykieta": "CAD i/lub PAD (riwaroksaban 2,5 mg)",
+          "tekst": "U chorych z CAD i/lub PAD, z wyłączeniem chorych z którąkolwiek z poniższych cech:\n- z wysokim ryzykiem krwawienia\n- udar mózgu przebyty w czasie miesiąca od rozpoczęcia leczenia lub jakikolwiek udar krwotoczny/lakunarny w wywiadzie\n- ciężka niewydolność serca z frakcją wyrzutową <30% lub objawami klasy III lub IV zgodnie z kryteriami Nowojorskiego Towarzystwa Kardiologicznego (NYHA)\n- eGFR <15 ml/min\n- konieczność stosowania podwójnej terapii przeciwpłytkowej, terapii przeciwpłytkowej innej niż ASA lub doustnej terapii przeciwzakrzepowej",
+          "tagi": [
+            "Choroba niedokrwienna serca",
+            "Choroba tętnic obwodowych"
+          ]
+        },
+        {
+          "nr": 4,
+          "etykieta": "Alloplastyka biodra/kolana – prewencja pierwotna ŻChZZ",
+          "tekst": "Żylne powikłania zakrzepowo-zatorowe u dorosłych pacjentów po przebytej planowej alloplastyce całkowitej stawu biodrowego lub kolanowego - prewencja pierwotna:\n- **apiksaban:** biodro do 38 dnia, kolano do 14 dnia po przebytej alloplastyce\n- **dabigatran, riwaroksaban:** biodro do 30 dnia, kolano do 14 dnia po przebytej alloplastyce",
+          "tagi": [
+            "Żylna choroba zakrzepowo-zatorowa",
+            "Alloplastyka"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "apiksaban",
+          "nazwa": "Apiksaban",
+          "dawkowanie": "AF: 5 mg  2 × dz.\nŻChZZ: 2,5 mg  2 × dz.",
+          "nerki": {
+            "korekta": "zalezy",
+            "opis": "patrz ←"
+          },
+          "leki": [
+            {
+              "nazwa": "Abatixent",
+              "producent": "sandoz",
+              "dawki": [
+                "2,5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2,
+                    4
+                  ]
+                }
+              ],
+              "senior": [
+                1,
+                4
+              ],
+              "cena": 60,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42809/characteristic",
+                "tekst": "**Dorośli**\nZapobieganie epizodom żylnej choroby zakrzepowo-zatorowej (ŻChZZ) u dorosłych pacjentów po przebytej planowej aloplastyce stawu biodrowego lub kolanowego.\nZapobieganie udarom mózgu i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (ang. Non-Valvular Atrial Fibrillation, NVAF) z co najmniej jednym czynnikiem ryzyka, takim jak przebyty udar mózgu lub przemijający napad niedokrwienny (ang.\ntransient ischaemic attack, TIA); wiek ≥ 75 lat; nadciśnienie tętnicze; cukrzyca; objawowa niewydolność serca (klasa wg NYHA ≥ II).\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 „Pacjenci hemodynamicznie niestabilni z zatorowością płucną”).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży w wieku od 28 dni do mniej niż 18 lat.",
+                "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru; alloplastyka biodra/kolana"
+              }
+            },
+            {
+              "nazwa": "Abatixent",
+              "producent": "sandoz",
+              "dawki": [
+                "5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": [
+                1
+              ],
+              "cena": 60,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42810/characteristic",
+                "tekst": "**Dorośli**\nZapobieganie udarom mózgu i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (ang. Non-Valvular Atrial Fibrillation, NVAF) z co najmniej jednym czynnikiem ryzyka, takim jak przebyty udar mózgu lub przemijający napad niedokrwienny (ang.\ntransient ischaemic attack, TIA); wiek ≥ 75 lat; nadciśnienie tętnicze; cukrzyca; objawowa niewydolność serca (klasa wg NYHA ≥ II).\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 „Pacjenci hemodynamicznie niestabilni z zatorowością płucną”).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży w wieku od 28 dni do mniej niż 18 lat.",
+                "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              }
+            },
+            {
+              "nazwa": "Apixaban Adamed",
+              "producent": "adamed",
+              "dawki": [
+                "2,5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2,
+                    4
+                  ]
+                }
+              ],
+              "senior": [
+                1,
+                4
+              ],
+              "cena": 60,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47719/characteristic",
+                "tekst": "**Dorośli**\nZapobieganie epizodom żylnej choroby zakrzepowo-zatorowej (ŻChZZ) u dorosłych pacjentów po planowej operacji protezoplastyki stawu biodrowego lub kolanowego.\nZapobieganie udarowi mózgu i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (ang. non-valvular atrial fibrillation, NVAF) z co najmniej jednym czynnikiem ryzyka, takim jak przebyty udar mózgu lub przemijający napad niedokrwienny (ang.\ntransient ischaemic attack, TIA); wiek ≥ 75 lat; nadciśnienie tętnicze; cukrzyca; objawowa niewydolność serca (klasa wg NYHA ≥ II).\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz zapobieganie nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży w wieku od 28 dni do mniej niż 18 lat.",
+                "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru; alloplastyka biodra/kolana"
+              }
+            },
+            {
+              "nazwa": "Apixaban Adamed",
+              "producent": "adamed",
+              "dawki": [
+                "5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": [
+                1
+              ],
+              "cena": 60,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47720/characteristic",
+                "tekst": "**Dorośli**\nZapobieganie udarowi mózgu i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (ang. non-valvular atrial fibrillation, NVAF) z co najmniej jednym czynnikiem ryzyka, takim jak przebyty udar mózgu lub przemijający napad niedokrwienny (ang.\ntransient ischaemic attack, TIA); wiek ≥ 75 lat; nadciśnienie tętnicze; cukrzyca; objawowa niewydolność serca (klasa wg NYHA ≥ II).\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz zapobieganie nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży w wieku od 28 dni do mniej niż 18 lat.",
+                "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              }
+            },
+            {
+              "nazwa": "Avoclod",
+              "producent": "zentiva",
+              "dawki": [
+                "2,5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2,
+                    4
+                  ]
+                }
+              ],
+              "senior": [
+                1,
+                4
+              ],
+              "cena": 56,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47410/characteristic",
+                "tekst": "**Dorośli**\nZapobieganie epizodom żylnej choroby zakrzepowo-zatorowej (ŻChZZ) u dorosłych pacjentów po planowej operacji protezoplastyki stawu biodrowego lub kolanowego.\nZapobieganie udarom mózgu i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (ang. Non-Valvular Atrial Fibrillation, NVAF) z co najmniej jednym czynnikiem ryzyka, takim jak przebyty udar mózgu lub przemijający napad niedokrwienny (ang. transient ischaemic attack, TIA); wiek ≥ 75 lat; nadciśnienie tętnicze; cukrzyca; objawowa niewydolność serca (klasa wg NYHA ≥ II).\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz zapobieganie nawrotowej ZŻG i ZP u osób dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży w wieku od 28 dni do mniej niż 18 lat.",
+                "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru; alloplastyka biodra/kolana"
+              }
+            },
+            {
+              "nazwa": "Avoclod",
+              "producent": "zentiva",
+              "dawki": [
+                "5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": [
+                1
+              ],
+              "cena": 56,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47411/characteristic",
+                "tekst": "**Dorośli**\nZapobieganie udarom mózgu i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (ang. Non-Valvular Atrial Fibrillation, NVAF) z co najmniej jednym czynnikiem ryzyka, takim jak przebyty udar mózgu lub przemijający napad niedokrwienny (ang.\ntransient ischaemic attack, TIA); wiek ≥ 75 lat; nadciśnienie tętnicze; cukrzyca; objawowa niewydolność serca (klasa wg NYHA ≥ II).\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz zapobieganie nawrotowej ZŻG i ZP u osób dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży w wieku od 28 dni do mniej niż 18 lat.",
+                "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              }
+            },
+            {
+              "nazwa": "Eliquis",
+              "producent": "pfizer",
+              "dawki": [
+                "2,5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    4
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": 150,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/eliquis-epar-product-information_pl.pdf",
+                "tekst": "**Dorośli**\nZapobieganie epizodom żylnej choroby zakrzepowo-zatorowej (ŻChZZ) u dorosłych pacjentów po planowej operacji protezoplastyki stawu biodrowego lub kolanowego.\nZapobieganie udarom mózgu i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (ang. Non-Valvular Atrial Fibrillation, NVAF) z co najmniej jednym czynnikiem ryzyka, takim jak przebyty udar mózgu lub przemijający napad niedokrwienny (ang.\ntransient ischaemic attack, TIA); wiek ≥ 75 lat; nadciśnienie tętnicze; cukrzyca; objawowa niewydolność serca (klasa wg NYHA ≥ II).\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz zapobieganie nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży w wieku od 28 dni do mniej niż 18 lat.",
+                "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru; alloplastyka biodra/kolana"
+              }
+            },
+            {
+              "nazwa": "Eliquis",
+              "producent": "pfizer",
+              "dawki": [
+                "5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": 150,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/eliquis-epar-product-information_pl.pdf",
+                "tekst": "**Dorośli**\nZapobieganie epizodom żylnej choroby zakrzepowo-zatorowej (ŻChZZ) u dorosłych pacjentów po planowej operacji protezoplastyki stawu biodrowego lub kolanowego.\nZapobieganie udarom mózgu i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (ang. Non-Valvular Atrial Fibrillation, NVAF) z co najmniej jednym czynnikiem ryzyka, takim jak przebyty udar mózgu lub przemijający napad niedokrwienny (ang.\ntransient ischaemic attack, TIA); wiek ≥ 75 lat; nadciśnienie tętnicze; cukrzyca; objawowa niewydolność serca (klasa wg NYHA ≥ II).\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz zapobieganie nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży w wieku od 28 dni do mniej niż 18 lat.",
+                "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru; alloplastyka biodra/kolana"
+              }
+            },
+            {
+              "nazwa": "Embavi",
+              "producent": "egis",
+              "dawki": [
+                "2,5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2,
+                    4
+                  ]
+                }
+              ],
+              "senior": [
+                1,
+                4
+              ],
+              "cena": 60,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47995/characteristic",
+                "tekst": "**Dorośli**\nZapobieganie epizodom żylnej choroby zakrzepowo-zatorowej (ŻChZZ) u dorosłych pacjentów po planowej operacji protezoplastyki stawu biodrowego lub kolanowego.\nZapobieganie udarowi mózgu i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (NVAF, ang. non-valvular atrial fibrillation) i co najmniej jednym czynnikiem ryzyka, takim jak: przebyty udar mózgu lub przemijający napad niedokrwienny (TIA, ang.\ntransient ischaemic attack); wiek ≥ 75 lat; nadciśnienie tętnicze; cukrzyca; objawowa niewydolność serca (klasa ≥II wg NYHA).\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz zapobieganie nawrotowej ZŻG i ZP u dorosłych (Niestabilni hemodynamicznie pacjenci z ZP, patrz punkt 4.4).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) oraz zapobieganie nawrotom ŻChZZ u dzieci i młodzieży w wieku od 28 dni do poniżej 18 lat.",
+                "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru; alloplastyka biodra/kolana"
+              }
+            },
+            {
+              "nazwa": "Embavi",
+              "producent": "egis",
+              "dawki": [
+                "5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": [
+                1
+              ],
+              "cena": 60,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47996/characteristic",
+                "tekst": "**Dorośli**\nZapobieganie udarowi mózgu i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (NVAF, ang. non-valvular atrial fibrillation) i co najmniej jednym czynnikiem ryzyka, takim jak: przebyty udar mózgu lub przemijający napad niedokrwienny (TIA, ang. transient ischaemic attack); wiek ≥ 75 lat; nadciśnienie tętnicze; cukrzyca; objawowa niewydolność serca (klasa ≥II wg NYHA).\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz zapobieganie nawrotowej ZŻG i ZP u dorosłych (Niestabilni hemodynamicznie pacjenci z ZP, patrz punkt 4.4).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) oraz zapobieganie nawrotom ŻChZZ u dzieci i młodzieży w wieku od 28 dni do poniżej 18 lat.",
+                "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              }
+            },
+            {
+              "nazwa": "Poltixa",
+              "producent": "polpharma",
+              "dawki": [
+                "2,5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2,
+                    4
+                  ]
+                }
+              ],
+              "senior": [
+                1,
+                4
+              ],
+              "cena": 76,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44992/characteristic",
+                "tekst": "**Dorośli**\nZapobieganie epizodom żylnej choroby zakrzepowo-zatorowej (ŻChZZ) u dorosłych pacjentów po planowej operacji protezoplastyki stawu biodrowego lub kolanowego.\nZapobieganie udarom mózgu i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (ang. Non-Valvular Atrial Fibrillation, NVAF) z co najmniej jednym czynnikiem ryzyka, takim jak przebyty udar mózgu lub przemijający napad niedokrwienny (ang.\ntransient ischaemic attack, TIA); wiek ≥75 lat; nadciśnienie tętnicze; cukrzyca; objawowa niewydolność serca (klasa wg NYHA ≥II).\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz zapobieganie nawrotowej ZŻG i ZP u dorosłych pacjentów (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży w wieku od 28 dni do mniej niż 18 lat.",
+                "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru; alloplastyka biodra/kolana"
+              }
+            },
+            {
+              "nazwa": "Poltixa",
+              "producent": "polpharma",
+              "dawki": [
+                "5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": [
+                1
+              ],
+              "cena": 76,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44993/characteristic",
+                "tekst": "**Dorośli**\nZapobieganie udarom mózgu i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (ang. Non-Valvular Atrial Fibrillation, NVAF) z co najmniej jednym czynnikiem ryzyka, takim jak przebyty udar mózgu lub przemijający napad niedokrwienny (ang.\ntransient ischaemic attack, TIA); wiek ≥75 lat; nadciśnienie tętnicze; cukrzyca; objawowa niewydolność serca (klasa wg NYHA ≥II).\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz zapobieganie nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży w wieku od 28 dni do mniej niż 18 lat.",
+                "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              }
+            }
+          ],
+          "dawkowanieUwaga": "AF z ≥2 poniższymi zmniejsz do 2×2,5 mg\n- wiek ≥80 lat\n- m.c. ≤60 kg\n- kreat. ≥1,5 mg/dl"
+        },
+        {
+          "id": "dabigatran",
+          "nazwa": "Dabigatran",
+          "dawkowanie": "AF: 150 mg  2 × dz.\nŻChZZ: 150 mg  2 × dz.",
+          "nerki": {
+            "korekta": "tak",
+            "opis": "eGFR <30 ml/min - p/wskazane\n\neGFR 30-50 ml/min - bez zmiany dawki, ale ustalać indywidualnie"
+          },
+          "leki": [
+            {
+              "nazwa": "Daxanlo",
+              "producent": "krka",
+              "dawki": [
+                "110 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    4
+                  ]
+                }
+              ],
+              "senior": [
+                1,
+                4
+              ],
+              "cena": 65,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/46617/characteristic",
+                "tekst": "Prewencja pierwotna żylnej choroby zakrzepowo-zatorowej - ŻChZZ (VTE, ang. venous thromboembolic events) u dorosłych pacjentów po przebytej planowej alloplastyce całkowitej stawu biodrowego lub kolanowego.\nPrewencja udarów i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (NVAF, ang. non-valvular atrial fibrillation), z jednym lub więcej czynnikami ryzyka, takimi jak wcześniejszy udar lub przemijający atak niedokrwienny (TIA, ang. transient ischemic attack); wiek ≥75 lat; niewydolność serca (klasa ≥II wg NYHA); cukrzyca; nadciśnienie tętnicze.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz prewencja nawrotów ZŻG i ZP u osób dorosłych.\nLeczenie ŻChZZ i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży od momentu, gdy dziecko potrafi połykać miękkie pokarmy, do wieku poniżej 18 lat.\nPostaci farmaceutyczne odpowiednie dla wieku, patrz punkt 4.2.",
+                "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru; alloplastyka biodra/kolana"
+              }
+            },
+            {
+              "nazwa": "Daxanlo",
+              "producent": "krka",
+              "dawki": [
+                "150 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": [
+                1
+              ],
+              "cena": 65,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/46616/characteristic",
+                "tekst": "Prewencja udarów i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (NVAF, ang. non-valvular atrial fibrillation), z jednym lub więcej czynnikami ryzyka, takimi jak wcześniejszy udar lub przemijający atak niedokrwienny (TIA, ang. transient ischemic attack); wiek ≥75 lat; niewydolność serca (klasa ≥II wg NYHA); cukrzyca; nadciśnienie tętnicze.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz prewencja nawrotów ZŻG i ZP u osób dorosłych.\nLeczenie żylnej choroby zakrzepowo-zatorowej - ŻChZZ (VTE, ang. venous thromboembolic events) i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży od momentu, gdy dziecko potrafi połykać miękkie pokarmy, do wieku poniżej 18 lat.\nPostaci farmaceutyczne odpowiednie dla wieku, patrz punkt 4.2.",
+                "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              }
+            },
+            {
+              "nazwa": "Mirexan",
+              "producent": "biofarm",
+              "dawki": [
+                "110 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    4
+                  ]
+                }
+              ],
+              "senior": [
+                1,
+                4
+              ],
+              "cena": 83,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45217/characteristic",
+                "tekst": "Prewencja pierwotna żylnej choroby zakrzepowo-zatorowej – ŻChZZ (ang. VTE – venous thromboembolic events) u dorosłych pacjentów po przebytej planowej alloplastyce całkowitej stawu biodrowego lub kolanowego.\nPrewencja udarów i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (ang. NVAF - non-valvular atrial fibrillation), z jednym lub więcej czynnikami ryzyka, takimi jak wcześniejszy udar lub przemijający atak niedokrwienny (ang. TIA – transient ischemic attack); wiek ≥ 75 lat; niewydolność serca (klasa ≥ II wg NYHA); cukrzyca; nadciśnienie tętnicze.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz prewencja nawrotów ZŻG i ZP u dorosłych.\nLeczenie ŻChZZ i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży od momentu, gdy dziecko potrafi połykać miękkie pokarmy, do wieku poniżej 18 lat.\nPostaci farmaceutyczne odpowiednie dla wieku, patrz punkt 4.2.",
+                "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru; alloplastyka biodra/kolana"
+              }
+            },
+            {
+              "nazwa": "Mirexan",
+              "producent": "biofarm",
+              "dawki": [
+                "150 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": [
+                1
+              ],
+              "cena": 83,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45218/characteristic",
+                "tekst": "Prewencja udarów i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (ang. NVAF - non-valvular atrial fibrillation), z jednym lub więcej czynnikami ryzyka, takimi jak wcześniejszy udar lub przemijający atak niedokrwienny (ang. TIA - transient ischemic attack);\nwiek ≥75 lat; niewydolność serca (klasa ≥ II wg NYHA); cukrzyca; nadciśnienie tętnicze.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz prewencja nawrotów ZŻG i ZP u dorosłych.\nLeczenie żylnej choroby zakrzepowo-zatorowej - ŻChZZ (ang. VTE – venous thromboembolic events) i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży od momentu, gdy dziecko potrafi połykać miękkie pokarmy, do wieku poniżej 18 lat.\nPostaci farmaceutyczne odpowiednie dla wieku, patrz punkt 4.2.",
+                "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              }
+            },
+            {
+              "nazwa": "Pradaxa",
+              "producent": "boehringer-ingelheim",
+              "wariant": "30 szt.",
+              "dawki": [
+                "110 mg",
+                "150 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": 108,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/pradaxa-epar-product-information_pl.pdf",
+                "tekst": "Prewencja pierwotna żylnej choroby zakrzepowo-zatorowej – ŻChZZ (ang. VTE – venous thromboembolic events) u dorosłych pacjentów po przebytej planowej alloplastyce całkowitej stawu biodrowego lub kolanowego.\nLeczenie ŻChZZ i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży w wieku od 8 do poniżej 18 lat."
+              }
+            },
+            {
+              "nazwa": "Pradaxa",
+              "producent": "boehringer-ingelheim",
+              "dawki": [
+                "75 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 148,
+              "uwagi": "30 szt.",
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/pradaxa-epar-product-information_pl.pdf",
+                "tekst": "Prewencja pierwotna żylnej choroby zakrzepowo-zatorowej – ŻChZZ (ang. VTE – venous thromboembolic events) u dorosłych pacjentów po przebytej planowej alloplastyce całkowitej stawu biodrowego lub kolanowego.\nLeczenie ŻChZZ i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży w wieku od 8 do poniżej 18 lat."
+              }
+            },
+            {
+              "nazwa": "Telexer",
+              "producent": "gedeon-richter",
+              "dawki": [
+                "110 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    4
+                  ]
+                }
+              ],
+              "senior": [
+                1,
+                4
+              ],
+              "cena": 58,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45483/characteristic",
+                "tekst": "Prewencja pierwotna żylnej choroby zakrzepowo-zatorowej – ŻChZZ (ang. VTE – venous thromboembolic events) u dorosłych pacjentów po przebytej planowej alloplastyce całkowitej stawu biodrowego lub kolanowego.\nPrewencja udarów i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (ang. NVAF – non-valvular atrial fibrillation), z jednym lub więcej czynnikami ryzyka, takimi jak wcześniejszy udar lub przemijający atak niedokrwienny (ang. TIA – transient ischemic attack); wiek ≥ 75 lat; niewydolność serca (klasa ≥ II wg NYHA); cukrzyca; nadciśnienie tętnicze.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz prewencja nawrotów ZŻG i ZP u osób dorosłych.\nLeczenie ŻChZZ i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży, od momentu, gdy dziecko potrafi połykać miękkie pokarmy, do wieku poniżej 18 lat.\nPostaci farmaceutyczne odpowiednie dla wieku, patrz punkt 4.2.",
+                "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru; alloplastyka biodra/kolana"
+              }
+            },
+            {
+              "nazwa": "Telexer",
+              "producent": "gedeon-richter",
+              "dawki": [
+                "150 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": [
+                1
+              ],
+              "cena": {
+                "min": 58,
+                "max": 257
+              },
+              "uwagi": "Op. 180 szt.: 18 zł/mies.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45484/characteristic",
+                "tekst": "Prewencja udarów i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (ang. NVAF – non-valvular atrial fibrillation), z jednym lub więcej czynnikami ryzyka, takimi jak wcześniejszy udar lub przemijający atak niedokrwienny (ang. TIA – transient ischemic attack); wiek ≥ 75 lat; niewydolność serca (klasa ≥ II wg NYHA); cukrzyca; nadciśnienie tętnicze.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz prewencja nawrotów ZŻG i ZP u osób dorosłych.\nLeczenie żylnej choroby zakrzepowo-zatorowej – ŻChZZ (ang. VTE – venous thromboembolic events) i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży, od momentu, gdy dziecko potrafi połykać miękkie pokarmy, do wieku poniżej 18 lat.\nPostaci farmaceutyczne odpowiednie dla wieku, patrz punkt 4.2.",
+                "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              }
+            }
+          ],
+          "dawkowanieUwaga": "Zmniejszyć dawkę do 110 mg 2 × dz. gdy:\n- wiek ≥80 lat\n- jednocześnie przyjmowany werapamil\n\nDawkę dobową 300/220 mg należy indywidualnie w oparciu o ryzyko krwawienia gdy:\n- wiek 75-80 lat\n- eGFR 30-50 ml/min\n- zapalenie bł. śl. żołądka/przełyku, refluks\n- zwiększone ryzyko krwawień"
+        },
+        {
+          "id": "rywaroksaban",
+          "nazwa": "Rywaroksaban",
+          "dawkowanie": "AF: 20 mg  1 × dz.\nZChZZ: 20 mg  1 × dz.",
+          "nerki": {
+            "korekta": "tak",
+            "opis": "eGFR: 30-49 ml/min\n- AF 15 mg 1×dz.\n- ZChZZ 10 mg 1×dz.\n\neGFR 15-29 ml/min - ograniczone dane\n\neGFFR <15 ml/min - p/wskazane"
+          },
+          "leki": [
+            {
+              "nazwa": "Bevimlar",
+              "producent": "stada",
+              "dawki": [
+                "15 mg",
+                "20 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": [
+                1
+              ],
+              "cena": 67,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45193/characteristic",
+                "tekst": "**Dorośli**\nProfilaktyka udaru i zatorowości obwodowej u dorosłych pacjentów z migotaniem przedsionków niezwiązanym z wadą zastawkową z jednym lub kilkoma czynnikami ryzyka, takimi jak zastoinowa niewydolność serca, nadciśnienie tętnicze, wiek ≥75 lat, cukrzyca, udar lub przemijający napad niedokrwienny w wywiadzie.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i profilaktyka nawrotów ŻChZZ u dzieci i młodzieży w wieku poniżej 18 lat i o masie ciała od 30 kg do 50 kg po co najmniej 5 dniach początkowego pozajelitowego leczenia przeciwzakrzepowego.",
+                "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              }
+            },
+            {
+              "nazwa": "Diwleiz",
+              "producent": "msn-labs",
+              "dawki": [
+                "15 mg",
+                "20 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": [
+                1
+              ],
+              "cena": 67,
+              "uwagi": "Słabo dostępny",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/46535/characteristic",
+                "tekst": "**Dorośli**\nProfilaktyka udaru i zatorowości obwodowej u dorosłych pacjentów z migotaniem przedsionków niezwiązanym z wadą zastawkową z jednym lub kilkoma czynnikami ryzyka, takimi jak zastoinowa niewydolność serca, nadciśnienie tętnicze, wiek ≥ 75 lat, cukrzyca, udar lub przemijający napad niedokrwienny w wywiadzie.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i profilaktyka nawrotów ŻChZZ u dzieci i młodzieży w wieku poniżej 18 lat i o masie ciała od 30 kg do 50 kg po co najmniej 5 dniach początkowego pozajelitowego leczenia przeciwzakrzepowego.",
+                "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              }
+            },
+            {
+              "nazwa": "Diwleiz",
+              "producent": "msn-labs",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    4
+                  ]
+                }
+              ],
+              "senior": [
+                4
+              ],
+              "cena": 33,
+              "uwagi": "28 szt.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/46534/characteristic",
+                "tekst": "Profilaktyka żylnej choroby zakrzepowo-zatorowej (ŻChZZ) u dorosłych pacjentów po przebytej planowej aloplastyce stawu biodrowego lub kolanowego.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni)."
+              }
+            },
+            {
+              "nazwa": "Diwleiz",
+              "producent": "msn-labs",
+              "dawki": [
+                "2,5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    3
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": 27,
+              "uwagi": "56 szt.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/46533/characteristic",
+                "tekst": "Produkt leczniczy Diwleiz, podawany w skojarzeniu z samym kwasem acetylosalicylowym (ASA) lub z ASA oraz klopidogrelem lub tyklopidyną, jest wskazany do profilaktyki zdarzeń zakrzepowych na podłożu miażdżycowym u dorosłych pacjentów po ostrym zespole wieńcowym (OZW) z podwyższonymi biomarkerami sercowymi (patrz punkty 4.3, 4.4 oraz 5.1).\nProdukt leczniczy Diwleiz, podawany w skojarzeniu z kwasem acetylosalicylowym (ASA), jest wskazany do profilaktyki zdarzeń zakrzepowych o podłożu miażdżycowym u dorosłych pacjentów, u których występuje choroba wieńcowa (ang. coronary artery disease, CAD) lub objawowa choroba tętnic obwodowych (ang. peripheral artery disease, PAD) obciążonych wysokim ryzykiem zdarzeń niedokrwiennych.",
+                "tytul": "CAD/PAD (z ASA)"
+              }
+            },
+            {
+              "nazwa": "Kardatuxan",
+              "producent": "gedeon-richter",
+              "dawki": [
+                "15 mg",
+                "20 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": [
+                1
+              ],
+              "cena": 67,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45481/characteristic",
+                "tekst": "**Dorośli**\nProfilaktyka udaru i zatorowości obwodowej u dorosłych pacjentów z migotaniem przedsionków niezwiązanym z wadą zastawkową z jednym lub kilkoma czynnikami ryzyka, takimi jak zastoinowa niewydolność serca, nadciśnienie tętnicze, wiek ≥75 lat, cukrzyca, wcześniejszy udar lub przemijający napad niedokrwienny w wywiadzie.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych. (Patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni) Dzieci i młodzież Leczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i profilaktyka nawrotów ŻChZZ u dzieci i młodzieży w wieku poniżej 18 lat i o masie ciała od 30 kg do 50 kg, po co najmniej 5 dniach początkowego pozajelitowego leczenia przeciwzakrzepowego.",
+                "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              }
+            },
+            {
+              "nazwa": "Kardatuxan",
+              "producent": "gedeon-richter",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    4
+                  ]
+                }
+              ],
+              "senior": [
+                4
+              ],
+              "cena": 17,
+              "uwagi": "10 szt.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45480/characteristic",
+                "tekst": "Profilaktyka żylnej choroby zakrzepowo-zatorowej (ŻChZZ) u dorosłych pacjentów po przebytej planowej aloplastyce stawu biodrowego lub kolanowego.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych. (Patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni)."
+              }
+            },
+            {
+              "nazwa": "Mibrex",
+              "producent": "polpharma",
+              "dawki": [
+                "15 mg",
+                "20 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": [
+                1
+              ],
+              "cena": 67,
+              "uwagi": "14 szt.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/40124/characteristic",
+                "tekst": "**Dorośli**\nProfilaktyka udaru i zatorowości obwodowej u dorosłych pacjentów z migotaniem przedsionków niezwiązanym z wadą zastawkową z jednym lub kilkoma czynnikami ryzyka, takimi jak zastoinowa niewydolność serca, nadciśnienie tętnicze, wiek ≥ 75 lat, cukrzyca, udar lub przemijający napad niedokrwienny w wywiadzie.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) iprofilaktyka nawrotów ŻChZZ u dzieci i młodzieży w wieku poniżej 18 lat i o masie ciała od 30 kg do 50 kg po co najmniej 5 dniach początkowego pozajelitowego leczenia przeciwzakrzepowego.",
+                "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              }
+            },
+            {
+              "nazwa": "Mibrex",
+              "producent": "polpharma",
+              "dawki": [
+                "2,5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    3
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": 34,
+              "uwagi": "28 szt.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/40122/characteristic",
+                "tekst": "Produkt Mibrex, podawany w skojarzeniu z samym kwasem acetylosalicylowym (ASA) lub z ASA oraz klopidogrelem lub tyklopidyną, jest wskazany do profilaktyki zdarzeń zakrzepowych na podłożu miażdżycowym u dorosłych pacjentów po ostrym zespole wieńcowym (OZW) z podwyższonymi biomarkerami sercowymi (patrz punkty 4.3, 4.4 oraz 5.1).\nProdukt Mibrex, podawany w skojarzeniu z kwasem acetylosalicylowym (ASA), jest wskazany do profilaktyki zdarzeń zakrzepowych o podłożu miażdżycowym u dorosłych pacjentów, u których występuje choroba wieńcowa (ang. Coronary Artery Disease, CAD) lub objawowa choroba tętnic obwodowych (ang. Peripheral Artery Disease, PAD) obciążonych wysokim ryzykiem zdarzeń niedokrwiennych.",
+                "tytul": "CAD/PAD (z ASA)"
+              }
+            },
+            {
+              "nazwa": "Rivanoptim",
+              "producent": "synoptis",
+              "dawki": [
+                "15 mg",
+                "20 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": [
+                1
+              ],
+              "cena": 67,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44741/characteristic",
+                "tekst": "**Dorośli**\nProfilaktyka udaru i zatorowości obwodowej u dorosłych pacjentów z migotaniem przedsionków niezwiązanym z wadą zastawkową z jednym lub kilkoma czynnikami ryzyka, takimi jak zastoinowa niewydolność serca, nadciśnienie tętnicze, wiek ≥75 lat, cukrzyca, udar lub przemijający napad niedokrwienny w wywiadzie.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i profilaktyka nawrotów ŻChZZ u dzieci i młodzieży w wieku poniżej 18 lat i o masie ciała od 30 kg do 50 kg po co najmniej 5 dniach początkowego pozajelitowego leczenia przeciwzakrzepowego.",
+                "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              }
+            },
+            {
+              "nazwa": "Rivanoptim",
+              "producent": "synoptis",
+              "dawki": [
+                "2,5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    3
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": 14,
+              "uwagi": "28 szt.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44739/characteristic",
+                "tekst": "Produkt leczniczy Rivanoptim, podawany w skojarzeniu z samym kwasem acetylosalicylowym (ang.\nAcetylsalicylic Acid, ASA) lub z ASA oraz klopidogrelem lub tyklopidyną, jest wskazany do profilaktyki zdarzeń zakrzepowych na podłożu miażdżycowym u dorosłych pacjentów po ostrym zespole wieńcowym (OZW) z podwyższonymi biomarkerami sercowymi (patrz punkty 4.3, 4.4 oraz 5.1).\nProdukt leczniczy Rivanoptim, podawany w skojarzeniu z kwasem acetylosalicylowym (ASA), jest wskazany do profilaktyki zdarzeń zakrzepowych o podłożu miażdżycowym u dorosłych pacjentów, u których występuje choroba wieńcowa (ang. Coronary Artery Disease, CAD) lub objawowa choroba tętnic obwodowych (ang. Peripheral Artery Disease, PAD), obciążonych wysokim ryzykiem zdarzeń niedokrwiennych.",
+                "tytul": "CAD/PAD (z ASA)"
+              }
+            },
+            {
+              "nazwa": "Rixacam",
+              "producent": "adamed",
+              "dawki": [
+                "15 mg",
+                "20 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": [
+                1
+              ],
+              "cena": 67,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44133/characteristic",
+                "tekst": "**Dorośli**\nProfilaktyka udaru i zatorowości obwodowej u dorosłych pacjentów z migotaniem przedsionków niezwiązanym z wadą zastawkową z jednym lub kilkoma czynnikami ryzyka, takimi jak zastoinowa niewydolność serca, nadciśnienie tętnicze, wiek ≥ 75 lat, cukrzyca, udar lub przemijający napad niedokrwienny w wywiadzie.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i profilaktyka nawrotów ŻChZZ u dzieci i młodzieży w wieku poniżej 18 lat i o masie ciała od 30 kg do 50 kg po co najmniej 5 dniach początkowego pozajelitowego leczenia przeciwzakrzepowego.",
+                "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              }
+            },
+            {
+              "nazwa": "Rixacam",
+              "producent": "adamed",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                },
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    4
+                  ]
+                }
+              ],
+              "senior": [
+                1,
+                4
+              ],
+              "cena": 14,
+              "uwagi": "10 szt.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44132/characteristic",
+                "tekst": "Profilaktyka żylnej choroby zakrzepowo-zatorowej (ŻChZZ) u dorosłych pacjentów po przebytej planowej aloplastyce stawu biodrowego lub kolanowego.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni)."
+              }
+            },
+            {
+              "nazwa": "Rixacam",
+              "producent": "adamed",
+              "dawki": [
+                "2,5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    3
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": 27,
+              "uwagi": "56 szt.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44131/characteristic",
+                "tekst": "RIXACAM, podawany w skojarzeniu z samym kwasem acetylosalicylowym (ASA) lub z ASA oraz klopidogrelem lub tyklopidyną, jest wskazany do profilaktyki zdarzeń zakrzepowych na podłożu miażdżycowym u dorosłych pacjentów po ostrym zespole wieńcowym (OZW) z podwyższonymi biomarkerami sercowymi (patrz punkty 4.3, 4.4 oraz 5.1).\nRIXACAM, podawany w skojarzeniu z kwasem acetylosalicylowym (ASA), jest wskazany do profilaktyki zdarzeń zakrzepowych o podłożu miażdżycowym u dorosłych pacjentów, u których występuje choroba wieńcowa (ang. coronary artery disease, CAD) lub objawowa choroba tętnic obwodowych (ang. peripheral artery disease, PAD) obciążonych wysokim ryzykiem zdarzeń niedokrwiennych.",
+                "tytul": "CAD/PAD (z ASA)"
+              }
+            },
+            {
+              "nazwa": "Runaplax",
+              "producent": "sandoz",
+              "dawki": [
+                "15 mg",
+                "20 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": [
+                1
+              ],
+              "cena": 67,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/37886/characteristic",
+                "tekst": "**Dorośli**\nProfilaktyka udaru i zatorowości obwodowej u dorosłych pacjentów z migotaniem przedsionków niezwiązanym z wadą zastawkową z jednym lub więcej czynnikami ryzyka, takimi jak zastoinowa niewydolność serca, nadciśnienie tętnicze, wiek ≥75 lat, cukrzyca, udar lub przemijający napad niedokrwienny w wywiadzie.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 „Pacjenci hemodynamicznie niestabilni z zatorowością płucną”).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i profilaktyka nawrotów ŻChZZ u dzieci i młodzieży w wieku poniżej 18 lat i o masie ciała od 30 kg do 50 kg po co najmniej 5 dniach początkowego pozajelitowego leczenia przeciwzakrzepowego.",
+                "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              }
+            },
+            {
+              "nazwa": "Runaplax",
+              "producent": "sandoz",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    4
+                  ]
+                }
+              ],
+              "senior": [
+                4
+              ],
+              "cena": 17,
+              "uwagi": "10 szt.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/37885/characteristic",
+                "tekst": "Zapobieganie żylnej chorobie zakrzepowo-zatorowej (ŻChZZ) u dorosłych pacjentów po przebytej planowej aloplastyce stawu biodrowego lub kolanowego.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 „Pacjenci hemodynamicznie niestabilni z zatorowością płucną”)."
+              }
+            },
+            {
+              "nazwa": "Thinban",
+              "producent": "teva",
+              "dawki": [
+                "15 mg",
+                "20 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": [
+                1
+              ],
+              "cena": 49,
+              "chpl": {
+                "url": "https://leki.pl/dokumenty/chpl/thinban__tabletki-powlekane__chpl__100419256.pdf",
+                "tekst": "**Dorośli**\nProfilaktyka udaru i zatorowości obwodowej u dorosłych pacjentów z migotaniem przedsionków niezwiązanym z wadą zastawkową z jednym lub kilkoma czynnikami ryzyka, takimi jak zastoinowa niewydolność serca, nadciśnienie tętnicze, wiek ≥ 75 lat, cukrzyca, udar lub przemijający napad niedokrwienny w wywiadzie.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i profilaktyka nawrotów ŻChZZ u dzieci i młodzieży w wieku poniżej 18 lat i o masie ciała od 30 kg do 50 kg po co najmniej 5 dniach początkowego pozajelitowego leczenia przeciwzakrzepowego.",
+                "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              }
+            },
+            {
+              "nazwa": "Thinban",
+              "producent": "teva",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    4
+                  ]
+                }
+              ],
+              "senior": [
+                4
+              ],
+              "cena": 37,
+              "uwagi": "30 szt.",
+              "chpl": {
+                "url": "https://leki.pl/dokumenty/chpl/thinban__tabletki-powlekane__chpl__100419240.pdf",
+                "tekst": "Profilaktyka żylnej choroby zakrzepowo-zatorowej (ŻChZZ) u dorosłych pacjentów po przebytej planowej aloplastyce stawu biodrowego lub kolanowego.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4, pacjenci z ZP hemodynamicznie niestabilni)."
+              }
+            },
+            {
+              "nazwa": "Vixargio",
+              "producent": "viatris",
+              "dawki": [
+                "15 mg",
+                "20 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": [
+                1
+              ],
+              "cena": 58,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44096/characteristic",
+                "tekst": "**Dorośli**\nProfilaktyka udaru i zatorowości obwodowej u dorosłych pacjentów z migotaniem przedsionków niezwiązanym z wadą zastawkową z jednym lub kilkoma czynnikami ryzyka, takimi jak zastoinowa niewydolność serca, nadciśnienie tętnicze, wiek ≥75 lat, cukrzyca, udar lub przemijający napad niedokrwienny w wywiadzie.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i profilaktyka nawrotów ŻChZZ u dzieci i młodzieży w wieku poniżej 18 lat i o masie ciała od 30 kg do 50 kg po co najmniej 5 dniach początkowego pozajelitowego leczenia przeciwzakrzepowego.",
+                "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              }
+            },
+            {
+              "nazwa": "Vixargio",
+              "producent": "viatris",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                },
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    4
+                  ]
+                }
+              ],
+              "senior": [
+                1,
+                4
+              ],
+              "cena": 13,
+              "uwagi": "10 szt.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44095/characteristic",
+                "tekst": "Profilaktyka żylnej choroby zakrzepowo-zatorowej (ŻChZZ) u dorosłych pacjentów po przebytej planowej aloplastyce stawu biodrowego lub kolanowego.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni)."
+              }
+            },
+            {
+              "nazwa": "Vixargio",
+              "producent": "viatris",
+              "dawki": [
+                "2,5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    3
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": 14,
+              "uwagi": "28 szt.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44094/characteristic",
+                "tekst": "Produkt leczniczy VIXARGIO, podawany w skojarzeniu z samym kwasem acetylosalicylowym (ASA) lub z ASA oraz klopidogrelem lub tyklopidyną, jest wskazany do profilaktyki zdarzeń zakrzepowych na podłożu miażdżycowym u dorosłych pacjentów po ostrym zespole wieńcowym (OZW) z podwyższonymi biomarkerami sercowymi (patrz punkty 4.3, 4.4 oraz 5.1).\nProdukt VIXARGIO, podawany w skojarzeniu z kwasem acetylosalicylowym (ASA), jest wskazany do profilaktyki zdarzeń zakrzepowych o podłożu miażdżycowym u dorosłych pacjentów, u których występuje choroba wieńcowa (ang. coronary artery disease, CAD) lub objawowa choroba tętnic obwodowych (ang. peripheral artery disease, PAD) obciążonych wysokim ryzykiem zdarzeń niedokrwiennych.",
+                "tytul": "CAD/PAD (z ASA)"
+              }
+            },
+            {
+              "nazwa": "Xanirva",
+              "producent": "zentiva",
+              "dawki": [
+                "15 mg",
+                "20 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": [
+                1
+              ],
+              "cena": 65,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/41021/characteristic",
+                "tekst": "**Dorośli**\nProfilaktyka udaru i zatorowości obwodowej u dorosłych pacjentów z migotaniem przedsionków niezwiązanym z wadą zastawkową z jednym lub kilkoma czynnikami ryzyka, takimi jak zastoinowa niewydolność serca, nadciśnienie tętnicze krwi, wiek ≥ 75 lat, cukrzyca, udar lub przemijający napad niedokrwienny w wywiadzie.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i profilaktyka nawrotów ŻChZZ u dzieci i młodzieży w wieku poniżej 18 lat i o masie ciała od 30 kg do 50 kg po co najmniej 5 dniach początkowego pozajelitowego leczenia przeciwzakrzepowego.",
+                "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              }
+            },
+            {
+              "nazwa": "Xanirva",
+              "producent": "zentiva",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    4
+                  ]
+                }
+              ],
+              "senior": [
+                4
+              ],
+              "cena": 24,
+              "uwagi": "15 szt.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/41020/characteristic",
+                "tekst": "Profilaktyka żylnej choroby zakrzepowo-zatorowej (ŻChZZ) u dorosłych pacjentów po przebytej planowej aloplastyce stawu biodrowego lub kolanowego.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni)."
+              }
+            },
+            {
+              "nazwa": "Xarelto",
+              "producent": "bayer",
+              "dawki": [
+                "15 mg",
+                "20 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": [
+                1
+              ],
+              "cena": 155,
+              "uwagi": "Tylko 14 szt.",
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/xarelto-epar-product-information_pl.pdf",
+                "tekst": "Produkt Xarelto, podawany w skojarzeniu z samym kwasem acetylosalicylowym (ASA) lub z ASA oraz klopidogrelem lub tyklopidyną, jest wskazany do profilaktyki zdarzeń zakrzepowych na podłożu miażdżycowym u dorosłych pacjentów po ostrym zespole wieńcowym (OZW) z podwyższonymi biomarkerami sercowymi (patrz punkty 4.3, 4.4 oraz 5.1).\nProdukt Xarelto, podawany w skojarzeniu z kwasem acetylosalicylowym (ASA), jest wskazany do profilaktyki zdarzeń zakrzepowych o podłożu miażdżycowym u dorosłych pacjentów, u których występuje choroba wieńcowa (ang. coronary artery disease, CAD) lub objawowa choroba tętnic obwodowych (ang. peripheral artery disease, PAD) obciążonych wysokim ryzykiem zdarzeń niedokrwiennych.",
+                "tytul": "CAD/PAD (z ASA)"
+              }
+            },
+            {
+              "nazwa": "Xarelto",
+              "producent": "bayer",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    4
+                  ]
+                }
+              ],
+              "senior": [
+                4
+              ],
+              "cena": 89,
+              "uwagi": "10 szt.",
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/xarelto-epar-product-information_pl.pdf",
+                "tekst": "Produkt Xarelto, podawany w skojarzeniu z samym kwasem acetylosalicylowym (ASA) lub z ASA oraz klopidogrelem lub tyklopidyną, jest wskazany do profilaktyki zdarzeń zakrzepowych na podłożu miażdżycowym u dorosłych pacjentów po ostrym zespole wieńcowym (OZW) z podwyższonymi biomarkerami sercowymi (patrz punkty 4.3, 4.4 oraz 5.1).\nProdukt Xarelto, podawany w skojarzeniu z kwasem acetylosalicylowym (ASA), jest wskazany do profilaktyki zdarzeń zakrzepowych o podłożu miażdżycowym u dorosłych pacjentów, u których występuje choroba wieńcowa (ang. coronary artery disease, CAD) lub objawowa choroba tętnic obwodowych (ang. peripheral artery disease, PAD) obciążonych wysokim ryzykiem zdarzeń niedokrwiennych.",
+                "tytul": "CAD/PAD (z ASA)"
+              }
+            },
+            {
+              "nazwa": "Xerdoxo",
+              "producent": "krka",
+              "dawki": [
+                "15 mg",
+                "20 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": [
+                1
+              ],
+              "cena": 46,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42136/characteristic",
+                "tekst": "**Dorośli**\nProfilaktyka udaru i zatorowości obwodowej u dorosłych pacjentów z migotaniem przedsionków niezwiązanym z wadą zastawkową z jednym lub kilkoma czynnikami ryzyka, takimi jak zastoinowa niewydolność serca, nadciśnienie tętnicze, wiek ≥75 lat, cukrzyca, udar lub przemijający napad niedokrwienny w wywiadzie.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i profilaktyka nawrotów ŻChZZ u dzieci i młodzieży w wieku poniżej 18 lat i o masie ciała od 30 kg do 50 kg po co najmniej 5 dniach początkowego pozajelitowego leczenia przeciwzakrzepowego.",
+                "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              }
+            },
+            {
+              "nazwa": "Xerdoxo",
+              "producent": "krka",
+              "dawki": [
+                "2,5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    3
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": 27,
+              "uwagi": "56 szt.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42134/characteristic",
+                "tekst": "Produkt leczniczy Xerdoxo, podawany w skojarzeniu z samym kwasem acetylosalicylowym (ASA) lub z ASA oraz klopidogrelem lub tyklopidyną, jest wskazany do profilaktyki zdarzeń zakrzepowych na podłożu miażdżycowym u dorosłych pacjentów po ostrym zespole wieńcowym (OZW) z podwyższonymi biomarkerami sercowymi (patrz punkty 4.3, 4.4 oraz 5.1).\nProdukt leczniczy Xerdoxo, podawany w skojarzeniu z kwasem acetylosalicylowym (ASA), jest wskazany do profilaktyki zdarzeń zakrzepowych o podłożu miażdżycowym u dorosłych pacjentów, u których występuje choroba wieńcowa (ang. coronary artery disease, CAD) lub objawowa choroba tętnic obwodowych (ang. peripheral artery disease, PAD) obciążonych wysokim ryzykiem zdarzeń niedokrwiennych.",
+                "tytul": "CAD/PAD (z ASA)"
+              }
+            },
+            {
+              "nazwa": "Xiltess",
+              "producent": "egis",
+              "dawki": [
+                "15 mg",
+                "20 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": [
+                1
+              ],
+              "cena": 67,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45500/characteristic",
+                "tekst": "**Dorośli**\nProfilaktyka udaru i zatorowości obwodowej u dorosłych pacjentów z migotaniem przedsionków niezwiązanym z wadą zastawkową z jednym lub kilkoma czynnikami ryzyka, takimi jak zastoinowa niewydolność serca, nadciśnienie tętnicze, wiek ≥ 75 lat, cukrzyca, udar lub przemijający napad niedokrwienny w wywiadzie.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u osób dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i profilaktyka nawrotów ŻChZZ u dzieci i młodzieży w wieku poniżej 18 lat i o masie ciała od 30 kg do 50 kg po co najmniej 5 dniach początkowego pozajelitowego leczenia przeciwzakrzepowego.",
+                "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              }
+            },
+            {
+              "nazwa": "Xiltess",
+              "producent": "egis",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    4
+                  ]
+                }
+              ],
+              "senior": [
+                4
+              ],
+              "cena": 35,
+              "uwagi": "28 szt.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45499/characteristic",
+                "tekst": "Profilaktyka żylnej choroby zakrzepowo-zatorowej (ŻChZZ) u dorosłych pacjentów po przebytej planowej aloplastyce stawu biodrowego lub kolanowego.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u osób dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni)."
+              }
+            },
+            {
+              "nazwa": "Xiltess",
+              "producent": "egis",
+              "dawki": [
+                "2,5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    3
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": 50,
+              "uwagi": "56 szt.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45498/characteristic",
+                "tekst": "Xiltess, 2,5 mg, tabletki powlekane, podawany w skojarzeniu z samym kwasem acetylosalicylowym (ASA) lub z ASA oraz klopidogrelem lub tyklopidyną, jest wskazany do profilaktyki zdarzeń zakrzepowych na podłożu miażdżycowym u dorosłych pacjentów po ostrym zespole wieńcowym (OZW) z podwyższonymi biomarkerami sercowymi (patrz punkty 4.3, 4.4 oraz 5.1).\nXiltess, 2,5 mg, tabletki powlekane, podawany w skojarzeniu z kwasem acetylosalicylowym (ASA), jest wskazany do profilaktyki zdarzeń zakrzepowych o podłożu miażdżycowym u dorosłych pacjentów, u których występuje choroba wieńcowa (ang. coronary artery disease, CAD) lub objawowa choroba tętnic obwodowych (ang. peripheral artery disease, PAD) obciążonych wysokim ryzykiem zdarzeń niedokrwiennych.",
+                "tytul": "CAD/PAD (z ASA)"
+              }
+            },
+            {
+              "nazwa": "Zarixa",
+              "producent": "celon",
+              "dawki": [
+                "15 mg",
+                "20 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": [
+                1
+              ],
+              "cena": 70,
+              "uwagi": "ŻChZZ (1): op. 14 szt.\nAF (2): op. 28 szt.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47771/characteristic",
+                "tekst": "**Dorośli**\nProfilaktyka udaru i zatorowości obwodowej u dorosłych pacjentów z migotaniem przedsionków niezwiązanym z wadą zastawkową z jednym lub kilkoma czynnikami ryzyka, takimi jak zastoinowa niewydolność serca, nadciśnienie tętnicze krwi, wiek ≥75 lat, cukrzyca, udar lub przemijający napad niedokrwienny w wywiadzie.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i profilaktyka nawrotów ŻChZZ u dzieci i młodzieży w wieku poniżej 18 lat i o masie ciała od 30 kg do 50 kg (ZARIXA 15 mg) lub ponad 50 kg (ZARIXA 20 mg) po co najmniej 5 dniach początkowego pozajelitowego leczenia przeciwzakrzepowego.",
+                "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              }
+            },
+            {
+              "nazwa": "Zarixa",
+              "producent": "celon",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    4
+                  ]
+                }
+              ],
+              "senior": [
+                4
+              ],
+              "cena": 18,
+              "uwagi": "10 szt.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47770/characteristic",
+                "tekst": "Profilaktyka żylnej choroby zakrzepowo-zatorowej (ŻChZZ) u dorosłych pacjentów po przebytej planowej aloplastyce stawu biodrowego lub kolanowego.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni)."
+              }
+            },
+            {
+              "nazwa": "Zarixa",
+              "producent": "celon",
+              "dawki": [
+                "2,5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    3
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": 26,
+              "uwagi": "28 szt.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47769/characteristic",
+                "tekst": "Produkt leczniczy ZARIXA podawany w skojarzeniu z samym kwasem acetylosalicylowym (ASA) lub z ASA oraz klopidogrelem lub tyklopidyną jest wskazany do profilaktyki zdarzeń zakrzepowych na podłożu miażdżycowym u dorosłych pacjentów po ostrym zespole wieńcowym (OZW) z podwyższonymi biomarkerami sercowymi (patrz punkty 4.3, 4.4 oraz 5.1).\nProdukt leczniczy ZARIXA podawany w skojarzeniu z kwasem acetylosalicylowym (ASA) jest wskazany do profilaktyki zdarzeń zakrzepowych o podłożu miażdżycowym u dorosłych pacjentów, u których występuje choroba wieńcowa (ang. coronary artery disease, CAD) lub objawowa choroba tętnic obwodowych (ang. peripheral artery disease, PAD) obciążonych wysokim ryzykiem zdarzeń niedokrwiennych.",
+                "tytul": "CAD/PAD (z ASA)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vka",
+      "nazwa": "Antagoniści witaminy K",
+      "skrot": "VKA",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Żylna choroba zakrzepowo-zatorowa",
+            "Migotanie przedsionków"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "acenokumarol",
+          "nazwa": "Acenokumarol",
+          "dawkowanie": "wg INR",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Acenocumarol WZF",
+              "producent": "polpharma",
+              "dawki": [
+                "1 mg (-)",
+                "4 mg (R",
+                "S)"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 15,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/224/characteristic",
+                "tekst": "Profilaktyka powikłań zakrzepowo-zatorowych i ich leczenie."
+              }
+            }
+          ]
+        },
+        {
+          "id": "warfaryna",
+          "nazwa": "Warfaryna",
+          "dawkowanie": "wg INR",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Warfin",
+              "producent": "orion",
+              "dawki": [
+                "3 mg",
+                "5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 30,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/16431/characteristic",
+                "tekst": "- Leczenie i zapobieganie zakrzepicy żył głębokich i zatorowości płucnej.\n- Wtórne zapobieganie zawałowi mięśnia sercowego i zapobieganie powikłaniom zakrzepowo--zatorowym (udar lub zator w krążeniu obwodowym) po zawale mięśnia sercowego.\n- Zapobieganie powikłaniom zakrzepowo-zatorowym (udar lub zator w krążeniu obwodowym) u pacjentów z migotaniem przedsionków, z patologią zastawek lub po protezowaniu zastawek serca.\n1(14)",
+                "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sciagi": [
+    {
+      "tytul": "Porównanie DOAC",
+      "podtytul": "Porównanie profilu działania doustnych leków przeciwkrzepliwych",
+      "kolumny": [
+        "Cecha",
+        "Apiksaban",
+        "Rywaroksaban",
+        "Dabigatran"
+      ],
+      "wiersze": [
+        [
+          "Mechanizm działania",
+          "Inhibitor Xa",
+          "Inhibitor Xa",
+          "Inhibitor Iia (trombiny)"
+        ],
+        [
+          "Krwawienie z PP",
+          "Najkorzystniejszy profil",
+          "Większe ryzyko",
+          "Zwiększone ryzyko, szczeg. przy większej ekspozycji"
+        ],
+        [
+          "Krwawienie śródczaszkowe",
+          "Małe ryzyko",
+          "Małe ryzyko",
+          "Małe ryzyko"
+        ],
+        [
+          "Dyspepsja",
+          "—",
+          "—",
+          "+"
+        ],
+        [
+          "Leczenie/prof. ŻChZZ",
+          "+",
+          "+",
+          "+"
+        ],
+        [
+          "Prof. udaru w AF",
+          "+",
+          "+",
+          "+"
+        ],
+        [
+          "Prewencja powikłań CAD/PAD",
+          "—",
+          "+",
+          "—"
+        ]
+      ]
+    },
+    {
+      "tytul": "Zasady odstawiania DOAC przed planowymi zabiegami",
+      "kolumny": [
+        "CrCl [ml/min]",
+        "Apiksaban · małe",
+        "Apiksaban · duże",
+        "Rywaroksaban · małe",
+        "Rywaroksaban · duże",
+        "Dabigatran · małe",
+        "Dabigatran · duże"
+      ],
+      "wiersze": [
+        [
+          "≥80",
+          "≥24 h",
+          "≥48 h",
+          "≥24 h",
+          "≥48 h",
+          "≥24 h",
+          "≥48 h"
+        ],
+        [
+          "50-79",
+          "≥24 h",
+          "≥48 h",
+          "≥24 h",
+          "≥48 h",
+          "≥36 h",
+          "≥72 h"
+        ],
+        [
+          "30-49",
+          "≥24 h",
+          "≥48 h",
+          "≥24 h",
+          "≥48 h",
+          "≥48 h",
+          "≥96 h"
+        ],
+        [
+          "15-29",
+          "≥36 h",
+          "≥48 h",
+          "≥36 h",
+          "≥48 h",
+          "nie stosować",
+          "nie stosować"
+        ],
+        [
+          "<15",
+          "bez wskazań do stosowania",
+          "bez wskazań do stosowania",
+          "bez wskazań do stosowania",
+          "bez wskazań do stosowania",
+          "bez wskazań do stosowania",
+          "bez wskazań do stosowania"
+        ]
+      ],
+      "uwagi": "Małe / duże = ryzyko krwawienia związane z zabiegiem"
+    }
+  ]
+}

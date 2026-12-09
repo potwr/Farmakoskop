@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Farmakoskop</title>
+  <link rel="icon" type="image/svg+xml" href="ikona.svg">
+  <link rel="stylesheet" href="css/style.css?v=143">
+</head>
+<body>
+  <header class="topbar">
+    <button class="icon-btn only-mobile" id="btn-menu" aria-label="Menu"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <a href="#/" class="brand" aria-label="Farmakoskop – strona startowa">
+      <svg class="brand-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+        <circle cx="10" cy="10" r="7.25" stroke-width="2"/>
+        <path d="M15.4 15.4 21 21" stroke-width="2.75" stroke-linecap="round"/>
+        <g transform="rotate(-45 10 10)">
+          <path d="M10 8.25H7.75a1.75 1.75 0 0 0 0 3.5H10Z" fill="currentColor" stroke="none"/>
+          <rect x="6" y="8.25" width="8" height="3.5" rx="1.75" stroke-width="1.5"/>
+        </g>
+      </svg>
+      <span>Farmakoskop</span>
+    </a>
+    <div class="search">
+      <input id="search" class="js-search" data-results="#search-results" type="search" placeholder="Szukaj leku, kodu ICD-10, substancji, producenta, wskazania, ściągi…" autocomplete="off" spellcheck="false">
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+    <div class="top-actions">
+      <button class="btn btn-ghost" id="btn-legend" title="Co znaczą R, 30%, S, Nerki…" aria-label="Oznaczenia"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5"/><path d="M12 7.6v.1"/></svg><span class="hide-sm">Oznaczenia</span></button>
+      <button class="btn btn-ghost" id="btn-edit" hidden title="Tryb edycji: dodawanie i zmiana danych"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9a2.1 2.1 0 0 0-4-4L4 16z"/><path d="m13.5 6.5 4 4"/></svg><span class="hide-sm">Edycja</span></button>
+      <button class="btn btn-accent" id="btn-export" hidden><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span class="hide-sm">Eksport</span> <b id="dirty-count">0</b></button>
+      <div class="notif">
+        <button class="icon-btn notif-btn" id="btn-notif" title="Co nowego" aria-label="Co nowego" aria-haspopup="dialog" aria-expanded="false" aria-controls="notif-pop"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg><span class="notif-dot" aria-hidden="true"></span></button>
+        <div id="notif-pop" class="notif-pop" role="dialog" aria-labelledby="notif-title" hidden></div>
+      </div>
+      <button class="icon-btn" id="btn-theme" title="Jasny / ciemny motyw" aria-label="Jasny / ciemny motyw"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor" stroke="none"/></svg></button>
+      <a class="btn btn-accent support-btn" href="https://buycoffee.to/potwr" target="_blank" rel="noopener noreferrer" aria-label="Postaw autorowi kawę (buycoffee.to, nowa karta)" title="Wesprzyj autora na buycoffee.to"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10h12v3.5a5.5 5.5 0 0 1-5.5 5.5h-1A5.5 5.5 0 0 1 5 13.5z"/><path d="M17 11.5h.75a2.25 2.25 0 0 1 0 4.5H16.5"/><path d="M8.5 3.5v2M13.5 3.5v2"/></svg><span class="hide-sm">Postaw kawę</span></a>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav class="sidebar" id="sidebar"></nav>
+    <main id="view" class="view" tabindex="-1">
+      <div class="loading">Wczytywanie bazy…</div>
+    </main>
+  </div>
+
+  <div id="backdrop" class="backdrop" hidden></div>
+  <aside id="drawer" class="drawer" hidden aria-live="polite"></aside>
+  <div id="modal" class="modal" hidden><div class="modal-box" role="dialog" aria-modal="true"></div></div>
+  <div id="modal-sub" class="modal modal-sub" hidden><div class="modal-box" role="dialog" aria-modal="true"></div></div>
+  <div id="tip" class="tip" hidden></div>
+  <div id="tip2" class="tip tip2" hidden></div>
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="js/select.js?v=4"></script>
+  <script src="js/data.js?v=24"></script>
+  <script src="js/render.js?v=51"></script>
+  <script src="js/score2.js?v=29"></script><script src="js/egfr.js?v=1"></script><script src="js/ciaza.js?v=8"></script><script src="js/kalendarz-doroslych.js?v=3"></script>
+  <script src="js/przeziebienie.js?v=19"></script>
+  <script src="js/editor.js?v=14"></script>
+  <script src="js/powiadomienia.js?v=2"></script>
+  <script src="js/app.js?v=63"></script>
+
+</body>
+</html>

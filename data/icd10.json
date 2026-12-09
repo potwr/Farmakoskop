@@ -1,0 +1,532 @@
+{
+  "grupy": [
+    {
+      "id": "krazenie",
+      "nazwa": "Układ krążenia",
+      "kody": [
+        {
+          "kod": "I10",
+          "nazwa": "Nadciśnienie tętnicze"
+        },
+        {
+          "kod": "I11",
+          "nazwa": "Nadciśnieniowa choroba serca",
+          "notatka": "Refundacja szczepionki Shingrix",
+          "szukaj": "półpasiec"
+        },
+        {
+          "kod": "I48",
+          "nazwa": "Migotanie przedsionków (AF)"
+        },
+        {
+          "kod": "I50",
+          "nazwa": "Niewydolność serca (HF)"
+        },
+        {
+          "kod": "I70",
+          "nazwa": "Miażdżyca"
+        },
+        {
+          "kod": "R00",
+          "nazwa": "Zaburzenia rytmu serca"
+        },
+        {
+          "kod": "R00.0",
+          "nazwa": "Tachykardia, nieokreślona"
+        },
+        {
+          "kod": "R00.2",
+          "nazwa": "Kołatanie serca"
+        },
+        {
+          "kod": "R00.8",
+          "nazwa": "Inne i nieokreślone zaburzenia rytmu serca"
+        },
+        {
+          "kod": "R03",
+          "nazwa": "Wysokie ciśnienie bez rozpoznanego nadciśnienia"
+        }
+      ]
+    },
+    {
+      "id": "metabolizm",
+      "nazwa": "Metabolizm i endokrynologia",
+      "kody": [
+        {
+          "kod": "E03.9",
+          "nazwa": "Niedoczynność tarczycy, nieokreślona"
+        },
+        {
+          "kod": "E11",
+          "nazwa": "Cukrzyca typu 2"
+        },
+        {
+          "kod": "E78",
+          "nazwa": "Zaburzenia metabolizmu lipoprotein i inne lipidemie"
+        },
+        {
+          "kod": "E78.0",
+          "nazwa": "Czysta hipercholesterolemia"
+        },
+        {
+          "kod": "E79.0",
+          "nazwa": "Hiperurykemia bezobjawowa"
+        },
+        {
+          "kod": "E89.0",
+          "nazwa": "Niedoczynność tarczycy po tyreoidektomii"
+        },
+        {
+          "kod": "R73",
+          "nazwa": "Podwyższone stężenie glukozy we krwi"
+        },
+        {
+          "kod": "R73.0",
+          "nazwa": "Nieprawidłowy wynik testu tolerancji glukozy",
+          "szukaj": "stan przedcukrzycowy prediabetes insulinooporność"
+        }
+      ]
+    },
+    {
+      "id": "oddechowy",
+      "nazwa": "Układ oddechowy",
+      "kody": [
+        {
+          "kod": "J00",
+          "nazwa": "Przeziębienie"
+        },
+        {
+          "kod": "J01",
+          "nazwa": "Ostre zapalenie zatok przynosowych",
+          "szukaj": "zatoki"
+        },
+        {
+          "kod": "J02",
+          "nazwa": "Ostre zapalenie gardła",
+          "szukaj": "angina"
+        },
+        {
+          "kod": "J03",
+          "nazwa": "Ostre zapalenie migdałków (angina)",
+          "szukaj": "gardło migdałki"
+        },
+        {
+          "kod": "J20.9",
+          "nazwa": "Ostre zapalenie oskrzeli, nieokreślone"
+        },
+        {
+          "kod": "J30.4",
+          "nazwa": "Alergiczne zapalenie błony śluzowej nosa",
+          "notatka": "Do refundacji Bellix"
+        },
+        {
+          "kod": "J44.8",
+          "nazwa": "POChP"
+        },
+        {
+          "kod": "J45",
+          "nazwa": "Astma"
+        },
+        {
+          "kod": "R05",
+          "nazwa": "Kaszel"
+        }
+      ]
+    },
+    {
+      "id": "pokarmowy",
+      "nazwa": "Układ pokarmowy",
+      "kody": [
+        {
+          "kod": "A09",
+          "nazwa": "Biegunka i zapalenie żołądkowo-jelitowe o przypuszczalnej etiologii zakaźnej",
+          "notatka": "Wymaga zgłoszenia na formularzu ZLK-1",
+          "szukaj": "biegunka zakaźna sanepid zgłoszenie"
+        },
+        {
+          "kod": "K21",
+          "nazwa": "Choroba refluksowa (GERD)"
+        },
+        {
+          "kod": "K52.9",
+          "nazwa": "Nieinfekcyjne zapalenie żołądka i jelit, nieokreślone",
+          "notatka": "Nie trzeba zgłaszać do sanepidu"
+        },
+        {
+          "kod": "R10",
+          "nazwa": "Ból w okolicy brzucha i miednicy"
+        },
+        {
+          "kod": "R10.1",
+          "nazwa": "Ból nadbrzusza"
+        }
+      ]
+    },
+    {
+      "id": "moczowy",
+      "nazwa": "Nerki i drogi moczowe",
+      "kody": [
+        {
+          "kod": "N18",
+          "nazwa": "Przewlekła choroba nerek (PChN)"
+        },
+        {
+          "kod": "N30",
+          "nazwa": "Zapalenie pęcherza"
+        },
+        {
+          "kod": "N39.0",
+          "nazwa": "Zakażenie układu moczowego (ZUM), ogólnie"
+        },
+        {
+          "kod": "N40",
+          "nazwa": "Rozrost gruczołu krokowego (BPH)"
+        }
+      ]
+    },
+    {
+      "id": "ruch",
+      "nazwa": "Układ ruchu",
+      "kody": [
+        {
+          "kod": "M05/M06",
+          "nazwa": "Reumatoidalne zapalenie stawów (RZS)"
+        },
+        {
+          "kod": "M10",
+          "nazwa": "Dna moczanowa"
+        },
+        {
+          "kod": "M25.5",
+          "nazwa": "Ból stawu"
+        },
+        {
+          "kod": "M47",
+          "nazwa": "Zmiany zwyrodnieniowe kręgosłupa"
+        },
+        {
+          "kod": "M54",
+          "nazwa": "Bóle grzbietu"
+        },
+        {
+          "kod": "M54.3",
+          "nazwa": "Rwa kulszowa"
+        },
+        {
+          "kod": "M54.4",
+          "nazwa": "Rwa kulszowa z bólem lędźwiowo-krzyżowym"
+        },
+        {
+          "kod": "M70",
+          "nazwa": "Choroby tkanek miękkich związane z ich używaniem, przemęczeniem i przeciążeniem"
+        },
+        {
+          "kod": "M80/M81",
+          "nazwa": "Osteoporoza"
+        }
+      ]
+    },
+    {
+      "id": "skora",
+      "nazwa": "Skóra",
+      "kody": [
+        {
+          "kod": "L30",
+          "nazwa": "Inne zapalenie skóry"
+        },
+        {
+          "kod": "L50",
+          "nazwa": "Pokrzywka"
+        },
+        {
+          "kod": "R20",
+          "nazwa": "Zaburzenia czucia skórnego"
+        },
+        {
+          "kod": "R23",
+          "nazwa": "Inne zmiany skórne"
+        },
+        {
+          "kod": "W57",
+          "nazwa": "Ugryzienie lub użądlenie przez niejadowitego owada i innego niejadowitego stawonoga",
+          "notatka": "Kod dodatkowy; rozpoznanie główne np. T14.0 / L-kody"
+        }
+      ]
+    },
+    {
+      "id": "psychiatria",
+      "nazwa": "Psychiatria i uzależnienia",
+      "kody": [
+        {
+          "kod": "F10",
+          "nazwa": "Zaburzenia spowodowane używaniem alkoholu (ZZA)"
+        },
+        {
+          "kod": "F13",
+          "nazwa": "Zaburzenia spowodowane używaniem leków uspokajających i nasennych (benzodiazepiny)"
+        },
+        {
+          "kod": "F17.2",
+          "nazwa": "Uzależnienie od nikotyny"
+        },
+        {
+          "kod": "F32",
+          "nazwa": "Epizod depresyjny",
+          "szukaj": "depresja"
+        },
+        {
+          "kod": "F33",
+          "nazwa": "Zaburzenia depresyjne nawracające",
+          "szukaj": "depresja"
+        },
+        {
+          "kod": "F40",
+          "nazwa": "Zaburzenia lękowe w postaci fobii"
+        },
+        {
+          "kod": "F41",
+          "nazwa": "Inne zaburzenia lękowe"
+        },
+        {
+          "kod": "F43",
+          "nazwa": "Reakcja na ciężki stres i zaburzenia adaptacyjne"
+        },
+        {
+          "kod": "F51",
+          "nazwa": "Zaburzenia snu o podłożu nieorganicznym",
+          "szukaj": "bezsenność"
+        },
+        {
+          "kod": "F99",
+          "nazwa": "Zaburzenie psychiczne nieokreślone inaczej"
+        },
+        {
+          "kod": "R45.5",
+          "nazwa": "Wrogość"
+        }
+      ]
+    },
+    {
+      "id": "inne",
+      "nazwa": "Objawy ogólne i inne",
+      "kody": [
+        {
+          "kod": "D50",
+          "nazwa": "Niedokrwistość z niedoboru żelaza",
+          "szukaj": "anemia"
+        },
+        {
+          "kod": "D51",
+          "nazwa": "Niedokrwistość z niedoboru witaminy B12",
+          "szukaj": "anemia"
+        },
+        {
+          "kod": "D52",
+          "nazwa": "Niedokrwistość z niedoboru kwasu foliowego",
+          "szukaj": "anemia"
+        },
+        {
+          "kod": "D64",
+          "nazwa": "Inne niedokrwistości"
+        },
+        {
+          "kod": "G47.0",
+          "nazwa": "Zaburzenia rozpoczynania i podtrzymywania snu (bezsenność)",
+          "szukaj": "bezsenność"
+        },
+        {
+          "kod": "H53",
+          "nazwa": "Zaburzenia widzenia"
+        },
+        {
+          "kod": "H53.9",
+          "nazwa": "Zaburzenia widzenia, nieokreślone"
+        },
+        {
+          "kod": "H66",
+          "nazwa": "Ropne i nieokreślone zapalenie ucha środkowego",
+          "szukaj": "ucho"
+        },
+        {
+          "kod": "R53",
+          "nazwa": "Złe samopoczucie i zmęczenie"
+        },
+        {
+          "kod": "R68",
+          "nazwa": "Inne objawy i dolegliwości ogólne"
+        }
+      ]
+    },
+    {
+      "id": "z-kody",
+      "nazwa": "Kody Z (administracyjne i profilaktyka)",
+      "kody": [
+        {
+          "kod": "Z02.7",
+          "nazwa": "Wydanie zaświadczenia lekarskiego"
+        },
+        {
+          "kod": "Z03",
+          "nazwa": "Obserwacja lekarska z powodu podejrzewanej choroby"
+        },
+        {
+          "kod": "Z29",
+          "nazwa": "Konieczność innych środków profilaktycznych",
+          "notatka": "Profilaktyka grypy"
+        },
+        {
+          "kod": "Z32.1",
+          "nazwa": "Ciąża potwierdzona"
+        },
+        {
+          "kod": "Z56",
+          "nazwa": "Problemy związane z zatrudnieniem i bezrobociem"
+        },
+        {
+          "kod": "Z71.0",
+          "nazwa": "Osoba konsultująca się w imieniu innej osoby"
+        },
+        {
+          "kod": "Z71.2",
+          "nazwa": "Osoba konsultująca się w celu wyjaśnienia wyników badań"
+        },
+        {
+          "kod": "Z72.4",
+          "nazwa": "Nieodpowiednia dieta lub nawyki żywieniowe"
+        },
+        {
+          "kod": "Z73",
+          "nazwa": "Problemy związane z trudnościami życiowymi"
+        },
+        {
+          "kod": "Z76.0",
+          "nazwa": "Wystawienie powtórnej recepty"
+        },
+        {
+          "kod": "Z76.5",
+          "nazwa": "Symulant"
+        },
+        {
+          "kod": "Z91.1",
+          "nazwa": "Niestosowanie się do zaleceń i dyscypliny leczniczej"
+        }
+      ]
+    },
+    {
+      "id": "szczepienia",
+      "nazwa": "Szczepienia",
+      "kody": [
+        {
+          "kod": "Z23.0",
+          "nazwa": "Szczepienie przeciwko cholerze",
+          "szukaj": "Dukoral"
+        },
+        {
+          "kod": "Z23.1",
+          "nazwa": "Szczepienie przeciwko durowi brzusznemu",
+          "szukaj": "tyfus Typhim"
+        },
+        {
+          "kod": "Z23.5",
+          "nazwa": "Szczepienie przeciwko tężcowi",
+          "szukaj": "anatoxal"
+        },
+        {
+          "kod": "Z23.8",
+          "nazwa": "Szczepienie przeciwko pneumokokom",
+          "szukaj": "pneumokokowe PCV13 PCV15 PCV20 PPSV23 Prevenar Synflorix"
+        },
+        {
+          "kod": "Z23.8",
+          "nazwa": "Szczepienie przeciwko meningokokom grupy A, C, W-135, Y",
+          "szukaj": "MenACWY Nimenrix Menquadfi paciorkowce zapalenie opon"
+        },
+        {
+          "kod": "Z23.8",
+          "nazwa": "Szczepienie przeciwko meningokokom grupy B",
+          "szukaj": "MenB Bexsero Trumenba"
+        },
+        {
+          "kod": "Z24.0",
+          "nazwa": "Szczepienie przeciwko poliomyelitis (polio)",
+          "szukaj": "choroba Heinego-Medina IPV"
+        },
+        {
+          "kod": "Z24.1",
+          "nazwa": "Szczepienie przeciwko japońskiemu zapaleniu mózgu",
+          "szukaj": "JEV Ixiaro"
+        },
+        {
+          "kod": "Z24.1",
+          "nazwa": "Szczepienie przeciwko kleszczowemu zapaleniu mózgu (KZM)",
+          "szukaj": "KZM TBE Encepur FSME"
+        },
+        {
+          "kod": "Z24.2",
+          "nazwa": "Szczepienie przeciwko wściekliźnie",
+          "szukaj": "rabies"
+        },
+        {
+          "kod": "Z24.6",
+          "nazwa": "Szczepienie przeciwko WZW B (wirusowemu zapaleniu wątroby typu B)",
+          "szukaj": "HBV żółtaczka typu B Engerix"
+        },
+        {
+          "kod": "Z24.6",
+          "nazwa": "Szczepienie przeciwko WZW A (wirusowemu zapaleniu wątroby typu A)",
+          "szukaj": "HAV żółtaczka typu A Havrix Vaqta"
+        },
+        {
+          "kod": "Z25.1",
+          "nazwa": "Szczepienie przeciwko grypie",
+          "szukaj": "influenza"
+        },
+        {
+          "kod": "Z25.8",
+          "nazwa": "Szczepienie przeciwko HPV",
+          "szukaj": "wirus brodawczaka ludzkiego rak szyjki macicy Gardasil Cervarix"
+        },
+        {
+          "kod": "Z25.8",
+          "nazwa": "Szczepienie przeciwko ospie wietrznej",
+          "szukaj": "VZV Varivax"
+        },
+        {
+          "kod": "Z25.8",
+          "nazwa": "Szczepienie przeciwko półpaścowi",
+          "szukaj": "Shingrix"
+        },
+        {
+          "kod": "Z25.8",
+          "nazwa": "Szczepienie przeciwko RSV",
+          "szukaj": "syncytialny wirus oddechowy Arexvy Abrysvo"
+        },
+        {
+          "kod": "Z25.8",
+          "nazwa": "Szczepienie przeciwko chikungunya",
+          "szukaj": "Ixchiq Vimkunya"
+        },
+        {
+          "kod": "Z25.8",
+          "nazwa": "Szczepienie przeciwko dendze",
+          "szukaj": "Qdenga"
+        },
+        {
+          "kod": "Z27.1",
+          "nazwa": "Szczepienie przeciwko błonicy, tężcowi i krztuścowi (DTP, Tdap)",
+          "szukaj": "DTP dTpa DTaP Tdap Boostrix Adacel"
+        },
+        {
+          "kod": "Z27.4",
+          "nazwa": "Szczepienie przeciwko odrze, śwince i różyczce (MMR)",
+          "szukaj": "MMR"
+        },
+        {
+          "kod": "Z71.8",
+          "nazwa": "Porada przed podróżą (szczepienia dla podróżnych)",
+          "szukaj": "podróż wyjazd zagranica szczepienia podróżne"
+        }
+      ]
+    }
+  ]
+}

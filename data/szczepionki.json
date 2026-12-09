@@ -1,0 +1,892 @@
+{
+  "id": "szczepionki",
+  "nazwa": "Szczepionki",
+  "skrot": "Szczep.",
+  "grupy": [
+    {
+      "id": "szczepienia-doroslych",
+      "nazwa": "Szczepienia dorosłych",
+      "skrot": "Dorośli",
+      "typ": "szczepionki",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie wskazania z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Szczepienia"
+          ]
+        },
+        {
+          "nr": 2,
+          "etykieta": "Półpasiec ≥18 l. – grupy ryzyka",
+          "tekst": "Profilaktyka półpaśca i neuralgii półpaścowej u pacjentów  ≥ 18 l. o zwiększonym ryzyku zachorowania na półpasiec tj. z:\n- przewlekłą chorobą serca,\n- przewlekłą chorobą płuc,\n- cukrzycą,\n- przewlekłą niewydolnością nerek,\n- wrodzonym lub nabytym niedoborem odporności, zakażeniem wirusem HIV,\n- uogólnioną chorobą nowotworową,\n- chorobą Hodgkina, białaczką, szpiczakiem mnogim\n- jatrogenną immunosupresją,\n- przeszczepem narządu litego,\n- chorobami autoimmunologicznymi:\n     - reumatoidalnym zapaleniem stawów,\n     - łuszczycą, łuszczycowym zapaleniem stawów,\n     - nieswoistym zapaleniem jelit,\n     - zesztywniającym zapaleniem stawów kręgosłupa,\n     - stwardnieniem rozsianym,\n     - toczniem układowym.",
+          "tagi": [
+            "Szczepienia",
+            "Półpasiec"
+          ]
+        },
+        {
+          "nr": 3,
+          "etykieta": "Pneumokoki ≥65 l. – grupy ryzyka",
+          "tekst": "Profilaktyka osób powyżej 65 r.ż. ze zwiększonym (umiarkowanym do wysokiego) ryzykiem choroby pneumokokowej tj. z:\n- przewlekłą chorobą serca,\n- przewlekłą chorobą wątroby,\n- przewlekłą chorobą płuc,\n- cukrzycą,\n- implantem ślimakowym,\n- wyciekiem płynu mózgowo-rdzeniowego,\n- wrodzoną lub nabytą asplenią, niedokrwistością sierpowatą i innymi hemoglobinopatiami,\n- przewlekłą niewydolnością nerek,\n- wrodzonym lub nabytym niedoborem odporności,\n- uogólnioną chorobą nowotworową, chorobą Hodgkina, białaczką, szpiczakiem mnogim\n- zakażeniem wirusem HIV,\n- jatrogenną immunosupresją,\n- przeszczepem narządu litego",
+          "tagi": [
+            "Szczepienia",
+            "Pneumokoki"
+          ]
+        },
+        {
+          "nr": 4,
+          "etykieta": "RSV ≥60 l.",
+          "tekst": "Profilaktyka zakażeń RSV u pacjentów w wieku 60 lat i starszych",
+          "tagi": [
+            "Szczepienia",
+            "Zakażenia RSV"
+          ]
+        },
+        {
+          "nr": 5,
+          "etykieta": "RSV – ciąża (ochrona niemowlęcia)",
+          "tekst": "Profilaktyka zakażeń RSV u niemowląt poprzez zaszczepienie matki w okresie ciąży",
+          "tagi": [
+            "Szczepienia",
+            "Zakażenia RSV",
+            "Ciąża"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "grypa",
+          "nazwa": "Grypa",
+          "patogen": "Grypa",
+          "leki": [
+            {
+              "nazwa": "Vaxigrip",
+              "producent": "sanofi",
+              "rodzaj": "martwa",
+              "wskazaniaKliniczne": "dla każdego",
+              "schemat": "1 co roku",
+              "liczbaDawek": "1",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "dzieci": true,
+              "ciaza": true,
+              "cena": 50,
+              "cenaPoRefundacji": 25,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/50032/characteristic",
+                "tekst": "Szczepionka Vaxigrip jest wskazana do zapobiegania grypie wywołanej przez dwa podtypy wirusa grypy A oraz typ wirusa grypy B, które są zawarte w szczepionce:\n- czynne uodpornienie dorosłych, w tym kobiet w ciąży, oraz dzieci od ukończenia 6. miesiąca życia,\n- bierne uodpornienie niemowląt od urodzenia do wieku poniżej 6 miesięcy po szczepieniu kobiet w ciąży (patrz punkty 4.4, 4.6 i 5.1).\nZastosowanie szczepionki Vaxigrip powinno być zgodne z oficjalnymi zaleceniami dotyczącymi szczepień przeciw grypie.",
+                "tytul": "Grypa – od 6. mies. ż., także w ciąży"
+              }
+            },
+            {
+              "nazwa": "Influvac",
+              "producent": "viatris",
+              "rodzaj": "martwa",
+              "wskazaniaKliniczne": "dla każdego",
+              "schemat": "1 co roku",
+              "liczbaDawek": "1",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "dzieci": true,
+              "ciaza": true,
+              "cena": 50,
+              "cenaPoRefundacji": 25,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/49462/characteristic",
+                "tekst": "Szczepionka Influvac jest wskazana do czynnego uodpornienia osób dorosłych i dzieci od ukończenia 6. miesiąca życia w celu zapobiegania zachorowaniu na grypę.\nSzczepionka Influvac powinna być stosowana zgodnie z oficjalnymi zaleceniami."
+              }
+            },
+            {
+              "nazwa": "Efluelda",
+              "producent": "sanofi",
+              "rodzaj": "martwa",
+              "wskazaniaKliniczne": "≥ 60 r.ż.",
+              "schemat": "1 co roku",
+              "liczbaDawek": "1",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": false,
+              "dzieci": false,
+              "ciaza": false,
+              "cena": 160,
+              "cenaPoRefundacji": 80,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/49963/characteristic",
+                "tekst": "Szczepionka Efluelda jest wskazana do czynnego uodpornienia osób dorosłych w wieku 60 lat i starszych w celu zapobiegania grypie.\nStosowanie szczepionki Efluelda powinno być zgodne z oficjalnymi zaleceniami dotyczącymi szczepień przeciw grypie."
+              }
+            }
+          ]
+        },
+        {
+          "id": "tdap",
+          "nazwa": "Tdap",
+          "patogen": "Tdap",
+          "leki": [
+            {
+              "nazwa": "Adacel",
+              "producent": "sanofi",
+              "rodzaj": "martwa",
+              "wskazaniaKliniczne": "dla każdego",
+              "schemat": "1 co 10 L",
+              "liczbaDawek": "1",
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "dzieci": false,
+              "ciaza": false,
+              "cena": 100,
+              "cenaPoRefundacji": null,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/36891/characteristic",
+                "tekst": "Szczepionka ADACEL (Tdap) jest wskazana do szczepienia przypominającego przeciw tężcowi, błonicy i krztuścowi u osób w wieku od 4 lat po szczepieniu podstawowym.\nSzczepionkę ADACEL podaje się podczas ciąży w celu biernej ochrony przed krztuścem we wczesnym okresie niemowlęcym (patrz punkty 4.2, 4.6 i 5.1).\nSzczepionkę ADACEL należy stosować zgodnie z oficjalnymi zaleceniami.",
+                "tytul": "Tdap – dawka przypominająca od 4 r.ż.; szczepienie w ciąży (ochrona niemowlęcia)"
+              }
+            },
+            {
+              "nazwa": "Boostrix",
+              "producent": "gsk",
+              "rodzaj": "martwa",
+              "wskazaniaKliniczne": "dla każdego",
+              "schemat": "1 co 10 L",
+              "liczbaDawek": "1",
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "dzieci": false,
+              "ciaza": false,
+              "cena": 100,
+              "cenaPoRefundacji": null,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/21134/characteristic",
+                "tekst": "Szczepionka Boostrix jest wskazana do szczepienia przypominającego (tzw. booster) przeciwko błonicy, tężcowi i krztuścowi osób w wieku od lat 4 (patrz punkt 4.2).\nSzczepionka Boostrix jest również wskazana do biernej ochrony przed krztuścem we wczesnym niemowlęctwie, uzyskiwanej po zaszczepieniu matki w czasie trwania ciąży (patrz punkty 4.2, 4.6 i 5.1).\nSzczepionkę Boostrix należy podawać zgodnie z oficjalnymi zaleceniami.",
+                "tytul": "Tdap – dawka przypominająca od 4 r.ż.; szczepienie w ciąży (ochrona niemowlęcia)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "tezec",
+          "nazwa": "Tężec",
+          "patogen": "Tężec",
+          "leki": [
+            {
+              "nazwa": "Tetana",
+              "producent": "biomed",
+              "rodzaj": "martwa",
+              "wskazaniaKliniczne": null,
+              "schemat": null,
+              "liczbaDawek": null,
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "dzieci": false,
+              "ciaza": false,
+              "cena": 80,
+              "cenaPoRefundacji": null,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8245/characteristic",
+                "tekst": "Szczepionka służy do czynnego uodparniania przeciw tężcowi dzieci, młodzieży i dorosłych:\n- w ramach Programu Szczepień Ochronnych:\n- jeśli istnieją przeciwwskazania do stosowania szczepionek skojarzonych, zawierających oprócz toksoidu tężcowego, toksoid błoniczy (DT, Td) lub toksoid błoniczy i antygeny pałeczki krztuśca (np. DTP),\n- jako dawka przypominająca,\n- kobiet w ciąży, nieszczepionych, a spodziewających się, że poród może się odbywać w warunkach niehigienicznych,\n- w profilaktyce czynno-biernej tężca w przypadku ran zanieczyszczonych i z dużym prawdopodobieństwem obecności Clostridium tetani.\nOsoby chore na AIDS lub nosiciele wirusa HIV powinni być szczepieni wg standardowego schematu, a w przypadku zranienia powinni zawsze otrzymać ludzką immunoglobulinę przeciwtężcową (immunoglobulinę o wysokim mianie przeciwciał przeciwtężcowych) bez względu na ich historię szczepień przeciw tężcowi.\nSzczepionka przeznaczona jest do szczepienia podstawowego i przypominającego.",
+                "tytul": "Tężec – szczepienie podstawowe i przypominające; profilaktyka po zranieniu"
+              }
+            }
+          ]
+        },
+        {
+          "id": "td",
+          "nazwa": "Td",
+          "patogen": "Td",
+          "leki": [
+            {
+              "nazwa": "Clodivac",
+              "producent": "biomed",
+              "rodzaj": "martwa",
+              "wskazaniaKliniczne": null,
+              "schemat": null,
+              "liczbaDawek": null,
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "dzieci": false,
+              "ciaza": false,
+              "cena": 65,
+              "cenaPoRefundacji": null,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/121/characteristic",
+                "tekst": "Clodivac służy do czynnego uodparniania dzieci, które ukończyły 7. rok życia, młodzieży i dorosłych przeciw tężcowi i błonicy.\nSzczepienie podstawowe:\n- osoby, które ukończyły 7. rok życia i nie były szczepione przeciw błonicy i tężcowi (szczepionkami DTP lub DT).\nSzczepienie przypominające:\n- dzieci, które ukończyły 7. rok życia i nie otrzymały dawki przypominającej DTPa w 6. roku życia (w przypadku przeciwwskazań do szczepień przeciwko krztuścowi),\n- młodzież w 14. i 19. roku życia,\n- dorośli, którzy otrzymali pełny cykl szczepienia podstawowego przeciw tężcowi i błonicy (dawka przypominająca co 10 lat).\n**Szczepienia przeciw tężcowi u osób zranionych**\nSzczepionka Clodivac może być podawana w przypadku zranienia zgodnie z Programem Szczepień Ochronnych.",
+                "tytul": "Td – od 7 r.ż.; szczepienie podstawowe i przypominające"
+              }
+            }
+          ]
+        },
+        {
+          "id": "hbv",
+          "nazwa": "HBV",
+          "patogen": "HBV",
+          "leki": [
+            {
+              "nazwa": "Euvax B",
+              "producent": "lg-chem",
+              "rodzaj": "martwa",
+              "wskazaniaKliniczne": "dla każdego nieszczepionego",
+              "schemat": "0, 1, 6 M",
+              "liczbaDawek": "3",
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "dzieci": false,
+              "ciaza": false,
+              "cena": 45,
+              "cenaPoRefundacji": null,
+              "schematUwaga": "0, 7, 21 D + 12 M",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/3071/characteristic",
+                "tekst": "Szczepionka przeznaczona jest do czynnego uodpornienia przeciw wirusowemu zapaleniu wątroby typu B (WZW B) wywoływanemu przez wszystkie podtypy wirusa zapalenia wątroby typu B (HBV)."
+              }
+            },
+            {
+              "nazwa": "Engerix B",
+              "producent": "gsk",
+              "rodzaj": "martwa",
+              "wskazaniaKliniczne": "dla każdego nieszczepionego",
+              "schemat": "0, 1, 6 M",
+              "liczbaDawek": "3",
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "dzieci": false,
+              "ciaza": false,
+              "cena": 55,
+              "cenaPoRefundacji": null,
+              "schematUwaga": "0, 7, 21 D + 12 M",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19604/characteristic",
+                "tekst": "Szczepionka Engerix B wskazana jest dla osób nieuodpornionych w celu uzyskania uodpornienia przeciwko zakażeniom spowodowanym przez wszystkie znane podtypy wirusa zapalenia wątroby typu B (HBV). Grupy osób, które powinny być szczepione określają lokalne wytyczne.\nNależy oczekiwać, że szczepienie zapobiega także wirusowemu zapaleniu wątroby typu D, wywołanemu przez HDV, ponieważ wirusowe zapalenie wątroby typu D występuje jednocześnie z wirusowym zapaleniem wątroby typu B (WZW typu B).",
+                "tytul": "WZW B – osoby nieuodpornione"
+              }
+            }
+          ]
+        },
+        {
+          "id": "hav",
+          "nazwa": "HAV",
+          "patogen": "HAV",
+          "leki": [
+            {
+              "nazwa": "Avaxim 160 U",
+              "producent": "sanofi",
+              "rodzaj": "martwa",
+              "wskazaniaKliniczne": "≥ 16 r.ż.",
+              "schemat": "0, 6 M",
+              "liczbaDawek": "2",
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "dzieci": false,
+              "ciaza": false,
+              "cena": 165,
+              "cenaPoRefundacji": null,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19567/characteristic",
+                "tekst": "Szczepionka AVAXIM 160 U jest wskazana do czynnego uodpornienia przeciw wirusowemu zapaleniu wątroby typu A (wzw A) u młodzieży od ukończenia 16. roku życia i u dorosłych.\nSzczepionka nie chroni przed zakażeniem wywołanym wirusem zapalenia wątroby typu B, typu C lub typu E, ani żadnymi innymi znanymi drobnoustrojami wywołującymi choroby wątroby.\nZakażenie wirusem zapalenia wątroby typu A jest zazwyczaj skutkiem spożycia zakażonej wody lub zakażonego pożywienia. Osoby mające kontakt z zakażonymi osobami ulegają zazwyczaj zakażeniu na drodze fekalno-oralnej.\nUdowodniona jest także możliwość przenoszenia zakażenia poprzez krew lub kontakty seksualne (stosunki oralno-analne).\nSzczepionka powinna być stosowana zgodnie z oficjalnymi zaleceniami.",
+                "tytul": "WZW A – od 16 r.ż."
+              }
+            },
+            {
+              "nazwa": "Havrix Adult",
+              "producent": "gsk",
+              "rodzaj": "martwa",
+              "wskazaniaKliniczne": "≥ 16 r.ż.",
+              "schemat": "0, 6 M",
+              "liczbaDawek": "2",
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "dzieci": false,
+              "ciaza": false,
+              "cena": 155,
+              "cenaPoRefundacji": null,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22429/characteristic",
+                "tekst": "Szczepionkę Havrix stosuje się w celu uzyskania czynnej odporności przeciwko wirusowemu zapaleniu wątroby typu A (WZW A) u dzieci, młodzieży i dorosłych:\n- Havrix 720 Junior: osoby w wieku od ukończonego 1. roku życia do 15 lat włącznie. Szczepionka może być również stosowana u młodzieży w wieku do 18 lat włącznie.\n- Havrix Adult: osoby w wieku 16 lat i starsze.\nStosowanie tej szczepionki powinno być zgodne z oficjalnymi zaleceniami.",
+                "tytul": "WZW A – od 16 r.ż."
+              }
+            }
+          ]
+        },
+        {
+          "id": "hav-hbv",
+          "nazwa": "HAV + HBV",
+          "patogen": "HAV + HBV",
+          "leki": [
+            {
+              "nazwa": "Twinrix Adult",
+              "producent": "gsk",
+              "rodzaj": "martwa",
+              "wskazaniaKliniczne": "≥ 16 r.ż.",
+              "schemat": "0, 1, 6 M",
+              "liczbaDawek": "3",
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "dzieci": false,
+              "ciaza": false,
+              "cena": 175,
+              "cenaPoRefundacji": null,
+              "schematUwaga": "0, 7, 21 D + 12 M",
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/twinrix-adult-epar-product-information_pl.pdf",
+                "tekst": "Szczepionka Twinrix Adult przeznaczona jest do uodparniania wcześniej nieuodpornionych dorosłych i młodzieży od ukończenia 16. roku życia, narażonych na zakażenie wirusami zapalenia wątroby typu A i typu B."
+              }
+            }
+          ]
+        },
+        {
+          "id": "vzv",
+          "nazwa": "VZV",
+          "patogen": "VZV",
+          "leki": [
+            {
+              "nazwa": "Varilrix",
+              "producent": "gsk",
+              "rodzaj": "żywa",
+              "wskazaniaKliniczne": "≥ 9 m.ż.",
+              "schemat": "0, 6 T",
+              "liczbaDawek": "2",
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "dzieci": false,
+              "ciaza": false,
+              "cena": 290,
+              "cenaPoRefundacji": null,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/9225/characteristic",
+                "tekst": "Szczepionka Varilrix jest wskazana do czynnego uodparniania przeciw ospie wietrznej:\n- osób zdrowych w wieku od ukończenia 9. miesiąca życia do 11 miesięcy włącznie (patrz punkt 5.1), w szczególnych okolicznościach;\n- osób zdrowych w wieku od ukończenia 12. miesiąca życia (patrz punkt 5.1);\n- w ramach profilaktyki poekspozycyjnej osób zdrowych, podatnych na ospę wietrzną, stosowanej w ciągu 72 godzin od kontaktu z osobą zakażoną (patrz punkty 4.4 i 5.1);\n- osób zagrożonych ciężkim przebiegiem ospy wietrznej (patrz punkty 4.3, 4.4 i 5.1).\nStosowanie szczepionki Varilrix powinno być zgodne z oficjalnymi zaleceniami.",
+                "tytul": "Ospa wietrzna – od 9. mies. ż.; profilaktyka poekspozycyjna; grupy ryzyka"
+              }
+            }
+          ]
+        },
+        {
+          "id": "rzv",
+          "nazwa": "RZV",
+          "patogen": "RZV",
+          "leki": [
+            {
+              "nazwa": "Shingrix",
+              "producent": "gsk",
+              "rodzaj": "martwa",
+              "wskazaniaKliniczne": "≥ 50 r.ż.\n≥ 18 r.ż. o zwiększonym ryzyku",
+              "schemat": "0, 2 M",
+              "liczbaDawek": "2",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "dzieci": false,
+              "ciaza": false,
+              "cena": 750,
+              "cenaPoRefundacji": 375,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/shingrix-epar-product-information_pl.pdf",
+                "tekst": "Szczepionka Shingrix jest wskazana do profilaktyki półpaśca (herpes zoster, HZ) oraz neuralgii półpaścowej (ang. post-herpetic neuralgia, PHN) u:\n- osób w wieku 50 lat i starszych\n- osób w wieku 18 lat i starszych, o zwiększonym ryzyku zachorowania na półpasiec.\nSzczepionkę Shingrix należy stosować zgodnie z oficjalnymi zaleceniami."
+              }
+            }
+          ]
+        },
+        {
+          "id": "hpv",
+          "nazwa": "HPV",
+          "patogen": "HPV",
+          "leki": [
+            {
+              "nazwa": "Cervarix",
+              "producent": "gsk",
+              "rodzaj": "martwa",
+              "wskazaniaKliniczne": "≥ 9 r.ż.",
+              "schemat": "9-14 L: 0, 5-13 M\n≥ 15 L: 0, 1, 6 M",
+              "liczbaDawek": "2-3",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": false,
+              "dzieci": true,
+              "ciaza": false,
+              "cena": 280,
+              "cenaPoRefundacji": 140,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/cervarix-epar-product-information_pl.pdf",
+                "tekst": "Cervarix jest szczepionką stosowaną u osób od ukończenia 9. roku życia przeznaczoną do profilaktyki zmian przednowotworowych narządów płciowych i odbytu (szyjki macicy, sromu, pochwy i odbytu) oraz raka szyjki macicy i raka odbytu związanych przyczynowo z określonymi onkogennymi typami wirusa brodawczaka ludzkiego (HPV). W celu uzyskania ważnych informacji na temat danych wspierających to wskazanie patrz punkty 4.4 i 5.1.\nCervarix powinien być stosowany zgodnie z oficjalnymi zaleceniami.",
+                "tytul": "HPV – od 9 r.ż.; zmiany przednowotworowe i rak szyjki macicy oraz odbytu"
+              }
+            },
+            {
+              "nazwa": "Gardasil 9",
+              "producent": "merck",
+              "rodzaj": "martwa",
+              "wskazaniaKliniczne": "≥ 9 r.ż.",
+              "schemat": "9-14 L: 0, 6-12 M\n≥ 15 L: 0, 2, 6 M",
+              "liczbaDawek": "2-3",
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "dzieci": false,
+              "ciaza": false,
+              "cena": 450,
+              "cenaPoRefundacji": null,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/gardasil-9-epar-product-information_pl.pdf",
+                "tekst": "Szczepionka Gardasil 9 jest wskazana do czynnego uodparniania osób w wieku od 9 lat przeciw następującym chorobom wywoływanym przez wirusa HPV:\n- zmiany przednowotworowe oraz rak szyjki macicy, sromu, pochwy i odbytu, wywoływane przez szczepionkowe typy HPV\n- brodawki narządów płciowych (kłykciny kończyste) wywoływane przez określone typy wirusa HPV.\nW celu uzyskania istotnych informacji dotyczących danych, na których oparto te wskazania patrz punkty 4.4 i 5.1.\nZastosowanie szczepionki Gardasil 9 powinno być zgodne z oficjalnymi zaleceniami.",
+                "tytul": "HPV – od 9 r.ż.; zmiany przednowotworowe i raki, brodawki narządów płciowych"
+              }
+            }
+          ]
+        },
+        {
+          "id": "pcv",
+          "nazwa": "PCV",
+          "patogen": "PCV",
+          "leki": [
+            {
+              "nazwa": "Pneumovax 23",
+              "producent": "merck",
+              "rodzaj": "martwa",
+              "wskazaniaKliniczne": "≥ 2 r.ż.",
+              "schemat": "1x; w grupach ryzyka przyp. po ≥ 3 L",
+              "liczbaDawek": "1",
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "dzieci": false,
+              "ciaza": false,
+              "cena": 150,
+              "cenaPoRefundacji": null,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/21888/characteristic",
+                "tekst": "Szczepionka PNEUMOVAX 23 jest wskazana do czynnego uodporniania przeciw zakażeniom wywoływanym przez pneumokoki, u dzieci w wieku 2 lat i starszych, młodzieży oraz dorosłych.\nInformacje na temat zapobiegania zakażeniom wywoływanym przez określone serotypy pneumokoków przedstawiono w punkcie 5.1.\nSzczepienie zalecane jest u następujących osób:\nOsoby z prawidłową czynnością układu odpornościowego\n- osoby w wieku powyżej 50 lat;\n- osoby w wieku ≥2 lat z przewlekłą chorobą serca i naczyń (w tym z zastoinową niewydolnością serca oraz kardiomiopatią), przewlekłą chorobą układu oddechowego (w tym z przewlekłą obturacyjną chorobą płuc i rozedmą płuc) lub osoby chore na cukrzycę;\n- osoby w wieku ≥2 lat z przewlekłym schorzeniem wątroby (w tym z marskością) oraz uzależnione od alkoholu, osoby z wyciekiem płynu mózgowo-rdzeniowego;\n- osoby w wieku ≥2 lat z wrodzonym brakiem śledziony lub jej dysfunkcją (w tym osoby z anemią sierpowatą oraz osoby po splenektomii);\n- osoby w wieku ≥2 lat przebywające w określonym środowisku lub grupie społecznej, np. w domach opieki społecznej.\nOsoby z zaburzoną czynnością układu odpornościowego\n- osoby w wieku ≥2 lat, w tym osoby zakażone wirusem HIV, osoby z białaczką, chłoniakiem, chorobą Hodgkina, szpiczakiem mnogim, uogólnioną chorobą nowotworową, przewlekłą niewydolnością nerek lub zespołem nefrotycznym; osoby poddawane chemioterapii immunosupresyjnej (w tym osoby leczone kortykosteroidami); osoby po przeszczepieniu narządu lub przeszczepieniu szpiku kostnego.",
+                "tytul": "Pneumokoki (PPSV23) – od 2 r.ż."
+              }
+            },
+            {
+              "nazwa": "Prevenar 20",
+              "producent": "pfizer",
+              "rodzaj": "martwa",
+              "wskazaniaKliniczne": "≥ 6 t.ż.",
+              "schemat": "≥ 2 r.ż. 1 dawka;\nwcześniej zależnie od wieku",
+              "liczbaDawek": "1",
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "dzieci": false,
+              "ciaza": false,
+              "cena": 300,
+              "cenaPoRefundacji": null,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/prevenar-20-epar-product-information_pl.pdf",
+                "tekst": "Czynne uodparnianie niemowląt, dzieci i młodzieży w wieku od ukończenia 6. tygodnia do poniżej 18 lat w celu zapobiegania chorobie inwazyjnej, zapaleniu płuc i ostremu zapaleniu ucha środkowego (OZUŚ), wywołanym przez bakterie Streptococcus pneumoniae.\nCzynne uodparnianie osób w wieku 18 lat i starszych w celu zapobiegania chorobie inwazyjnej i zapaleniu płuc wywoływanym przez bakterie Streptococcus pneumoniae.\nInformacje dotyczące ochrony przeciw określonym serotypom pneumokokowym zamieszczono w punktach 4.4 i 5.1.\nSzczepionkę Prevenar 20 należy stosować zgodnie z oficjalnymi zaleceniami.",
+                "tytul": "Pneumokoki – od 6. tyg. ż. do <18 lat oraz dorośli ≥18 lat"
+              }
+            },
+            {
+              "nazwa": "Prevenar 13",
+              "producent": "pfizer",
+              "rodzaj": "martwa",
+              "wskazaniaKliniczne": "≥ 6 t.ż.",
+              "schemat": "≥ 2 r.ż. 1 dawka;\nwcześniej zależnie od wieku",
+              "liczbaDawek": "1",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    3
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "dzieci": false,
+              "ciaza": false,
+              "cena": 260,
+              "cenaPoRefundacji": 130,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/prevenar-13-epar-product-information_pl.pdf",
+                "tekst": "Czynne uodpornienie przeciwko chorobie inwazyjnej, zapaleniu płuc i ostremu zapaleniu ucha środkowego wywoływanym przez bakterie Streptococcus pneumoniae u niemowląt, dzieci i młodzieży od ukończenia 6. tygodnia do ukończenia 17. roku życia.\nCzynne uodpornienie przeciwko chorobie inwazyjnej i zapaleniu płuc wywoływanym przez bakterie Streptococcus pneumoniae u dorosłych w wieku ≥18 lat i osób w podeszłym wieku.\nInformacje dotyczące ochrony przeciw określonym serotypom pneumokokowym, patrz punkty 4.4 i 5.1.\nStosowanie szczepionki Prevenar 13 powinno być ustalone zgodnie z oficjalnymi zaleceniami z uwzględnieniem ryzyka występowania choroby inwazyjnej i zapalenia płuc w różnych grupach wiekowych, chorób współistniejących, jak również danych epidemiologicznych o zmienności serotypów w różnych obszarach geograficznych.",
+                "tytul": "Pneumokoki – od 6. tyg. do 17 r.ż. oraz dorośli ≥18 lat"
+              }
+            },
+            {
+              "nazwa": "Synflorix",
+              "producent": "gsk",
+              "rodzaj": "martwa",
+              "wskazaniaKliniczne": "6 t.ż. - 5 r.ż.",
+              "schemat": "w zależności od wieku",
+              "liczbaDawek": "2-4",
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "dzieci": false,
+              "ciaza": false,
+              "cena": 295,
+              "cenaPoRefundacji": null,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/synflorix-epar-product-information_pl.pdf",
+                "tekst": "Czynne uodparnianie przeciwko chorobie inwazyjnej, zapaleniu płuc oraz ostremu zapaleniu ucha środkowego wywoływanym przez Streptococcus pneumoniae u niemowląt i dzieci w wieku od ukończenia 6. tygodnia życia do ukończenia 5 lat. Informacje na temat zapobiegania zakażeniom wywoływanym przez określone serotypy pneumokokowe przedstawiono w punktach 4.4 i 5.1.\nSchemat stosowania szczepionki Synflorix należy ustalić zgodnie z lokalnymi zaleceniami, z uwzględnieniem wpływu chorób wywoływanych przez pneumokoki w różnych grupach wiekowych, jak również zmienności danych epidemiologicznych na różnych obszarach geograficznych.",
+                "tytul": "Pneumokoki – od 6. tyg. do 5 r.ż."
+              }
+            }
+          ]
+        },
+        {
+          "id": "rsv",
+          "nazwa": "RSV",
+          "patogen": "RSV",
+          "leki": [
+            {
+              "nazwa": "Abrysvo",
+              "producent": "pfizer",
+              "rodzaj": "martwa",
+              "wskazaniaKliniczne": "≥ 60 r.ż.\nciąża: 24-36 t.c.",
+              "schemat": "1x",
+              "liczbaDawek": "1",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    4,
+                    5
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "dzieci": false,
+              "ciaza": true,
+              "cena": 820,
+              "cenaPoRefundacji": 410,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/abrysvo-epar-product-information_pl.pdf",
+                "tekst": "Szczepionka Abrysvo jest wskazana do:\n- czynnego uodparniania kobiet w ciąży w celu ochrony niemowląt od urodzenia do 6 miesiąca życia przed chorobami dolnych dróg oddechowych wywoływanymi przez syncytialny wirus oddechowy (ang. respiratory syncytial virus, RSV). Patrz punkty 4.2 i 5.1.\n- czynnego uodparniania osób w wieku 18 lat i starszych przeciwko chorobom dolnych dróg oddechowych wywoływanym przez RSV.\nSzczepionkę tę należy stosować zgodnie z oficjalnymi zaleceniami.",
+                "tytul": "RSV – kobiety w ciąży (ochrona niemowlęcia) oraz dorośli ≥18 lat"
+              }
+            },
+            {
+              "nazwa": "Arexvy",
+              "producent": "gsk",
+              "rodzaj": "martwa",
+              "wskazaniaKliniczne": "≥ 60 r.ż.",
+              "schemat": "1x",
+              "liczbaDawek": "1",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    4
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "dzieci": false,
+              "ciaza": false,
+              "cena": 820,
+              "cenaPoRefundacji": 410,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/arexvy-epar-product-information_pl.pdf",
+                "tekst": "Szczepionka Arexvy jest wskazana do czynnego uodparniania w celu zapobiegania chorobie dolnych dróg oddechowych wywoływanej przez syncytialny wirus oddechowy (RSV) u osób dorosłych w wieku 18 lat i starszych.\nSzczepionkę tę należy stosować zgodnie z oficjalnymi zaleceniami."
+              }
+            }
+          ]
+        },
+        {
+          "id": "rsv-ab",
+          "nazwa": "RSV Ab",
+          "patogen": "RSV Ab",
+          "leki": [
+            {
+              "nazwa": "Beyfortus",
+              "producent": "sanofi",
+              "rodzaj": "martwa",
+              "wskazaniaKliniczne": null,
+              "schemat": null,
+              "liczbaDawek": null,
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "dzieci": false,
+              "ciaza": false,
+              "cena": 2130,
+              "cenaPoRefundacji": null,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/beyfortus-epar-product-information_pl.pdf",
+                "tekst": "Beyfortus jest wskazany w zapobieganiu chorobie dolnych dróg oddechowych wywołanej przez syncytialny wirus oddechowy (ang. respiratory syncytial virus, RSV) u:\n- Noworodków i niemowląt w pierwszym dla nich sezonie występowania zakażeń RSV.\n- Dzieci do ukończenia 24. miesiąca życia, które pozostają narażone na ciężką chorobę wywołaną przez RSV w drugim dla nich sezonie występowania zakażeń RSV (patrz punkt 5.1).\nProdukt leczniczy Beyfortus należy stosować zgodnie z oficjalnymi zaleceniami.",
+                "tytul": "RSV – noworodki i niemowlęta w 1. sezonie; dzieci do 24 mies. zagrożone w 2. sezonie"
+              }
+            },
+            {
+              "nazwa": "Synagis",
+              "producent": "astrazeneca",
+              "rodzaj": "martwa",
+              "wskazaniaKliniczne": null,
+              "schemat": null,
+              "liczbaDawek": null,
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "dzieci": false,
+              "ciaza": false,
+              "cena": 2080,
+              "cenaPoRefundacji": null,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/synagis-epar-product-information_pl.pdf",
+                "tekst": "Synagis jest wskazany w zapobieganiu ciężkiej chorobie dolnych dróg oddechowych, wymagającej hospitalizacji i wywołanej przez syncytialny wirus oddechowy (ang. respiratory syncytial virus, RSV) u dzieci z dużym zagrożeniem chorobą wywołaną przez RSV:\n- u dzieci urodzonych w 35. tygodniu ciąży lub wcześniej i w wieku poniżej 6 miesięcy na początku sezonu występowania zakażeń RSV,\n- u dzieci poniżej 2. roku życia wymagających leczenia z powodu dysplazji oskrzelowo-płucnej w okresie poprzednich 6 miesięcy,\n- u dzieci poniżej 2. roku życia z istotną hemodynamicznie, wrodzoną wadą serca.",
+                "tytul": "RSV – dzieci z dużym ryzykiem (wcześniaki, dysplazja oskrzelowo-płucna, wady serca)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kzm",
+          "nazwa": "KZM",
+          "patogen": "KZM",
+          "leki": [
+            {
+              "nazwa": "FSME-IMMUN",
+              "producent": "pfizer",
+              "rodzaj": "martwa",
+              "wskazaniaKliniczne": "≥ 16 r.ż.",
+              "schemat": "0, 1-3, +5-12 M; + 3 L; +5 L …",
+              "liczbaDawek": "3+",
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "dzieci": false,
+              "ciaza": false,
+              "cena": 190,
+              "cenaPoRefundacji": null,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/16072/characteristic",
+                "tekst": "FSME-IMMUN 0,5 ml jest wskazana do czynnego (profilaktycznego) uodporniania osób w wieku 16 lat i starszych przeciw kleszczowemu zapaleniu mózgu.\nFSME-IMMUN 0,5 ml należy stosować zgodnie z oficjalnymi zaleceniami dotyczącymi wskazań oraz terminu wykonania szczepienia przeciw kleszczowemu zapaleniu mózgu."
+              }
+            },
+            {
+              "nazwa": "Encepur Adults",
+              "producent": "bavarian-nordic",
+              "rodzaj": "martwa",
+              "wskazaniaKliniczne": "≥ 12 r.ż.",
+              "schemat": "0, 1-3, +5-12 M; + 3 L; +5 L …",
+              "liczbaDawek": "3+",
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "dzieci": false,
+              "ciaza": false,
+              "cena": 135,
+              "cenaPoRefundacji": null,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19267/characteristic",
+                "tekst": "Czynne uodpornienie przeciw kleszczowemu zapaleniu opon mózgowo-rdzeniowych i mózgu u młodzieży w wieku od 12 lat i dorosłych. Chorobę wywołuje wirus przenoszony przez kleszcze.\nWskazaniami do szczepienia objęte są osoby przebywające czasowo lub stale na terenach endemicznych dla kleszczowego zapalenia opon mózgowo-rdzeniowych i mózgu."
+              }
+            }
+          ]
+        },
+        {
+          "id": "menb",
+          "nazwa": "MenB",
+          "patogen": "MenB",
+          "leki": [
+            {
+              "nazwa": "Bexsero",
+              "producent": "gsk",
+              "rodzaj": "martwa",
+              "wskazaniaKliniczne": "≥ 2 m.ż.",
+              "schemat": "≥ 2 r.ż. 0, 1 M",
+              "liczbaDawek": "2",
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "dzieci": false,
+              "ciaza": false,
+              "cena": 495,
+              "cenaPoRefundacji": null,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/bexsero-epar-product-information_pl.pdf",
+                "tekst": "Szczepionka Bexsero jest wskazana do czynnego uodparniania osób w wieku 2 miesięcy i starszych przeciw inwazyjnej chorobie meningokokowej wywoływanej przez Neisseria meningitidis grupy B.\nPrzy szczepieniu należy rozważyć wpływ chorób inwazyjnych w różnych grupach wiekowych oraz zróżnicowanie antygenowe szczepów z grupy B występujących w różnych obszarach geograficznych.\nInformacje na temat ochrony przeciw poszczególnym szczepom grupy B, patrz punkt 5.1.\nTę szczepionkę należy stosować zgodnie z oficjalnymi zaleceniami.",
+                "tytul": "MenB – od 2. miesiąca życia"
+              }
+            }
+          ]
+        },
+        {
+          "id": "menacwy",
+          "nazwa": "MenACWY",
+          "patogen": "MenACWY",
+          "leki": [
+            {
+              "nazwa": "Nimenrix",
+              "producent": "pfizer",
+              "rodzaj": "martwa",
+              "wskazaniaKliniczne": "≥ 6 t.ż.",
+              "schemat": "≥ 1 r.ż. 1 dawka",
+              "liczbaDawek": "1",
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "dzieci": false,
+              "ciaza": false,
+              "cena": 256,
+              "cenaPoRefundacji": null,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/nimenrix-epar-product-information_pl.pdf",
+                "tekst": "Szczepionka Nimenrix jest wskazana do czynnego uodparnianie osób w wieku od 6 tygodni przeciwko inwazyjnej chorobie meningokokowej wywoływanej przez Neisseria meningitidis grup A, C, W-135 i Y."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dzieci",
+      "nazwa": "Sczepienia dzieci",
+      "skrot": "Dzieci",
+      "typ": "mono",
+      "wskazania": [],
+      "substancje": []
+    }
+  ],
+  "sciagi": [
+    {
+      "tytul": "Refundacja Shingrix",
+      "podtytul": "Kryteria refundacyjne szczepionki przeciw półpaścowi",
+      "kolumny": [
+        "Wskazanie refundacyjne",
+        "Przykładowe jednostki chorobowe wraz z kodem ICD-10"
+      ],
+      "wiersze": [
+        [
+          "Przewlekła choroba serca",
+          "**I05–I09** Przewlekła choroba reumatyczna serca\n**I11** Nadciśnieniowa choroba serca wraz z kodami rozszerzającymi\n**I13** Nadciśnieniowa choroba serca i nerek wraz z kodami rozszerzającymi\n**I25** Przewlekła choroba niedokrwienna serca wraz z kodami rozszerzającymi\n**I42** Kardiomiopatia wraz z kodami rozszerzającymi\n**I50** Niewydolność serca wraz z kodami rozszerzającymi\n**I51.5** Zwyrodnienie mięśnia sercowego\n**I51.7** Powiększenie serca\n**Z95** Obecność wszczepów i przeszczepów serca i naczyń krwionośnych wraz z kodami rozszerzającymi\n**I31.0** Przewlekłe zarostowe zapalenie osierdzia\n**I31.1** Przewlekłe zaciskające zapalenie osierdzia\n**I48** Migotanie i trzepotanie przedsionków\na także, o ile spełniają warunek zwiększonego ryzyka zachorowania na półpasiec:\n**I34–I37** Niereumatyczne choroby zastawek serca\n**I49** Inne zaburzenia rytmu serca\n**I51** Choroby serca niedokładnie określone i powikłania chorób serca"
+        ],
+        [
+          "Przewlekła niewydolność nerek",
+          "**N18** Przewlekła niewydolność nerek\n**I12.0** Nadciśnieniowa choroba nerek z niewydolnością nerek\n**N04** Zespół nerczycowy\n**Q61** Wielotorbielowatość nerek\n**N03** Przewlekłe kłębuszkowe zapalenie nerek\nWskaźnikiem przewlekłej niewydolności nerek jest zmniejszona wartość GFR (<90 ml/min/1,73 m²), zatem niezależnie od przyczyny będzie to spełnienie kryterium"
+        ],
+        [
+          "Przewlekła choroba płuc",
+          "**J41** Przewlekłe zapalenie oskrzeli\n**J42** Przewlekłe zapalenie oskrzeli nieokreślone\n**J43** Rozedma płuc\n**J45** Astma\n**J46** Stan astmatyczny\n**J47** Rozstrzenie oskrzeli"
+        ],
+        [
+          "Cukrzyca",
+          "**E10** Cukrzyca insulinozależna\n**E11** Cukrzyca insulinoniezależna\n**E12** Cukrzyca związana z niedożywieniem\n**E13** Inne określone postacie cukrzycy\n**E14** Cukrzyca nieokreślona"
+        ],
+        [
+          "Wrodzone lub nabyte niedobory odporności",
+          "**D80–D89** Zaburzenia układu odpornościowego"
+        ],
+        [
+          "Uogólniona choroba nowotworowa",
+          "Zmiany o mnogim umiejscowieniu, np.:\n**C13.8** Zmiana przekraczająca granice jednego umiejscowienia w obrębie części krtaniowej gardła\n**C16.8** Zmiana przekraczająca granice jednego umiejscowienia w obrębie żołądka\n**C18.8** Zmiana przekraczająca granice jednego umiejscowienia w obrębie jelita grubego\n**C39.8** Zmiana przekraczająca granice jednego umiejscowienia w obrębie układu oddechowego i narządów klatki piersiowej\n**C44.8** Zmiana przekraczająca granice jednego umiejscowienia na skórze\n**C53.8** Zmiana przekraczająca granice jednego umiejscowienia w obrębie szyjki macicy\n**C63.8** Zmiana przekraczająca granice jednego umiejscowienia w obrębie męskich narządów płciowych\n**C78** Wtórny nowotwór złośliwy układu oddechowego i pokarmowego wraz z kodami rozszerzającymi"
+        ],
+        [
+          "Zakażenie wirusem HIV",
+          "**B20–B24** Choroba wywołana przez wirus HIV\n**Z21** Bezobjawowy stan zakażenia HIV"
+        ],
+        [
+          "Ziarnica złośliwa (choroba Hodgkina)",
+          "**C81** Ziarnica złośliwa"
+        ],
+        [
+          "Immunosupresja jatrogenna",
+          "Leczenie cytostatyczne (np. cyklofosfamid, chlorambucyl) i naświetlania w chorobach nowotworowych\nGlikokortykosteroidy w dawce >2 mg/kg mc. lub >20 mg/24 h przez >2 tyg. (w przeliczeniu na prednizon)\nLeki przeciwreumatyczne modyfikujące przebieg choroby (DMARDs), np. metotreksat, mykofenolan mofetylu, leflunomid, oraz leki biologiczne o działaniu immunosupresyjnym, np. okrelizumab, alemtuzumab\nLeki zapobiegające odrzuceniu przeszczepu, np. cyklosporyna"
+        ],
+        [
+          "Białaczka",
+          "**C91** Białaczka limfatyczna\n**C92** Białaczka szpikowa\n**C93** Białaczka monocytowa\n**C94** Inne białaczki określonego rodzaju komórek\n**C95** Białaczka z komórek nieokreślonego rodzaju"
+        ],
+        [
+          "Szpiczak mnogi",
+          "**C90** Szpiczak mnogi i nowotwory złośliwe o komórkach plazmatycznych"
+        ],
+        [
+          "Stan po przeszczepieniu narządu miąższowego",
+          "**Z94** Stan po przeszczepieniu narządu lub tkanki"
+        ],
+        [
+          "Reumatoidalne zapalenie stawów",
+          "**M05** Reumatoidalne zapalenie stawów"
+        ],
+        [
+          "Łuszczyca i łuszczycowe zapalenie stawów",
+          "**L40** Łuszczyca\n**L40.5** Łuszczycowe zapalenie stawów"
+        ],
+        [
+          "Nieswoiste zapalenie jelit",
+          "**K50** Choroba Leśniowskiego-Crohna\n**K51** Wrzodziejące zapalenie jelita grubego"
+        ],
+        [
+          "Zesztywniające zapalenie stawów kręgosłupa",
+          "**M45** Zesztywniające zapalenie stawów kręgosłupa"
+        ],
+        [
+          "Stwardnienie rozsiane",
+          "**G35** Stwardnienie rozsiane"
+        ],
+        [
+          "Toczeń rumieniowaty układowy",
+          "**M32** Toczeń rumieniowaty układowy"
+        ]
+      ],
+      "uwagi": "Proponowane wskazania do 50% refundacji rekombinowanej szczepionki przeciwko półpaścowi (Shingrix) po ukończeniu 65. roku życia z grupy zwiększonego ryzyka półpaśca.\nOpracowano na podstawie 1. i 3. pozycji piśmiennictwa.\nGFR – wskaźnik przesączania kłębuszkowego."
+    }
+  ],
+  "narzedzia": [
+    {
+      "id": "wiek-ciazowy",
+      "tytul": "Wiek ciążowy",
+      "opis": "Tydzień i dzień ciąży z terminu porodu (USG), trymestr oraz okna szczepień w ciąży",
+      "zrodlo": "ChPL Abrysvo (EMA), informacje PSSE o bezpłatnym szczepieniu przeciw krztuścowi kobiet w ciąży (gov.pl), Medycyna Praktyczna, grudzień 2026 r."
+    },
+    {
+      "id": "kalendarz-doroslych",
+      "tytul": "Kalendarz szczepień dorosłych",
+      "opis": "Szczepienia zalecane w zależności od wieku pacjenta (19–26, 27–49, 50–59, 60–64, 65+), z przypisami o grupach ryzyka",
+      "zrodlo": "Kalendarz szczepień dorosłych PTMR i Fundacji My Pacjenci (Komunikat GIS o PSO na 2024 r., Tomasiewicz 2020, szczepienia.pzh.gov.pl, ChPL, CDC) oraz kalendarz szczepienia.info (Narodowy Program Zdrowia 2021–2025, Ministerstwo Zdrowia), grudzień 2026 r."
+    }
+  ]
+}

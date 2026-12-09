@@ -1,0 +1,1596 @@
+{
+  "id": "leki-hipolipemizujace",
+  "nazwa": "Normolipemizujące",
+  "skrot": "Lipidy",
+  "grupy": [
+    {
+      "id": "statyny",
+      "nazwa": "Statyny",
+      "skrot": "Statyny",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Dyslipidemia",
+            "Prewencja sercowo-naczyniowa"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "atorwastatyna",
+          "nazwa": "Atorwastatyna",
+          "dawkowanie": "10 – 80 mg 1 × dz.",
+          "nerki": {
+            "korekta": "nie"
+          },
+          "leki": [
+            {
+              "nazwa": "Apo-Atorva",
+              "producent": "aurovitas",
+              "dawki": [
+                "10 mg",
+                "20 mg",
+                "30 mg",
+                "40 mg",
+                "60 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 10,
+                "max": 32
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22885/characteristic",
+                "tekst": "**Hipercholesterolemia**\nApo-Atorva jest stosowana jako uzupełnienie leczenia dietetycznego w celu obniżenia podwyższonego stężenia całkowitego cholesterolu, cholesterolu LDL, apolipoproteiny B i triglicerydów u dorosłych, młodzieży oraz dzieci w wieku 10 lat lub starszych z hipercholesterolemią pierwotną, w tym heterozygotyczną hipercholesterolemią rodzinną lub z hiperlipidemią złożoną (mieszaną) (odpowiadającą hiperlipidemii typu IIa i IIb wg klasyfikacji Fredrickson'a) w przypadku niewystarczającej odpowiedzi na stosowanie diety i innych niefarmakologicznych metod leczenia.\nApo-Atorva jest również stosowana w celu obniżenia stężenia cholesterolu całkowitego i cholesterolu-LDL u dorosłych z homozygotyczną postacią rodzinnej hipercholesterolemii jako terapia dodana do innych sposobów terapii hipolipemizującej (np. afereza cholesterolu-LDL) lub wtedy, gdy taka terapia jest niedostępna.\n**Zapobieganie chorobom sercowo-naczyniowym**\nZapobieganie zdarzeniom sercowo-naczyniowym u pacjentów, u których ryzyko pierwszego zdarzenia sercowo-naczyniowego oceniane jest jako duże, wraz z działaniami mającymi na celu redukcję innych czynników ryzyka (patrz punkt 5.1).",
+                "tytul": "hipercholesterolemia; hiperlipidemia mieszana; HoFH; prewencja SN"
+              }
+            },
+            {
+              "nazwa": "Atoris",
+              "producent": "krka",
+              "dawki": [
+                "10 mg",
+                "20 mg",
+                "30 mg",
+                "40 mg",
+                "60 mg",
+                "80 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 10,
+                "max": 51
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/11340/characteristic",
+                "tekst": "**Hipercholesterolemia**\nAtoris jest stosowany jako uzupełnienie leczenia dietetycznego w celu obniżenia podwyższonego stężenia całkowitego cholesterolu, cholesterolu LDL, apolipoproteiny B i triglicerydów u dorosłych, młodzieży oraz dzieci w wieku 10 lat lub starszych z hipercholesterolemią pierwotną, w tym heterozygotyczną hipercholesterolemią rodzinną, lub z hiperlipidemią złożoną (mieszaną) (odpowiadającą hiperlipidemii typu IIa i IIb wg klasyfikacji Fredrickson’a) w przypadku niewystarczającej odpowiedzi na stosowanie diety i innych niefarmakologicznych metod leczenia.\nAtoris jest również stosowany w celu obniżenia stężenia cholesterolu całkowitego i cholesterolu-LDL u dorosłych z homozygotyczną postacią rodzinnej hipercholesterolemii jako terapia dodana do innych sposobów terapii hipolipemizującej (np. afereza cholesterolu-LDL) lub wtedy, gdy taka terapia jest niedostępna.\n**Zapobieganie chorobom sercowo-naczyniowym**\nZapobieganie zdarzeniom sercowo-naczyniowym u dorosłych, u których ryzyko pierwszego oraz kolejnego zdarzenia sercowo-naczyniowego oceniane jest jako duże, wraz z działaniami mającymi na celu redukcję innych czynników ryzyka (patrz punkt 5.1).",
+                "tytul": "hipercholesterolemia; hiperlipidemia mieszana; HoFH; prewencja SN"
+              }
+            },
+            {
+              "nazwa": "Atorvasterol",
+              "producent": "polpharma",
+              "dawki": [
+                "10 mg",
+                "20 mg",
+                "40 mg",
+                "80 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 10,
+                "max": 38
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/18106/characteristic",
+                "tekst": "**Hipercholesterolemia**\nAtorvasterol jest stosowany jako uzupełnienie leczenia dietetycznego w celu obniżenia podwyższonego stężenia całkowitego cholesterolu, cholesterolu LDL, apolipoproteiny B i triglicerydów u dorosłych, młodzieży oraz dzieci w wieku 10 lat lub starszych z hipercholesterolemią pierwotną, w tym heterozygotyczną hipercholesterolemią rodzinną, lub z hiperlipidemią złożoną (mieszaną) (odpowiadającą hiperlipidemii typu IIa i IIb wg klasyfikacji Fredrickson’a) w przypadku niewystarczającej odpowiedzi na stosowanie diety i innych niefarmakologicznych metod leczenia.\nAtorvasterol jest również stosowany w celu zmniejszenia stężenia cholesterolu całkowitego i cholesterolu-LDL u dorosłych z homozygotyczną postacią rodzinnej hipercholesterolemii jako terapia dodana do innych sposobów terapii hipolipemizującej (np. afereza cholesterolu-LDL) lub wtedy, gdy taka terapia jest niedostępna.\n**Zapobieganie chorobom sercowo-naczyniowym**\nZapobieganie zdarzeniom sercowo-naczyniowym u dorosłych, u których ryzyko pierwszego oraz kolejnego zdarzenia sercowo-naczyniowego oceniane jest jako duże, wraz z działaniami mającymi na celu redukcję innych czynników ryzyka (patrz punkt 5.1).",
+                "tytul": "hipercholesterolemia; hiperlipidemia mieszana; HoFH; prewencja SN"
+              }
+            },
+            {
+              "nazwa": "Atorvox",
+              "producent": "teva",
+              "dawki": [
+                "10 mg",
+                "20 mg",
+                "40 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 8,
+                "max": 15
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47008/characteristic",
+                "tekst": "**Hipercholesterolemia**\nAtorvox jest stosowany jako uzupełnienie leczenia dietetycznego w celu obniżenia podwyższonego stężenia całkowitego cholesterolu, cholesterolu LDL, apolipoproteiny B i triglicerydów u dorosłych, młodzieży oraz dzieci w wieku 10 lat lub starszych z hipercholesterolemią pierwotną, w tym heterozygotyczną hipercholesterolemią rodzinną, lub z hiperlipidemią złożoną (mieszaną) (odpowiadającą hiperlipidemii typu IIa i IIb wg klasyfikacji Fredrickson’a) w przypadku niewystarczającej odpowiedzi na stosowanie diety i innych niefarmakologicznych metod leczenia.\nAtorvox jest również stosowany w celu obniżenia stężenia cholesterolu całkowitego i cholesterolu-LDL u dorosłych z homozygotyczną postacią rodzinnej hipercholesterolemii jako terapia dodana do innych sposobów terapii hipolipemizującej (np. afereza cholesterolu-LDL) lub wtedy, gdy taka terapia jest niedostępna.\n**Zapobieganie chorobom sercowo-naczyniowym**\nZapobieganie zdarzeniom sercowo-naczyniowym u dorosłych, u których ryzyko pierwszego zdarzenia sercowo-naczyniowego oceniane jest jako duże, wraz z działaniami mającymi na celu redukcję innych czynników ryzyka (patrz punkt 5.1).",
+                "tytul": "hipercholesterolemia; hiperlipidemia mieszana; HoFH; prewencja SN"
+              }
+            },
+            {
+              "nazwa": "Atrox",
+              "producent": "biofarm",
+              "dawki": [
+                "10 mg",
+                "20 mg",
+                "40 mg",
+                "80 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 10,
+                "max": 41
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/28659/characteristic",
+                "tekst": "**Hipercholesterolemia**\nAtrox jest stosowany jako uzupełnienie leczenia dietetycznego w celu obniżenia podwyższonego stężenia całkowitego cholesterolu, cholesterolu LDL, apolipoproteiny B i triglicerydów u dorosłych, młodzieży oraz dzieci w wieku 10 lat lub starszych z hipercholesterolemią pierwotną, w tym heterozygotyczną hipercholesterolemią rodzinną, lub z hiperlipidemią złożoną (mieszaną) (odpowiadająca typom IIa i IIb wg klasyfikacji Fredricksona) w przypadku niewystarczającej odpowiedzi na stosowanie diety i innych niefarmakologicznych metod leczenia.\nAtrox jest również stosowany w celu obniżenia stężenia cholesterolu całkowitego i cholesterolu-LDL u dorosłych z homozygotyczną postacią rodzinnej hipercholesterolemii jako terapia dodana do innych sposobów terapii hipolipemizującej (np. afereza cholesterolu-LDL) lub wtedy, gdy taka terapia jest niedostępna.\n**Zapobieganie chorobom sercowo-naczyniowym**\nZapobieganie zdarzeniom sercowo-naczyniowym u dorosłych, u których ryzyko pierwszego zdarzenia sercowo-naczyniowego oceniane jest jako duże, wraz z działaniami mającymi na celu redukcję innych czynników ryzyka (patrz punkt 5.1).",
+                "tytul": "hipercholesterolemia; hiperlipidemia mieszana; HoFH; prewencja SN"
+              }
+            },
+            {
+              "nazwa": "Lambrinex",
+              "producent": "s-lab",
+              "dawki": [
+                "10 mg",
+                "20 mg",
+                "40 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 7,
+                "max": 23
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/25550/characteristic",
+                "tekst": "Hipercholesterolemia:\nLambrinex jest stosowany jako uzupełnienie leczenia dietetycznego w celu obniżenia podwyższonego stężenia cholesterolu całkowitego, cholesterolu LDL, apolipoproteiny B i triglicerydów u dorosłych, młodzieży oraz dzieci w wieku 10 lat lub starszych z hipercholesterolemią pierwotną, w tym heterozygotyczną hipercholesterolemią rodzinną lub z hiperlipidemią złożoną (mieszaną) (odpowiadającą hiperlipidemii typu IIa i IIb wg klasyfikacji Fredrickson’a) w przypadku niewystarczającej odpowiedzi na stosowanie diety i innych niefarmakologicznych metod leczenia.\nLambrinex jest również stosowany w celu obniżenia stężenia cholesterolu całkowitego i cholesterolu-LDL u dorosłych z homozygotyczną postacią rodzinnej hipercholesterolemii jako terapia dodana do innych sposobów terapii hipolipemizującej (np. afereza cholesterolu LDL) lub wtedy, gdy taka terapia jest niedostępna.\nZapobieganie chorobom sercowo-naczyniowym:\nZapobieganie zdarzeniom sercowo-naczyniowym u pacjentów dorosłych, u których ryzyko pierwszego zdarzenia sercowo-naczyniowego oceniane jest jako duże, wraz z działaniami mającymi na celu redukcję innych czynników ryzyka (patrz punkt 5.1).",
+                "tytul": "hipercholesterolemia; hiperlipidemia mieszana; HoFH; prewencja SN"
+              }
+            },
+            {
+              "nazwa": "Torvacard",
+              "producent": "zentiva",
+              "dawki": [
+                "10 mg",
+                "20 mg",
+                "40 mg",
+                "80 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 9,
+                "max": 45
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/27396/characteristic",
+                "tekst": "**Hipercholesterolemia**\nTorvacard jest stosowany jako uzupełnienie leczenia dietetycznego w celu obniżenia podwyższonego stężenia cholesterolu całkowitego, cholesterolu LDL, apolipoproteiny B i triglicerydów u dorosłych, młodzieży oraz dzieci w wieku 10 lat lub starszych z pierwotną hipercholesterolemią, w tym heterozygotyczną hipercholesterolemią rodzinną, lub z hiperlipidemią złożoną mieszaną (odpowiadającą hiperlipidemii typu IIa i IIb wg klasyfikacji Fredrickson’a) w przypadku niewystarczającej odpowiedzi na stosowanie diety i innych niefarmakologicznych metod leczenia.\nTorvacard jest również stosowany w celu obniżenia stężenia cholesterolu całkowitego i cholesterolu-LDL u dorosłych z homozygotyczną postacią rodzinnej hipercholesterolemii jako terapia dodana do innych sposobów terapii hipolipemizującej (np. afereza cholesterolu-LDL) lub wtedy, gdy taka terapia jest niedostępna.\n**Zapobieganie chorobom sercowo-naczyniowym**\nZapobieganie zdarzeniom sercowo-naczyniowym u dorosłych pacjentów, u których ryzyko pierwszego zdarzenia sercowo-naczyniowego (patrz punkt 5.1) oceniane jest jako duże, wraz z działaniami mającymi na celu redukcję innych czynników ryzyka.",
+                "tytul": "hipercholesterolemia; hiperlipidemia mieszana; HoFH; prewencja SN"
+              }
+            },
+            {
+              "nazwa": "Tulip",
+              "producent": "sandoz",
+              "dawki": [
+                "10 mg",
+                "20 mg",
+                "40 mg",
+                "80 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 10,
+                "max": 52
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/11411/characteristic",
+                "tekst": "**Hipercholesterolemia**\nTulip jest wskazany jako uzupełnienie diety w celu zmniejszenia podwyższonego stężenia cholesterolu całkowitego, cholesterolu LDL (LDL-C), apolipoproteiny B i triglicerydów u dorosłych, młodzieży i dzieci w wieku 10 lat lub starszych z hipercholesterolemią pierwotną, w tym z hipercholesterolemią rodzinną (wariant heterozygotyczny) lub hiperlipidemią złożoną (mieszaną) (odpowiadającą typom IIa i IIb według klasyfikacji Fredricksona), gdy odpowiedź na stosowanie diety i inne niefarmakologiczne metody leczenia jest niewystarczająca.\nTulip jest również wskazany w celu zmniejszenia stężenia cholesterolu całkowitego i LDL-C 2 PSUSA/00010347/202310 u pacjentów z rodzinną hipercholesterolemią homozygotyczną, jako uzupełnienie innych metod leczenia hipolipemizującego (np. aferezy LDL) lub jeśli takie metody leczenia nie są dostępne.\n**Zapobieganie chorobom układu krążenia**\nZapobieganie zdarzeniom sercowo-naczyniowym u pacjentów, u których ryzyko pierwszego zdarzenia sercowo-naczyniowego jest oceniane jako duże (patrz punkt 5.1), jako uzupełnienie korygowania innych czynników ryzyka.",
+                "tytul": "hipercholesterolemia; hiperlipidemia mieszana; HoFH; prewencja SN"
+              }
+            }
+          ]
+        },
+        {
+          "id": "rozuwastatyna",
+          "nazwa": "Rozuwastatyna",
+          "dawkowanie": "5 – 40 mg 1 × dz.",
+          "nerki": {
+            "korekta": "tak",
+            "opis": "eGFR 30-59 rozpoczynaj od 5 mg\neGFR <30 nie stosuj"
+          },
+          "leki": [
+            {
+              "nazwa": "Romazic",
+              "producent": "polpharma",
+              "dawki": [
+                "5 mg",
+                "10 mg",
+                "15 mg",
+                "20 mg",
+                "30 mg",
+                "40 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 5,
+                "max": 33
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/26230/characteristic",
+                "tekst": "**Leczenie hipercholesterolemii**\nPierwotna hipercholesterolemia u dorosłych, młodzieży i dzieci w wieku 6 lat i starszych (typu IIa, w tym rodzinna heterozygotyczna hipercholesterolemia) lub mieszana dyslipidemia (typu IIb) jako uzupełnienie diety, gdy stosowanie diety i innych niefarmakologicznych sposobów leczenia (np. ćwiczenia fizyczne, zmniejszenie masy ciała) jest niewystarczające.\nRodzinna homozygotyczna hipercholesterolemia u dorosłych, młodzieży i dzieci w wieku 6 lat i starszych jako uzupełnienie diety i innych sposobów leczenia zmniejszającego stężenie lipidów (np. afereza LDL) lub, jeśli inne sposoby leczenia są niewłaściwe.\n**Zapobieganie zdarzeniom sercowo-naczyniowym**\nPierwotna profilaktyka dużych zdarzeń sercowo-naczyniowych u pacjentów z wysokim ryzykiem wystąpienia takiego zdarzenia (patrz punkt 5.1), w połączeniu z działaniami mającymi na celu redukcję pozostałych czynników ryzyka.",
+                "tytul": "hipercholesterolemia; hiperlipidemia mieszana; HoFH; prewencja SN"
+              }
+            },
+            {
+              "nazwa": "Rosutrox",
+              "producent": "biofarm",
+              "dawki": [
+                "5 mg",
+                "10 mg",
+                "20 mg",
+                "40 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 5,
+                "max": 32
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/30381/characteristic",
+                "tekst": "**Leczenie hipercholesterolemii**\nU dorosłych, młodzieży i dzieci w wieku 6 lat i starszych z pierwotną hipercholesterolemią (typu IIa, w tym z rodzinną heterozygotyczną hipercholesterolemią) lub mieszaną dyslipidemią (typu IIb) jako uzupełnienie diety, gdy stosowanie diety i innych niefarmakologicznych sposobów leczenia (np.\nćwiczenia fizyczne, zmniejszenie masy ciała) jest niewystarczające.\nU dorosłych, młodzieży i dzieci w wieku 6 lat i starszych z rodzinną homozygotyczną hipercholesterolemią jako uzupełnienie diety i innych sposobów leczenia zmniejszającego stężenie lipidów (np. afereza LDL) lub jeśli inne sposoby leczenia są niewłaściwe.\n**Zapobieganie zdarzeniom sercowo-naczyniowym**\nZapobieganie dużym zdarzeniom sercowo-naczyniowym u pacjentów z wysokim ryzykiem wystąpienia takiego zdarzenia po raz pierwszy (patrz punkt 5.1), razem z działaniami mającymi na celu redukcję pozostałych czynników ryzyka.",
+                "tytul": "hipercholesterolemia; hiperlipidemia mieszana; HoFH; prewencja SN"
+              }
+            },
+            {
+              "nazwa": "Roswera",
+              "producent": "krka",
+              "dawki": [
+                "5 mg",
+                "10 mg",
+                "15 mg",
+                "20 mg",
+                "30 mg",
+                "40 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 5,
+                "max": 34
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/25308/characteristic",
+                "tekst": "**Leczenie hipercholesterolemii**\nPierwotna hipercholesterolemia u dorosłych, młodzieży i dzieci w wieku 6 lat lub starszych (typu IIa, w tym rodzinna heterozygotyczna hipercholesterolemia) lub mieszana dyslipidemia (typu IIb) - jako leczenie dodatkowe do diety, gdy stosowanie diety i innych niefarmakologicznych sposobów leczenia (np. ćwiczenia fizyczne, zmniejszenie masy ciała) jest niewystarczające.\nDorośli, młodzież i dzieci w wieku 6 lat i starsze z homozygotyczną hipercholesterolemią rodzinną - jako leczenie dodatkowe do diety i innych sposobów leczenia zmniejszającego stężenie lipidów (np.\nafereza LDL) lub, jeśli inne sposoby leczenia są niewłaściwe.\n**Zapobieganie zdarzeniom sercowo-naczyniowym**\nZapobieganie dużym zdarzeniom sercowo-naczyniowym u pacjentów, u których ryzyko pierwszego zdarzenia sercowo-naczyniowego oceniane jest jako duże (patrz punkt 5.1) wraz z działaniami mającymi na celu zmniejszenie innych czynników ryzyka.",
+                "tytul": "hipercholesterolemia; hiperlipidemia mieszana; HoFH; prewencja SN"
+              }
+            },
+            {
+              "nazwa": "Suvardio",
+              "producent": "sandoz",
+              "dawki": [
+                "5 mg",
+                "10 mg",
+                "20 mg",
+                "40 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 5,
+                "max": 31
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22973/characteristic",
+                "tekst": "**Leczenie hipercholesterolemii**\nPierwotna hipercholesterolemia (typu IIa, w tym heterozygotyczna hipercholesterolemia rodzinna) lub mieszana dyslipidemia (typu IIb) u dorosłych, młodzieży i dzieci w wieku 6 lat lub starszych, jako uzupełnienie diety, gdy odpowiedź na stosowanie diety i inne niefarmakologiczne metody leczenia (np. ćwiczenia fizyczne, zmniejszenie masy ciała) jest niewystarczająca.\nU dorosłych, młodzieży i dzieci w wieku 6 lat i starszych z rodzinną homozygotyczną hipercholesterolemią, jako uzupełnienie diety i innych sposobów leczenia hipolipemizującego (np.\naferezy LDL) lub jeśli inne sposoby leczenia są nieodpowiednie.\n**Zapobieganie zdarzeniom sercowo-naczyniowym**\nZapobieganie dużym zdarzeniom sercowo-naczyniowym u pacjentów zaliczanych do grupy wysokiego ryzyka wystąpienia pierwszego zdarzenia sercowo-naczyniowego (patrz punkt 5.1), jako uzupełnienie metod stosowanych w celu skorygowania innych czynników ryzyka.",
+                "tytul": "hipercholesterolemia; hiperlipidemia mieszana; HoFH; prewencja SN"
+              }
+            },
+            {
+              "nazwa": "Zahron",
+              "producent": "adamed",
+              "dawki": [
+                "5 mg",
+                "10 mg",
+                "15 mg",
+                "20 mg",
+                "30 mg",
+                "40 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 5,
+                "max": 31
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/23251/characteristic",
+                "tekst": "**Leczenie hipercholesterolemii**\nU dorosłych, młodzieży i dzieci w wieku 6 lat i starszych z pierwotną hipercholesterolemią (typu IIa, w tym z rodzinną heterozygotyczną hipercholesterolemią) lub mieszaną dyslipidemią (typu IIb) jako uzupełnienie diety, gdy stosowanie diety i innych niefarmakologicznych sposobów leczenia (np.\nćwiczenia fizyczne, zmniejszenie masy ciała) jest niewystarczające.\nU dorosłych, młodzieży i dzieci w wieku 6 lat i starszych z rodzinną homozygotyczną hipercholesterolemią jako uzupełnienie diety i innych sposobów leczenia zmniejszającego stężenie lipidów (np. afereza LDL), lub jeśli inne sposoby leczenia są niewłaściwe.\n**Zapobieganie zdarzeniom sercowo-naczyniowym**\nZapobieganie dużym zdarzeniom sercowo-naczyniowym u pacjentów z wysokim ryzykiem wystąpienia takiego zdarzenia po raz pierwszy (patrz punkt 5.1.), razem z działaniami mającymi na celu redukcję pozostałych czynników ryzyka.",
+                "tytul": "hipercholesterolemia; hiperlipidemia mieszana; HoFH; prewencja SN"
+              }
+            },
+            {
+              "nazwa": "Zaranta",
+              "producent": "gedeon-richter",
+              "dawki": [
+                "5 mg",
+                "10 mg",
+                "15 mg",
+                "20 mg",
+                "30 mg",
+                "40 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 9,
+                "max": 31
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22625/characteristic",
+                "tekst": "**Leczenie hipercholesterolemii**\nPierwotna hipercholesterolemia u dorosłych, młodzieży i dzieci w wieku 6 lat i starszych (typu IIa, w tym heterozygotyczna hipercholestrolemia rodzinna) lub mieszana dyslipidemia (typu IIb) jako leczenie dodatkowe do diety, gdy stosowanie diety i innych niefarmakologicznych sposobów leczenia (np. ćwiczenia fizyczne, zmniejszenie masy ciała) jest niewystarczające.\nRodzinna homozygotyczna hipercholesterolemia u dorosłych, młodzieży i dzieci w wieku 6 lat i starszych jako leczenie dodatkowe do diety i innych sposobów leczenia zmniejszającego stężenie lipidów (np. afereza LDL) lub jeśli inne sposoby leczenia są niewłaściwe.\n**Zapobieganie zdarzeniom sercowo-naczyniowym**\nZapobieganie dużym zdarzeniom sercowo-naczyniowym u pacjentów z wysokim ryzykiem wystąpienia takiego zdarzenia po raz pierwszy (patrz punkt 5.1), jako dodatek do działań mających na celu redukcję pozostałych czynników ryzyka.",
+                "tytul": "hipercholesterolemia; hiperlipidemia mieszana; HoFH; prewencja SN"
+              }
+            }
+          ]
+        },
+        {
+          "id": "lowastatyna",
+          "nazwa": "Lowastatyna",
+          "dawkowanie": "20 – 80 mg 1 × dz.",
+          "nerki": {
+            "korekta": "nie"
+          },
+          "leki": [
+            {
+              "nazwa": "Liprox",
+              "producent": "biofarm",
+              "dawki": [
+                "20 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 15,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/24661/characteristic",
+                "tekst": "- w pierwotnej hipercholesterolemii (typu II a i II b), jednocześnie z odpowiednią dietą w celu zmniejszenia stężenia cholesterolu całkowitego i cholesterolu LDL u pacjentów, u których leczenie dietą lub innymi metodami nie było wystarczająco skuteczne, - w miażdżycy tętnic wieńcowych u pacjentów ze zwiększonym stężeniem cholesterolu w surowicy, u których stosowanie diety lub innych metod nie było wystarczająco skuteczne.\nTerapia lowastatyną nie zwalnia z obowiązku przestrzegania diety ubogiej w cholesterol.",
+                "tytul": "hipercholesterolemia"
+              }
+            },
+            {
+              "nazwa": "Lovasterol",
+              "producent": "polpharma",
+              "dawki": [
+                "20 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 15,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/9694/characteristic",
+                "tekst": "- Leczenie pierwotnej hipercholesterolemii (hiperlipoproteinemia typu IIa i IIb) u pacjentów, u których dieta z ograniczoną ilością nasyconych tłuszczów i cholesterolu oraz inne niefarmakologiczne metody leczenia nie były skuteczne.\n- Spowolnienie rozwoju miażdżycy naczyń wieńcowych u pacjentów z chorobą wieńcową w kompleksowym leczeniu zmierzającym do zmniejszenia stężenia całkowitego cholesterolu i cholesterolu LDL.\nProdukt leczniczy należy stosować z zachowaniem diety.",
+                "tytul": "hipercholesterolemia"
+              }
+            }
+          ]
+        },
+        {
+          "id": "pitawastatyna",
+          "nazwa": "Pitawastatyna",
+          "dawkowanie": "1 – 4 mg 1 × dz.",
+          "nerki": {
+            "korekta": "tak",
+            "opis": "Ostrożność przy eGFR <60"
+          },
+          "leki": [
+            {
+              "nazwa": "Pitamet",
+              "producent": "teva",
+              "dawki": [
+                "2 mg",
+                "4 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 28,
+                "max": 41
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42472/characteristic",
+                "tekst": "Produkt leczniczy PITAMET jest wskazany do stosowania w celu obniżenia podwyższonego stężenia całkowitego cholesterolu (TC) oraz cholesterolu LDL (LDL-C) u dorosłych, młodzieży i dzieci w wieku od 6 lat lub starszych z pierwotną hipercholesterolemią, łącznie z pacjentami z rodzinną heterozygotyczną hipercholesterolemią oraz współwystępującą (mieszaną) dyslipidemią w sytuacji, gdy stosowana dieta oraz inne metody niefarmakologiczne są niewystarczające.",
+                "tytul": "hipercholesterolemia; hiperlipidemia mieszana"
+              }
+            }
+          ]
+        },
+        {
+          "id": "simwastatyna",
+          "nazwa": "Simwastatyna",
+          "dawkowanie": "5 – 40 mg 1 × dz.",
+          "nerki": {
+            "korekta": "tak",
+            "opis": "Przy eGFR <30 preferuj do 10 mg"
+          },
+          "leki": [
+            {
+              "nazwa": "Simvacard",
+              "producent": "zentiva",
+              "dawki": [
+                "10 mg",
+                "20 mg",
+                "40 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 6,
+                "max": 21
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19854/characteristic",
+                "tekst": "**Hipercholesterolemia**\nLeczenie pierwotnej hipercholesterolemii lub mieszanej dyslipidemii, jako uzupełnienie diety, kiedy reakcja na dietę lub inne niefarmakologiczne metody leczenia (np. ćwiczenia fizyczne, zmniejszenie masy ciała) jest niewystarczająca.\nLeczenie homozygotycznej hipercholesterolemii rodzinnej jako uzupełnienie diety i innego leczenia obniżającego stężenie lipidów (np. afereza LDL) lub jeśli takie leczenie jest niewłaściwe lub niedostępne.\nZapobieganie zdarzeniom ze strony układu sercowo-naczyniowego Zmniejszenie zachorowań i umieralności na choroby układu sercowo-naczyniowego u pacjentów z jawną miażdżycą naczyń serca lub cukrzycą, z prawidłowym lub podwyższonym stężeniem cholesterolu, jako leczenie wspomagające, mające na celu skorygowanie innych czynników ryzyka lub uzupełnienie innej terapii zapobiegającej chorobom serca (patrz punkt 5.1)",
+                "tytul": "hipercholesterolemia; hiperlipidemia mieszana; HoFH; prewencja SN"
+              }
+            },
+            {
+              "nazwa": "Simvasterol",
+              "producent": "polpharma",
+              "dawki": [
+                "10 mg",
+                "20 mg",
+                "40 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 8,
+                "max": 27
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10706/characteristic",
+                "tekst": "**Hipercholesterolemia**\nLeczenie pierwotnej hipercholesterolemii lub mieszanej dyslipidemii, jako uzupełnienie diety, kiedy reakcja na dietę lub inne niefarmakologiczne leczenie (np. ćwiczenia fizyczne, zmniejszenie masy ciała) jest niewystarczająca.\nLeczenie homozygotycznej hipercholesterolemii rodzinnej jako uzupełnienie diety i innego leczenia obniżającego stężenie lipidów (np. afereza LDL) lub jeśli takie leczenie jest niewłaściwe, lub niedostępne.\nZapobieganie zdarzeniom ze strony układu sercowo-naczyniowego Zmniejszenie zachorowań i umieralności na choroby układu sercowo-naczyniowego u pacjentów z jawną miażdżycą naczyń serca lub cukrzycą, z prawidłowym lub podwyższonym stężeniem cholesterolu, jako leczenie wspomagające, mające na celu skorygowanie innych czynników ryzyka lub uzupełnienie innej terapii zapobiegającej chorobom serca (patrz punkt 5.1).",
+                "tytul": "hipercholesterolemia; hiperlipidemia mieszana; HoFH; prewencja SN"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ezetymib",
+      "nazwa": "Inhibitory wchłaniania cholesterolu",
+      "skrot": "Ezetymib",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Ze statyną lub nietolerancja ≥2 statyn; ryzyko SN ≥ duże",
+          "tekst": "Leczenie uzupełniające w trakcie leczenia statyną lub włączane jednocześnie ze statyną albo leczenie w przypadku stwierdzenia nietolerancji co najmniej 2 statyn – jednej w najmniejszej początkowej dawce na dobę i drugiej w dowolnej dostępnej dawce przez okres leczenia nie krótszy niż 3 miesiące, w celu zapobiegania zdarzeniom sercowo-naczyniowym u pacjentów, u których ryzyko pierwszego lub kolejnego zdarzenia sercowo-naczyniowego oceniane jest jako co najmniej duże, wraz z działaniami mającymi na celu redukcję innych czynników ryzyka.",
+          "tagi": [
+            "Dyslipidemia",
+            "Prewencja sercowo-naczyniowa"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "ezetymib",
+          "nazwa": "Ezetymib",
+          "dawkowanie": "10 mg 1 × dz.",
+          "nerki": {
+            "korekta": "nie"
+          },
+          "leki": [
+            {
+              "nazwa": "Etibax",
+              "producent": "ranbaxy",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 13,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/40302/characteristic",
+                "tekst": "**Hipercholesterolemia pierwotna**\nEtibax podawany w skojarzeniu z inhibitorem reduktazy HMG-CoA (statyną) jest wskazany do stosowania jako produkt leczniczy wspomagający wraz z dietą u pacjentów z pierwotną hipercholesterolemią (heterozygotyczną rodzinną lub nierodzinną), u których nie jest możliwe odpowiednie zmniejszenie stężenia lipidów przy zastosowaniu samej statyny.\nEtibax w monoterapii jest wskazany do stosowania jako produkt leczniczy wspomagający wraz z dietą u pacjentów z pierwotną hipercholesterolemią (heterozygotyczną rodzinną lub nierodzinną), u których stosowanie statyny jest niewskazane lub lek ten nie jest tolerowany.\nZapobieganie wystąpieniu incydentów sercowo-naczyniowych Etibax podawany dodatkowo u pacjentów wcześniej leczonych statyną lub włączany do leczenia jednocześnie ze statyną jest wskazany do stosowania, w celu zmniejszenia ryzyka wystąpienia incydentów sercowo-naczyniowych (patrz punkt 5.1) u pacjentów z chorobą wieńcową (ang. CHD, Coronary Heart Disease) i ostrym zespołem wieńcowym w wywiadzie (ang. ACS, Acute Coronary Syndrome).\n**Homozygotyczna hipercholesterolemia rodzinna**\nEtibax w skojarzeniu ze statyną jest wskazany do stosowania jako produkt leczniczy wspomagający wraz z dietą u pacjentów z homozygotyczną hipercholesterolemią rodzinną.\nU pacjentów mogą być również stosowane dodatkowe metody leczenia (np. afereza LDL).\nHomozygotyczna sitosterolemia (Phytosterolemia) Ezetymib jest wskazany do stosowania jako produkt leczniczy wspomagający wraz z dietą u pacjentów z homozygotyczną sitosterolemią rodzinną.",
+                "tytul": "hipercholesterolemia; HoFH; prewencja SN"
+              }
+            },
+            {
+              "nazwa": "Ezehron",
+              "producent": "adamed",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 20,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/36720/characteristic",
+                "tekst": "**Hipercholesterolemia pierwotna**\nEzehron podawany w skojarzeniu z inhibitorem reduktazy HMG-CoA (statyna) jest wskazany jako produkt leczniczy wspomagający dietę u pacjentów z pierwotną hipercholesterolemią (heterozygotyczną rodzinną lub nierodzinną), u których nie jest możliwe odpowiednie zmniejszenie stężenia lipidów przy zastosowaniu samej statyny.\nEzehron w monoterapii jest wskazany jako produkt leczniczy wspomagający dietę u pacjentów z pierwotną hipercholesterolemią (heterozygotyczną rodzinną lub nierodzinną), u których stosowanie statyny jest niewskazane lub lek ten nie jest tolerowany.\nZapobieganie wystąpieniu incydentów sercowo-naczyniowych Ezehron podawany jako lek uzupełniający pacjentom w trakcie leczenia statyną lub włączany do leczenia jednocześnie ze statyną jest wskazany do stosowania, w celu zmniejszenia ryzyka wystąpienia incydentów sercowo-naczyniowych (patrz punkt 5.1) u pacjentów z chorobą wieńcową (ang. CHD, Coronary Heart Disease) i ostrym zespołem wieńcowym w wywiadzie (ang. ACS, Acute Coronary Syndrome).\n**Homozygotyczna hipercholesterolemia rodzinna**\nEzehron w skojarzeniu ze statyną jest wskazany jako produkt leczniczy wspomagający dietę u pacjentów z homozygotyczną hipercholesterolemią rodzinną.\nU pacjentów mogą być również stosowane dodatkowe metody leczenia (np. afereza LDL).\nHomozygotyczna sitosterolemia (Phytosterolemia) Ezehron jest wskazany do stosowania jako produkt leczniczy wspomagający wraz z dietą u pacjentów z homozygotyczną sitosterolemią rodzinną.",
+                "tytul": "hipercholesterolemia; HoFH; prewencja SN"
+              }
+            },
+            {
+              "nazwa": "Ezen",
+              "producent": "zentiva",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 20,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/14668/characteristic",
+                "tekst": "**Hipercholesterolemia pierwotna**\nEzen podawany w skojarzeniu z inhibitorem reduktazy HMG-CoA (statyną) jest wskazany jako produkt leczniczy wspomagający wraz z dietą u pacjentów z pierwotną hipercholesterolemią (heterozygotyczną rodzinną oraz nierodzinną), u których nie jest możliwe odpowiednie zmniejszenie stężenia lipidów przy zastosowaniu samej statyny.\nEzen w monoterapii jest wskazany jako produkt leczniczy wspomagający wraz z dietą u pacjentów z pierwotną hipercholesterolemią (heterozygotyczną rodzinną oraz nierodzinną), u których stosowanie statyny jest niewskazane lub lek ten nie jest tolerowany.\nZapobieganie wystąpieniu incydentów sercowo-naczyniowych Ezen podawany dodatkowo u pacjentów wcześniej leczonych statyną lub włączany do leczenia jednocześnie ze statyną jest wskazany do stosowania, w celu zmniejszenia ryzyka wystąpienia incydentów sercowo-naczyniowych (patrz punkt 5.1), u pacjentów z chorobą wieńcową (CHD, ang. Coronary Heart Disease) i ostrym zespołem wieńcowym w wywiadzie (ACS, ang. Acute Coronary Syndrome).\nHomozygotyczna hipercholesterolemia rodzinna (HoFH, ang. Homozygous Familial Hypercholesterolaemia) Ezen w skojarzeniu ze statyną jest wskazany jako produkt leczniczy wspomagający wraz z dietą u pacjentów z homozygotyczną hipercholesterolemią rodzinną. U pacjentów mogą być również stosowane wspomagające metody leczenia (np. afereza LDL).\nHomozygotyczna sitosterolemia (fitosterolemia) Ezen jest wskazany do stosowania jako produkt leczniczy wspomagający wraz z dietą u pacjentów z homozygotyczną sitosterolemią rodzinną.",
+                "tytul": "hipercholesterolemia; HoFH; prewencja SN"
+              }
+            },
+            {
+              "nazwa": "Lipegis",
+              "producent": "egis",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 22,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/28263/characteristic",
+                "tekst": "**Pierwotna hipercholesterolemia**\nLipegis, stosowany jednocześnie z inhibitorem reduktazy HMG-CoA (statyną), jest wskazany jako terapia wspomagająca dietę u chorych z pierwotną (heterozygotyczną rodzinną lub nierodzinną) hipercholesterolemią, u których sama statyna nie zapewnia odpowiedniej kontroli stężenia cholesterolu.\nLipegis stosowany w monoterapii zaleca się jako środek wspomagający dietę u pacjentów z pierwotną hipercholesterolemią (heterozygotyczną rodzinną lub nierodzinną), u których stosowanie statyny jest niewskazane bądź lek ten nie jest tolerowany.\n**Zapobieganie zdarzeniom sercowo-naczyniowym**\nLipegis, dołączany do prowadzonej terapii statyną lub włączany jednocześnie ze statyną, jest wskazany w celu zmniejszania ryzyka zdarzeń sercowo-naczyniowych (patrz punkt 5.1) u pacjentów z chorobą wieńcową i z wywiadem ostrego zespołu wieńcowego.\nHomozygotyczna hipercholesterolemia rodzinna (Homozygous Familial Hypercholesterolaemia;\nHoFH) Lipegis stosowany jednocześnie ze statyną, jest wskazany jako terapia wspomagająca dietę u chorych z HoFH. U pacjentów można stosować również inne metody leczenia (np aferezę LDL).",
+                "tytul": "hipercholesterolemia; HoFH; prewencja SN"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fibraty",
+      "nazwa": "Fibraty",
+      "skrot": "Fibraty",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Dyslipidemia"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "fenofibrat",
+          "nazwa": "Fenofibrat",
+          "dawkowanie": "145, 160, 200, 215\nlub 267 mg 1 × dz.",
+          "nerki": {
+            "korekta": "tak",
+            "opis": "eGFR 30-59: maks. 100 mg stand. lub 67 mg mikronizowanego\neGFR <30: p/wskazane"
+          },
+          "leki": [
+            {
+              "nazwa": "Grofibrat",
+              "producent": "gedeon-richter",
+              "dawki": [
+                "160 mg",
+                "200 mg",
+                "215 mg",
+                "267 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 20,
+                "max": 27
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/2751/characteristic",
+                "tekst": "Produkt leczniczy Grofibrat jest wskazany do stosowania jako dodatek do diety oraz innych terapii niefarmakologicznych (np. ćwiczenia fizyczne, utrata masy ciała) w następujących przypadkach:\n- Leczenie ciężkiej hipertrójglicerydemii z niskim stężeniem cholesterolu o wysokiej gęstości (HDL) lub bez.\n- Mieszana hiperlipidemia, jeżeli stosowanie statyn jest przeciwwskazane lub nie są one tolerowane.\n- Mieszana hiperlipidemia u pacjentów należących do grupy wysokiego ryzyka wystąpienia schorzeń sercowo-naczyniowych, jako dodatek do leczenia statynami, jeżeli stężenie trójglicerydów oraz cholesterolu o wysokiej gęstości (HDL) nie są w wystarczającym stopniu kontrolowane.",
+                "tytul": "hiperlipidemia mieszana; hipertriglicerydemia"
+              }
+            },
+            {
+              "nazwa": "Lipanthyl",
+              "producent": "viatris",
+              "dawki": [
+                "145 mg",
+                "160 mg",
+                "200 mg",
+                "215 mg",
+                "267 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 24,
+                "max": 50
+              },
+              "uwagi": "145 mg bez refundacji",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/3804/characteristic",
+                "tekst": "Lipanthyl 200M jest wskazany do stosowania jako dodatek do diety oraz innych terapii niefarmakologicznych (np. ćwiczenia fizyczne, utrata masy ciała) w następujących przypadkach:\n- leczenie ciężkiej hipertrójglicerydemii z niskim stężeniem cholesterolu o wysokiej gęstości (HDL) lub bez\n- mieszana hiperlipidemia, jeżeli stosowanie statyn jest przeciwwskazane lub nie są one tolerowane\n- mieszana hiperlipidemia u pacjentów należących do grupy wysokiego ryzyka wystąpienia schorzeń sercowo-naczyniowych, jako dodatek do leczenia statynami, jeżeli stężenie trójglicerydów oraz cholesterolu o wysokiej gęstości (HDL) nie są w wystarczającym stopniu kontrolowane",
+                "tytul": "hiperlipidemia mieszana; hipertriglicerydemia"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ciprofibrat",
+          "nazwa": "Ciprofibrat",
+          "dawkowanie": "100 mg 1 × dz.",
+          "nerki": {
+            "korekta": "tak",
+            "opis": "eGFR 30-59: 100 mg co drugi dzień\neGFR <30: p/wskazane"
+          },
+          "leki": [
+            {
+              "nazwa": "Lipanor",
+              "producent": "sanofi",
+              "dawki": [
+                "100 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 28,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/3801/characteristic",
+                "tekst": "Stosowanie produktu leczniczego Lipanor jest wskazane jako dodatek do diety oraz innych metod niefarmakologicznych (np. ćwiczenia fizyczne, zmniejszenie masy ciała) w następujących przypadkach:\n- Leczenie ciężkiej hipertriglicerydemii z małym stężeniem cholesterolu o dużej gęstości (HDL) lub bez.\n- Mieszana hiperlipidemia, jeżeli stosowanie statyn jest przeciwwskazane lub nie są one tolerowane.",
+                "tytul": "hipertriglicerydemia"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "statyna-eze",
+      "nazwa": "Statyna + ezetymib",
+      "skrot": "Statyna + EZE",
+      "typ": "zlozone",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Hipercholesterolemia – substytucja ATO + EZE",
+          "tekst": "Leczenie wspomagające do stosowania wraz z dietą u pacjentów dorosłych z pierwotną hipercholesterolemią (heterozygotyczną i homozygotyczną rodzinną i nierodzinną) lub mieszaną hiperlipidemią już kontrolowaną za pomocą atorwastatyny i ezetymibu, które są podawane w takich samych dawkach",
+          "tagi": [
+            "Dyslipidemia"
+          ]
+        },
+        {
+          "nr": 2,
+          "etykieta": "Prewencja SN – substytucja w ChNS/OZW",
+          "tekst": "Zapobieganie zdarzeniom sercowo-naczyniowym, tj. jako leczenie substytucyjne u pacjentów z chorobą niedokrwienną serca i ostrym zespołem wieńcowym w wywiadzie, u których uzyskano kontrolę choroby stosując jednocześnie pojedyncze substancje czynne w osobnych produktach leczniczych, ale w takich samych dawkach, jak w produkcie złożonym.",
+          "tagi": [
+            "Prewencja sercowo-naczyniowa",
+            "Choroba niedokrwienna serca"
+          ]
+        },
+        {
+          "nr": 3,
+          "etykieta": "Prewencja SN",
+          "tekst": "Zapobieganie zdarzeniom sercowo-naczyniowym",
+          "tagi": [
+            "Prewencja sercowo-naczyniowa"
+          ]
+        },
+        {
+          "nr": 4,
+          "etykieta": "Hipercholesterolemia pierwotna – substytucja",
+          "tekst": "Leczenie substytucyjne pierwotnej hipercholesterolemii",
+          "tagi": [
+            "Dyslipidemia"
+          ]
+        },
+        {
+          "nr": 5,
+          "etykieta": "Prewencja SN w ChW i OZW (ze statyną lub bez)",
+          "tekst": "Zapobieganie wystąpieniu incydentów sercowo-naczyniowych u pacjentów z chorobą wieńcową i ostrym zespołem wieńcowym w wywiadzie zarówno u pacjentów leczonych statyną, jak i u pacjentów którzy nie byli wcześniej leczeni statyną",
+          "tagi": [
+            "Prewencja sercowo-naczyniowa",
+            "Choroba niedokrwienna serca"
+          ]
+        },
+        {
+          "nr": 6,
+          "etykieta": "Hipercholesterolemia – brak kontroli statyną lub już na statynie + EZE",
+          "tekst": "Hipercholesterolemia - w leczeniu wspomagającym wraz z dietą u osób dorosłych z pierwotną (heterozygotyczną rodzinną lub niewystępującą rodzinnie) hipercholesterolemią bądź mieszaną hiperlipidemią, w przypadku których odpowiednie jest stosowanie produktów leczniczych złożonych:\n- pacjenci z nieodpowiednią kontrolą choroby przyjmujący statyny w monoterapii\n- pacjenci leczeni już statynami i ezetymibem",
+          "tagi": [
+            "Dyslipidemia"
+          ]
+        },
+        {
+          "nr": 7,
+          "etykieta": "Homozygotyczna hipercholesterolemia rodzinna",
+          "tekst": "Homozygotyczna hipercholesterolemia rodzinna - leczenie wspomagające wraz z dietą u osób dorosłych z homozygotyczną hipercholesterolemią rodzinną.",
+          "tagi": [
+            "Dyslipidemia"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "atorwastatyna-ezetymib",
+          "nazwa": "Atorwastatyna + Ezetymib",
+          "sklad": [
+            "atorwastatyna",
+            "ezetymib"
+          ],
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Coatoris",
+              "producent": "krka",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    5,
+                    6,
+                    7
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 29,
+                "max": 35
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/49110/characteristic",
+                "tekst": "Zapobieganie wystąpieniu incydentów sercowo-naczyniowych Produkt leczniczy Coatoris jest wskazany do stosowania, w celu zmniejszenia ryzyka wystąpienia incydentów sercowo-naczyniowych (patrz punkt 5.1) u pacjentów z chorobą wieńcową (ang. CHD, Coronary Heart Disease) i ostrym zespołem wieńcowym w wywiadzie (ang. ACS, Acute Coronary Syndrome), zarówno u pacjentów leczonych statyną, jak i u pacjentów którzy nie byli wcześniej leczeni statyną.\n**Hipercholesterolemia**\nProdukt leczniczy Coatoris jest wskazany do stosowania w leczeniu wspomagającym wraz z dietą u osób dorosłych z pierwotną (heterozygotyczną rodzinną lub niewystępującą rodzinnie) hipercholesterolemią bądź mieszaną hiperlipidemią, w przypadku których odpowiednie jest stosowanie produktów leczniczych złożonych.\n- pacjenci z nieodpowiednią kontrolą choroby przyjmujący statyny w monoterapii,\n- pacjenci leczeni już statynami i ezetymibem.\nHomozygotyczna hipercholesterolemia rodzinna (ang. Homozygous Familial Hypercholesterolaemia, HoFH) Produkt leczniczy Coatoris jest wskazany do stosowania jako leczenie wspomagające wraz z dietą u osób dorosłych z homozygotyczną hipercholesterolemią rodzinną. U pacjentów mogą być również stosowane dodatkowe metody leczenia (np. afereza lipoprotein o małej gęstości [LDL]).",
+                "tytul": "hipercholesterolemia; hiperlipidemia mieszana; HoFH; prewencja SN"
+              }
+            },
+            {
+              "nazwa": "Mizetam",
+              "producent": "polpharma",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 26,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/40423/characteristic",
+                "tekst": "Produkt leczniczy Mizetam wskazany jako leczenie wspomagające do stosowania wraz z dietą u pacjentów dorosłych z pierwotną hipercholesterolemią (heterozygotyczną i homozygotyczną rodzinną i nierodzinną) lub mieszaną hiperlipidemią już kontrolowaną za pomocą atorwastatyny i ezetymibu, które są podawane w takich samych dawkach.\nZapobieganie wystąpieniu incydentów sercowo-naczyniowych Produkt leczniczy Mizetam jest wskazany do stosowania w celu zmniejszenia ryzyka wystąpienia incydentów sercowo-naczyniowych, jako leczenie substytucyjne u pacjentów z chorobą niedokrwienną serca (CHD, ang. Coronary Heart Disease) i ostrym zespołem wieńcowym (ACS, ang. Acute Coronary Syndrome) w wywiadzie, u których uzyskano kontrolę choroby stosując jednocześnie pojedyncze substancje czynne w osobnych produktach leczniczych, ale w takich samych dawkach, jak w produkcie złożonym.",
+                "tytul": "hipercholesterolemia; hiperlipidemia mieszana; HoFH; prewencja SN"
+              }
+            },
+            {
+              "nazwa": "Tulip Combo",
+              "producent": "sandoz",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 25,
+                "max": 62
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43612/characteristic",
+                "tekst": "Produkt leczniczy Tulip Combo jest wskazany jako uzupełnienie diety w leczeniu pierwotnej hipercholesterolemii (heterozygotycznej rodzinnej lub nierodzinnej) lub hiperlipidemii mieszanej w miejsce dotychczasowego leczenia u dorosłych pacjentów, u których uzyskano odpowiednią kontrolę podczas stosowania jednocześnie atorwastatyny i ezetymibu w postaci oddzielnych produktów leczniczych, w takich samych dawkach jak w produkcie złożonym.\nHomozygotyczna hipercholesterolemia rodzinna (HoFH) Produkt leczniczy Tulip Combo jest wskazany jako produkt leczniczy wspomagający wraz z dietą w leczeniu homozygotycznej hipercholesterolemii rodzinnej u dorosłych w miejsce dotychczasowego leczenia. U pacjentów mogą być również stosowane dodatkowe metody leczenia (np. afereza LDL).",
+                "tytul": "hipercholesterolemia; hiperlipidemia mieszana; HoFH"
+              }
+            }
+          ]
+        },
+        {
+          "id": "rozuwastatyna-ezetymib",
+          "nazwa": "Rozuwastatyna + Ezetymib",
+          "sklad": [
+            "rozuwastatyna",
+            "ezetymib"
+          ],
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Coroswera",
+              "producent": "krka",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    3,
+                    4
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 23,
+                "max": 24
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/39890/characteristic",
+                "tekst": "Pierwotna hipercholesterolemia/Homozygotyczna hipercholesterolemia rodzinna Produkt leczniczy Coroswera jest wskazany, jako uzupełnienie diety i innych niefarmakologicznych metod leczenia (np. ćwiczenia fizyczne, zmniejszenie masy ciała), w leczeniu substytucyjnym u dorosłych z pierwotną hipercholesterolemią (z heterozygotyczną rodzinną i nierodzinną) lub homozygotyczną hipercholesterolemią rodzinną, u których uzyskano odpowiednią kontrolę hipercholesterolemii stosując jednocześnie pojedyncze substancje czynne w osobnych produktach leczniczych, ale w takich samych dawkach, jak w produkcie złożonym.\n**Zapobieganie zdarzeniom sercowo-naczyniowym**\nProdukt leczniczy Coroswera jest wskazany w celu zmniejszenia ryzyka zdarzeń sercowo-naczyniowych, jako leczenie substytucyjne u dorosłych pacjentów z chorobą niedokrwienną serca (ang. coronary heart disease, CHD) oraz ostrym zespołem wieńcowym (OZW) w wywiadzie, u których uzyskano odpowiednią kontrolę choroby podczas leczenia skojarzonego rozuwastatyną i ezetymibem, przyjmowanymi jednocześnie jako osobne produkty, ale w takich samych dawkach, jak w produkcie złożonym.",
+                "tytul": "hipercholesterolemia; hiperlipidemia mieszana; HoFH; prewencja SN"
+              }
+            },
+            {
+              "nazwa": "Ezehron Duo",
+              "producent": "adamed",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    3,
+                    4
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 22,
+                "max": 25
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/37897/characteristic",
+                "tekst": "**Pierwotna hipercholesterolemia**\nProdukt Ezehron Duo, jako uzupełnienie diety, jest wskazany do leczenia substytucyjnego u dorosłych, u których uzyskano odpowiednią kontrolę hipercholesterolemii stosując jednocześnie pojedyncze substancje czynne w osobnych produktach leczniczych, ale w takich samych dawkach, jak w produkcie złożonym.\n**Zapobieganie zdarzeniom sercowo-naczyniowym**\nStosowanie produktu Ezehron Duo jest wskazane w celu zmniejszenia ryzyka zdarzeń sercowo-naczyniowych, jako leczenie substytucyjne u pacjentów z chorobą niedokrwienną serca (ang. coronary heart disease, CHD) i ostrym zespołem wieńcowym (OZW) w wywiadzie, u których uzyskano odpowiednią kontrolę choroby stosując jednocześnie pojedyncze substancje czynne w osobnych produktach leczniczych, ale w takich samych dawkach, jak w produkcie złożonym.",
+                "tytul": "hipercholesterolemia; hiperlipidemia mieszana; prewencja SN"
+              }
+            },
+            {
+              "nazwa": "Romazic Plus",
+              "producent": "polpharma",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    3,
+                    4
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 22,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/48432/characteristic",
+                "tekst": "**Hipercholesterolemia pierwotna**\nProdukt leczniczy Romazic Plus, jako uzupełnienie diety, jest wskazany do leczenia substytucyjnego u dorosłych, u których uzyskano odpowiednią kontrolę hipercholesterolemii stosując jednocześnie pojedyncze substancje czynne w osobnych produktach leczniczych, ale w takich samych dawkach, jak w produkcie złożonym.\n**Zapobieganie zdarzeniom sercowo-naczyniowym**\nStosowanie produktu leczniczego Romazic Plus jest wskazane w celu zmniejszenia ryzyka zdarzeń sercowo-naczyniowych, jako leczenie substytucyjne u pacjentów z chorobą niedokrwienną serca (ang. coronary heart disease, CHD) i ostrym zespołem wieńcowym (OZW) w wywiadzie, u których uzyskano odpowiednią kontrolę choroby stosując jednocześnie pojedyncze substancje czynne w osobnych produktach leczniczych, ale w takich samych dawkach, jak w produkcie złożonym.",
+                "tytul": "hipercholesterolemia; hiperlipidemia mieszana; prewencja SN"
+              }
+            },
+            {
+              "nazwa": "Rozesta",
+              "producent": "zentiva",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    3,
+                    4
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 23,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/41826/characteristic",
+                "tekst": "Pierwotna hipercholesterolemia/homozygotyczna rodzinna hipercholesterolemia (HoFH) Produkt leczniczy Rozesta jest wskazany jako leczenie zastępcze, wspomagające dietę u dorosłych pacjentów z pierwotną hipercholesterolemią (heterozygotyczną rodzinną i nierodzinną) lub homozygotyczną rodzinną hipercholesterolemią, u których uzyskano odpowiednią kontrolę za pomocą terapii skojarzonej opartej o ezetymib i rozuwastatynę, które podawano jednocześnie w tych samych dawkach, jak w produkcie złożonym, ale w postaci oddzielnych produktów leczniczych.\n**Zapobieganie zdarzeniom sercowo-naczyniowym**\nProdukt leczniczy Rozesta jest wskazany w leczeniu substytucyjnym u dorosłych pacjentów z chorobą niedokrwienną serca (ang. coronary heart disease, CHD) i ostrym zespołem wieńcowym (OZW) w wywiadzie, u których uzyskano odpowiednią kontrolę choroby stosując jednocześnie pojedyncze substancje czynne w osobnych produktach leczniczych, ale w takich samych dawkach, jak w produkcie złożonym.",
+                "tytul": "hipercholesterolemia; hiperlipidemia mieszana; HoFH; prewencja SN"
+              }
+            },
+            {
+              "nazwa": "Suvardio Plus",
+              "producent": "sandoz",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    3,
+                    4
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 23,
+                "max": 25
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/39411/characteristic",
+                "tekst": "**Pierwotna hipercholesterolemia**\nProdukt Suvardio Plus, jako uzupełnienie diety, jest wskazany do leczenia substytucyjnego u dorosłych, u których uzyskano odpowiednią kontrolę hipercholesterolemii stosując jednocześnie pojedyncze substancje czynne w osobnych produktach leczniczych, ale w takich samych dawkach, jak w produkcie złożonym.\n**Zapobieganie zdarzeniom sercowo-naczyniowym**\nStosowanie produktu Suvardio Plus jest wskazane w celu zmniejszenia ryzyka zdarzeń sercowo-naczyniowych, jako leczenie substytucyjne u pacjentów z chorobą niedokrwienną serca (ang. coronary heart disease, CHD) i ostrym zespołem wieńcowym (OZW) w wywiadzie, u których uzyskano odpowiednią kontrolę choroby stosując jednocześnie pojedyncze substancje czynne w osobnych produktach leczniczych, ale w takich samych dawkach, jak w produkcie złożonym.",
+                "tytul": "hipercholesterolemia; hiperlipidemia mieszana; prewencja SN"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "statyna-nt",
+      "nazwa": "Statyna + leki hipotensyjne",
+      "skrot": "Statyna + NT",
+      "typ": "zlozone",
+      "wskazania": [],
+      "substancje": [
+        {
+          "id": "atorwastatyna-amlodypina",
+          "nazwa": "Atorwastatyna + Amlodypina",
+          "sklad": [
+            "atorwastatyna",
+            "amlodypina"
+          ],
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Amlator",
+              "producent": "gedeon-richter",
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 17,
+                "max": 31
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/25297/characteristic",
+                "tekst": "Produkt leczniczy Amlator jest wskazany jako lek zastępczy u pacjentów, których stan jest odpowiednio kontrolowany przy pomocy stosowanych jednocześnie amlodypiny i atorwastatyny w tej samej dawce, jak w leku złożonym. Lek Amlator wskazany jest w leczeniu nadciśnienia tętniczego u pacjentów dorosłych z przewlekłą stabilną chorobą niedokrwienną serca (lub bez niej) ) i (lub) dławicą Prinzmetala oraz jedną z niżej wymienionych współistniejących chorób:\n- pierwotna hipercholesterolemia, w tym hipercholesterolemia rodzinna (heterozygotyczna) lub złożona (mieszana) hipercholesterolemia (odpowiadająca hiperlipidemii typu IIa i IIb wg klasyfikacji Fredricksona).\n- homozygotyczna hipercholesterolemia rodzinna.\n- zapobieganie zdarzeniom sercowo-naczyniowym u pacjentów dorosłych, u których ryzyko wystąpienia pierwszego zdarzenia sercowo-naczyniowego jest oceniane jako duże (patrz punkt 5.1), wraz z działaniami mającymi na celu redukcję innych czynników ryzyka.",
+                "tytul": "hipercholesterolemia; hiperlipidemia mieszana; HoFH; prewencja SN; NT"
+              }
+            }
+          ]
+        },
+        {
+          "id": "atorwastatyna-amlodypina-peryndopryl",
+          "nazwa": "Atorwastatyna + Amlodypina + Peryndopryl",
+          "sklad": [
+            "atorwastatyna",
+            "amlodypina",
+            "peryndopryl"
+          ],
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Triveram",
+              "producent": "servier",
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 54,
+                "max": 78
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/35102/characteristic",
+                "tekst": "Triveram jest wskazany w leczeniu substytucyjnym nadciśnienia tętniczego samoistnego i (lub) stabilnej choroby wieńcowej, powiązanej z pierwotną hipercholesterolemią lub hiperlipidemią mieszaną, u dorosłych pacjentów skutecznie leczonych atorwastatyną, peryndoprylem i amlodypiną, podawanymi jednocześnie w tych samych dawkach jak w produkcie złożonym, ale jako oddzielne produkty lecznicze.",
+                "tytul": "hipercholesterolemia; hiperlipidemia mieszana; NT"
+              }
+            }
+          ]
+        },
+        {
+          "id": "rozuwastatyna-walsartan",
+          "nazwa": "Rozuwastatyna + Walsartan",
+          "sklad": [
+            "rozuwastatyna",
+            "walsartan"
+          ],
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Valarox",
+              "producent": "krka",
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 27,
+                "max": 31
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/36402/characteristic",
+                "tekst": "Produkt leczniczy Valarox jest wskazany jako leczenie zastępcze u pacjentów skutecznie leczonych za pomocą stosowanych jednocześnie walsartanu i rozuwastatyny, podawanych w takich samych dawkach jak w produkcie złożonym. Wskazany jest w leczeniu nadciśnienia tętniczego u dorosłych pacjentów z dużym szacowanym ryzykiem pierwszego zdarzenia sercowo-naczyniowego (profilaktyka ciężkich zdarzeń sercowo-naczyniowych), lub w przypadku współwystępowania jednej z poniższych chorób:\n- pierwotna hipercholesterolemia (typu IIa, w tym heterozygotyczna hipercholesterolemia rodzinna) lub mieszana dyslipidemia (typu IIb),\n- homozygotyczna hipercholesterolemia rodzinna.",
+                "tytul": "hipercholesterolemia; hiperlipidemia mieszana; HoFH; prewencja SN; NT"
+              }
+            }
+          ]
+        },
+        {
+          "id": "rozuwastatyna-peryndopryl-indapamid",
+          "nazwa": "Rozuwastatyna + Peryndopryl + Indapamid",
+          "sklad": [
+            "rozuwastatyna",
+            "peryndopryl",
+            "indapamid"
+          ],
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Roxiper",
+              "producent": "krka",
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 30,
+                "max": 39
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/37923/characteristic",
+                "tekst": "Produkt leczniczy Roxiper jest wskazany jako leczenie zastępcze u dorosłych pacjentów skutecznie leczonych za pomocą stosowanych jednocześnie rozuwastatyny, peryndoprylu i indapamidu, podawanych w takich samych dawkach jak w produkcie złożonym w leczeniu nadciśnienia tętniczego w przypadku współwystępowania jednej z poniższych chorób: pierwotna hipercholesterolemia (typu IIa, w tym heterozygotyczna hipercholesterolemia rodzinna), mieszana dyslipidemia (typu IIb) lub homozygotyczna hipercholesterolemia rodzinna.",
+                "tytul": "hipercholesterolemia; hiperlipidemia mieszana; HoFH; NT"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sciagi": [
+    {
+      "tytul": "Strategie interwencji wg ryzyka S-N i stężenia LDL-C",
+      "kolumny": [
+        "Ryzyko S-N",
+        "Stężenie LDL-C [mg/dl] · <55",
+        "Stężenie LDL-C [mg/dl] · 55-70",
+        "Stężenie LDL-C [mg/dl] · 70-100",
+        "Stężenie LDL-C [mg/dl] · 100-116",
+        "Stężenie LDL-C [mg/dl] · 116-190",
+        "Stężenie LDL-C [mg/dl] · >=190"
+      ],
+      "wiersze": [
+        [
+          "MAŁE",
+          "zmiana stylu życia",
+          "zmiana stylu życia",
+          "zmiana stylu życia",
+          "zmiana stylu życia",
+          "ZSŻ + ew. leczenie farm.",
+          {
+            "tekst": "n/d",
+            "info": "Nieleczona osoba ze stężeniem LDL-C ≥190 mg/dl jest obciążona co najmniej dużym ryzykiem"
+          }
+        ],
+        [
+          "UMIARKOWANE",
+          "zmiana stylu życia",
+          "zmiana stylu życia",
+          "zmiana stylu życia",
+          "ZSŻ + ew. leczenie farm.",
+          "ZSŻ + ew. leczenie farm.",
+          {
+            "tekst": "n/d",
+            "info": "Nieleczona osoba ze stężeniem LDL-C ≥190 mg/dl jest obciążona co najmniej dużym ryzykiem"
+          }
+        ],
+        [
+          "DUŻE",
+          "zmiana stylu życia",
+          "zmiana stylu życia",
+          "ZSŻ + ew. leczenie farm.",
+          "leczenie farm.",
+          "leczenie farm.",
+          "leczenie farm."
+        ],
+        [
+          "BARDZO DUŻE\nPREWENCJA PIERWOTNA",
+          "ZSŻ + ew. leczenie farm.",
+          "ZSŻ + ew. leczenie farm.",
+          "leczenie farm.",
+          "leczenie farm.",
+          "leczenie farm.",
+          "leczenie farm."
+        ],
+        [
+          "BARDZO DUŻE\nPREWENCJA WTÓRNA",
+          "ZSŻ + ew. leczenie farm.",
+          "leczenie farm.",
+          "leczenie farm.",
+          "leczenie farm.",
+          "leczenie farm.",
+          "leczenie farm."
+        ]
+      ],
+      "uwagi": "ZSŻ = zmiana stylu życia"
+    },
+    {
+      "tytul": "Cele terapeutyczne leczenia hipercholesterolemii",
+      "kolumny": [
+        "Kategoria ryzyka",
+        "Cel pierwszorzędowy – LDL",
+        "Cel drugorzędowy – nie-HDL",
+        "Cel dodatkowy – TG"
+      ],
+      "wiersze": [
+        [
+          "Niskie",
+          "<115 mg/dl",
+          "<145 mg/dl",
+          "<150 mg/dl"
+        ],
+        [
+          "Umiarkowane",
+          "<100 mg/dl",
+          "<130 mg/dl",
+          "<150 mg/dl"
+        ],
+        [
+          "Duże",
+          "zmniejszenie o ≥50% wartości wyjściowej i <70 mg/dl",
+          "<100 mg/dl",
+          "<150 mg/dl"
+        ],
+        [
+          "Bardzo duże",
+          "zmniejszenie o ≥50% wartości wyjściowej i <55 mg/dl",
+          "<85 mg/dl",
+          "<150 mg/dl"
+        ],
+        [
+          "Ekstremalnie duże",
+          "zmniejszenie o ≥50% wartości wyjściowej i <35 mg/dl",
+          "<65 mg/dl",
+          "<150 mg/dl"
+        ]
+      ]
+    },
+    {
+      "tytul": "Intensywność leczenia normolipemizującego",
+      "kolumny": [
+        "Wyjściowe LDL-C [mg/dl]",
+        "Statyna – średnia dawka¹",
+        "Statyna – średnia dawka¹ + ezetymib",
+        "Statyna – wysoka dawka²",
+        "Statyna – wysoka dawka² + ezetymib"
+      ],
+      "wiersze": [
+        [
+          "**175**",
+          "123",
+          "96",
+          "88",
+          "61"
+        ],
+        [
+          "**165**",
+          "116",
+          "91",
+          "83",
+          "58"
+        ],
+        [
+          "**155**",
+          "109",
+          "85",
+          "78",
+          "54"
+        ],
+        [
+          "**145**",
+          "102",
+          "80",
+          "73",
+          "51"
+        ],
+        [
+          "**135**",
+          "95",
+          "74",
+          "68",
+          "47"
+        ],
+        [
+          "**125**",
+          "88",
+          "69",
+          "63",
+          "44"
+        ],
+        [
+          "**115**",
+          "81",
+          "63",
+          "58",
+          "40"
+        ],
+        [
+          "**105**",
+          "74",
+          "58",
+          "53",
+          "37"
+        ],
+        [
+          "**95**",
+          "67",
+          "52",
+          "48",
+          "33"
+        ],
+        [
+          "**85**",
+          "60",
+          "47",
+          "43",
+          "30"
+        ],
+        [
+          "**75**",
+          "53",
+          "41",
+          "38",
+          "26"
+        ]
+      ],
+      "uwagi": "¹ Atorwastatyna 20–40 mg, rosuwastatyna 10–20 mg\n² Atorwastatyna 80 mg, rosuwastatyna 30 lub 40 mg"
+    },
+    {
+      "tytul": "Wpływ leków normolipemizujących na lipidy i lipoproteiny osocza",
+      "podtytul": "Wpływ leków normolipemizujących na stężenie LDL-C, HDL-C i TG",
+      "kolumny": [
+        "Grupa",
+        "LDL-C",
+        "HDL-C",
+        "TG"
+      ],
+      "wiersze": [
+        [
+          "**Statyny**",
+          "↓ 18–60%",
+          "↑ 5–16%",
+          "↓ 10–30%"
+        ],
+        [
+          "**Ezetymib**",
+          "↓ 15–25%",
+          "↑ 2–5%",
+          "—"
+        ],
+        [
+          "**Fibraty**",
+          "↓ 5–20%",
+          "↑ 10–20%",
+          "↓ 25–30%"
+        ]
+      ],
+      "uwagi": "↓ obniżenie, ↑ podwyższenie stężenia w osoczu. Podane zakresy dotyczą całej grupy leków, a nie pojedynczej substancji. Statyny najsilniej obniżają LDL-C, fibraty – TG.",
+      "zrodlo": "Interna Szczeklika, tabela I.E.3‑4 (mp.pl), grudzień 2026 r."
+    },
+    {
+      "tytul": "Kategorie ryzyka sercowo-naczyniowego i docelowe LDL-C",
+      "podtytul": "Kryteria kategorii ryzyka i docelowe stężenie cholesterolu LDL",
+      "kolumny": [
+        "Kategoria ryzyka",
+        "Kryteria",
+        "Docelowe stężenie LDL-C"
+      ],
+      "szerokosci": [
+        "16%",
+        "62%",
+        "22%"
+      ],
+      "wiersze": [
+        [
+          "**Ekstremalne**",
+          "– {{ChSN|choroba sercowo-naczyniowa}} na podłożu miażdżycy z nawracającymi zdarzeniami naczyniowymi przy przyjmowaniu statyny w maksymalnej tolerowanej dawce\n– miażdżyca w wielu łożyskach tętniczych (np. choroba wieńcowa i choroba tętnic obwodowych)",
+          {
+            "tekst": "**<40 mg/dl**\n(1,0 mmol/l)",
+            "kolor": "czerwony"
+          }
+        ],
+        [
+          "**{{Bardzo duże|Dotyczy prewencji pierwotnej i wtórnej.}}**",
+          "– {{ChSN|choroba sercowo-naczyniowa}} na podłożu miażdżycy {{udokumentowana klinicznie|- przebyty ostry zespół wieńcowy (**zawał serca** lub **niestabilna dławica piersiowa**)\n- przewlekły zespół wieńcowy\n- rewaskularyzacja wieńcowa lub zabieg rewaskularyzacji innych tętnic\n- udar mózgu lub napad {{TIA|przemijające niedokrwienie mózgu}}\n- choroba tętnic obwodowych}} lub {{udokumentowana jednoznacznie na podstawie badań obrazowych|- istotne blaszki miażdżycowe (zwężające światło o **>50%**) w:\n  - koronarografii\n  - USG tętnic szyjnych lub udowych\n  - angio-TK tętnic wieńcowych\n- znacznie zwiększony wskaźnik uwapnienia tętnic wieńcowych (**>300**)\n\nNie obejmuje wskaźników takich jak grubość kompleksu błony wewnętrznej i środkowej tętnicy szyjnej.}}\n– cukrzyca z {{uszkodzeniem narządowym|- mikroalbuminuria\n- retinopatia\n- neuropatia}} lub z ≥3 głównymi czynnikami ryzyka s-n (palenie tytoniu, dyslipidemia lub nadciśnienie tętnicze) lub cukrzyca typu 1 o wczesnym początku (trwająca >20 lat)\n– hipercholesterolemia rodzinna z {{ChSN|choroba sercowo-naczyniowa}} na podłożu miażdżycy lub z innym głównym czynnikiem ryzyka\n– ciężka PChN (GFR <30 ml/min/1,73 m²)\n– ryzyko bardzo duże w skali SCORE2, SCORE2-OP lub innej skali ryzyka",
+          {
+            "tekst": "**<55 mg/dl**\n(1,4 mmol/l)",
+            "kolor": "rozowy"
+          }
+        ],
+        [
+          "**Duże**",
+          "– znacznie nasilony pojedynczy czynnik ryzyka, szczególnie stężenie cholesterolu całkowitego >310 mg/dl (8 mmol/l) lub LDL-C >190 mg/dl (4,9 mmol/l), lub ciśnienie tętnicze ≥180/110 mm Hg\n– chorzy na cukrzycę bez {{uszkodzenia narządowego|- mikroalbuminuria\n- retinopatia\n- neuropatia}}, z cukrzycą od ≥10 lat lub z dodatkowym czynnikiem ryzyka\n– hipercholesterolemia rodzinna bez innych głównych czynników ryzyka\n– umiarkowana PChN (GFR 30–59 ml/min/1,73 m²)\n– ryzyko duże w skali SCORE2, SCORE2-OP lub innej skali ryzyka",
+          {
+            "tekst": "**<70 mg/dl**\n(1,8 mmol/l)\ni zmniejszenie {{stężenia wyjściowego|Stężenie wyjściowe to LDL-C u osoby **nieprzyjmującej leków hipolipemizujących**.\n\nU osoby leczonej oszacuj wyjściowe LDL-C (bez leczenia) na podstawie średniej skuteczności przyjmowanego leku lub skojarzenia leków zmniejszających LDL-C.}} o ≥50%",
+            "kolor": "pomaranczowy"
+          }
+        ],
+        [
+          "**Umiarkowane**",
+          "– ryzyko umiarkowane w skali SCORE2, SCORE2-OP lub innej skali ryzyka\n– młodzi chorzy na cukrzycę (<35. rż. w cukrzycy typu 1 i <50. rż. w cukrzycy typu 2) od <10 lat, bez innych czynników ryzyka",
+          {
+            "tekst": "**<100 mg/dl**\n(2,6 mmol/l)",
+            "kolor": "zolty"
+          }
+        ],
+        [
+          "**Małe**",
+          "wynik w skali SCORE2 lub SCORE2-OP <2%",
+          {
+            "tekst": "**<116 mg/dl**\n(3,0 mmol/l)",
+            "kolor": "zielony"
+          }
+        ]
+      ],
+      "uwagi": "**Uwaga:** zobacz dodatkowe czynniki modyfikujące ryzyko sercowo-naczyniowe: [Stany nieuwzględniane w SCORE2 i SCORE2-OP](#/k/leki-hipolipemizujace?tab=sciagi&sciaga=5).\nW przypadku obecności tych czynników u pacjenta z ryzykiem na granicy dwóch kategorii przydziel go do wyższej kategorii ryzyka sercowo-naczyniowego.",
+      "zrodlo": "Medycyna Praktyczna (mp.pl), tabela 2.3-1, na podstawie wytycznych ESC i EAS (2025), grudzień 2026 r."
+    },
+    {
+      "tytul": "Stany nieuwzględniane w SCORE2 i SCORE2-OP",
+      "podtytul": "Czynniki zwiększające ryzyko sercowo-naczyniowe poza kartą SCORE2",
+      "tabele": [
+        {
+          "kolumny": [
+            "Czynniki demograficzne i kliniczne"
+          ],
+          "kolumnyNaglowkowe": 0,
+          "wiersze": [
+            [
+              "Wczesne występowanie w rodzinie {{ChSN|choroba sercowo-naczyniowa}} na podłożu miażdżycy"
+            ],
+            [
+              "Deprywacja społeczno-ekonomiczna"
+            ],
+            [
+              "Duże natężenie stresu i obciążenie psychospołeczne"
+            ],
+            [
+              "Otyłość"
+            ],
+            [
+              "Brak aktywności fizycznej"
+            ],
+            [
+              "Pochodzenie etniczne związane z dużym ryzykiem sercowo-naczyniowym, np. z Azji Południowej"
+            ],
+            [
+              "Przewlekłe choroby autoimmunologiczne i zapalne"
+            ],
+            [
+              "Zakażenie HIV"
+            ],
+            [
+              "Poważne zaburzenia psychiczne (epizod depresji, zaburzenia dwubiegunowe, schizofrenia)"
+            ],
+            [
+              "Przedwczesna menopauza"
+            ],
+            [
+              "Stan przedrzucawkowy i inne stany nadciśnieniowe w ciąży"
+            ],
+            [
+              "Obturacyjny bezdech senny"
+            ]
+          ],
+          "paski": true
+        },
+        {
+          "kolumny": [
+            "Czynniki laboratoryjne"
+          ],
+          "kolumnyNaglowkowe": 0,
+          "wiersze": [
+            [
+              "Trwale zwiększone stężenie hs-CRP > 2 mg/l"
+            ],
+            [
+              "Lipoproteina(a) > 50 mg/dl (105 nmol/l)"
+            ]
+          ],
+          "paski": true
+        }
+      ],
+      "uwagi": "**W przypadku obecności powyższych czynników u pacjenta z ryzykiem na granicy dwóch kategorii przydziel go do wyższej kategorii ryzyka sercowo-naczyniowego.**",
+      "zrodlo": "Wytyczne ESC i EAS (2025), grudzień 2026 r."
+    }
+  ],
+  "narzedzia": [
+    {
+      "id": "score2",
+      "tytul": "SCORE2 / SCORE2-OP",
+      "opis": "10-letnie ryzyko sercowo-naczyniowe i jego zmiana po interwencjach",
+      "zrodlo": "Skala SCORE2/SCORE2-OP (karty ESC 2021 dla regionu wysokiego ryzyka), grudzień 2026 r."
+    }
+  ]
+}
