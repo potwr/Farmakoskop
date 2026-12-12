@@ -290,6 +290,11 @@
     "kraj": "CH"
   },
   {
+    "id": "pierre-fabre",
+    "nazwa": "Pierre Fabre",
+    "kraj": "FR"
+  },
+  {
     "id": "polfa-tarchomin",
     "nazwa": "Polfa Tarchomin",
     "kraj": "PL"
@@ -398,6 +403,11 @@
     "id": "taro",
     "nazwa": "Taro",
     "kraj": "IL"
+  },
+  {
+    "id": "teofarma",
+    "nazwa": "Teofarma",
+    "kraj": "IT"
   },
   {
     "id": "teva",

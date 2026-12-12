@@ -9,7 +9,185 @@
       "skrot": "Żelazo",
       "typ": "mono",
       "wskazania": [],
-      "substancje": []
+      "substancje": [
+        {
+          "id": "glukonian-zelaza",
+          "nazwa": "Żelazo (glukonian żelaza(II))",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Ascofer",
+              "producent": "espefa",
+              "dawki": [
+                "200 mg (23,2 mg Fe²⁺)"
+              ],
+              "otc": true,
+              "refundacja": [],
+              "senior": false,
+              "cena": 11,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/766/characteristic",
+                "tekst": "- stany niedoboru żelaza związane z utratą krwi (po urazach, przewlekłych krwawieniach, zabiegach operacyjnych, dializach, u kobiet z obfitymi krwawieniami miesiączkowymi);\n- stany zwiększonego zapotrzebowania organizmu na żelazo (u dzieci w czasie intensywnego wzrostu, w czasie ciąży i karmienia piersią);\n- stany związane z zaburzeniami wchłaniania (po resekcji żołądka, zespół złego wchłaniania, uporczywe biegunki) lub z dietą zawierającą za mało żelaza.",
+                "tytul": "Stany niedoboru żelaza"
+              }
+            }
+          ]
+        },
+        {
+          "id": "siarczan-zelaza-glicyna",
+          "nazwa": "Żelazo (kompleks siarczanu żelaza(II) i glicyny)",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Obsidan",
+              "producent": "teofarma",
+              "dawki": [
+                "567,7 mg (100 mg Fe²⁺)"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 74,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/46203/characteristic",
+                "tekst": "Niedobór żelaza.\nProdukt leczniczy Obsidan jest wskazany do stosowania u osób dorosłych i dzieci w wieku od 6 lat (o minimalnej masie ciała 20 kg).",
+                "tytul": "Niedobór żelaza od 6 lat"
+              }
+            }
+          ]
+        },
+        {
+          "id": "siarczan-zelaza",
+          "nazwa": "Żelazo (siarczan żelaza(II))",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Tardyferon",
+              "producent": "pierre-fabre",
+              "dawki": [
+                "80 mg Fe²⁺"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 20,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/6570/characteristic",
+                "tekst": "- Niedokrwistości z niedoboru żelaza (niedokrwistości niedobarwliwe) wynikające z niedoboru żelaza w pożywieniu przy fizjologicznie zwiększonym zapotrzebowaniu na żelazo lub wskutek przewlekłych krwawień.\n- Utajony niedobór żelaza szczególnie u kobiet w wieku rozrodczym, u młodzieży w okresie dorastania, u osób w podeszłym wieku.\n- Niedobór w przypadkach zwiększonego zapotrzebowania organizmu na żelazo w celu uniknięcia niedokrwistości u kobiet w okresie ciąży, połogu i karmienia piersią.\nTardyferon jest wskazany do stosowania u dzieci w wieku powyżej 10 lat i u osób dorosłych.",
+                "tytul": "Niedokrwistość i niedobór żelaza od 10 lat"
+              }
+            },
+            {
+              "nazwa": "Tardysol",
+              "producent": "pierre-fabre",
+              "dawki": [
+                "roztw. 20 mg Fe²⁺/ml"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 53,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47956/characteristic",
+                "tekst": "Leczenie niedokrwistości z niedoboru żelaza u dzieci w wieku powyżej 2 lat i u dorosłych.\nZapobieganie niedokrwistości z niedoboru żelaza u kobiet w ciąży, gdy nie można zapewnić wystarczającego spożycia żelaza dostarczanego w diecie.",
+                "tytul": "Niedokrwistość z niedoboru żelaza od 2 lat"
+              }
+            },
+            {
+              "nazwa": "Tardysol Baby",
+              "producent": "pierre-fabre",
+              "dawki": [
+                "roztw. 20 mg Fe²⁺/ml"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 51,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47955/characteristic",
+                "tekst": "Leczenie niedokrwistości z niedoboru żelaza u dzieci w wieku od 6 do 24 miesięcy.",
+                "tytul": "Niedokrwistość z niedoboru żelaza, 6–24 mies."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zelazo-kwas-foliowy",
+      "nazwa": "Żelazo + kw. foliowy",
+      "skrot": "Żelazo + kw. foliowy",
+      "typ": "zlozone",
+      "wskazania": [],
+      "substancje": [
+        {
+          "id": "kwas-foliowy-zelazo",
+          "nazwa": "Kwas foliowy + Żelazo (siarczan żelaza(II))",
+          "sklad": [
+            "kwas-foliowy",
+            "zelazo"
+          ],
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Tardyferon-Fol",
+              "producent": "pierre-fabre",
+              "dawki": [
+                "80 mg Fe²⁺ + 0,35 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 24,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/24699/characteristic",
+                "tekst": "Produkt leczniczy Tardyferon-Fol wskazany jest do stosowania u kobiet w ciąży.\nZapobieganie oraz leczenie niedoborów żelaza i kwasu foliowego u kobiet w ciąży.",
+                "tytul": "Niedobór żelaza i kwasu foliowego w ciąży"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zelazo-witamina-c",
+      "nazwa": "Żelazo + wit. C",
+      "skrot": "Żelazo + wit. C",
+      "typ": "zlozone",
+      "wskazania": [],
+      "substancje": [
+        {
+          "id": "kwas-askorbinowy-zelazo",
+          "nazwa": "Kwas askorbinowy + Żelazo (siarczan żelaza(II))",
+          "sklad": [
+            "kwas-askorbinowy",
+            "zelazo"
+          ],
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Sorbifer Durules",
+              "producent": "egis",
+              "dawki": [
+                "100 mg Fe²⁺ + 60 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 55,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/24679/characteristic",
+                "tekst": "- Leczenie niedokrwistości z niedoboru żelaza.\n- Leczenie utajonego niedoboru żelaza.\n- Profilaktyka w okresie ciąży.",
+                "tytul": "Niedobór żelaza, profilaktyka w ciąży"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "witamina-b12",

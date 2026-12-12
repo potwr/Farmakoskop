@@ -165,7 +165,7 @@ R.prod = function (pid, compact) {
 };
 R.doses = function (l) {
   return '<div class="doses">' + (l.dawki || []).map(function (d) {
-    return '<span class="dose' + (d.length > 22 ? ' long' : '') + '">' + esc(d) + '</span>';
+    return '<span class="dose' + (d.length > 18 ? ' long' : '') + '">' + esc(d) + '</span>';
   }).join('') + '</div>';
 };
 R.tierLegend = function () {
