@@ -143,8 +143,8 @@
               "refundacja": [],
               "senior": false,
               "cena": {
-                "min": 20,
-                "max": 49
+                "min": 27,
+                "max": 47
               },
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43574/characteristic",
@@ -161,8 +161,8 @@
               "refundacja": [],
               "senior": false,
               "cena": {
-                "min": 50,
-                "max": 86
+                "min": 52,
+                "max": 98
               },
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44228/characteristic",
@@ -178,7 +178,7 @@
               ],
               "refundacja": [],
               "senior": false,
-              "cena": 44,
+              "cena": 51,
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/40544/characteristic",
                 "tekst": "- Leczenie niedoboru witaminy D (stężenie 25(OH)D w surowicy < 25 nmol/l)\n- Zapobieganie niedoborowi witaminy D u dorosłych pacjentów z grup ryzyka, gdy przestrzeganie zaleceń terapeutycznych nie jest osiągnięte po codziennym podawaniu małych dawek cholekalcyferolu.\nDekristol Pro jest wskazany u osób dorosłych.",
@@ -199,8 +199,8 @@
               "refundacja": [],
               "senior": false,
               "cena": {
-                "min": 22,
-                "max": 74
+                "min": 21,
+                "max": 78
               },
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/39743/characteristic",
@@ -220,8 +220,8 @@
               "refundacja": [],
               "senior": false,
               "cena": {
-                "min": 20,
-                "max": 26
+                "min": 16,
+                "max": 20
               },
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/41388/characteristic",
@@ -238,7 +238,7 @@
               "otc": true,
               "refundacja": [],
               "senior": false,
-              "cena": 20,
+              "cena": 16,
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/48372/characteristic",
                 "tekst": "Profilaktyka niedoboru witaminy D i stanów wynikających z niedoboru witaminy D (np. krzywica).\nProfilaktyka niedoboru witaminy D u kobiet planujących ciążę, w ciąży i karmiących piersią.",
@@ -298,8 +298,8 @@
               "refundacja": [],
               "senior": false,
               "cena": {
-                "min": 23,
-                "max": 47
+                "min": 35,
+                "max": 66
               },
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44919/characteristic",
@@ -316,7 +316,7 @@
               "otc": true,
               "refundacja": [],
               "senior": false,
-              "cena": 25,
+              "cena": 17,
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/7051/characteristic",
                 "tekst": "- zapobieganie krzywicy u dzieci i osteomalacji u dorosłych,\n- zapobieganie krzywicy u wcześniaków,\n- zapobieganie schorzeniom w przypadku występowania ryzyka niedoboru witaminy D u dzieci i osób dorosłych,\n- zapobieganie niedoborom witaminy D u dzieci i osób dorosłych,\n- leczenie wspomagające w osteoporozie u osób dorosłych.",
