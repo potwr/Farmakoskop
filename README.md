@@ -149,7 +149,7 @@ Tryb sortowania wybiera się w filtrach (domyślnie „Preferuj polskich produce
 
 ## Publikacja zmian (lokalnie)
 
-Strona leży w podfolderze `Farmakoskop/` repozytorium `potwr/potwr.github.io`. Skrypt `tools/publikuj.sh` kopiuje projekt do świeżego klona, pomija pliki robocze (`tools/`, `.impeccable/`, `.vscode/`, `.gitignore`), pokazuje listę zmian i po potwierdzeniu robi commit oraz push:
+Strona to GitHub Pages repozytorium `potwr/Farmakoskop`, gałąź `main`: https://potwr.github.io/Farmakoskop/. Skrypt `tools/publikuj.sh` pokazuje listę zmian względem `origin/main` i po potwierdzeniu robi commit oraz push. Pliki robocze (`tools/`, `.impeccable/`, `.vscode/`) pomija `.gitignore`:
 
 ```
 tools/publikuj.sh "kalkulator eGFR"

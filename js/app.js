@@ -744,6 +744,9 @@ App.printMaterial = function ($card) {
   var root = document.documentElement, prevTheme = root.getAttribute('data-theme');
   $('#print-root').remove();
   $('<div id="print-root"></div>').append($card.find('.mat-doc').first().clone()).appendTo('body');
+  // materiał poziomy w Safari (WebKit nie ustawia orientacji z CSS): kartka zostaje pionowa, a treść jest obracana o 90°
+  var $doc = $('#print-root > .mat-land');
+  if ($doc.length && /^Apple/.test(navigator.vendor || '')) $('#print-root').addClass('rot');
   $('body').addClass('printing');
   root.setAttribute('data-theme', 'light');
   var done = false;

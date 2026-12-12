@@ -586,7 +586,8 @@ R.cheat = function (c, i, open) {
 };
 /* ---------- materiały dla pacjentów (do druku) ----------
    Dane: w pliku kategorii (albo sciagi-ogolne.json → „Pozostałe”) tablica "materialy":
-   [{ "id"?, "tytul", "podtytul"?, "tresc": [blok, …], "zrodlo"? }] (źródło opcjonalne).
+   [{ "id"?, "tytul", "podtytul"?, "poziomo"?, "tresc": [blok, …], "zrodlo"? }] (źródło opcjonalne).
+   "poziomo": true – druk na A4 w poziomie (Safari ignoruje – orientację wybiera się w oknie druku).
    "id" (slug, np. "posiew-moczu") daje stały link ?material=<id>, niezależny od kolejności; bez niego link używa pozycji. Bloki (tekst: prosty Markdown jak w ściągach):
      { "typ": "naglowek", "tekst" }            { "typ": "akapit", "tekst" }
      { "typ": "lista", "elementy": [], "numerowana"? }
@@ -613,7 +614,7 @@ R.material = function (m, id, open, target) {
     '<summary class="cheat-sum">' + icn('chevron') + '<span class="cheat-title">' + esc(m.tytul) + '</span>' +
     (m.podtytul ? '<span class="cheat-meta">' + esc(m.podtytul) + '</span>' : '') +
     '<button type="button" class="btn btn-sm mat-print" data-act="mat-print" title="Drukuj ten materiał">' + icn('print') + 'Drukuj</button></summary>' +
-    '<div class="cheat-body"><div class="mat-doc"><h1 class="mat-title">' + esc(m.tytul) + '</h1>' +
+    '<div class="cheat-body"><div class="mat-doc' + (m.poziomo ? ' mat-land' : '') + '"><h1 class="mat-title">' + esc(m.tytul) + '</h1>' +
     (m.tresc || []).map(R.matBlock).join('') + '</div>' +
     (m.zrodlo ? '<div class="cheat-src"><b>Źródło:</b> ' + R.mdInline(m.zrodlo) + '</div>' : '') + '</div></details>';
 };
@@ -717,7 +718,10 @@ R.cheatTable = function (c) {
         while (zajete[kol] > 0) zajete[kol++]--;
         var gc = grpCls(kol);
         if (v && typeof v === 'object' && v.wiersze) zajete[kol] = v.wiersze - 1;
-        kol++;
+        // { "kolumny": n } – komórka scalona w prawo na n kolumn; kolejne komórki w tym wierszu się pomija
+        var span = v && typeof v === 'object' && v.kolumny ? Number(v.kolumny) : 1;
+        if (span > 1) tip += ' colspan="' + span + '"';
+        kol += span;
         // { "wiersze": n } – komórka scalona w dół na n wierszy; w kolejnych wierszach pomija się ją (tylko ostatnie kolumny)
         if (v && typeof v === 'object' && v.wiersze) tip += ' rowspan="' + Number(v.wiersze) + '"';
         return i < nh ? '<th' + (gc ? ' class="' + gc.trim() + '"' : '') + tip + '>' + inner + '</th>' : '<td class="' + (cls + gc).trim() + '"' + tip + '>' + inner + '</td>';

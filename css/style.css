@@ -1048,6 +1048,8 @@ body.route-home .view-body { display: flex; flex-direction: column; }
 .cheat-list + .section-title, .tool-list + .section-title { margin-top: 28px; }
 /* narzędzia: opis w nagłówku karty, ucięty do jednej linii */
 .tool-desc { overflow: hidden; text-overflow: ellipsis; max-width: 55%; }
+/* telefon: dopisek po prawej nakładał się na tytuł – zostaje sam tytuł */
+@media (max-width: 700px) { .cheat-sum .cheat-meta { display: none; } }
 .section-title h2 a { color: inherit; }
 .section-title h2 a:hover { color: var(--accent); }
 
@@ -1696,6 +1698,9 @@ textarea:focus, textarea:focus-visible, select:focus-visible,
 .mat-list-items { margin: 0 0 10px; padding-left: 1.4em; }
 .mat-list-items li { margin: 2px 0; }
 .mat-table { margin: 6px 0 12px; }
+.mat-table .cheat-rowheads tbody th { white-space: normal; }
+.mat-doc.mat-land { max-width: none; }
+.mat-land .tbl th, .mat-land .tbl td { text-align: center; vertical-align: middle; border: 1px solid var(--border); }
 .mat-box { margin: 8px 0 12px; padding: 10px 14px; border-radius: 8px; border: 1px solid; }
 .mat-box-uwaga { background: var(--k-tak-bg); border-color: var(--k-tak); }
 .mat-box-info { background: var(--k-zal-bg); border-color: var(--k-zal); }
@@ -1745,6 +1750,11 @@ textarea:focus, textarea:focus-visible, select:focus-visible,
     size: A4; margin: 12mm 12mm 14mm;
     @bottom-center { content: counter(page); font: 9pt system-ui, -apple-system, sans-serif; color: #555; }
   }
+  @page poziomo { size: A4 landscape; margin: 10mm 12mm 11mm; }
+  #print-root:has(.mat-land) { page: poziomo; }
+  #print-root .mat-land .tbl th, #print-root .mat-land .tbl td { border-color: #999; padding: 2.5pt 5pt; font-size: 9.5pt; line-height: 1.25; }
+  body.printing #print-root.rot { page: auto; position: relative; width: 176mm; height: 248mm; margin: 0 auto; padding: 0; overflow: hidden; break-inside: avoid; }
+  body.printing #print-root.rot .mat-land { position: absolute; top: 0; left: 0; width: 1032px; transform-origin: 0 0; transform: translateX(174mm) rotate(90deg) scale(.9); }
   body.printing > *:not(#print-root) { display: none !important; }
   /* bez pustej strony na końcu: żadnej wysokości ani marginesu za ostatnim blokiem */
   html:has(body.printing), body.printing { height: auto !important; min-height: 0 !important; overflow: visible !important; }

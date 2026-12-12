@@ -270,6 +270,11 @@
     "kraj": "PL"
   },
   {
+    "id": "orexigen",
+    "nazwa": "Orexigen",
+    "kraj": "IE"
+  },
+  {
     "id": "organon",
     "nazwa": "Organon",
     "kraj": "US"
@@ -438,6 +443,11 @@
     "id": "vipharm",
     "nazwa": "Vipharm",
     "kraj": "PL"
+  },
+  {
+    "id": "vivus",
+    "nazwa": "Vivus",
+    "kraj": "NL"
   },
   {
     "id": "zentiva",

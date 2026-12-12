@@ -21,6 +21,13 @@
     "domyslnyTag": "Cukrzyca"
   },
   {
+    "id": "otylosc",
+    "nazwa": "Otyłość",
+    "skrot": "Otyłość",
+    "plik": "otylosc.json",
+    "domyslnyTag": "Otyłość"
+  },
+  {
     "id": "leki-hipolipemizujace",
     "nazwa": "Normolipemizujące",
     "skrot": "Lipidy",

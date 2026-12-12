@@ -1,0 +1,410 @@
+{
+  "id": "otylosc",
+  "nazwa": "Otyłość",
+  "skrot": "Otyłość",
+  "grupy": [
+    {
+      "id": "glp-1-ra",
+      "nazwa": "Agoniści receptora GLP-1",
+      "skrot": "aGLP-1",
+      "typ": "mono",
+      "wskazania": [],
+      "substancje": [
+        {
+          "id": "liraglutyd",
+          "nazwa": "Liraglutyd",
+          "dawkowanie": "pocz. 0,6 mg/dz., zwiększać co tydzień o 0,6 mg;\ndocelowo 3 mg/dz.",
+          "nerki": {
+            "korekta": "nie"
+          },
+          "leki": [
+            {
+              "nazwa": "Plyzari",
+              "producent": "zentiva",
+              "dawki": [
+                "6 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 280,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47725/characteristic",
+                "tekst": "**Dorośli**\nProdukt leczniczy Plyzari jest wskazany do stosowania wraz z dietą o obniżonej wartości kalorycznej i zwiększonym wysiłkiem fizycznym w celu kontroli masy ciała u dorosłych pacjentów, u których początkowa wartość wskaźnika masy ciała (ang. Body Mass Index, BMI) wynosi:\n- ≥30 kg/m² (otyłość), lub\n- ≥27 kg/m² do <30 kg/m² (nadwaga) z przynajmniej jedną chorobą współistniejącą związaną z nieprawidłową masą ciała, taką jak zaburzenia gospodarki węglowodanowej (stan przedcukrzycowy lub cukrzyca typu 2), nadciśnienie tętnicze, dyslipidemia lub obturacyjny bezdech senny.\nNależy przerwać leczenie, jeżeli po 12 tygodniach stosowania produktu leczniczego Plyzari w dawce 3,0 mg na dobę u pacjenta nie stwierdzono zmniejszenia początkowej masy ciała o co najmniej 5%.\nMłodzież (≥ 12 lat) Produkt leczniczy Plyzari może być stosowany jako uzupełnienie zdrowego sposobu odżywiania i zwiększonego wysiłku fizycznego w celu kontroli masy ciała u młodzieży w wieku 12 lat i powyżej z:\n- otyłością (wskaźnik masy ciała (ang. Body Mass Index, BMI) odpowiadający ≥30 kg/m2 u osób dorosłych z uwzględnieniem punktów odcięcia określonych w standardzie międzynarodowym)* oraz\n- masą ciała powyżej 60 kg.\nNależy przerwać i poddać ocenie efekty leczenia, jeżeli nie stwierdzono zmniejszenia wartości wskaźnika BMI lub BMI z jednym odchyleniem standardowym o co najmniej 4% po 12 tygodniach stosowania produktu leczniczego Plyzari w dawce 3,0 mg na dobę lub w maksymalnej dawce tolerowanej przez pacjenta.\n*Punkty odcięcia BMI określone przez międzynarodowy standard IOTF (ang. International Obesity Task Force) dla otyłości według płci w przedziale wiekowym 12–18 lat (patrz tabela 1), zgodnie z projektem badania 4180, patrz punkt 5.1:\nTabela 1. Punkty odcięcia BMI określone przez międzynarodowy standard IOTF dla otyłości według płci w przedziale wiekowym 12–18 lat Wiek (lata) Wskaźnik BMI odpowiadający 30 kg/m2 u osób dorosłych z uwzględnieniem punktów odcięcia określonych w standardzie międzynarodowym.\nPłeć męska Płeć żeńska 12 26,02 26,67 12,5 26,43 27,24 13 26,84 27,76 13,5 27,25 28,20 14 27,63 28,57 14,5 27,98 28,87 15 28,30 29,11 15,5 28,60 29,29 16 28,88 29,43 16,5 29,14 29,56 17 29,41 29,69 17,5 29,70 29,84 18 30,00 30,00 Dzieci (6 do < 12 lat) Produkt leczniczy Plyzari jest wskazany jako uzupełnienie zdrowego sposobu odżywiania i zwiększonego wysiłku fizycznego w celu kontroli masy ciała u dzieci w wieku od 6 do < 12 lat z:\n- otyłością (BMI ≥ 95 percentyla)* i\n- masą ciała ≥ 45 kg.\nLeczenie produktem Plyzari należy przerwać i poddać ocenie, jeżeli u pacjentów nie stwierdzono zmniejszenia wartości wskaźnika BMI lub Z-score BMI o co najmniej 4% po 12 tygodniach stosowania produktu w dawce 3,0 mg na dobę lub w maksymalnej dawce tolerowanej przez pacjenta.\n*Punkty odcięcia BMI określone przez CDC (ang. Centers for Disease Control and Prevention) dla otyłości (≥ 95 percentyla) według płci w przedziale wiekowym 6 do < 12 lat (patrz tabela 2) zgodnie z projektem badania 4392, patrz punkt 5.1.\nTabela 2. Punkty odcięcia BMI (Masa ciała w kg/Wzrost w m2) dla otyłości (≥ 95 percentyla) według płci u dzieci w wieku od 6 do < 12 lat Wiek (lata) Otyłość BMI ≥ 95 percentyla Płeć męska Płeć żeńska 6 18,41 18,84 6,5 18,76 19,23 7 19,15 19,68 7,5 19,59 20,17 8 20,07 20,70 8,5 20,57 21,25 9 21,09 21,82 9,5 21,62 22,40 10 22,15 22,98 10,5 22,69 23,57 11 23,21 24,14 11,5 23,73 24,71",
+                "tytul": "kontrola masy ciała"
+              },
+              "uwagi": "3 wstrzykiwacze po 3 ml\nTrzeba dokupić igły."
+            },
+            {
+              "nazwa": "Polidia",
+              "producent": "polpharma",
+              "dawki": [
+                "6 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 310,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/51839/characteristic",
+                "tekst": "**Dorośli**\nProdukt leczniczy Polidia jest wskazany do stosowania wraz z dietą o obniżonej wartości kalorycznej i zwiększonym wysiłkiem fizycznym w celu kontroli masy ciała u dorosłych pacjentów, u których początkowa wartość wskaźnika masy ciała (ang. BMI, Body Mass Index) wynosi:\n- ≥30 kg/m² (otyłość), lub\n- ≥27 kg/m² do <30 kg/m² (nadwaga) z przynajmniej jedną chorobą współistniejącą związaną z nieprawidłową masą ciała, taką jak zaburzenia gospodarki węglowodanowej (stan przedcukrzycowy lub cukrzyca typu 2), nadciśnienie tętnicze, dyslipidemia lub obturacyjny bezdech senny.\nNależy przerwać leczenie, jeżeli po 12 tygodniach stosowania produktu leczniczego Polidia w dawce 3,0 mg na dobę u pacjenta nie stwierdzono zmniejszenia początkowej masy ciała o co najmniej 5%.\nMłodzież (w wieku ≥12 lat) Produkt leczniczy Polidia może być stosowany jako uzupełnienie zdrowego sposobu odżywiania i zwiększonego wysiłku fizycznego w celu kontroli masy ciała u młodzieży w wieku 12 lat i powyżej z:\n- otyłością (wskaźnik masy ciała (ang. BMI, Body Mass Index) odpowiadający ≥30 kg/m2 u dorosłych z uwzględnieniem punktów odcięcia określonych w standardzie międzynarodowym)* i\n- masą ciała powyżej 60 kg.\nNależy przerwać i poddać ocenie efekty leczenia, jeżeli nie stwierdzono zmniejszenia wartości wskaźnika BMI lub BMI z jednym odchyleniem standardowym o co najmniej 4% po 12 tygodniach stosowania produktu leczniczego Polidia w dawce 3,0 mg na dobę lub w maksymalnej dawce tolerowanej przez pacjenta.\n*Punkty odcięcia BMI określone przez międzynarodowy standard IOTF (ang. International Obesity Task Force) dla otyłości według płci w przedziale wiekowym 12-18 lat (patrz tabela 1), zgodnie z metodyką Badania 4180, patrz punkt 5.1.\nTabela 1. Punkty odcięcia BMI określone przez międzynarodowy standard IOTF dla otyłości według płci w przedziale wiekowym 12-18 lat Wiek (lata) BMI odpowiadający 30 kg/m2 u dorosłych z uwzględnieniem punktów odcięcia określonych w standardzie międzynarodowym Płeć męska Płeć żeńska 12 26,02 26,67 12,5 26,43 27,24 13 26,84 27,76 13,5 27,25 28,20 14 27,63 28,57 14,5 27,98 28,87 15 28,30 29,11 15,5 28,60 29,29 16 28,88 29,43 16,5 29,14 29,56 17 29,41 29,69 17,5 29,70 29,84 18 30,00 30,00 Dzieci (w wieku od 6 do <12 lat) Produkt leczniczy Polidia jest wskazany jako uzupełnienie zdrowego sposobu odżywiania i zwiększonego wysiłku fizycznego w celu kontroli masy ciała u dzieci w wieku od 6 do <12 lat z:\n- otyłością (BMI ≥95 percentyla)* i\n- masą ciała ≥45 kg.\nLeczenie produktem leczniczym Polidia należy przerwać i poddać ocenie, jeżeli u pacjentów nie stwierdzono zmniejszenia wartości wskaźnika BMI lub BMI z jednym odchyleniem standardowym o co najmniej 4% po 12 tygodniach stosowania produktu leczniczego w dawce 3,0 mg na dobę lub w maksymalnej dawce tolerowanej przez pacjenta.\n* Punkty odcięcia BMI określone przez CDC (ang. Centers for Disease Control and Prevention) dla otyłości (≥95 percentyla) według płci w przedziale wiekowym od 6 do <12 lat (patrz tabela 2) zgodnie z metodyką Badania 4392, patrz punkt 5.1.\nTabela 2. Punkty odcięcia BMI (Masa ciała w kg/Wzrost w m2) dla otyłości (≥ 95 percentyla) według płci u dzieci w wieku od 6 do <12 lat Wiek (lata) Otyłość BMI ≥95 percentyla Płeć męska Płeć żeńska 6 18,41 18,84 6,5 18,76 19,23 7 19,15 19,68 7,5 19,59 20,17 8 20,07 20,70 8,5 20,57 21,25 9 21,09 21,82 9,5 21,62 22,40 10 22,15 22,98 10,5 22,69 23,57 11 23,21 24,14 11,5 23,73 24,71",
+                "tytul": "kontrola masy ciała"
+              },
+              "uwagi": "3 wstrzykiwacze po 3 ml\nTrzeba dokupić igły."
+            },
+            {
+              "nazwa": "Saxenda",
+              "producent": "novo-nordisk",
+              "dawki": [
+                "6 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 474,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/saxenda-epar-product-information_pl.pdf",
+                "tekst": "**Dorośli**\nProdukt leczniczy Saxenda jest wskazany do stosowania wraz z dietą o obniżonej wartości kalorycznej i zwiększonym wysiłkiem fizycznym w celu kontroli masy ciała u dorosłych pacjentów, u których początkowa wartość wskaźnika masy ciała (ang. BMI, Body Mass Index) wynosi:\n- ≥ 30 kg/m² (otyłość), lub\n- ≥ 27 kg/m² do < 30 kg/m² (nadwaga) z przynajmniej jedną chorobą współistniejącą związaną z nieprawidłową masą ciała, taką jak zaburzenia gospodarki węglowodanowej (stan przedcukrzycowy lub cukrzyca typu 2), nadciśnienie tętnicze, dyslipidemia lub obturacyjny bezdech senny.\nNależy przerwać leczenie, jeżeli po 12 tygodniach stosowania produktu Saxenda w dawce 3,0 mg na dobę u pacjenta nie stwierdzono zmniejszenia początkowej masy ciała o co najmniej 5%.\nMłodzież (≥ 12 lat) Produkt leczniczy Saxenda może być stosowany jako uzupełnienie zdrowego sposobu odżywiania i zwiększonego wysiłku fizycznego w celu kontroli masy ciała u młodzieży w wieku 12 lat i powyżej z:\n- otyłością (wskaźnik masy ciała (ang. BMI, Body Mass Index) odpowiadający ≥ 30 kg/m2 u dorosłych z uwzględnieniem punktów odcięcia określonych w standardzie międzynarodowym)*,\n- masą ciała powyżej 60 kg.\nNależy przerwać i poddać ocenie efekty leczenia, jeżeli nie stwierdzono zmniejszenia wartości wskaźnika BMI lub BMI z jednym odchyleniem standardowym o co najmniej 4% po 12 tygodniach stosowania produktu Saxenda w dawce 3,0 mg na dobę lub w maksymalnej dawce tolerowanej przez pacjenta.\n*Punkty odcięcia BMI określone przez międzynarodowy standard IOTF (ang. International Obesity Task Force) dla otyłości według płci w przedziale wiekowym 12-18 lat (patrz tabela 1), zgodnie z projektem badania 4180, patrz punkt 5.1:\nTabela 1 Punkty odcięcia BMI określone przez międzynarodowy standard IOTF dla otyłości według płci w przedziale wiekowym 12–18 lat Wiek (lata) BMI odpowiadający 30 kg/m2 u dorosłych z uwzględnieniem punktów odcięcia określonych w standardzie międzynarodowym.\nPłeć męska Płeć żeńska 12 26,02 26,67 12,5 26,43 27,24 13 26,84 27,76 13,5 27,25 28,20 14 27,63 28,57 14,5 27,98 28,87 15 28,30 29,11 15,5 28,60 29,29 16 28,88 29,43 16,5 29,14 29,56 17 29,41 29,69 17,5 29,70 29,84 18 30,00 30,00 Dzieci (6 do < 12 lat) Produkt leczniczy Saxenda jest wskazany jako uzupełnienie zdrowego sposobu odżywiania i zwiększonego wysiłku fizycznego w celu kontroli masy ciała u dzieci w wieku od 6 do < 12 lat z:\n- otyłością (BMI ≥ 95 percentyla)* i\n- masą ciała ≥ 45 kg.\nLeczenie produktem Saxenda należy przerwać i poddać ocenie, jeżeli u pacjentów nie stwierdzono zmniejszenia wartości wskaźnika BMI lub Z-score BMI o co najmniej 4% po 12 tygodniach stosowania produktu w dawce 3,0 mg na dobę lub w maksymalnej dawce tolerowanej przez pacjenta.\n*Punkty odcięcia BMI określone przez CDC (ang. Centers for Disease Control and Prevention) dla otyłości (≥ 95 percentyla) według płci w przedziale wiekowym 6 do < 12 lat (patrz tabela 2) zgodnie z projektem badania 4392, patrz punkt 5.1.\nTabela 2 Punkty odcięcia BMI (Masa ciała w kg/Wzrost w m2) dla otyłości (≥ 95 percentyla) według płci u dzieci w wieku od 6 do < 12 lat Wiek (lata) Otyłość BMI ≥ 95 percentyla Płeć męska Płeć żeńska 6 18,41 18,84 6,5 18,76 19,23 7 19,15 19,68 7,5 19,59 20,17 8 20,07 20,70 8,5 20,57 21,25 9 21,09 21,82 Wiek (lata) Otyłość BMI ≥ 95 percentyla Płeć męska Płeć żeńska 9,5 21,62 22,40 10 22,15 22,98 10,5 22,69 23,57 11 23,21 24,14 11,5 23,73 24,71",
+                "tytul": "kontrola masy ciała"
+              },
+              "uwagi": "3 wstrzykiwacze po 3 ml\nTrzeba dokupić igły."
+            },
+            {
+              "nazwa": "Diavic",
+              "producent": "ranbaxy",
+              "dawki": [
+                "6 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 340,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47883/characteristic",
+                "tekst": "Produkt leczniczy Diavic jest wskazany do stosowania u dorosłych, młodzieży i dzieci w wieku 10 lat i powyżej z niedostatecznie kontrolowaną cukrzycą typu 2 jako uzupełnienie diety i wysiłku fizycznego\n- w monoterapii, gdy stosowanie metforminy jest niewskazane ze względu na nietolerancję lub przeciwwskazania,\n- w skojarzeniu z innymi produktami leczniczymi stosowanymi w leczeniu cukrzycy.",
+                "tytul": "DM2"
+              },
+              "uwagi": "2 wstrzykiwacze po 3 ml\nTrzeba dokupić igły.\nZarejestrowany do leczenia cukrzycy, nie otyłości. Maks. 1,8 mg/dz."
+            }
+          ]
+        },
+        {
+          "id": "semaglutyd-s-c",
+          "nazwa": "Semaglutyd s.c.",
+          "dawkowanie": "pocz. 0,25 mg/tydz., zwiększać co 4 tygodnie;\ndocelowo 2,4 mg/tydz. (maks. 7,2 mg)",
+          "nerki": {
+            "korekta": "nie"
+          },
+          "leki": [
+            {
+              "nazwa": "Wegovy",
+              "producent": "novo-nordisk",
+              "dawki": [
+                "0,25 mg",
+                "0,5 mg",
+                "1 mg",
+                "1,7 mg",
+                "2,4 mg",
+                "7,2 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 529,
+                "max": 839
+              },
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/wegovy-epar-product-information_pl.pdf",
+                "tekst": "**Dorośli**\nProdukt leczniczy Wegovy jest wskazany do stosowania wraz z dietą o obniżonej wartości kalorycznej i zwiększonym wysiłkiem fizycznym w celu kontroli masy ciała, w tym w celu zmniejszenia i utrzymania masy ciała u dorosłych pacjentów, u których początkowa wartość wskaźnika masy ciała (ang. BMI, Body Mass Index) wynosi:\n- ≥ 30 kg/m2 (otyłość) lub\n- ≥ 27 kg/m2 do < 30 kg/m2 (nadwaga) z co najmniej jednym współistniejącym schorzeniem związanym z nieprawidłową masą ciała, np. zaburzenia gospodarki węglowodanowej (stan przedcukrzycowy lub cukrzyca typu 2), nadciśnienie tętnicze, dyslipidemia, obturacyjny bezdech senny lub choroba sercowo-naczyniowa.\nMłodzież (w wieku 12 lat i powyżej) Produkt leczniczy Wegovy jest wskazany do stosowania wraz z dietą o obniżonej wartości kalorycznej i zwiększonym wysiłkiem fizycznym w celu kontroli masy ciała u młodzieży w wieku 12 lat i powyżej z:\n- otyłością* oraz\n- masą ciała powyżej 60 kg.\nLeczenie produktem Wegovy należy przerwać i poddać ocenie, jeżeli u nastoletnich pacjentów nie stwierdzono zmniejszenia wartości wskaźnika BMI o co najmniej 5% po 12 tygodniach stosowania produktu w dawce 2,4 mg lub w maksymalnej dawce tolerowanej przez pacjenta.\n*Otyłość (BMI ≥ 95 percentyla) zgodnie z siatką centylową BMI dla danej płci i wieku (CDC.gov) (patrz Tabela 1).\nTabela 1 Punkty odcięcia BMI dla otyłości (≥ 95 percentyla) według płci i wieku dla dzieci i młodzieży w wieku 12 lat i powyżej (kryteria CDC) Wiek (lata) BMI (kg/m2) – percentyl 95 Płeć męska Płeć żeńska 12 24,2 25,2 12,5 24,7 25,7 13 25,1 26,3 13,5 25,6 26,8 14 26,0 27,2 14,5 26,4 27,7 Wiek (lata) BMI (kg/m2) – percentyl 95 Płeć męska Płeć żeńska 15 26,8 28,1 15,5 27,2 28,5 16 27,5 28,9 16,5 27,9 29,3 17 28,2 29,6 17,5 28,6 30,0",
+                "tytul": "kontrola masy ciała"
+              }
+            },
+            {
+              "nazwa": "Ozempic",
+              "producent": "novo-nordisk",
+              "dawki": [
+                "0,25 mg",
+                "0,5 mg",
+                "1 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 404,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/ozempic-epar-product-information_pl.pdf",
+                "tekst": "Produkt leczniczy Ozempic jest wskazany do stosowania u dorosłych z niedostatecznie kontrolowaną cukrzycą typu 2 łącznie z odpowiednią dietą i wysiłkiem fizycznym:\n- w monoterapii, u pacjentów, u których stosowanie metforminy jest niewskazane ze względu na nietolerancję lub istniejące przeciwwskazania,\n- w skojarzeniu z innymi produktami leczniczymi stosowanymi w leczeniu cukrzycy.",
+                "tytul": "DM2"
+              },
+              "uwagi": "Zarejestrowany do leczenia cukrzycy, nie otyłości."
+            }
+          ]
+        },
+        {
+          "id": "semaglutyd-p-o",
+          "nazwa": "Semaglutyd p.o.",
+          "dawkowanie": "pocz. 1,5 mg/dz., zwiększać co 4 tygodnie;\ndocelowo 25 mg/dz.",
+          "nerki": {
+            "korekta": "nie"
+          },
+          "leki": [
+            {
+              "nazwa": "Wegovy",
+              "producent": "novo-nordisk",
+              "dawki": [
+                "1,5 mg",
+                "4 mg",
+                "9 mg",
+                "25 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 529,
+                "max": 860
+              },
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/wegovy-epar-product-information_pl.pdf",
+                "tekst": "**Dorośli**\nProdukt leczniczy Wegovy jest wskazany do stosowania wraz z dietą o obniżonej wartości kalorycznej i zwiększonym wysiłkiem fizycznym w celu kontroli masy ciała, w tym w celu zmniejszenia i utrzymania masy ciała u dorosłych pacjentów, u których początkowa wartość wskaźnika masy ciała (ang. BMI, Body Mass Index) wynosi:\n- ≥ 30 kg/m2 (otyłość) lub\n- ≥ 27 kg/m2 do < 30 kg/m2 (nadwaga) z co najmniej jednym współistniejącym schorzeniem związanym z nieprawidłową masą ciała, np. zaburzenia gospodarki węglowodanowej (stan przedcukrzycowy lub cukrzyca typu 2), nadciśnienie tętnicze, dyslipidemia, obturacyjny bezdech senny lub choroba sercowo-naczyniowa.\nMłodzież (w wieku 12 lat i powyżej) Produkt leczniczy Wegovy jest wskazany do stosowania wraz z dietą o obniżonej wartości kalorycznej i zwiększonym wysiłkiem fizycznym w celu kontroli masy ciała u młodzieży w wieku 12 lat i powyżej z:\n- otyłością* oraz\n- masą ciała powyżej 60 kg.\nLeczenie produktem Wegovy należy przerwać i poddać ocenie, jeżeli u nastoletnich pacjentów nie stwierdzono zmniejszenia wartości wskaźnika BMI o co najmniej 5% po 12 tygodniach stosowania produktu w dawce 2,4 mg lub w maksymalnej dawce tolerowanej przez pacjenta.\n*Otyłość (BMI ≥ 95 percentyla) zgodnie z siatką centylową BMI dla danej płci i wieku (CDC.gov) (patrz Tabela 1).\nTabela 1 Punkty odcięcia BMI dla otyłości (≥ 95 percentyla) według płci i wieku dla dzieci i młodzieży w wieku 12 lat i powyżej (kryteria CDC) Wiek (lata) BMI (kg/m2) – percentyl 95 Płeć męska Płeć żeńska 12 24,2 25,2 12,5 24,7 25,7 13 25,1 26,3 13,5 25,6 26,8 14 26,0 27,2 14,5 26,4 27,7 Wiek (lata) BMI (kg/m2) – percentyl 95 Płeć męska Płeć żeńska 15 26,8 28,1 15,5 27,2 28,5 16 27,5 28,9 16,5 27,9 29,3 17 28,2 29,6 17,5 28,6 30,0",
+                "tytul": "kontrola masy ciała"
+              }
+            },
+            {
+              "nazwa": "Rybelsus",
+              "producent": "novo-nordisk",
+              "dawki": [
+                "1,5 mg",
+                "4 mg",
+                "9 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 589,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/rybelsus-epar-product-information_pl.pdf",
+                "tekst": "Produkt leczniczy Rybelsus jest wskazany do stosowania u dorosłych z niedostatecznie kontrolowaną cukrzycą typu 2 w celu poprawy kontroli glikemii, łącznie z odpowiednią dietą i wysiłkiem fizycznym:\n- w monoterapii, u pacjentów, u których stosowanie metforminy jest niewskazane;\n- w skojarzeniu z innymi produktami leczniczymi stosowanymi w leczeniu cukrzycy.",
+                "tytul": "DM2"
+              },
+              "uwagi": "Zarejestrowany do leczenia cukrzycy, nie otyłości."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gip-glp-1",
+      "nazwa": "Podwójni agoniści receptorów GIP i GLP-1",
+      "skrot": "aGIP/GLP-1",
+      "typ": "mono",
+      "wskazania": [],
+      "substancje": [
+        {
+          "id": "tirzepatyd",
+          "nazwa": "Tirzepatyd",
+          "dawkowanie": "pocz. 2,5 mg/tydz., zwiększać o 2,5 mg co ≥4 tygodnie;\n5 – 15 mg/tydz.",
+          "nerki": {
+            "korekta": "nie"
+          },
+          "leki": [
+            {
+              "nazwa": "Mounjaro",
+              "producent": "eli-lilly",
+              "dawki": [
+                "5 mg",
+                "7,5 mg",
+                "10 mg",
+                "12,5 mg",
+                "15 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 1099,
+                "max": 1938
+              },
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/mounjaro-epar-product-information_pl.pdf",
+                "tekst": "**Cukrzyca typu 2**\nProdukt leczniczy Mounjaro jest wskazany w leczeniu osób dorosłych, młodzieży i dzieci w wieku 10 lat i starszych z niedostatecznie kontrolowaną cukrzycą typu 2 jako uzupełnienie diety i ćwiczeń fizycznych\n- w monoterapii, gdy stosowanie metforminy uważa się za niewłaściwe z powodu nietolerancji lub przeciwwskazań,\n- w skojarzeniu z innymi produktami leczniczymi stosowanymi w leczeniu cukrzycy.\n**Kontrola masy ciała**\nProdukt leczniczy Mounjaro jest wskazany w uzupełnieniu diety o obniżonej wartości kalorycznej i zwiększonej aktywności fizycznej w celu kontroli masy ciała, w tym utraty i utrzymania masy ciała, u osób dorosłych z początkowym wskaźnikiem masy ciała (BMI) wynoszącym\n- ≥30 kg/m2 (otyłość) lub\n- od ≥27 kg/m2 do <30 kg/m2 (nadwaga) z współistniejącą co najmniej jedną chorobą związaną z nieprawidłową masą ciała (np. nadciśnienie tętnicze, dyslipidemia, obturacyjny bezdech senny, choroba układu sercowo-naczyniowego, stan przedcukrzycowy lub cukrzyca typu 2).",
+                "tytul": "DM2; kontrola masy ciała"
+              },
+              "uwagi": "Trzeba dokupić igły."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zlozone",
+      "nazwa": "Leki złożone",
+      "skrot": "Złożone",
+      "typ": "zlozone",
+      "wskazania": [],
+      "substancje": [
+        {
+          "id": "bupropion-naltrekson",
+          "nazwa": "Bupropion + Naltrekson",
+          "sklad": [
+            "bupropion",
+            "naltrekson"
+          ],
+          "dawkowanie": "pocz. 1 tabl./dz., zwiększać co tydzień o 1 tabl.;\ndocelowo 2 tabl. 2 ×/dz.",
+          "nerki": {
+            "korekta": "tak",
+            "opis": "umiarkowane i ciężkie zaburzenia: maks. 1 tabl. 2 ×/dz.\nschyłkowa niewydolność nerek: p/wskazany"
+          },
+          "leki": [
+            {
+              "nazwa": "Mysimba",
+              "producent": "orexigen",
+              "dawki": [
+                "8 mg + 90 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 400,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/mysimba-epar-product-information_pl.pdf",
+                "tekst": "Produkt leczniczy Mysimba jest wskazany do stosowania jako uzupełnienie diety o obniżonej kaloryczności i zwiększonej aktywności fizycznej w celu obniżenia masy ciała u pacjentów dorosłych (w wieku ≥18 lat) z wyjściową wartością wskaźnika masy ciała (BMI) wynoszącą:\n- ≥30 kg/m2 (otyłość),\n- ≥27 kg/m2 do <30 kg/m2 (nadwaga), jeśli u pacjenta występuje jedna lub więcej chorób związanych z otyłością (np. cukrzyca typu 2, dyslipidemia, wyrównane nadciśnienie tętnicze).\nProdukt leczniczy Mysimba należy odstawić po 16 tygodniach stosowania, jeśli masa ciała pacjenta nie uległa obniżeniu o co najmniej 5% początkowej masy ciała."
+              }
+            }
+          ]
+        },
+        {
+          "id": "fentermina-topiramat",
+          "nazwa": "Fentermina + Topiramat",
+          "sklad": [
+            "fentermina",
+            "topiramat"
+          ],
+          "dawkowanie": "pocz. 3,75 + 23 mg 1 ×/dz. rano przez 14 dni;\npotem 7,5 + 46 mg (maks. 15 + 92 mg)",
+          "nerki": {
+            "korekta": "tak",
+            "opis": "łagodne zaburzenia: maks. 7,5 + 46 mg/dz.\numiarkowane: maks. 3,75 + 23 mg/dz.\nciężkie: pocz. 3,75 + 23 mg co 2. dzień, maks. 3,75 + 23 mg/dz.\nschyłkowa niewydolność / hemodializa: nie zaleca się"
+          },
+          "leki": [
+            {
+              "nazwa": "Qsiva",
+              "producent": "vivus",
+              "dawki": [
+                "3,75 mg + 23 mg",
+                "7,5 mg + 46 mg",
+                "11,25 mg + 69 mg",
+                "15 mg + 92 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 550,
+                "max": 900
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42526/characteristic",
+                "tekst": "**Dorośli**\nProdukt leczniczy Qsiva, jako uzupełnienie diety o obniżonej kaloryczności oraz aktywności fizycznej, jest wskazany do kontroli masy ciała u pacjentów dorosłych z początkowym wskaźnikiem masy ciała (BMI) wynoszącym\n- ≥30 kg/m² (otyłość) lub\n- ≥27 kg/m² (nadwaga) ze związanymi z masą ciała chorobami współistniejącymi, takimi jak nadciśnienie tętnicze, cukrzyca typu 2 lub dyslipidemia.\n**Młodzież (w wieku co najmniej 12 lat)**\nKontrola masy ciała u dzieci i młodzieży w wieku 12 lat i starszych ze wskaźnikiem BMI w 95. percentylu lub powyżej, standaryzowanym dla wieku i płci."
+              },
+              "uwagi": "Niska dostępność."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sciagi": [],
+  "materialy": [
+    {
+      "id": "leczenie-otylosci",
+      "tytul": "Możliwości farmakologicznego leczenia otyłości",
+      "podtytul": "porównanie leków, dawki, koszty",
+      "poziomo": true,
+      "tresc": [
+        {
+          "typ": "tabela",
+          "kolumny": [
+            "Lek",
+            "Bupropion + naltrekson",
+            "Fentermina + topiramat",
+            "Liraglutyd",
+            "Semaglutyd",
+            "Tirzepatyd"
+          ],
+          "kolumnyNaglowkowe": 1,
+          "szerokosci": [
+            "13%",
+            "16%",
+            "16%",
+            "16%",
+            "21%",
+            "18%"
+          ],
+          "wiersze": [
+            [
+              "Działanie",
+              "Zmniejszenie apetytu, dłuższe uczucie sytości, hamowanie napadów głodu",
+              "Zmniejszenie apetytu przez hamowanie ośrodków łaknienia, hamowanie przewodu pokarmowego",
+              {
+                "tekst": "Regulują wydzielanie insuliny po posiłku, wzmacniają uczucie sytości po posiłku, spowalniają opróżnianie żołądka",
+                "kolumny": 3
+              }
+            ],
+            [
+              "Dawkowanie",
+              "2 tabl. 2 × dziennie",
+              "1 tabl. 1 × dziennie",
+              "1 zastrzyk dziennie",
+              "1 zastrzyk raz w tygodniu\nlub 1 tabl. dziennie",
+              "1 zastrzyk w tygodniu"
+            ],
+            [
+              "Dodatkowe działanie",
+              "Pomaga w rzuceniu palenia, działanie przeciwdepresyjne",
+              "Działanie przeciwpadaczkowe",
+              {
+                "tekst": "Zmniejszenie stężenia glukozy, obniżenie ciśnienia tętniczego krwi, poprawa lipidogramu (cholesterol)",
+                "kolumny": 3
+              }
+            ],
+            [
+              "Najczęstsze działania niepożądane",
+              "Nudności, zaparcia, zawroty głowy, kołatania serca, problemy ze snem, niewielkie zwiększenie ciśnienia",
+              "Mrowienie skóry, suchość śluzówek, zaparcia, problemy ze snem, zawroty głowy",
+              {
+                "tekst": "Nudności, odbijanie, uczucie pełności",
+                "kolumny": 3
+              }
+            ],
+            [
+              "Skuteczność",
+              "**++**",
+              "**++/+++**",
+              "**++/+++**",
+              "**+++**",
+              "**++++**"
+            ],
+            [
+              "Preparat, dawki, koszt miesięczny",
+              "**Mysimba**\n90+8 mg\n_ok. 400 zł_",
+              "**Qsiva**\n3,75+23 – 15+92 mg\n_ok. 550–900 zł_",
+              "**Polidia**\n0,6 – __**3,0**__ mg\n_ok. 520 zł_",
+              "**Wegovy**\nzastrzyki: 0,25; 0,5; 1,0; 1,7; __**2,4**__ mg\ntabletki: 1,5; 4,0; 9,0; __**25,0**__ mg\n_ok. 850 zł_",
+              "**Mounjaro**\n2,5; __**5,0**__; 7,5; 10,0; 12,5; 15,0 mg\n_ok. 1100–1990 zł_"
+            ],
+            [
+              "Alternatywne preparaty",
+              "—",
+              "—",
+              "**Saxenda**\n0,6 – __**3,0**__ mg\n_ok. 550 zł_\n**Plyzari**\n0,6 – __**3,0**__ mg\n_ok. 483 zł_",
+              "**Ozempic**\nzastrzyki: 0,25; __**0,5**__; 1,0 mg\n_ok. 400–800 zł_\n**Rybelsus**\ntabletki: 1,5; __**4,0**__; 9,0; 25,0; 50,0 mg\n_ok. 400 zł_\n(oba zarejestrowane do leczenia cukrzycy)",
+              "—"
+            ],
+            [
+              "Uwagi",
+              "—",
+              "—",
+              "Trzeba dokupić igły",
+              "—",
+              "Trzeba dokupić igły.\n**Przy odpowiednim stosowaniu miesięczna cena ok. 670 zł**"
+            ]
+          ]
+        },
+        {
+          "typ": "akapit",
+          "tekst": "__**3,0**__ – pogrubiona i podkreślona liczba to dawka podtrzymująca zgodnie z zaleceniem producenta."
+        }
+      ]
+    }
+  ]
+}

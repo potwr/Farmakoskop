@@ -730,11 +730,27 @@
         {
           "id": "liraglutyd",
           "nazwa": "Liraglutyd",
-          "dawkowanie": "pocz. 0,6 mg;\n1,2 – 1,8 mg/tydz.",
+          "dawkowanie": "pocz. 0,6 mg;\n1,2 – 1,8 mg/dz.",
           "nerki": {
             "korekta": "nie"
           },
           "leki": [
+            {
+              "nazwa": "Diavic",
+              "producent": "ranbaxy",
+              "dawki": [
+                "6 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 340,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47883/characteristic",
+                "tekst": "Produkt leczniczy Diavic jest wskazany do stosowania u dorosłych, młodzieży i dzieci w wieku 10 lat i powyżej z niedostatecznie kontrolowaną cukrzycą typu 2 jako uzupełnienie diety i wysiłku fizycznego\n- w monoterapii, gdy stosowanie metforminy jest niewskazane ze względu na nietolerancję lub przeciwwskazania,\n- w skojarzeniu z innymi produktami leczniczymi stosowanymi w leczeniu cukrzycy.",
+                "tytul": "DM2"
+              },
+              "uwagi": "2 wstrzykiwacze po 3 ml"
+            },
             {
               "nazwa": "Plyzari",
               "producent": "zentiva",
@@ -743,7 +759,7 @@
               ],
               "refundacja": [],
               "senior": false,
-              "cena": 290,
+              "cena": 280,
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47725/characteristic",
                 "tekst": "**Dorośli**\nProdukt leczniczy Plyzari jest wskazany do stosowania wraz z dietą o obniżonej wartości kalorycznej i zwiększonym wysiłkiem fizycznym w celu kontroli masy ciała u dorosłych pacjentów, u których początkowa wartość wskaźnika masy ciała (ang. Body Mass Index, BMI) wynosi:\n- ≥30 kg/m² (otyłość), lub\n- ≥27 kg/m² do <30 kg/m² (nadwaga) z przynajmniej jedną chorobą współistniejącą związaną z nieprawidłową masą ciała, taką jak zaburzenia gospodarki węglowodanowej (stan przedcukrzycowy lub cukrzyca typu 2), nadciśnienie tętnicze, dyslipidemia lub obturacyjny bezdech senny.\nNależy przerwać leczenie, jeżeli po 12 tygodniach stosowania produktu leczniczego Plyzari w dawce 3,0 mg na dobę u pacjenta nie stwierdzono zmniejszenia początkowej masy ciała o co najmniej 5%.\nMłodzież (≥ 12 lat) Produkt leczniczy Plyzari może być stosowany jako uzupełnienie zdrowego sposobu odżywiania i zwiększonego wysiłku fizycznego w celu kontroli masy ciała u młodzieży w wieku 12 lat i powyżej z:\n- otyłością (wskaźnik masy ciała (ang. Body Mass Index, BMI) odpowiadający ≥30 kg/m2 u osób dorosłych z uwzględnieniem punktów odcięcia określonych w standardzie międzynarodowym)* oraz\n- masą ciała powyżej 60 kg.\nNależy przerwać i poddać ocenie efekty leczenia, jeżeli nie stwierdzono zmniejszenia wartości wskaźnika BMI lub BMI z jednym odchyleniem standardowym o co najmniej 4% po 12 tygodniach stosowania produktu leczniczego Plyzari w dawce 3,0 mg na dobę lub w maksymalnej dawce tolerowanej przez pacjenta.\n*Punkty odcięcia BMI określone przez międzynarodowy standard IOTF (ang. International Obesity Task Force) dla otyłości według płci w przedziale wiekowym 12–18 lat (patrz tabela 1), zgodnie z projektem badania 4180, patrz punkt 5.1:\nTabela 1. Punkty odcięcia BMI określone przez międzynarodowy standard IOTF dla otyłości według płci w przedziale wiekowym 12–18 lat Wiek (lata) Wskaźnik BMI odpowiadający 30 kg/m2 u osób dorosłych z uwzględnieniem punktów odcięcia określonych w standardzie międzynarodowym.\nPłeć męska Płeć żeńska 12 26,02 26,67 12,5 26,43 27,24 13 26,84 27,76 13,5 27,25 28,20 14 27,63 28,57 14,5 27,98 28,87 15 28,30 29,11 15,5 28,60 29,29 16 28,88 29,43 16,5 29,14 29,56 17 29,41 29,69 17,5 29,70 29,84 18 30,00 30,00 Dzieci (6 do < 12 lat) Produkt leczniczy Plyzari jest wskazany jako uzupełnienie zdrowego sposobu odżywiania i zwiększonego wysiłku fizycznego w celu kontroli masy ciała u dzieci w wieku od 6 do < 12 lat z:\n- otyłością (BMI ≥ 95 percentyla)* i\n- masą ciała ≥ 45 kg.\nLeczenie produktem Plyzari należy przerwać i poddać ocenie, jeżeli u pacjentów nie stwierdzono zmniejszenia wartości wskaźnika BMI lub Z-score BMI o co najmniej 4% po 12 tygodniach stosowania produktu w dawce 3,0 mg na dobę lub w maksymalnej dawce tolerowanej przez pacjenta.\n*Punkty odcięcia BMI określone przez CDC (ang. Centers for Disease Control and Prevention) dla otyłości (≥ 95 percentyla) według płci w przedziale wiekowym 6 do < 12 lat (patrz tabela 2) zgodnie z projektem badania 4392, patrz punkt 5.1.\nTabela 2. Punkty odcięcia BMI (Masa ciała w kg/Wzrost w m2) dla otyłości (≥ 95 percentyla) według płci u dzieci w wieku od 6 do < 12 lat Wiek (lata) Otyłość BMI ≥ 95 percentyla Płeć męska Płeć żeńska 6 18,41 18,84 6,5 18,76 19,23 7 19,15 19,68 7,5 19,59 20,17 8 20,07 20,70 8,5 20,57 21,25 9 21,09 21,82 9,5 21,62 22,40 10 22,15 22,98 10,5 22,69 23,57 11 23,21 24,14 11,5 23,73 24,71",
@@ -758,7 +774,7 @@
               ],
               "refundacja": [],
               "senior": false,
-              "cena": 319,
+              "cena": 310,
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/51839/characteristic",
                 "tekst": "**Dorośli**\nProdukt leczniczy Polidia jest wskazany do stosowania wraz z dietą o obniżonej wartości kalorycznej i zwiększonym wysiłkiem fizycznym w celu kontroli masy ciała u dorosłych pacjentów, u których początkowa wartość wskaźnika masy ciała (ang. BMI, Body Mass Index) wynosi:\n- ≥30 kg/m² (otyłość), lub\n- ≥27 kg/m² do <30 kg/m² (nadwaga) z przynajmniej jedną chorobą współistniejącą związaną z nieprawidłową masą ciała, taką jak zaburzenia gospodarki węglowodanowej (stan przedcukrzycowy lub cukrzyca typu 2), nadciśnienie tętnicze, dyslipidemia lub obturacyjny bezdech senny.\nNależy przerwać leczenie, jeżeli po 12 tygodniach stosowania produktu leczniczego Polidia w dawce 3,0 mg na dobę u pacjenta nie stwierdzono zmniejszenia początkowej masy ciała o co najmniej 5%.\nMłodzież (w wieku ≥12 lat) Produkt leczniczy Polidia może być stosowany jako uzupełnienie zdrowego sposobu odżywiania i zwiększonego wysiłku fizycznego w celu kontroli masy ciała u młodzieży w wieku 12 lat i powyżej z:\n- otyłością (wskaźnik masy ciała (ang. BMI, Body Mass Index) odpowiadający ≥30 kg/m2 u dorosłych z uwzględnieniem punktów odcięcia określonych w standardzie międzynarodowym)* i\n- masą ciała powyżej 60 kg.\nNależy przerwać i poddać ocenie efekty leczenia, jeżeli nie stwierdzono zmniejszenia wartości wskaźnika BMI lub BMI z jednym odchyleniem standardowym o co najmniej 4% po 12 tygodniach stosowania produktu leczniczego Polidia w dawce 3,0 mg na dobę lub w maksymalnej dawce tolerowanej przez pacjenta.\n*Punkty odcięcia BMI określone przez międzynarodowy standard IOTF (ang. International Obesity Task Force) dla otyłości według płci w przedziale wiekowym 12-18 lat (patrz tabela 1), zgodnie z metodyką Badania 4180, patrz punkt 5.1.\nTabela 1. Punkty odcięcia BMI określone przez międzynarodowy standard IOTF dla otyłości według płci w przedziale wiekowym 12-18 lat Wiek (lata) BMI odpowiadający 30 kg/m2 u dorosłych z uwzględnieniem punktów odcięcia określonych w standardzie międzynarodowym Płeć męska Płeć żeńska 12 26,02 26,67 12,5 26,43 27,24 13 26,84 27,76 13,5 27,25 28,20 14 27,63 28,57 14,5 27,98 28,87 15 28,30 29,11 15,5 28,60 29,29 16 28,88 29,43 16,5 29,14 29,56 17 29,41 29,69 17,5 29,70 29,84 18 30,00 30,00 Dzieci (w wieku od 6 do <12 lat) Produkt leczniczy Polidia jest wskazany jako uzupełnienie zdrowego sposobu odżywiania i zwiększonego wysiłku fizycznego w celu kontroli masy ciała u dzieci w wieku od 6 do <12 lat z:\n- otyłością (BMI ≥95 percentyla)* i\n- masą ciała ≥45 kg.\nLeczenie produktem leczniczym Polidia należy przerwać i poddać ocenie, jeżeli u pacjentów nie stwierdzono zmniejszenia wartości wskaźnika BMI lub BMI z jednym odchyleniem standardowym o co najmniej 4% po 12 tygodniach stosowania produktu leczniczego w dawce 3,0 mg na dobę lub w maksymalnej dawce tolerowanej przez pacjenta.\n* Punkty odcięcia BMI określone przez CDC (ang. Centers for Disease Control and Prevention) dla otyłości (≥95 percentyla) według płci w przedziale wiekowym od 6 do <12 lat (patrz tabela 2) zgodnie z metodyką Badania 4392, patrz punkt 5.1.\nTabela 2. Punkty odcięcia BMI (Masa ciała w kg/Wzrost w m2) dla otyłości (≥ 95 percentyla) według płci u dzieci w wieku od 6 do <12 lat Wiek (lata) Otyłość BMI ≥95 percentyla Płeć męska Płeć żeńska 6 18,41 18,84 6,5 18,76 19,23 7 19,15 19,68 7,5 19,59 20,17 8 20,07 20,70 8,5 20,57 21,25 9 21,09 21,82 9,5 21,62 22,40 10 22,15 22,98 10,5 22,69 23,57 11 23,21 24,14 11,5 23,73 24,71",
@@ -773,7 +789,7 @@
               ],
               "refundacja": [],
               "senior": false,
-              "cena": 300,
+              "cena": 474,
               "chpl": {
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/saxenda-epar-product-information_pl.pdf",
                 "tekst": "**Dorośli**\nProdukt leczniczy Saxenda jest wskazany do stosowania wraz z dietą o obniżonej wartości kalorycznej i zwiększonym wysiłkiem fizycznym w celu kontroli masy ciała u dorosłych pacjentów, u których początkowa wartość wskaźnika masy ciała (ang. BMI, Body Mass Index) wynosi:\n- ≥ 30 kg/m² (otyłość), lub\n- ≥ 27 kg/m² do < 30 kg/m² (nadwaga) z przynajmniej jedną chorobą współistniejącą związaną z nieprawidłową masą ciała, taką jak zaburzenia gospodarki węglowodanowej (stan przedcukrzycowy lub cukrzyca typu 2), nadciśnienie tętnicze, dyslipidemia lub obturacyjny bezdech senny.\nNależy przerwać leczenie, jeżeli po 12 tygodniach stosowania produktu Saxenda w dawce 3,0 mg na dobę u pacjenta nie stwierdzono zmniejszenia początkowej masy ciała o co najmniej 5%.\nMłodzież (≥ 12 lat) Produkt leczniczy Saxenda może być stosowany jako uzupełnienie zdrowego sposobu odżywiania i zwiększonego wysiłku fizycznego w celu kontroli masy ciała u młodzieży w wieku 12 lat i powyżej z:\n- otyłością (wskaźnik masy ciała (ang. BMI, Body Mass Index) odpowiadający ≥ 30 kg/m2 u dorosłych z uwzględnieniem punktów odcięcia określonych w standardzie międzynarodowym)*,\n- masą ciała powyżej 60 kg.\nNależy przerwać i poddać ocenie efekty leczenia, jeżeli nie stwierdzono zmniejszenia wartości wskaźnika BMI lub BMI z jednym odchyleniem standardowym o co najmniej 4% po 12 tygodniach stosowania produktu Saxenda w dawce 3,0 mg na dobę lub w maksymalnej dawce tolerowanej przez pacjenta.\n*Punkty odcięcia BMI określone przez międzynarodowy standard IOTF (ang. International Obesity Task Force) dla otyłości według płci w przedziale wiekowym 12-18 lat (patrz tabela 1), zgodnie z projektem badania 4180, patrz punkt 5.1:\nTabela 1 Punkty odcięcia BMI określone przez międzynarodowy standard IOTF dla otyłości według płci w przedziale wiekowym 12–18 lat Wiek (lata) BMI odpowiadający 30 kg/m2 u dorosłych z uwzględnieniem punktów odcięcia określonych w standardzie międzynarodowym.\nPłeć męska Płeć żeńska 12 26,02 26,67 12,5 26,43 27,24 13 26,84 27,76 13,5 27,25 28,20 14 27,63 28,57 14,5 27,98 28,87 15 28,30 29,11 15,5 28,60 29,29 16 28,88 29,43 16,5 29,14 29,56 17 29,41 29,69 17,5 29,70 29,84 18 30,00 30,00 Dzieci (6 do < 12 lat) Produkt leczniczy Saxenda jest wskazany jako uzupełnienie zdrowego sposobu odżywiania i zwiększonego wysiłku fizycznego w celu kontroli masy ciała u dzieci w wieku od 6 do < 12 lat z:\n- otyłością (BMI ≥ 95 percentyla)* i\n- masą ciała ≥ 45 kg.\nLeczenie produktem Saxenda należy przerwać i poddać ocenie, jeżeli u pacjentów nie stwierdzono zmniejszenia wartości wskaźnika BMI lub Z-score BMI o co najmniej 4% po 12 tygodniach stosowania produktu w dawce 3,0 mg na dobę lub w maksymalnej dawce tolerowanej przez pacjenta.\n*Punkty odcięcia BMI określone przez CDC (ang. Centers for Disease Control and Prevention) dla otyłości (≥ 95 percentyla) według płci w przedziale wiekowym 6 do < 12 lat (patrz tabela 2) zgodnie z projektem badania 4392, patrz punkt 5.1.\nTabela 2 Punkty odcięcia BMI (Masa ciała w kg/Wzrost w m2) dla otyłości (≥ 95 percentyla) według płci u dzieci w wieku od 6 do < 12 lat Wiek (lata) Otyłość BMI ≥ 95 percentyla Płeć męska Płeć żeńska 6 18,41 18,84 6,5 18,76 19,23 7 19,15 19,68 7,5 19,59 20,17 8 20,07 20,70 8,5 20,57 21,25 9 21,09 21,82 Wiek (lata) Otyłość BMI ≥ 95 percentyla Płeć męska Płeć żeńska 9,5 21,62 22,40 10 22,15 22,98 10,5 22,69 23,57 11 23,21 24,14 11,5 23,73 24,71",
@@ -2062,7 +2078,49 @@
     },
     {
       "tytul": "Rodzaje insulin ludzkich i ich analogów",
-      "szukaj": ["insulina", "insuliny", "analog insuliny", "analogi insuliny", "aspart", "fast aspart", "glulizyna", "lizpro", "lispro", "insulina neutralna", "neutralna", "izofanowa", "insulina izofanowa", "NPH", "detemir", "glargine", "glargina", "degludec", "degludek", "szybko działająca", "szybko działające", "krótko działająca", "krótko działające", "średnio długo działająca", "średnio długo działające", "długo działająca", "długo działające", "insulina aspart", "insulina glulizyna", "insulina lizpro", "insulina lispro", "insulina detemir", "insulina glargine", "insulina glargina", "insulina degludec", "insulina degludek", "insulina NPH", "insulina szybko działająca", "insulina krótko działająca", "insulina średnio długo działająca", "insulina długo działająca"],
+      "szukaj": [
+        "insulina",
+        "insuliny",
+        "analog insuliny",
+        "analogi insuliny",
+        "aspart",
+        "fast aspart",
+        "glulizyna",
+        "lizpro",
+        "lispro",
+        "insulina neutralna",
+        "neutralna",
+        "izofanowa",
+        "insulina izofanowa",
+        "NPH",
+        "detemir",
+        "glargine",
+        "glargina",
+        "degludec",
+        "degludek",
+        "szybko działająca",
+        "szybko działające",
+        "krótko działająca",
+        "krótko działające",
+        "średnio długo działająca",
+        "średnio długo działające",
+        "długo działająca",
+        "długo działające",
+        "insulina aspart",
+        "insulina glulizyna",
+        "insulina lizpro",
+        "insulina lispro",
+        "insulina detemir",
+        "insulina glargine",
+        "insulina glargina",
+        "insulina degludec",
+        "insulina degludek",
+        "insulina NPH",
+        "insulina szybko działająca",
+        "insulina krótko działająca",
+        "insulina średnio długo działająca",
+        "insulina długo działająca"
+      ],
       "podtytul": "Początek, szczyt i czas działania insulin",
       "grupyKolumn": [
         {
