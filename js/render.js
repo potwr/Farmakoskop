@@ -679,10 +679,12 @@ R.cheatTable = function (c) {
     (c.szerokosci ? '<colgroup>' + c.szerokosci.map(function (w) { return '<col style="width:' + esc(w) + '">'; }).join('') + '</colgroup>' : '') +
     R.cheatHead(c) + '<tbody>' +
     // kolumnyNaglowkowe: ile pierwszych kolumn to nagłówki wierszy (domyślnie 1; 0 = sama lista bez nagłówków wierszy)
-    c.wiersze.map(function (r) {
+    // zajete: ile jeszcze wierszy każdej kolumny przykrywa scalona komórka z góry – bez tego linie grup trafiają w złe komórki
+    (function (zajete) { return c.wiersze.map(function (r) {
+      var kol = 0;
       var nh = c.kolumnyNaglowkowe != null ? c.kolumnyNaglowkowe : 1;
       return '<tr>' + r.map(function (v, i) {
-        // komórka: tekst albo { "tekst": "…", "dopisek": "…", "info": "dymek po najechaniu", "kolor": "niebieski|zolty|pomaranczowy|rozowy|czerwony|zielony" }
+        // komórka: tekst albo { "tekst": "…", "dopisek": "…", "info": "dymek po najechaniu", "kolor": "niebieski|zolty|pomaranczowy|rozowy|czerwony|zielony", "wiersze": 2 }
         var txt = v && typeof v === 'object' ? v.tekst : v, info = v && typeof v === 'object' ? v.info : '';
         var cls = v && typeof v === 'object' && v.kolor ? 'c-' + v.kolor : R.cheatClass(txt);
         var inner = R.mdInline(txt).replace(/\n/g, '<br>') + (info ? ' <span class="info-dot">ⓘ</span>' : '');
@@ -691,10 +693,15 @@ R.cheatTable = function (c) {
         if (note) inner = '<div class="cheat-main">' + inner + '</div><div class="cheat-note">' + R.mdInline(note) + '</div>';
         // dymek: prosty Markdown (### nagłówek, - lista, **pogrubienie**, *kursywa*, pusta linia = odstęp)
         var tip = info ? tipAttr('<div class="cheat-tip">' + R.md(info) + '</div>') + ' style="cursor:help"' : '';
-        var gc = grpCls(i);
+        while (zajete[kol] > 0) zajete[kol++]--;
+        var gc = grpCls(kol);
+        if (v && typeof v === 'object' && v.wiersze) zajete[kol] = v.wiersze - 1;
+        kol++;
+        // { "wiersze": n } – komórka scalona w dół na n wierszy; w kolejnych wierszach pomija się ją (tylko ostatnie kolumny)
+        if (v && typeof v === 'object' && v.wiersze) tip += ' rowspan="' + Number(v.wiersze) + '"';
         return i < nh ? '<th' + (gc ? ' class="' + gc.trim() + '"' : '') + tip + '>' + inner + '</th>' : '<td class="' + (cls + gc).trim() + '"' + tip + '>' + inner + '</td>';
-      }).join('') + '</tr>';
-    }).join('') + '</tbody></table></div>';
+      }).join('') + (function () { while (kol < zajete.length) { if (zajete[kol] > 0) zajete[kol]--; kol++; } return '</tr>'; })();
+    }).join(''); })([]) + '</tbody></table></div>';
 };
 
 /* ---------- prosty Markdown dla treści wskazań ----------

@@ -761,5 +761,173 @@
       ]
     }
   ],
-  "sciagi": []
+  "sciagi": [
+    {
+      "tytul": "Suplementacja witaminy D i normy laboratoryjne",
+      "tabele": [
+        {
+          "kolumny": [
+            "Populacja osób zdrowych",
+            "Dawka (IU/24 h)"
+          ],
+          "szerokosci": [
+            "60%",
+            "40%"
+          ],
+          "wiersze": [
+            [
+              "0–6. mż.",
+              "400"
+            ],
+            [
+              "7.–12. mż.",
+              "400–600"
+            ],
+            [
+              "1.–10. rż.",
+              "600–1000"
+            ],
+            [
+              "11.–18. rż.",
+              "800–2000"
+            ],
+            [
+              "19.–65. rż.",
+              "800–2000"
+            ],
+            [
+              ">65.–75. rż.",
+              "800–2000"
+            ],
+            [
+              ">75. rż.",
+              "2000–4000"
+            ],
+            [
+              "kobiety w ciąży i karmiące piersią",
+              "2000"
+            ]
+          ]
+        },
+        {
+          "kolumny": [
+            "Grupy ryzyka niedoboru",
+            "Dawka (IU/24 h)"
+          ],
+          "szerokosci": [
+            "60%",
+            "40%"
+          ],
+          "wiersze": [
+            [
+              "noworodki urodzone ≤32. tc.",
+              "800"
+            ],
+            [
+              "noworodki urodzone między 33. a 36. tc.",
+              "400"
+            ],
+            [
+              {
+                "tekst": "otyłe dzieci i młodzież 1.–10. rż.",
+                "dopisek": "BMI >90. centyla dla wieku i płci"
+              },
+              "1200–2000"
+            ],
+            [
+              {
+                "tekst": "otyłe dzieci i młodzież 11.–18. rż.",
+                "dopisek": "BMI >90. centyla dla wieku i płci"
+              },
+              "1600–4000"
+            ],
+            [
+              {
+                "tekst": "otyli dorośli 19.–75. rż.",
+                "dopisek": "BMI >30 kg/m²"
+              },
+              "1600–4000"
+            ],
+            [
+              {
+                "tekst": "otyli dorośli >75. rż.",
+                "dopisek": "BMI >30 kg/m²"
+              },
+              "4000–8000"
+            ]
+          ]
+        },
+        {
+          "kolumny": [
+            "Stężenie witaminy D",
+            "Diagnoza, zalecenia"
+          ],
+          "wiersze": [
+            [
+              {
+                "tekst": "<20 ng/ml",
+                "dopisek": "<50 nmol/l"
+              },
+              {
+                "tekst": "deficyt witaminy D, który powinien być leczony farmakologicznie",
+                "kolor": "czerwony"
+              }
+            ],
+            [
+              {
+                "tekst": "20–30 ng/ml",
+                "dopisek": "50–75 nmol/l"
+              },
+              {
+                "tekst": "stężenie suboptymalne, należy umiarkowanie zwiększyć dobową dawkę witaminy D",
+                "kolor": "zolty"
+              }
+            ],
+            [
+              {
+                "tekst": "30–50 ng/ml",
+                "dopisek": "75–125 nmol/l"
+              },
+              {
+                "tekst": "stężenie docelowe zapewniające wielokierunkowe działanie witaminy D, należy utrzymać stosowaną dawkę",
+                "kolor": "zielony"
+              }
+            ],
+            [
+              {
+                "tekst": "50–100 ng/ml",
+                "dopisek": "125–250 nmol/l"
+              },
+              {
+                "tekst": "duże zaopatrzenie w witaminę D; należy zmniejszyć dawkę suplementacyjną, jeśli stężenie jest w górnej granicy tego zakresu lub utrzymać stosowaną dawkę w przypadku niższego stężenia",
+                "kolor": "niebieski"
+              }
+            ],
+            [
+              {
+                "tekst": ">100 ng/ml",
+                "dopisek": "250 nmol/l"
+              },
+              {
+                "tekst": "konieczna redukcja lub zaprzestanie suplementacji do momentu osiągnięcia docelowego stężenia witaminy D",
+                "kolor": "pomaranczowy"
+              }
+            ],
+            [
+              {
+                "tekst": ">200 ng/ml",
+                "dopisek": "500 nmol/l"
+              },
+              {
+                "tekst": "stężenie toksyczne, pacjenci mogą wymagać interwencji medycznych w celu zmniejszenia działań toksycznych, należy zakończyć suplementację witaminy D",
+                "kolor": "czerwony"
+              }
+            ]
+          ],
+          "kolumnyNaglowkowe": 1
+        }
+      ],
+      "zrodlo": "aktualne (2018) polskie wytyczne dotyczące suplementacji witaminy D; mp.pl, grudzień 2026 r."
+    }
+  ]
 }
