@@ -190,6 +190,63 @@
       ]
     },
     {
+      "id": "witamina-b12-b6-b1",
+      "nazwa": "Witamina B12+B6+B1",
+      "skrot": "Witamina B12+B6+B1",
+      "typ": "zlozone",
+      "wskazania": [],
+      "substancje": [
+        {
+          "id": "cyjanokobalamina-pirydoksyna-tiamina",
+          "nazwa": "Cyjanokobalamina + pirydoksyna + tiamina",
+          "sklad": [
+            "kobalamina",
+            "pirydoksyna",
+            "tiamina"
+          ],
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Neurobion Advance",
+              "producent": "pg-health",
+              "dawki": [
+                "1 mg + 50 mg + 100 mg"
+              ],
+              "otc": true,
+              "refundacja": [],
+              "senior": false,
+              "cena": 34,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/41466/characteristic",
+                "tekst": "Produkt leczniczy Neurobion Advance jest wskazany do stosowania u osób dorosłych w celu zapobiegania i leczenia niedoborów witaminy B1, B6 i B12, które w przypadku niedostatecznego spożycia, zaburzeń wchłaniania, zwiększonej utraty lub zwiększonego zapotrzebowania mogą powodować mieszaną polineuropatię czuciowo-ruchową.",
+                "tytul": "Niedobory wit. B1, B6 i B12 u dorosłych"
+              }
+            },
+            {
+              "nazwa": "Neurovit",
+              "producent": "g-l-pharma",
+              "dawki": [
+                "0,2 mg + 200 mg + 100 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 27,
+                "max": 75
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22195/characteristic",
+                "tekst": "Leczenie wspomagające w schorzeniach nerwów obwodowych różnego pochodzenia, takich jak polineuropatia, nerwoból i zapalenie nerwów obwodowych.",
+                "tytul": "Wspomagająco w schorzeniach nerwów obwodowych"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "witamina-b12",
       "nazwa": "Witamina B12",
       "skrot": "Witamina B12",
