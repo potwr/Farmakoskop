@@ -289,10 +289,10 @@ App.viewCategory = function (katId, q) {
   var h = '<div class="crumbs"><a href="#/">Start</a></div><div class="page-head"><div class="grow"><h1>' + esc(k.nazwa) + '</h1>' +
     '<div class="sub">' + (noGroups ? plural((d.sciagi || []).length, 'sciaga') + ' · ' + plural(DB.narzedzia(k.id).length, 'narzedzie') + (mats.length ? ' · ' + plural(mats.length, 'material') : '') : plural(d.grupy.filter(function (g) { return !g.odnosnik; }).length, 'grupa') + ' · ' + plural(DB.leki.filter(function (e) { return e.kat === k; }).length, 'lek')) + '</div></div>' +
     '<button class="btn edit-only" data-act="add-grupa" data-kat="' + k.id + '">+ Grupa</button></div>';
-  h += '<div class="tabs">' + (noGroups ? '' : '<div class="tab' + (tab === 'grupy' ? ' active' : '') + '" data-tab="grupy">Grupy leków</div>') +
-    ((d.sciagi || []).length ? '<div class="tab' + (tab === 'sciagi' ? ' active' : '') + '" data-tab="sciagi">Ściągi (' + d.sciagi.length + ')</div>' : '') +
-    (DB.narzedzia(k.id).length ? '<div class="tab' + (tab === 'narzedzia' ? ' active' : '') + '" data-tab="narzedzia">Narzędzia (' + DB.narzedzia(k.id).length + ')</div>' : '') +
-    (mats.length ? '<div class="tab' + (tab === 'materialy' ? ' active' : '') + '" data-tab="materialy">Materiały dla pacjentów (' + mats.length + ')</div>' : '') + '</div>';
+  h += '<div class="tabs">' + (noGroups ? '' : '<div tabindex="0" role="button" class="tab' + (tab === 'grupy' ? ' active' : '') + '" data-tab="grupy">Grupy leków</div>') +
+    ((d.sciagi || []).length ? '<div tabindex="0" role="button" class="tab' + (tab === 'sciagi' ? ' active' : '') + '" data-tab="sciagi">Ściągi (' + d.sciagi.length + ')</div>' : '') +
+    (DB.narzedzia(k.id).length ? '<div tabindex="0" role="button" class="tab' + (tab === 'narzedzia' ? ' active' : '') + '" data-tab="narzedzia">Narzędzia (' + DB.narzedzia(k.id).length + ')</div>' : '') +
+    (mats.length ? '<div tabindex="0" role="button" class="tab' + (tab === 'materialy' ? ' active' : '') + '" data-tab="materialy">Materiały dla pacjentów (' + mats.length + ')</div>' : '') + '</div>';
   if (tab === 'materialy' && mats.length) {
     // jak ściągi: rozwinięte pamiętamy per kategoria (MAT_KEY); jedyny materiał rozwinięty od razu
     var savedM = load(MAT_KEY, {})[k.id];
@@ -356,8 +356,8 @@ App.viewGroup = function (katId, gid, sid, q) {
     '<div class="page-head"><div class="grow"><h1>' + esc(g.nazwa) + (g.skrot !== g.nazwa ? ' <span class="muted">(' + esc(g.skrot) + ')</span>' : '') + '</h1>' +
     '<div class="sub">' + substCount(g) + ' · ' + plural(DB.leki.filter(function (e) { return e.g === g; }).length, 'lek') + '</div></div>' +
     '<button class="btn edit-only" data-act="edit-grupa">' + icn('edit') + 'Grupa</button><button class="btn edit-only" data-act="add-subst">+ Substancja</button></div>';
-  h += '<div class="tabs"><div class="tab' + (tab === 'leki' ? ' active' : '') + '" data-tab="leki">Leki</div>' +
-    '<div class="tab' + (tab === 'matryca' ? ' active' : '') + '" data-tab="matryca">Matryca refundacji</div></div>';
+  h += '<div class="tabs"><div tabindex="0" role="button" class="tab' + (tab === 'leki' ? ' active' : '') + '" data-tab="leki">Leki</div>' +
+    '<div tabindex="0" role="button" class="tab' + (tab === 'matryca' ? ' active' : '') + '" data-tab="matryca">Matryca refundacji</div></div>';
   if (anyPartial) h += '<div class="banner"><b>⚠ S tylko w wybranych wskazaniach</b><span>Leki oznaczone <span class="badge s-badge s-part">S</span> są bezpłatne dla 65+ tylko w niektórych wskazaniach. Najedź na nie, aby zobaczyć, w których.</span></div>';
   if (hlNr) {
     var w = DB.wskOf(g, hlNr);
@@ -439,7 +439,7 @@ App.viewByTag = function (q) {
         '<div class="table-wrap" style="border:0;border-radius:0"><table class="tbl matrix"><thead><tr><th class="sticky">Lek</th><th>Substancja</th><th>Producent</th>' +
         ws.map(function (w) { return '<th class="wcol"' + tipAttr(R.wskTip(g, w)) + '>' + R.wskNo(w.nr) + ' ' + esc(w.etykieta) + '</th>'; }).join('') + '<th class="fill"></th></tr></thead><tbody>' +
         entries.map(function (e) {
-          return '<tr class="' + R.plCls(e.l).trim() + '" data-uid="' + esc(e.uid) + '" style="cursor:pointer"><td class="sticky"><b>' + esc(e.l.nazwa) + '</b>' + (e.l.wariant ? ' <span class="muted small">' + esc(e.l.wariant) + '</span>' : '') + '</td>' +
+          return '<tr class="' + R.plCls(e.l).trim() + '" data-uid="' + esc(e.uid) + '" style="cursor:pointer"><td class="sticky"><b tabindex="0" role="button">' + esc(e.l.nazwa) + '</b>' + (e.l.wariant ? ' <span class="muted small">' + esc(e.l.wariant) + '</span>' : '') + '</td>' +
             '<td class="small">' + esc(e.s.nazwa) + '</td><td class="small nowrap">' + R.prod(e.l.producent, true) + '</td>' +
             ws.map(function (w) {
               var lv = DB.levelFor(e.l, w.nr);
@@ -842,30 +842,50 @@ App.viewValidate = function () {
 };
 
 /* ---------- szuflada i modal ---------- */
+/* ---------- fokus w oknach (klawiatura) ---------- */
+// przy otwarciu fokus wchodzi do okna, przy zamknięciu wraca tam, skąd okno otwarto
+var openers = {};
+function focusIn(id, el) {
+  if ($('#' + id).prop('hidden')) openers[id] = document.activeElement;
+  return function () { $(el).attr('tabindex', '-1').trigger('focus'); };
+}
+function focusBack(id) {
+  var el = openers[id];
+  delete openers[id];
+  if (el && el.isConnected && el !== document.body) el.focus({ preventScroll: true });
+}
+
 App.openDrawer = function (uid) {
   var e = DB.lekByUid[uid];
   if (!e) return;
   App.drawerUid = uid;
   DB.addRecent({ uid: uid });
+  var enter = focusIn('drawer', '#drawer');
   $('#drawer').html(R.drugDetail(e)).prop('hidden', false).scrollTop(0);
   $('#backdrop').prop('hidden', false);
+  enter();
 };
 App.closeDrawer = function () {
   App.drawerUid = null;
   $('#drawer').prop('hidden', true);
   if ($('#modal').prop('hidden')) $('#backdrop').prop('hidden', true);
+  focusBack('drawer');
 };
 App.openModal = function (html, cls) {
+  var enter = focusIn('modal', '#modal .modal-box');
   $('#modal .modal-box').attr('class', 'modal-box ' + (cls || '')).html(html);
   $('#modal').prop('hidden', false).scrollTop(0);
+  enter();
 };
-App.closeModal = function () { App.closeSubModal(); $('#modal').prop('hidden', true).find('.modal-box').empty(); };
+App.closeModal = function () { App.closeSubModal(); $('#modal').prop('hidden', true).find('.modal-box').empty(); focusBack('modal'); };
 /* drugi poziom: mały formularz nad otwartym modalem (np. nowy producent z formularza leku) */
 App.openSubModal = function (html, cls) {
+  var enter = focusIn('modal-sub', '#modal-sub .modal-box');
   $('#modal-sub .modal-box').attr('class', 'modal-box ' + (cls || '')).html(html);
   $('#modal-sub').toggleClass('sub-wide', cls === 'wide').prop('hidden', false).scrollTop(0);
+  enter();
 };
-App.closeSubModal = function () { $('#modal-sub').prop('hidden', true).find('.modal-box').empty(); };
+App.closeSubModal = function () { $('#modal-sub').prop('hidden', true).find('.modal-box').empty(); focusBack('modal-sub'); };
 
 /* ---------- dymki ---------- */
 App.showTip = function (el) {
@@ -929,12 +949,18 @@ $(function () {
   // motyw
   var theme = load(THEME_KEY, null);
   if (theme) document.documentElement.setAttribute('data-theme', theme);
+  // kolor paska przeglądarki: przy motywie wybranym ręcznie ten sam w obu wariantach meta
+  var barColor = function (t) {
+    if (t) $('meta[name="theme-color"]').attr('content', t === 'dark' ? '#1b1916' : '#fffefb');
+  };
+  barColor(theme);
   $('#btn-theme').on('click', function () {
     var cur = document.documentElement.getAttribute('data-theme') ||
       (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
     var next = cur === 'dark' ? 'light' : 'dark';
     document.documentElement.setAttribute('data-theme', next);
     store(THEME_KEY, next);
+    barColor(next);
   });
   $('#btn-menu').on('click', function () { $('body').toggleClass('nav-open'); });
   if (IS_MAC) document.documentElement.style.setProperty('--kbd-pad', '66px');
@@ -1013,6 +1039,18 @@ $(function () {
   $(document).on('keydown', function (ev) {
     var tag = (ev.target.tagName || '').toLowerCase();
     var typing = tag === 'input' || tag === 'textarea' || tag === 'select';
+    // Tab nie wychodzi poza otwarte okno
+    if (ev.key === 'Tab') {
+      var box = $(['#gate:not([hidden]) #gate-box', '#modal-sub:not([hidden]) .modal-box', '#modal:not([hidden]) .modal-box', '#drawer:not([hidden])']
+        .filter(function (sel) { return $(sel).length; })[0] || []);
+      if (!box.length) return;
+      var els = box.find('a[href], button, input, select, textarea, summary, [tabindex]:not([tabindex="-1"])').filter(':visible:not(:disabled)');
+      var i = els.index(document.activeElement);
+      if (els.length && (i < 0 ? !box.is(document.activeElement) || ev.shiftKey : (ev.shiftKey ? i === 0 : i === els.length - 1))) {
+        ev.preventDefault(); els.eq(ev.shiftKey ? -1 : 0).trigger('focus');
+      }
+      return;
+    }
     if ((ev.key === '/' && !typing) || ((ev.ctrlKey || ev.metaKey) && ev.key.toLowerCase() === 'k')) {
       ev.preventDefault(); $($('body').hasClass('route-home') ? '#home-search' : '#search').focus().select();
     } else if (ev.key === 'Escape') {
@@ -1130,6 +1168,15 @@ $(function () {
   });
 
   // zakładki
+  // elementy klikalne niebędące przyciskiem ani linkiem: Enter i spacja działają jak kliknięcie
+  $(document).on('keydown', '[role="button"]', function (ev) {
+    if (ev.target !== this || (ev.key !== 'Enter' && ev.key !== ' ')) return;
+    ev.preventDefault();
+    var tab = $(this).data('tab');
+    $(this).trigger('click');
+    // zmiana zakładki rysuje widok od nowa – fokus zostaje na tej samej zakładce
+    if (tab) setTimeout(function () { $('.tab[data-tab="' + tab + '"]').trigger('focus'); }, 50);
+  });
   $(document).on('click', '.tab[data-tab]', function () {
     var q = $.extend({}, App.route.query, { tab: $(this).data('tab') });
     App.setQuery(q);

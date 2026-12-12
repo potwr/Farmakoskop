@@ -567,7 +567,7 @@ Editor.substForm = function (g, s) {
     field((g.typ === 'szczepionki' ? 'Patogen' : 'Nazwa substancji') + ' *', input('nazwa', s.nazwa, zl ? 'np. Peryndopryl + Amlodypina' : 'np. Amlodypina')) +
     (zl ? field('Składniki (wpisz nazwę substancji i wybierz z listy – łączą preparat z monoterapią)', Editor.substPicker(s.sklad)) : '') +
     (g.typ === 'szczepionki' ? '' : field('Dawkowanie', textarea('dawkowanie', s.dawkowanie, 'np. 2,5–10 mg 1 × dz.')) +
-      field('Uwaga do dawkowania (pokazywana w dymku ⓘ)', input('dawkowanieUwaga', s.dawkowanieUwaga)) +
+      field('Uwaga do dawkowania (pokazywana w dymku ⓘ)', textarea('dawkowanieUwaga', s.dawkowanieUwaga)) +
       '<div class="form-grid">' + field('Korekta dawki w niewydolności nerek', '<select name="korekta">' +
         [['', 'Brak danych'], ['nie', 'Bez korekty'], ['tak', 'Wymaga korekty'], ['ostroznie', 'Ostrożnie'], ['zalezy', 'Zależnie od wskazania/dawki']].map(function (o) {
           return '<option value="' + o[0] + '"' + ((nerki.korekta || '') === o[0] ? ' selected' : '') + '>' + o[1] + '</option>';

@@ -245,6 +245,11 @@
     "kraj": "GB"
   },
   {
+    "id": "mylan",
+    "nazwa": "Mylan",
+    "kraj": "US"
+  },
+  {
     "id": "neuraxpharm",
     "nazwa": "Neuraxpharm",
     "kraj": "DE"
@@ -415,6 +420,11 @@
     "kraj": "IL"
   },
   {
+    "id": "tillomed-pharma",
+    "nazwa": "Tillomed Pharma",
+    "kraj": "IN"
+  },
+  {
     "id": "upsa",
     "nazwa": "UPSA",
     "kraj": "FR"
@@ -483,5 +493,15 @@
     "id": "worwag",
     "nazwa": "Wörwag Pharma",
     "kraj": "DE"
+  },
+  {
+    "id": "janssen-cilag",
+    "nazwa": "Janssen-Cilag",
+    "kraj": "US"
+  },
+  {
+    "id": "roche",
+    "nazwa": "Roche",
+    "kraj": "CH"
   }
 ]

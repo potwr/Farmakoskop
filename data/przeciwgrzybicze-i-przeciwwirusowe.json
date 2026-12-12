@@ -8,15 +8,219 @@
       "nazwa": "Leki przeciwgrzybicze",
       "skrot": "Przeciwgrzybicze",
       "typ": "mono",
-      "wskazania": [],
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Zakażenia grzybicze"
+          ]
+        },
+        {
+          "nr": 2,
+          "etykieta": "Profilaktyka po przeszczepieniu szpiku",
+          "tekst": "Zakażenia grzybicze u pacjentów po przeszczepieniu szpiku - profilaktyka",
+          "tagi": [
+            "Zakażenia grzybicze"
+          ],
+          "pozaChPL": true
+        }
+      ],
       "substancje": [
+        {
+          "id": "amorolfina",
+          "nazwa": "Amorolfina",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Amorolak",
+              "producent": "sun-farm",
+              "dawki": [
+                "lakier 50 mg/ml"
+              ],
+              "otc": true,
+              "refundacja": [],
+              "senior": false,
+              "cena": 52,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/29817/characteristic",
+                "tekst": "Miejscowe leczenie grzybic paznokci (bez zajęcia macierzy, np. powierzchowna biała grzybica paznokci, podpaznokciowa grzybica paznokci, obejmujące poniżej 50% powierzchni paznokcia, na mniej niż 3 paznokciach).",
+                "tytul": "Grzybica paznokci"
+              }
+            },
+            {
+              "nazwa": "Funtrol",
+              "producent": "aristo-pharma",
+              "dawki": [
+                "lakier 50 mg/ml"
+              ],
+              "otc": true,
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 61,
+                "max": 78
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/29950/characteristic",
+                "tekst": "Grzybica paznokci wywołana przez dermatofity, drożdże i pleśnie bez zajęcia macierzy paznokcia i ograniczona do dwóch płytek paznokciowych.",
+                "tytul": "Grzybica paznokci"
+              }
+            },
+            {
+              "nazwa": "Myconolak",
+              "producent": "aristo-pharma",
+              "dawki": [
+                "lakier 50 mg/ml"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 85,
+                "max": 97
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/3051/characteristic",
+                "tekst": "Grzybica paznokci wywołana przez dermatofity, drożdże i pleśnie bez zajęcia macierzy paznokcia.",
+                "tytul": "Grzybica paznokci"
+              }
+            },
+            {
+              "nazwa": "Perlid",
+              "producent": "polpharma",
+              "dawki": [
+                "lakier 50 mg/ml"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 84,
+                "max": 91
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/24845/characteristic",
+                "tekst": "Leczenie grzybicy paznokci bez zajęcia macierzy.",
+                "tytul": "Grzybica paznokci"
+              }
+            }
+          ]
+        },
         {
           "id": "flukonazol",
           "nazwa": "Flukonazol",
           "nerki": {
             "korekta": null
           },
-          "leki": []
+          "leki": [
+            {
+              "nazwa": "Flucofast",
+              "producent": "polpharma",
+              "dawki": [
+                "50 mg",
+                "100 mg",
+                "150 mg",
+                "200 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 6,
+                "max": 95
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/9455/characteristic",
+                "tekst": "Flucofast jest wskazany w leczeniu wymienionych niżej zakażeń grzybiczych (patrz punkt 5.1).\nFlucofast jest wskazany do stosowania u pacjentów dorosłych w leczeniu następujących zakażeń:\n- kryptokokowe zapalenie opon mózgowych (patrz punkt 4.4);\n- kokcydioidomikoza (patrz punkt 4.4);\n- inwazyjne kandydozy;\n- drożdżakowe zakażenia błon śluzowych, w tym zakażenia gardła, przełyku, występowanie drożdżaków w moczu oraz przewlekłe drożdżakowe zakażenia skóry i błon śluzowych;\n- przewlekłe zanikowe drożdżakowe zapalenie jamy ustnej (związane ze stosowaniem protez zębowych), jeśli higiena jamy ustnej lub leczenie miejscowe są niewystarczające;\n- drożdżyca pochwy, ostra lub nawracająca, gdy leczenie miejscowe jest niewystarczające;\n- drożdżakowe zapalenie żołędzi, gdy leczenie miejscowe jest niewystarczające;\n- grzybice skóry, w tym stóp, tułowia, podudzi, łupież pstry, zakażenia drożdżakowe skóry właściwej, gdy zalecane jest podjęcie leczenia ogólnoustrojowego;\n- grzybica paznokci (onychomikoza), gdy uzna się, że inne leki są nieodpowiednie.\nFlucofast jest wskazany do stosowania u pacjentów dorosłych w zapobieganiu następującym zakażeniom:\n- nawroty kryptokokowego zapalenia opon mózgowych u pacjentów z podwyższonym ryzykiem nawrotów;\n- nawroty drożdżakowego zapalenia błony śluzowej jamy ustnej, gardła i przełyku u pacjentów zakażonych HIV, u których jest zwiększone ryzyko nawrotów;\n- nawroty drożdżycy pochwy (4 lub więcej zakażeń w ciągu roku);\n- zakażenia grzybicze u pacjentów z przedłużającą się neutropenią [np. u pacjentów z nowotworami krwi, otrzymujących chemioterapię lub u pacjentów po przeszczepieniu krwiotwórczych komórek macierzystych (patrz punkt 5.1)].\nFlucofast jest wskazany do stosowania w następujących zakażeniach u noworodków, niemowląt, dzieci i młodzieży w wieku od 0 do 17 lat:\nFlucofast stosuje się w leczeniu drożdżakowego zakażenia błon śluzowych (jamy ustnej, gardła i przełyku), inwazyjnej kandydozy i kryptokokowego zapalenia opon mózgowych oraz w zapobieganiu zakażeniom drożdżakami u pacjentów z osłabioną odpornością. Flucofast można stosować jako leczenie podtrzymujące w celu zapobiegania nawrotom kryptokokowego zapalenia opon mózgowych u dzieci z wysokim ryzykiem nawrotów (patrz punkt 4.4).\nLeczenie można rozpocząć przed otrzymaniem wyników posiewu lub innych badań laboratoryjnych.\nJednakże po ich otrzymaniu należy odpowiednio dostosować dostępne leczenie.\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego zastosowania leków przeciwgrzybiczych.",
+                "tytul": "Kandydozy (inwazyjne, błon śluzowych, pochwy), grzybice skóry i paznokci, kryptokokoza, kokcydioidomikoza; profilaktyka"
+              }
+            },
+            {
+              "nazwa": "Fluconazin",
+              "producent": "hasco",
+              "dawki": [
+                "syrop 5 mg/ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 32,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12915/characteristic",
+                "tekst": "Leczenie zakażeń wywołanych przez grzyby drożdżakopodobne:\n- kandydoza pochwy,\n- kandydoza jamy ustnej i przełyku,\n- kandydozy układowe, w tym kandydemia, kandydoza rozsiana i inne formy kandydozy inwazyjnej (kandydoza płuc, kandydoza otrzewnej, kandydoza dróg moczowych),\n- kryptokokowe zapalenie opon mózgowo-rdzeniowych,\n- kryptokokowe zapalenie opon mózgowo-rdzeniowych u chorych na AIDS,\n- grzybice skóry.\nZapobiegawczo: profilaktyka występowania kandydozy u pacjentów z grup zwiększonego ryzyka (pacjentów z nowotworami złośliwymi, po przeszczepach narządów oraz u pacjentów poddawanych chemioterapii i/lub radioterapii), zgodnie z aktualnie obowiązującymi wytycznymi na temat prowadzenia leczenia zakażeń grzybiczych.",
+                "tytul": "Kandydozy, kryptokokowe zapalenie opon, grzybice skóry; profilaktyka"
+              }
+            },
+            {
+              "nazwa": "Fluconazole Aurovitas",
+              "producent": "aurovitas",
+              "dawki": [
+                "100 mg",
+                "200 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 19,
+                "max": 66
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/41511/characteristic",
+                "tekst": "Fluconazole Aurovitas jest wskazany w leczeniu wymienionych poniżej zakażeń grzybiczych (patrz punkt 5.1).\nFluconazole Aurovitas jest wskazany do stosowania u pacjentów dorosłych w leczeniu następujących zakażeń:\n- kryptokokowe zapalenie opon mózgowych (patrz punkt 4.4);\n- kokcydioidomikoza (patrz punkt 4.4);\n- inwazyjne kandydozy;\n- drożdżakowe zakażenia błon śluzowych, w tym zakażenia gardła, przełyku, występowanie drożdżaków w moczu oraz przewlekłe drożdżakowe zakażenia skóry i błon śluzowych;\n- przewlekła zanikowa kandydoza jamy ustnej (związane ze stosowaniem protez zębowych), w przypadku gdy higiena jamy ustnej lub leczenie miejscowe są niewystarczające;\n- drożdżyca pochwy, ostra lub nawracająca, gdy leczenie miejscowe jest niewystarczające;\n- drożdżakowego zapalenia żołędzi, w przypadku gdy leczenie miejscowe jest niewystarczające,\n- grzybice skóry, w tym stóp, tułowia, podudzi, łupież pstry, zakażenia drożdżakowe skóry właściwej, gdy zalecane jest podjęcie leczenia ogólnoustrojowego;\n- grzybica paznokci (onychomikoza), gdy uzna się, że inne leki są nieodpowiednie.\nFluconazole Aurovitas jest wskazany do stosowania u pacjentów dorosłych w zapobieganiu następującym zakażeniom:\n- nawroty kryptokokowego zapalenia opon mózgowych u pacjentów z podwyższonym ryzykiem nawrotów;\n- nawroty drożdżakowego zapalenia błony śluzowej jamy ustnej, gardła i przełyku u pacjentów zakażonych HIV, u których jest zwiększone ryzyko nawrotów;\n- nawroty drożdżycy pochwy (4 lub więcej zakażeń w ciągu roku);\n- zakażenia grzybicze u pacjentów z przedłużającą się neutropenią [np. u pacjentów z nowotworami krwi, otrzymujących chemioterapię lub u pacjentów po przeszczepieniu krwiotwórczych komórek macierzystych (patrz punkt 5.1)].\nFluconazole Aurovitas jest wskazany do stosowania w następujących zakażeniach u noworodków, niemowląt, dzieci i młodzieży w wieku od 0 do 17 lat\nFluconazole Aurovitas stosuje się w leczeniu drożdżakowego zakażenia błon śluzowych (jamy ustnej, gardła i przełyku), inwazyjnej kandydozy i kryptokokowego zapalenia opon mózgowych oraz w zapobieganiu zakażeniom drożdżakami u pacjentów z osłabioną odpornością. Fluconazole Aurovitas można stosować jako leczenie podtrzymujące w celu zapobiegania nawrotom kryptokokowego zapalenia opon mózgowych u dzieci z wysokim ryzykiem nawrotów (patrz punkt 4.4). Leczenie można rozpocząć przed otrzymaniem wyników posiewu lub innych badań laboratoryjnych. Jednakże po ich otrzymaniu należy odpowiednio dostosować dostępne leczenie.\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego zastosowania leków przeciwgrzybiczych.",
+                "tytul": "Kandydozy (inwazyjne, błon śluzowych, pochwy), grzybice skóry i paznokci, kryptokokoza, kokcydioidomikoza; profilaktyka"
+              }
+            },
+            {
+              "nazwa": "Fluconazole Polfarmex",
+              "producent": "polfarmex",
+              "dawki": [
+                "50 mg",
+                "100 mg",
+                "150 mg",
+                "200 mg",
+                "syrop 5 mg/ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 6,
+                "max": 83
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10003/characteristic",
+                "tekst": "Produkt leczniczy Fluconazole Polfarmex jest wskazany w leczeniu zakażeń grzybiczych (patrz punkt 5.1).\nProdukt leczniczy Fluconazole Polfarmex jest wskazany do stosowania u pacjentów dorosłych w leczeniu następujących zakażeń:\n- kryptokokowe zapalenie opon mózgowych (patrz punkt 4.4);\n- kokcydioidomikoza (patrz punkt 4.4);\n- inwazyjne kandydozy;\n- drożdżakowe zakażenia błon śluzowych, w tym zakażenia gardła, przełyku, występowanie drożdżaków w moczu oraz przewlekłe drożdżakowe zakażenia skóry i błon śluzowych;\n- przewlekłe zanikowe drożdżakowe zapalenie jamy ustnej (związane ze stosowaniem protez zębowych), jeśli higiena jamy ustnej lub leczenie miejscowe są niewystarczające;\n- drożdżyca pochwy, ostra lub nawracająca, gdy leczenie miejscowe jest niewystarczające;\n- drożdżakowe zapalenie żołędzi, gdy leczenie miejscowe jest niewystarczające;\n- grzybice skóry, w tym stóp, tułowia, podudzi, łupież pstry, zakażenia drożdżakowe skóry właściwej, gdy zalecane jest podjęcie leczenia ogólnoustrojowego;\n- grzybica paznokci (onychomikoza), gdy uzna się, że inne leki są nieodpowiednie.\nProdukt leczniczy Fluconazole Polfarmex jest wskazany do stosowania u pacjentów dorosłych w zapobieganiu następującym zakażeniom:\n- nawroty kryptokokowego zapalenia opon mózgowych u pacjentów z podwyższonym ryzykiem nawrotów;\n- nawroty drożdżakowego zapalenia błony śluzowej jamy ustnej, gardła i przełyku u pacjentów zakażonych HIV, u których jest zwiększone ryzyko nawrotów;\n- nawroty drożdżycy pochwy (4 lub więcej zakażeń w ciągu roku);\n- zakażenia grzybicze u pacjentów z przedłużającą się neutropenią (np. u pacjentów z nowotworami krwi, otrzymujących chemioterapię lub u pacjentów po przeszczepieniu krwiotwórczych komórek macierzystych (patrz punkt 5.1).\nProdukt leczniczy Fluconazole Polfarmex jest wskazany do stosowania w następujących zakażeniach u dzieci i młodzieży w wieku od 3 do 17 lat\nProdukt leczniczy Fluconazole Polfarmex stosuje się w leczeniu drożdżakowego zakażenia błon śluzowych (jamy ustnej, gardła i przełyku), inwazyjnej kandydozy i kryptokokowego zapalenia opon mózgowych oraz w zapobieganiu zakażeniom drożdżakami u pacjentów z osłabioną odpornością.\nProdukt leczniczy Fluconazole Polfarmex można stosować jako leczenie podtrzymujące w celu zapobiegania nawrotom kryptokokowego zapalenia opon mózgowych u dzieci z wysokim ryzykiem nawrotów (patrz punkt 4.4).\nLeczenie można rozpocząć przed otrzymaniem wyników posiewu lub innych badań laboratoryjnych.\nJednakże po ich otrzymaniu należy odpowiednio dostosować dostępne leczenie.\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego zastosowania leków przeciwgrzybiczych.",
+                "tytul": "Kandydozy (inwazyjne, błon śluzowych, pochwy), grzybice skóry i paznokci, kryptokokoza, kokcydioidomikoza; profilaktyka"
+              }
+            }
+          ]
         },
         {
           "id": "itrakonazol",
@@ -24,7 +228,86 @@
           "nerki": {
             "korekta": null
           },
-          "leki": []
+          "leki": [
+            {
+              "nazwa": "Itrax",
+              "producent": "aristo-pharma",
+              "dawki": [
+                "100 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 13,
+                "max": 77
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/24460/characteristic",
+                "tekst": "Itrax w postaci kapsułek jest wskazany w leczeniu następujących zakażeń:\n- zakażenia narządów płciowych:\n- grzybica pochwy i sromu;\n- zakażenia skóry, błony śluzowej lub oczu:\n- grzybica skóry,\n- łupież pstry,\n- kandydoza jamy ustnej,\n- grzybicze zakażenie rogówki;\n- grzybice paznokci, wywołane przez dermatofity i (lub) drożdżaki;\n- grzybice układowe:\n- aspergiloza układowa i kandydoza układowa,\n- kryptokokoza (w tym kryptokokowe zapalenie opon mózgowo-rdzeniowych): u pacjentów z kryptokokozą i osłabioną odpornością oraz u wszystkich pacjentów z kryptokokozą ośrodkowego układu nerwowego itrakonazol jest wskazany tylko wtedy, gdy leczenie pierwszego rzutu jest nieskuteczne,\n- histoplazmoza,\n- blastomikoza,\n- sporotrychoza,\n- parakokcydioidomikoza,\n- inne, rzadko występujące, układowe lub tropikalne zakażenia grzybicze.",
+                "tytul": "Grzybice pochwy, skóry, jamy ustnej, rogówki, paznokci; grzybice układowe"
+              }
+            },
+            {
+              "nazwa": "Orungal",
+              "producent": "janssen-cilag",
+              "dawki": [
+                "100 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 13,
+                "max": 61
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/4990/characteristic",
+                "tekst": "Orungal w postaci kapsułek jest wskazany w leczeniu następujących zakażeń:\n- zakażenia narządów płciowych:\n- grzybica pochwy i sromu;\n- zakażenia skóry, błony śluzowej lub oczu:\n- grzybica skóry,\n- łupież pstry,\n- kandydoza jamy ustnej,\n- grzybicze zakażenie rogówki.\n- grzybice paznokci wywołane przez dermatofity i (lub) drożdżaki;\n- grzybice układowe:\n- aspergiloza układowa i kandydoza układowa,\n- kryptokokoza (w tym kryptokokowe zapalenie opon mózgowo-rdzeniowych):\nu pacjentów z kryptokokozą i osłabioną odpornością oraz u wszystkich pacjentów z kryptokokozą ośrodkowego układu nerwowego; Orungal jest wskazany tylko wtedy, gdy leczenie pierwszego rzutu jest nieskuteczne,\n- histoplazmoza,\n- blastomikoza,\n- sporotrychoza, w tym limfatyczno-skórna/skórna i pozaskórna,\n- parakokcydioidomikoza,\n- chromoblastomikoza (dawniej chromomikoza).",
+                "tytul": "Grzybice pochwy, skóry, jamy ustnej, rogówki, paznokci; grzybice układowe"
+              }
+            },
+            {
+              "nazwa": "Trioxal",
+              "producent": "polpharma",
+              "dawki": [
+                "100 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 14,
+                "max": 85
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12252/characteristic",
+                "tekst": "Trioxal w postaci kapsułek twardych jest wskazany w leczeniu następujących zakażeń:\n- zakażenia narządów płciowych:\n- grzybica pochwy i sromu;\n- zakażenia skóry, błony śluzowej lub oczu:\n- grzybica skóry,\n- łupież pstry,\n- ciężkie lub nawrotowe łojotokowe zapalenie skóry,\n- kandydoza jamy ustnej,\n- grzybicze zakażenie rogówki;\n- grzybice paznokci, wywołane przez dermatofity i (lub) drożdżaki;\n- grzybice układowe:\n- aspergiloza układowa i kandydoza układowa,\n- kryptokokoza (w tym kryptokokowe zapalenie opon mózgowo-rdzeniowych):\nu pacjentów z kryptokokozą i osłabioną odpornością oraz u wszystkich pacjentów z kryptokokozą ośrodkowego układu nerwowego; Trioxal jest wskazany tylko wtedy, gdy leczenie pierwszego rzutu jest nieskuteczne,\n- histoplazmoza,\n- blastomikoza,\n- sporotrychoza,\n- parakokcydioidomikoza,\n- inne, rzadko występujące, układowe lub tropikalne zakażenia grzybicze.",
+                "tytul": "Grzybice pochwy, skóry, jamy ustnej, rogówki, paznokci; grzybice układowe"
+              }
+            }
+          ]
         },
         {
           "id": "ketokonazol",
@@ -32,7 +315,196 @@
           "nerki": {
             "korekta": null
           },
-          "leki": []
+          "leki": [
+            {
+              "nazwa": "Nizax Activ",
+              "producent": "hasco",
+              "dawki": [
+                "szampon 20 mg/g"
+              ],
+              "otc": true,
+              "refundacja": [],
+              "senior": false,
+              "cena": 35,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/31751/characteristic",
+                "tekst": "Produkt leczniczy Nizax Activ w postaci szamponu leczniczego jest wskazany w leczeniu i profilaktyce chorób skóry wywołanych przez drożdżaki z rodzaju Malassezia (Pityrosporum), jak:\n- łupież owłosionej skóry głowy;\n- łojotokowe zapalenie skóry;\n- łupież pstry (wywołany przez Pityriasis versicolor).",
+                "tytul": "Łupież, łojotokowe zapalenie skóry, łupież pstry"
+              }
+            },
+            {
+              "nazwa": "Nizoral",
+              "producent": "stada",
+              "dawki": [
+                "krem 20 mg/g",
+                "szampon 20 mg/g"
+              ],
+              "otc": true,
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 32,
+                "max": 93
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/4780/characteristic",
+                "tekst": "Krem:\nMiejscowe leczenie grzybicy skóry tułowia, pachwin, rąk i stóp wywołanych następującymi dermatofitami: Trichophyton rubrum, Trichophyton mentagrophytes, Microsporum canis, Epidermophyton floccosum, a także drożdżycy skóry i łupieżu pstrego (Pityriasis versicolor).\nProdukt leczniczy Nizoral, krem jest także zalecany w leczeniu łojotokowego zapalenia skóry, związanego z obecnością Malassezia ovale (Pityrosporum ovale).\n\nSzampon:\nProdukt leczniczy Nizoral w postaci szamponu leczniczego wskazany jest w leczeniu i profilaktyce następujących chorób skóry wywołanych przez drożdżaki z rodzaju Malassezia (wcześniej nazywane Pityrosporum):\n- łupieżu owłosionej skóry głowy,\n- łojotokowego zapalenia skóry.\nProdukt leczniczy Nizoral w postaci szamponu leczniczego wskazany jest także w leczeniu:\n- łupieżu pstrego (wywołanego przez Pityriasis versicolor).",
+                "tytul": "Grzybice skóry, łupież, łojotokowe zapalenie skóry"
+              }
+            },
+            {
+              "nazwa": "Zoxin-med",
+              "producent": "aflofarm",
+              "dawki": [
+                "szampon 20 mg/ml"
+              ],
+              "otc": true,
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 25,
+                "max": 33
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12301/characteristic",
+                "tekst": "Produkt leczniczy Zoxin-med jest wskazany w profilaktyce i leczeniu miejscowym zakażeń grzybiczych skóry, wywołanych przez drożdżaki z rodzaju Malassezia:\n- w łupieżu skóry głowy;\n- w łojotokowym zapaleniu skóry;\n- w łupieżu pstrym.",
+                "tytul": "Łupież, łojotokowe zapalenie skóry, łupież pstry"
+              }
+            }
+          ]
+        },
+        {
+          "id": "terbinafina",
+          "nazwa": "Terbinafina",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Erfin 250",
+              "producent": "polfarmex",
+              "dawki": [
+                "250 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 27,
+                "max": 52
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/16397/characteristic",
+                "tekst": "Zakażenia grzybicze skóry (pachwin, innych powierzchni ciała, stóp, owłosionej skóry głowy) wywołane przez dermatofity z rodzaju Trichophyton, Microsporum canis i Epidermophyton floccosum, gdy leczenie jest uzasadnione ze względu na umiejscowienie i rozległość zakażenia.\nGrzybica paznokci wywołana przez dermatofity.\nUwaga:\nTerbinafina stosowana doustnie nie jest skuteczna w leczeniu łupieżu pstrego.",
+                "tytul": "Grzybice paznokci, skóry owłosionej głowy i skóry (leczenie doustne)"
+              }
+            },
+            {
+              "nazwa": "Myconafine",
+              "producent": "aristo-pharma",
+              "dawki": [
+                "250 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 24,
+                "max": 49
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/14726/characteristic",
+                "tekst": "Leczenie zakażeń grzybiczych skóry wrażliwych na terbinafinę, takich jak: grzybica tułowia, grzybica pachwin , grzybica stóp (wywołanych przez dermatofity; patrz punkt 5.1), gdy leczenie to jest uzasadnione ze względu na umiejscowienie lub rozległość zakażenia.\nLeczenie grzybiczych zakażeń paznokci (wrażliwych na terbinafinę) wywołanych przez dermatofity.\nUwaga: Terbinafina w postaci tabletek stosowanych doustnie nie jest skuteczna w leczeniu łupieżu pstrego. Należy brać pod uwagę oficjalne lokalne wytyczne, np. zalecenia narodowe dotyczące prawidłowego stosowania i przepisywania leków przeciwdrobnoustrojowych.",
+                "tytul": "Grzybice paznokci, skóry owłosionej głowy i skóry (leczenie doustne)"
+              }
+            },
+            {
+              "nazwa": "Myconafine 1%",
+              "producent": "aristo-pharma",
+              "dawki": [
+                "krem 10 mg/g"
+              ],
+              "otc": true,
+              "refundacja": [],
+              "senior": false,
+              "cena": 16,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/20554/characteristic",
+                "tekst": "Zakażenia grzybicze skóry wywołane przez dermatofity z rodzaju Trichophyton (np. T. rubrum, T. mentagrophytes, T. verrucosum, T. violaceum), Microsporum canis i Epidermophyton floccosum np. grzybica stóp, grzybica podeszwowa stóp (grzybica mokasynowa), grzybica fałdów skórnych, grzybica skóry gładkiej.\nDrożdżakowe zakażenia skóry wywołane przez rodzaj Candida (np. Candida albicans).\nŁupież pstry wywołany przez Pityrosporum orbiculare (inaczej Malassezia furfur).",
+                "tytul": "Grzybice skóry, drożdżyca skóry, łupież pstry"
+              }
+            },
+            {
+              "nazwa": "Terbinafina Ziaja",
+              "producent": "ziaja",
+              "dawki": [
+                "krem 10 mg/g"
+              ],
+              "otc": true,
+              "refundacja": [],
+              "senior": false,
+              "cena": 12,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/27867/characteristic",
+                "tekst": "Zakażenia grzybicze skóry (np. grzybica stóp, grzybica podeszwowa stóp, grzybica fałdów skórnych, grzybica skóry gładkiej) wywołane przez dermatofity Trichophyton (np. T. rubrum, T. mentagrophytes, T. verrucosum, T. violaceum), Microsporum canis i Epidermophyton floccosum.\nZakażenia drożdżakowe skóry wywołane przez rodzaj Candida (np. C. albicans).\nŁupież pstry wywołany przez Pityrosporum orbiculare (Malassezia farfur).",
+                "tytul": "Grzybice skóry, drożdżyca skóry, łupież pstry"
+              }
+            },
+            {
+              "nazwa": "Tersilat",
+              "producent": "sun-farm",
+              "dawki": [
+                "krem 10 mg/g",
+                "aerozol 10 mg/ml"
+              ],
+              "otc": true,
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 10,
+                "max": 24
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/26471/characteristic",
+                "tekst": "Krem:\nZakażenia grzybicze skóry wywołane przez dermatofity, takie jak Trichophyton (np. T. rubrum, T. mentagrophytes, T. verrucosum, T. violaceum), Microsporum canis i Epidermophyton floccosum.\nDrożdżakowe zakażenia skóry, głównie wywołane przez rodzaj Candida (np. Candida albicans).\nŁupież pstry wywołany przez Pityrosporum orbiculare (Malassezia furfur).\n\nAerozol:\nZakażenia grzybicze skóry (grzybica stóp, grzybica fałdów skórnych, grzybica skóry gładkiej) wywołane przez dermatofity.\nŁupież pstry.",
+                "tytul": "Grzybice skóry, drożdżyca skóry, łupież pstry"
+              }
+            },
+            {
+              "nazwa": "Zelefion",
+              "producent": "bausch",
+              "dawki": [
+                "250 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 49,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19357/characteristic",
+                "tekst": "Grzybicze zakażenia skóry, takie jak:\n- grzybica tułowia, grzybica pachwin, grzybica stóp, grzybica owłosionej skóry głowy, grzybica paznokci wywołane przez dermatofity,\n- grzybice skórne wywołane przez drożdżaki z rodzaju Candida (np. Candida albicans).\nW przypadku grzybicy tułowia, pachwin, stóp leczenie doustne terbinafiną zależy od umiejscowienia, ciężkości i rozległości zakażenia.\nW przeciwieństwie do produktów terbinafiny do stosowania miejscowego na skórę, Zelefion tabletki doustne nie jest skuteczny w leczeniu łupieżu pstrego i kandydozy pochwy.",
+                "tytul": "Grzybice paznokci, skóry owłosionej głowy i skóry (leczenie doustne)"
+              }
+            }
+          ]
         }
       ]
     },
@@ -41,19 +513,236 @@
       "nazwa": "Leki przeciwwirusowe",
       "skrot": "Przeciwwirusowe",
       "typ": "mono",
-      "wskazania": [],
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Zakażenia wirusowe"
+          ]
+        }
+      ],
       "substancje": [
         {
           "id": "oseltamiwir",
           "nazwa": "Oseltamiwir",
+          "dawkowanie": "75 mg 2 × dz. (5 dni)",
+          "dawkowanieUwaga": "**Leczenie przyczynowe grypy (5 dni)**\n- **≥13 lat i >40 kg:** 75 mg 2 × dz.\n- **1–12 lat** wg masy ciała:\n  - 10–15 kg: 30 mg 2 × dz.\n  - >15–23 kg: 45 mg 2 × dz.\n  - >23–40 kg: 60 mg 2 × dz.\n  - >40 kg: 75 mg 2 × dz.\n- **Niemowlęta 0–12 mies.:** 3 mg/kg m.c. 2 × dz.\n\n**Profilaktyka poekspozycyjna grypy (10 dni)**\n- **≥13 lat i >40 kg:** 75 mg 1 × dz.\n- **1–12 lat** wg masy ciała:\n  - 10–15 kg: 30 mg 1 × dz.\n  - >15–23 kg: 45 mg 1 × dz.\n  - >23–40 kg: 60 mg 1 × dz.\n  - >40 kg: 75 mg 1 × dz.\n- **Niemowlęta 0–12 mies.:** 3 mg/kg m.c. 1 × dz.",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Ebilfumin",
+              "producent": "actavis",
+              "dawki": [
+                "30 mg",
+                "45 mg",
+                "75 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 55,
+                "max": 72
+              },
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/ebilfumin-epar-product-information_pl.pdf",
+                "tekst": "Leczenie grypy:\nProdukt Ebilfumin jest wskazany do stosowania u osób dorosłych i dzieci, w tym noworodków urodzonych w terminie, u których występują objawy typowe dla grypy, kiedy wirus grypy krąży w danym środowisku. Skuteczność leczenia wykazano wtedy, gdy rozpoczyna się je w ciągu dwóch dni od wystąpienia pierwszych objawów.\nZapobieganie grypie:\n- Zapobieganie po ekspozycji u osób w wieku 1 roku lub starszych po kontakcie z przypadkiem klinicznie rozpoznanej grypy, kiedy wirus grypy występuje w danym środowisku.\n- Właściwe stosowanie produktu Ebilfumin do zapobiegania grypie powinno wynikać z indywidualnej analizy każdego przypadku, uwzględniającej okoliczności i specyfikę populacji wymagającej ochrony. W wyjątkowych sytuacjach (np. w przypadku, gdy szczepy krążące nie odpowiadają szczepom wirusa zawartym w szczepionce lub w przypadku pandemii) można rozważyć sezonową profilaktykę u osób w wieku jednego roku lub starszych.\n- Produkt Ebilfumin jest wskazany do zapobiegania grypie po ekspozycji u niemowląt w wieku poniżej 1 roku podczas pandemii grypy (patrz punkt 5.2).\nEbilfumin nie zastępuje szczepienia przeciw grypie.\nStosowanie leków przeciwwirusowych do leczenia grypy i zapobiegania jej powinno się opierać na oficjalnych zaleceniach. Decyzja dotycząca użycia oseltamiwiru do leczenia i profilaktyki powinna być podjęta po uwzględnieniu charakterystyki krążących wirusów grypy, dostępnych informacji dotyczących wrażliwości na leki szczepów wirusa w danym sezonie oraz skutków choroby w różnych obszarach geograficznych i w różnych populacjach pacjentów (patrz punkt 5.1).",
+                "tytul": "Leczenie grypy i zapobieganie po ekspozycji"
+              }
+            },
+            {
+              "nazwa": "Segosana",
+              "producent": "zentiva",
+              "dawki": [
+                "30 mg",
+                "45 mg",
+                "75 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 50,
+                "max": 62
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/41270/characteristic",
+                "tekst": "Leczenie grypy:\nOseltamiwir jest wskazany do stosowania u osób dorosłych i dzieci, w tym noworodków urodzonych w terminie, u których występują objawy typowe dla grypy, kiedy wirus grypy krąży w danym środowisku. Skuteczność leczenia wykazano wtedy, gdy zostaje rozpoczęte w ciągu dwóch dni od wystąpienia pierwszych objawów.\nZapobieganie grypie:\n- Zapobieganie poekspozycyjne u osób od 1 roku życia, po kontakcie z przypadkiem klinicznie rozpoznanej grypy, kiedy wirus grypy występuje w danym środowisku.\n- Właściwe stosowanie oseltamiwiru do zapobiegania grypie powinno wynikać z indywidualnej analizy każdego przypadku, uwzględniającej okoliczności i specyfikę populacji wymagającej ochrony. W wyjątkowych sytuacjach (np. w przypadku, gdy szczepy krążące nie odpowiadają szczepom wirusa zawartym w szczepionce, lub w przypadku pandemii) można rozważyć sezonową profilaktykę u osób od 1 roku życia.\n- Oseltamiwir jest wskazany do poekspozycyjnego zapobiegania grypie u niemowląt poniżej 1 roku życia podczas pandemii grypy (patrz punkt 5.2).\nOseltamiwir nie zastępuje szczepienia przeciw grypie.\nStosowanie leków przeciwwirusowych do leczenia grypy i zapobiegania jej powinno się opierać na oficjalnych zaleceniach. Decyzja dotycząca użycia oseltamiwiru do leczenia i profilaktyki powinna być podjęta po uwzględnieniu charakterystyki krążących wirusów grypy, dostępnych informacji dotyczących wrażliwości na leki szczepów wirusa w danym sezonie oraz skutków choroby w różnych obszarach geograficznych i w różnych populacjach pacjentów (patrz punkt 5.1).",
+                "tytul": "Leczenie grypy i zapobieganie po ekspozycji"
+              }
+            },
+            {
+              "nazwa": "Tamiflu",
+              "producent": "roche",
+              "dawki": [
+                "30 mg",
+                "45 mg",
+                "75 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 57,
+                "max": 88
+              },
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/tamiflu-epar-product-information_pl.pdf",
+                "tekst": "Leczenie grypy:\nProdukt Tamiflu jest wskazany do stosowania u osób dorosłych i dzieci, w tym u noworodków urodzonych w terminie, u których występują objawy typowe dla grypy, kiedy wirus grypy krąży w danym środowisku. Skuteczność leczenia wykazano wtedy, gdy rozpoczyna się je w ciągu dwóch dni od wystąpienia pierwszych objawów.\nZapobieganie grypie:\n- Zapobieganie po ekspozycji u osób w wieku 1 roku lub starszych po kontakcie z przypadkiem klinicznie rozpoznanej grypy, kiedy wirus grypy występuje w danym środowisku.\n- Właściwe stosowanie Tamiflu do zapobiegania grypie powinno wynikać z indywidualnej analizy każdego przypadku, uwzględniającej okoliczności i specyfikę populacji wymagającej ochrony. W wyjątkowych sytuacjach (np. w przypadku, gdy szczepy krążące nie odpowiadają szczepom wirusa zawartym w szczepionce lub w przypadku pandemii) można rozważyć sezonową profilaktykę u osób w wieku jednego roku lub starszych.\n- Tamiflu jest wskazany do zapobiegania grypie po ekspozycji u niemowląt w wieku poniżej 1 roku podczas pandemii grypy (patrz punkt 5.2).\nTamiflu nie zastępuje szczepienia przeciw grypie.\nStosowanie leków przeciwwirusowych do leczenia grypy i zapobiegania jej powinno się opierać na oficjalnych zaleceniach. Decyzja dotycząca użycia oseltamiwiru do leczenia i profilaktyki powinna być podjęta po uwzględnieniu charakterystyki krążących wirusów grypy, dostępnych informacji dotyczących wrażliwości na leki szczepów wirusa w danym sezonie oraz skutków choroby w różnych obszarach geograficznych i w różnych populacjach pacjentów (patrz punkt 5.1).",
+                "tytul": "Leczenie grypy i zapobieganie po ekspozycji"
+              }
+            },
+            {
+              "nazwa": "Tamivil",
+              "producent": "biofarm",
+              "dawki": [
+                "30 mg",
+                "45 mg",
+                "75 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 40,
+                "max": 72
+              },
+              "uwagi": "Tabl. 75 mg: tylko >6 lat i >40 kg.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/50870/characteristic",
+                "tekst": "Leczenie grypy:\nOseltamiwir jest wskazany do stosowania u osób dorosłych i dzieci, w tym u noworodków urodzonych w terminie, u których występują objawy typowe dla grypy, gdy wirus grypy krąży w danym środowisku. Skuteczność leczenia wykazano wtedy, gdy leczenie zostanie rozpoczęte w ciągu dwóch dni od wystąpienia pierwszych objawów.\nZapobieganie grypie:\n Zapobieganie po ekspozycji u osób w wieku jednego roku lub starszych po kontakcie z przypadkiem klinicznie rozpoznanej grypy, kiedy wirus grypy występuje w danym środowisku.  Właściwe stosowanie oseltamiwiru do zapobiegania grypie powinno wynikać z indywidualnej analizy każdego przypadku, uwzględniającej okoliczności i specyfikę populacji wymagającej ochrony. W wyjątkowych sytuacjach (np. w przypadku, gdy szczepy krążące nie odpowiadają szczepom wirusa zawartym w szczepionce lub w przypadku pandemii) można rozważyć sezonową profilaktykę u osób w wieku jednego roku lub starszych.  Oseltamiwir jest wskazany w zapobieganiu grypie po ekspozycji u niemowląt w wieku poniżej 1 roku podczas pandemii grypy (patrz punkt 5.2).\nOseltamiwir nie zastępuje szczepienia przeciwko grypie.\nStosowanie leków przeciwwirusowych w leczeniu i zapobieganiu grypie powinno się opierać na oficjalnych zaleceniach. Decyzja dotycząca stosowania oseltamiwiru w leczeniu i profilaktyce powinna być podjęta po uwzględnieniu charakterystyki krążących wirusów grypy, dostępnych informacji dotyczących wrażliwości na leki szczepów wirusa w danym sezonie oraz skutków choroby w różnych obszarach geograficznych i w różnych populacjach pacjentów (patrz punkt 5.1).",
+                "tytul": "Leczenie grypy i zapobieganie po ekspozycji"
+              }
+            },
+            {
+              "nazwa": "Trustar",
+              "producent": "polpharma",
+              "dawki": [
+                "75 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 59,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47317/characteristic",
+                "tekst": "Leczenie grypy:\nU osób dorosłych i dzieci w wieku powyżej 6 lat, o masie ciała większej niż 40 kg, u których występują objawy typowe dla grypy, kiedy wirus grypy krąży w danym środowisku. Skuteczność leczenia wykazano wtedy, gdy rozpoczyna się je w ciągu dwóch dni od wystąpienia pierwszych objawów.\nZapobieganie grypie:\n- Zapobieganie po ekspozycji u osób w wieku powyżej 6 lat, o masie ciała większej niż 40 kg, po kontakcie z przypadkiem klinicznie rozpoznanej grypy, kiedy wirus grypy występuje w danym środowisku.\n- Właściwe stosowanie produktu leczniczego Trustar do zapobiegania grypie powinno wynikać z indywidualnej analizy każdego przypadku, uwzględniającej okoliczności i specyfikę populacji wymagającej ochrony. W wyjątkowych sytuacjach (np. w przypadku, gdy szczepy krążące nie odpowiadają szczepom wirusa zawartym w szczepionce lub w przypadku pandemii) można rozważyć sezonową profilaktykę u osób w wieku powyżej sześciu lat, o masie ciała większej niż 40 kg.\nProdukt leczniczy Trustar nie zastępuje szczepienia przeciw grypie.\nStosowanie leków przeciwwirusowych do leczenia grypy i jej zapobiegania powinno się opierać na oficjalnych zaleceniach. Decyzja dotycząca użycia oseltamiwiru do leczenia i profilaktyki powinna być podjęta po uwzględnieniu charakterystyki krążących wirusów grypy, dostępnych informacji dotyczących wrażliwości na leki szczepów wirusa w danym sezonie oraz skutków choroby w różnych obszarach geograficznych i w różnych populacjach pacjentów (patrz punkt 5.1).",
+                "tytul": "Leczenie grypy i zapobieganie po ekspozycji (>6 lat, >40 kg)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "acyklowir",
+          "nazwa": "Acyklowir",
+          "dawkowanie": "wg wskazania",
+          "dawkowanieUwaga": "**1. Opryszczka narządów płciowych**\n- **Zakażenie pierwotne:** 400 mg co 8 h lub 200 mg co 4–5 h (5 × dz.) przez 7–10 dni\n- **Zakażenia nawrotowe:** 400 lub 800 mg co 8 h lub 800 mg co 12 h przez 5 dni\n\n**2. Opryszczka wargowa**\n- **Zakażenie pierwotne** (w razie dużej dynamiki i nasilenia zmian lub u osób z obniżeniem odporności o dowolnym pochodzeniu): 200–400 mg co 4–5 h (5 × dz.) przez 5 dni\n- **Zakażenia nawrotowe** (okresowe leczenie nawrotów **o nasilonym przebiegu**): 200–400 mg co 4–5 h (5 × dz.) przez 3–5 dni\n\n**3. Półpasiec**\n- 800 mg 5 × dz. przez 7–10 dni\n\n**4. Ospa wietrzna >12 r.ż.**\n- 800 mg 5 × dz. przez 7 dni",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Hascovir",
+              "producent": "hasco",
+              "dawki": [
+                "200 mg",
+                "400 mg",
+                "800 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 16,
+                "max": 50
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12237/characteristic",
+                "tekst": "- leczenie zakażeń skóry i błon śluzowych wywołanych przez wirus opryszczki pospolitej (Herpes simplex), włącznie z opryszczkowym zakażeniem narządów płciowych (zakażenia pierwotne i nawracające);\n- zapobieganie nawrotom opryszczki pospolitej u pacjentów z prawidłową odpornością;\n- zapobieganie zakażeniom wywołanym przez wirus opryszczki pospolitej u pacjentów ze zmniejszoną odpornością;\n- leczenie zakażeń wywołanych przez wirus ospy wietrznej i półpaśca (Varicella–zoster).",
+                "tytul": "Opryszczka skóry i błon śluzowych (w tym narządów płciowych), ospa wietrzna, półpasiec"
+              }
+            },
+            {
+              "nazwa": "Hascovir",
+              "producent": "hasco",
+              "dawki": [
+                "zaw. 200 mg/5 ml",
+                "zaw. 400 mg/5 ml"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 38,
+                "max": 43
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/37919/characteristic",
+                "tekst": "Produkt leczniczy Hascovir, 200 mg/5 ml, zawiesina doustna jest wskazany:\n- do leczenia zakażeń skóry i błon śluzowych wywołanych przez wirus opryszczki pospolitej (Herpes simplex virus), w tym pierwotnego i nawracającego opryszczkowego zakażenia narządów płciowych (z wyjątkiem zakażeń wirusem opryszczki pospolitej u noworodków oraz ciężkich zakażeń wirusem opryszczki pospolitej u dzieci ze znacznie zmniejszoną odpornością);\n- do zapobiegania nawrotom opryszczki pospolitej (Herpes simplex virus) u pacjentów z prawidłową odpornością;\n- do zapobiegania zakażeniom wywołanym przez wirus opryszczki pospolitej (Herpes simplex virus) u pacjentów ze zmniejszoną odpornością;\n- do leczenia zakażeń wywołanych przez wirus ospy wietrznej i półpaśca (Varicella-zoster virus).",
+                "tytul": "Opryszczka skóry i błon śluzowych (w tym narządów płciowych), ospa wietrzna, półpasiec"
+              }
+            },
+            {
+              "nazwa": "Heviran",
+              "producent": "polpharma",
+              "dawki": [
+                "200 mg",
+                "400 mg",
+                "800 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 16,
+                "max": 51
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/9816/characteristic",
+                "tekst": "Produkt wskazany jest do stosowania:\n- w leczeniu zakażeń skóry i błon śluzowych wywołanych przez wirus opryszczki pospolitej (Herpes simplex virus), w tym pierwotnego i nawracającego opryszczkowego zakażenia narządów płciowych,\n- w zapobieganiu nawrotom opryszczki pospolitej (Herpes simplex virus) u pacjentów z prawidłową odpornością,\n- w zapobieganiu zakażeniom wywołanym przez wirus opryszczki pospolitej (Herpes simplex virus) u pacjentów ze zmniejszoną odpornością,\n- w leczeniu zakażeń wywołanych przez wirus ospy wietrznej i półpaśca (Varicella-Zoster virus).",
+                "tytul": "Opryszczka skóry i błon śluzowych (w tym narządów płciowych), ospa wietrzna, półpasiec"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prep",
+      "nazwa": "Nukleozydowe i nukleotydowe inhibitory odwrotnej transkryptazy (NRTI)",
+      "skrot": "PrEP",
+      "typ": "mono",
+      "wskazania": [],
+      "substancje": [
+        {
+          "id": "emtrycytabina",
+          "nazwa": "Emtrycytabina [FTC]",
           "nerki": {
             "korekta": null
           },
           "leki": []
         },
         {
-          "id": "acyklowir",
-          "nazwa": "Acyklowir",
+          "id": "tenofowir-dizoproksyl",
+          "nazwa": "Tenofowir (dizoproksyl tenofowiru) [TDF]",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": []
+        },
+        {
+          "id": "tenofowir-alafenamid",
+          "nazwa": "Tenofowir (alafenamid tenofowiru) [TAF]",
           "nerki": {
             "korekta": null
           },
@@ -62,13 +751,127 @@
       ]
     },
     {
-      "id": "prep",
-      "nazwa": "Profilaktyka przedekspozycyjna zakażenia HIV",
+      "id": "prep-zlozone",
+      "nazwa": "Emtrycytabina + tenofowir",
       "skrot": "PrEP",
-      "typ": "mono",
+      "typ": "zlozone",
       "wskazania": [],
-      "substancje": []
+      "substancje": [
+        {
+          "id": "emtrycytabina-tenofowir-dizoproksyl",
+          "nazwa": "Emtrycytabina + Tenofowir (dizoproksyl) [TDF]",
+          "sklad": [
+            "emtrycytabina",
+            "tenofowir-dizoproksyl"
+          ],
+          "dawkowanie": "PrEP: [schematy dawkowania – ściąga](#/k/przeciwgrzybicze-i-przeciwwirusowe?tab=sciagi&sciaga=0)",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Emtricitabine + Tenofovir disoproxil Aurovitas",
+              "producent": "aurovitas",
+              "dawki": [
+                "200 mg + 245 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": null
+            },
+            {
+              "nazwa": "Emtricitabine + Tenofovir disoproxil Tillomed",
+              "producent": "tillomed-pharma",
+              "dawki": [
+                "200 mg + 245 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": null
+            },
+            {
+              "nazwa": "Emtricitabine/Tenofovir disoproxil Mylan",
+              "producent": "mylan",
+              "dawki": [
+                "200 mg + 245 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": null
+            }
+          ]
+        },
+        {
+          "id": "emtrycytabina-tenofowir-alafenamid",
+          "nazwa": "Emtrycytabina + Tenofowir (alafenamid) [TAF]",
+          "sklad": [
+            "emtrycytabina",
+            "tenofowir-alafenamid"
+          ],
+          "dawkowanie": "PrEP: [schematy dawkowania – ściąga](#/k/przeciwgrzybicze-i-przeciwwirusowe?tab=sciagi&sciaga=0)",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": []
+        }
+      ]
     }
   ],
-  "sciagi": []
+  "sciagi": [
+    {
+      "tytul": "Sposoby dawkowania PrEP (FTC/TDF lub FTC/TAF) w profilaktyce zakażenia HIV podczas kontaktów seksualnych",
+      "szukaj": [
+        "PrEP",
+        "emtrycytabina",
+        "tenofowir",
+        "HIV"
+      ],
+      "kolumny": [
+        "",
+        "Osoby z płcią męską przypisaną w chwili urodzenia",
+        "Osoby z płcią żeńską przypisaną w chwili urodzenia"
+      ],
+      "wiersze": [
+        {
+          "sekcja": "CIĄGŁE"
+        },
+        [
+          "1 tabl./24 h na 7 dni przed ryzykiem,\nw trakcie ryzyka i przez 7 dni po",
+          "=={{[FTC/TDF](#/k/przeciwgrzybicze-i-przeciwwirusowe/prep-zlozone/emtrycytabina-tenofowir-dizoproksyl)|emtrycytabina + dizoproksyl tenofowiru}}==^BK^\n=={{[FTC/TAF](#/k/przeciwgrzybicze-i-przeciwwirusowe/prep-zlozone/emtrycytabina-tenofowir-alafenamid)|emtrycytabina + alafenamid tenofowiru}}==^BK^",
+          "=={{[FTC/TDF](#/k/przeciwgrzybicze-i-przeciwwirusowe/prep-zlozone/emtrycytabina-tenofowir-dizoproksyl)|emtrycytabina + dizoproksyl tenofowiru}}==^BK^\n{{[FTC/TAF](#/k/przeciwgrzybicze-i-przeciwwirusowe/prep-zlozone/emtrycytabina-tenofowir-alafenamid)|emtrycytabina + alafenamid tenofowiru}}^PK/PD^"
+        ],
+        [
+          "2 tabl. 2–24 h przed ryzykiem, następnie\n1 tabl./24 h w trakcie ryzyka i przez 2 dni po",
+          "=={{[FTC/TDF](#/k/przeciwgrzybicze-i-przeciwwirusowe/prep-zlozone/emtrycytabina-tenofowir-dizoproksyl)|emtrycytabina + dizoproksyl tenofowiru}}==^BK^\n{{[FTC/TAF](#/k/przeciwgrzybicze-i-przeciwwirusowe/prep-zlozone/emtrycytabina-tenofowir-alafenamid)|emtrycytabina + alafenamid tenofowiru}}^PK/PD^",
+          "**NIEZALECANE**"
+        ],
+        [
+          "2 tabl. 2–24 h przed ryzykiem, następnie\n1 tabl./24 h w trakcie ryzyka i przez 7 dni po",
+          "==nie dotyczy==",
+          "{{[FTC/TDF](#/k/przeciwgrzybicze-i-przeciwwirusowe/prep-zlozone/emtrycytabina-tenofowir-dizoproksyl)|emtrycytabina + dizoproksyl tenofowiru}}^PK/PD^\n{{[FTC/TAF](#/k/przeciwgrzybicze-i-przeciwwirusowe/prep-zlozone/emtrycytabina-tenofowir-alafenamid)|emtrycytabina + alafenamid tenofowiru}}^PK/PD^"
+        ],
+        {
+          "sekcja": "DORAŹNE"
+        },
+        [
+          "**2-1-1** 2 tabl. 2–24 h przed ryzykiem,\nnastępnie 1 tabl./24 h przez 2 dni po",
+          "=={{[FTC/TDF](#/k/przeciwgrzybicze-i-przeciwwirusowe/prep-zlozone/emtrycytabina-tenofowir-dizoproksyl)|emtrycytabina + dizoproksyl tenofowiru}}==^BK^\n{{[FTC/TAF](#/k/przeciwgrzybicze-i-przeciwwirusowe/prep-zlozone/emtrycytabina-tenofowir-alafenamid)|emtrycytabina + alafenamid tenofowiru}}^PK/PD^",
+          "**NIEZALECANE**"
+        ],
+        [
+          "**2-1-1-1-1-1-1-1**\n2 tabl. 2–24 h przed ryzykiem, następnie\n1 tabl./24 h przez 7 dni po",
+          "==nie dotyczy==",
+          "{{[FTC/TDF](#/k/przeciwgrzybicze-i-przeciwwirusowe/prep-zlozone/emtrycytabina-tenofowir-dizoproksyl)|emtrycytabina + dizoproksyl tenofowiru}}^PK/PD^\n{{[FTC/TAF](#/k/przeciwgrzybicze-i-przeciwwirusowe/prep-zlozone/emtrycytabina-tenofowir-alafenamid)|emtrycytabina + alafenamid tenofowiru}}^PK/PD^"
+        ]
+      ],
+      "uwagi": "**BK** – dawkowanie zalecane na podstawie wyników randomizowanych badań klinicznych (największa siła zaleceń)\n**PK/PD** – wyniki badań farmakokinetycznych/farmakodynamicznych sugerują uzyskanie stężeń ochronnych, brak jednak badań klinicznych to potwierdzających (mniejsza siła zaleceń)",
+      "klasa": "cheat-center",
+      "zrodlo": "PTNAIDS",
+      "szerokosci": [
+        "42%",
+        "29%",
+        "29%"
+      ]
+    }
+  ]
 }

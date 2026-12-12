@@ -65,7 +65,7 @@ R.levelBadge = function (lv, extraTip) {
 };
 R.wskChip = function (kat, g, nr, on) {
   var w = DB.wskOf(g, nr);
-  return '<span class="wsk' + (on ? ' on' : '') + '" data-kat="' + kat.id + '" data-g="' + g.id + '" data-nr="' + nr + '"' + tipAttr(R.wskTip(g, w)) + '>' +
+  return '<span tabindex="0" role="button" class="wsk' + (on ? ' on' : '') + '" data-kat="' + kat.id + '" data-g="' + g.id + '" data-nr="' + nr + '"' + tipAttr(R.wskTip(g, w)) + '>' +
     R.wskNo(nr) + esc(w ? w.etykieta : '?') + '</span>';
 };
 /* kapsuła poziomu: poziom + numery wskazań w jednej odznace; etykiety w dymku, klik numeru otwiera wskazanie */
@@ -78,7 +78,7 @@ R.refunds = function (e, hlNr) {
     return '<span class="rf-cap ' + (LEVEL_CLASS[r.poziom] || 'rf-100') + '">' +
       '<span class="rf rf-lv"' + tipAttr('<b>' + esc(LEVEL_NAME[r.poziom] || r.poziom) + '</b>' + list) + '>' + esc(r.poziom) + '</span>' +
       nrs.map(function (n) {
-        return '<span class="rf-n' + (hlNr === n ? ' on' : '') + '" data-kat="' + e.kat.id + '" data-g="' + e.g.id + '" data-nr="' + n + '"' +
+        return '<span tabindex="0" role="button" class="rf-n' + (hlNr === n ? ' on' : '') + '" data-kat="' + e.kat.id + '" data-g="' + e.g.id + '" data-nr="' + n + '"' +
           tipAttr(R.wskTip(e.g, DB.wskOf(e.g, n))) + '>' + n + '</span>';
       }).join('') + '</span>';
   }).join('');
@@ -321,7 +321,7 @@ R.drugRow = function (e, o) {
     extra = '<div class="vacc-extra">' + parts.join('<span>·</span>') + '</div>';
   }
   return '<div class="' + cls + '" data-uid="' + esc(e.uid) + '">' +
-    '<div class="drug-name"><div class="dn">' + R.words(l.nazwa) +
+    '<div class="drug-name"><div class="dn" tabindex="0" role="button">' + R.words(l.nazwa) +
     (l.wariant ? ' <span class="var">' + R.words(l.wariant) + '</span>' : '') +
     (l.otc || l.sd ? ' ' + R.otcBadge(l) : '') +
     (l.uwagi ? ' <span class="info-dot"' + tipAttr('<div class="pre">' + esc(l.uwagi) + '</div>') + '>ⓘ</span>' : '') +
@@ -425,14 +425,15 @@ R.parseDose = function (txt) {
 /* „1 × dz.”, „co 12 h”, „20 mg” nie łamią się w środku */
 R.doseText = function (t) {
   return esc(t).replace(/(\d[\d,]*(?:\(\d+\))?)\s(×|mg|g|h|mln|j\.m\.|ml)/g, '$1 $2').replace(/×\s/g, '× ')
-    .replace(/(co\s\d+\s?h|\d\s?×\s?\/?(?:dz|tydz)\.?)/g, '<span class="nowrap">$1</span>');
+    .replace(/(co\s\d+\s?h|\d\s?×\s?\/?(?:dz|tydz)\.?)/g, '<span class="nowrap">$1</span>')
+    .replace(/\[([^\]]+)\]\((#\/[^)\s]*)\)/g, '<a class="md-link" href="$2">$1</a>');   // [tekst](#/…) – link np. do ściągi
 };
 /* proste dawkowanie (jedna linia bez wskazania) zostaje obok nazwy,
    rozbudowane schodzi do paska pod nagłówkiem */
 R.substDose = function (s) {
   if (!s.dawkowanie) return { inline: '', strip: '' };
   var segs = R.parseDose(s.dawkowanie);
-  var dot = s.dawkowanieUwaga ? ' <span class="info-dot"' + tipAttr('<div class="pre">' + esc(s.dawkowanieUwaga) + '</div>') + '>ⓘ</span>' : '';
+  var dot = s.dawkowanieUwaga ? ' <span class="info-dot"' + tipAttr('<div class="cheat-tip">' + R.md(s.dawkowanieUwaga) + '</div>') + '>ⓘ</span>' : '';
   if (!segs.length) return { inline: '', strip: '' };
   if (segs.length === 1 && !segs[0].label && segs[0].lines.length === 1)
     return { inline: '<span class="subst-dose">' + R.doseText(segs[0].lines[0]) + dot + '</span>', strip: '' };
@@ -525,7 +526,7 @@ R.wskPanel = function (kat, g, hlNr) {
     var cnt = DB.leki.filter(function (e) { return e.g === g && DB.levelFor(e.l, w.nr); });
     var sCnt = cnt.filter(function (e) { return DB.seniorFor(e.l, w.nr); }).length;
     h += '<div class="wsk-item' + (hlNr === w.nr ? ' on' : '') + '" data-nr="' + w.nr + '">' +
-      '<div class="lbl"><span class="nr">' + w.nr + '</span><span>' + esc(w.etykieta) + '</span>' +
+      '<div class="lbl" tabindex="0" role="button"><span class="nr">' + w.nr + '</span><span>' + esc(w.etykieta) + '</span>' +
       '<span class="cnt">' + cnt.length + ' lek. · S: ' + sCnt + '</span></div>' +
       R.wskRozpoznania(w.tekst) +
       ((w.tagi || []).length ? '<div class="tagchips">' + w.tagi.map(function (t) { return '<a class="tagchip" href="#/refundacja?tagi=' + encodeURIComponent(t) + '">' + esc(t) + '</a>'; }).join('') + '</div>' : '') +
@@ -545,7 +546,7 @@ R.matrix = function (kat, g, f) {
   var h = '<div class="table-wrap"><table class="tbl matrix"><thead><tr><th class="sticky">Lek</th><th>Substancja</th><th>Producent</th>' +
     ws.map(function (w) { return '<th class="wcol"' + tipAttr(R.wskTip(g, w)) + '>' + R.wskNo(w.nr) + ' ' + esc(w.etykieta) + '</th>'; }).join('') + '<th class="fill"></th></tr></thead><tbody>';
   entries.forEach(function (e) {
-    h += '<tr class="' + R.plCls(e.l).trim() + '" data-uid="' + esc(e.uid) + '" style="cursor:pointer"><td class="sticky"><b>' + esc(e.l.nazwa) + '</b>' +
+    h += '<tr class="' + R.plCls(e.l).trim() + '" data-uid="' + esc(e.uid) + '" style="cursor:pointer"><td class="sticky"><b tabindex="0" role="button">' + esc(e.l.nazwa) + '</b>' +
       (e.l.wariant ? ' <span class="muted small">' + esc(e.l.wariant) + '</span>' : '') + '</td><td class="small">' + esc(e.s.nazwa) + '</td>' +
       '<td class="small nowrap">' + R.prod(e.l.producent, true) + '</td>' +
       ws.map(function (w) {
@@ -691,7 +692,7 @@ R.cheatTable = function (c) {
   var starts = {}, col = 0;
   (c.grupyKolumn || []).forEach(function (g, gi) { if (gi) starts[col] = 1; col += g.span || 1; });
   var grpCls = function (i) { return (starts[i] ? ' cheat-grp-start' : '') + (c.grupyKolumn && i === 0 ? ' sticky' : ''); };
-  return '<div class="table-wrap"><table class="tbl cheat' + (c.kolumnyNaglowkowe ? ' cheat-rowheads' : '') + (c.grupyKolumn ? ' cheat-grouped' : '') + (c.paski ? ' cheat-striped' : '') + '">' +
+  return '<div class="table-wrap"><table class="tbl cheat' + (c.kolumnyNaglowkowe ? ' cheat-rowheads' : '') + (c.grupyKolumn ? ' cheat-grouped' : '') + (c.paski ? ' cheat-striped' : '') + (c.klasa ? ' ' + esc(c.klasa) : '') + '">' +
     // paski: true – co drugi wiersz z lekkim tłem (długie listy tekstu)
     // szerokosci: opcjonalne szerokości kolumn, np. ["28%", "30%", "42%"]
     (c.szerokosci ? '<colgroup>' + c.szerokosci.map(function (w) { return '<col style="width:' + esc(w) + '">'; }).join('') + '</colgroup>' : '') +
@@ -699,6 +700,8 @@ R.cheatTable = function (c) {
     // kolumnyNaglowkowe: ile pierwszych kolumn to nagłówki wierszy (domyślnie 1; 0 = sama lista bez nagłówków wierszy)
     // zajete: ile jeszcze wierszy każdej kolumny przykrywa scalona komórka z góry – bez tego linie grup trafiają w złe komórki
     (function (zajete) { return c.wiersze.map(function (r) {
+      // { "sekcja": "CIĄGŁE" } – wiersz-śródtytuł na całą szerokość
+      if (r.sekcja) return '<tr class="cheat-section"><th colspan="' + c.kolumny.length + '">' + R.mdInline(r.sekcja) + '</th></tr>';
       var kol = 0;
       var nh = c.kolumnyNaglowkowe != null ? c.kolumnyNaglowkowe : 1;
       return '<tr>' + r.map(function (v, i) {
@@ -756,6 +759,7 @@ R.mdInline = function (s) {
     .replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
     .replace(/==(.+?)==/g, '<mark>$1</mark>')
     .replace(/__(.+?)__/g, '<u>$1</u>')   // __podkreślenie__ (przed _kursywą_)
+    .replace(/\^([^^\n]+)\^/g, '<sup>$1</sup>')   // ^indeks górny^
     .replace(/(^|[^*\w])\*(?!\s)(.+?)\*(?!\w)/g, '$1<i>$2</i>')
     .replace(/(^|[^_\w])_(?!\s)(.+?)_(?!\w)/g, '$1<i>$2</i>')
     .replace(/\u0000(\d+)\u0000/g, function (m, n) { return tips[n]; });
@@ -814,7 +818,7 @@ R.drawerDose = function (s) {
     return '<div class="seg">' + (g.label ? '<span class="l">' + esc(g.label) + '</span>' : '') +
       g.lines.map(function (ln) { return '<span class="d">' + R.doseText(ln) + '</span>'; }).join('') + '</div>';
   }).join('') + '</div>' +
-    (s.dawkowanieUwaga ? '<div class="small muted pre" style="white-space:pre-line;margin-top:4px">' + esc(s.dawkowanieUwaga) + '</div>' : '') + '</dd>';
+    (s.dawkowanieUwaga ? '<div class="small muted" style="margin-top:4px">' + R.md(s.dawkowanieUwaga) + '</div>' : '') + '</dd>';
 };
 R.drugDetail = function (e) {
   var l = e.l, p = DB.prodById[l.producent];
@@ -869,7 +873,7 @@ R.drugDetail = function (e) {
       if (cov > bestCov) { best = x; bestCov = cov; }
     });
     h += '<h3 style="margin:18px 0 8px">Zamienniki (' + esc(e.s.nazwa) + ')</h3><div class="alt-list">' + alts.map(function (x) {
-      return '<div class="alt' + R.plCls(x.l) + (x === best ? ' best' : '') + '" data-uid="' + esc(x.uid) + '"><div class="grow"><b>' + esc(x.l.nazwa) + '</b>' +
+      return '<div class="alt' + R.plCls(x.l) + (x === best ? ' best' : '') + '" data-uid="' + esc(x.uid) + '"><div class="grow"><b tabindex="0" role="button">' + esc(x.l.nazwa) + '</b>' +
         (x.l.wariant ? ' <span class="muted small">' + esc(x.l.wariant) + '</span>' : '') +
         (x === best ? ' <span class="badge k-nie">najlepszy zamiennik</span>' : '') +
         '<div class="small">' + R.prod(x.l.producent, true) + '</div></div>' +
@@ -900,7 +904,7 @@ R.wskModal = function (kat, g, nr) {
     '<h3 style="margin:14px 0 6px">Leki refundowane w tym wskazaniu (' + entries.length + ')</h3>' +
     '<div class="alt-list">' + entries.map(function (x) {
       var s = DB.seniorFor(x.l, nr);
-      return '<div class="alt' + R.plCls(x.l) + '" data-uid="' + esc(x.uid) + '"><div class="grow"><b>' + esc(x.l.nazwa) + '</b> <span class="muted small">' + esc(x.s.nazwa) + '</span>' +
+      return '<div class="alt' + R.plCls(x.l) + '" data-uid="' + esc(x.uid) + '"><div class="grow"><b tabindex="0" role="button">' + esc(x.l.nazwa) + '</b> <span class="muted small">' + esc(x.s.nazwa) + '</span>' +
         '<div class="small">' + R.prod(x.l.producent, true) + '</div></div>' + R.levelBadge(DB.levelFor(x.l, nr)) +
         (s ? ' <span class="badge s-full">S</span>' : (DB.seniorInfo(x.l).typ !== 'none' ? ' <span class="no-s">bez S</span>' : '')) + '</div>';
     }).join('') + '</div>' +
