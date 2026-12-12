@@ -150,6 +150,11 @@
     "kraj": "AT"
   },
   {
+    "id": "galena",
+    "nazwa": "Galena",
+    "kraj": "PL"
+  },
+  {
     "id": "gedeon-richter",
     "nazwa": "Gedeon Richter",
     "kraj": "HU"
@@ -258,6 +263,11 @@
     "id": "novo-nordisk",
     "nazwa": "Novo Nordisk",
     "kraj": "DK"
+  },
+  {
+    "id": "olimp-labs",
+    "nazwa": "Olimp Laboratories",
+    "kraj": "PL"
   },
   {
     "id": "orion",

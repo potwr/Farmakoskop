@@ -194,16 +194,271 @@
       "nazwa": "Witamina B12",
       "skrot": "Witamina B12",
       "typ": "mono",
-      "wskazania": [],
-      "substancje": []
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Niedokrwistość"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "kobalamina",
+          "nazwa": "Kobalamina",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Cobalaxin",
+              "producent": "galena",
+              "dawki": [
+                "1000 µg"
+              ],
+              "otc": true,
+              "refundacja": [],
+              "senior": false,
+              "cena": 25,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/49261/characteristic",
+                "tekst": "- Leczenie niedoboru witaminy B12 spowodowanego niedożywieniem,\n- długotrwałe leczenie niedoboru witaminy B12, na przykład z powodu zaburzeń wchłaniania,\n- doustne leczenie niedokrwistości złośliwej i niedoboru witaminy B12 z objawami neurologicznymi, po szybkiej normalizacji biomarkerów związanych z witaminą B12 przy pozajelitowym podawaniu witaminy B12.\nW przypadku pacjentów, u których konieczna jest szybka normalizacja biomarkerów związanych z witaminą B12, należy przeprowadzić leczenie za pomocą witaminy B12 podawanej pozajelitowo do osiągnięcia stabilizacji.\nProdukt leczniczy Cobalaxin jest wskazany do stosowania u dorosłych.",
+                "tytul": "Niedobór wit. B12 u dorosłych, także niedokrwistość złośliwa (po leczeniu pozajelitowym)"
+              }
+            },
+            {
+              "nazwa": "Energamma",
+              "producent": "worwag",
+              "dawki": [
+                "1000 µg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 55,
+                "max": 85
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43684/characteristic",
+                "tekst": "W leczeniu potwierdzonych niedoborów witaminy B12 pochodzenia pokarmowego, wynikających z zaburzeń czynności układu pokarmowego, w tym po resekcji żołądka, oraz w niedokrwistości złośliwej.\nProdukt Energamma jest wskazany do stosowania u dorosłych i młodzieży w wieku powyżej 12 lat.",
+                "tytul": "Niedobór wit. B12, niedokrwistość złośliwa (od 12 lat)"
+              }
+            },
+            {
+              "nazwa": "Vitamin B12 Olimp",
+              "producent": "olimp-labs",
+              "dawki": [
+                "1000 µg"
+              ],
+              "otc": true,
+              "refundacja": [],
+              "senior": false,
+              "cena": 33,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/51078/characteristic",
+                "tekst": "- Leczenie niedoboru witaminy B12 spowodowanego niedożywieniem,\n- długotrwałe leczenie niedoboru witaminy B12, na przykład z powodu zaburzeń wchłaniania,\n- doustne leczenie podtrzymujące niedokrwistości złośliwej i niedoboru witaminy B12 z objawami neurologicznymi, po szybkiej normalizacji biomarkerów związanych z witaminą B12 przy pozajelitowym podawaniu witaminy B12.\nW przypadku pacjentów, u których konieczna jest szybka normalizacja biomarkerów związanych z witaminą B12, należy przeprowadzić leczenie za pomocą witaminy B12 podawanej pozajelitowo do osiągnięcia remisji.\nProdukt leczniczy Vitamin B12 Olimp jest wskazany do stosowania u dorosłych.",
+                "tytul": "Niedobór wit. B12 u dorosłych, także niedokrwistość złośliwa (po leczeniu pozajelitowym)"
+              }
+            },
+            {
+              "nazwa": "Vitaminum B12 Energamma",
+              "producent": "worwag",
+              "dawki": [
+                "1000 µg"
+              ],
+              "otc": true,
+              "refundacja": [],
+              "senior": false,
+              "cena": 26,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/48472/characteristic",
+                "tekst": "Leczenie, w tym leczenie podtrzymujące, u pacjentów z niedoborem witaminy B12 występującym z następujących powodów:\n- niedokrwistość złośliwa,\n- zaburzenie wchłaniania witaminy B12 (np. z powodu atroficznego zapalenia błony śluzowej żołądka, choroby zapalnej jelit, celiakii, całkowitej lub częściowej resekcji żołądka, resekcji jelita krętego, zabiegu pomostowania żołądka (ang. gastric bypass) lub innej operacji bariatrycznej),\n- długotrwałe stosowanie blokerów receptora histaminowego H2, inhibitorów pompy protonowej, aminosalicylanów i metforminy.\n\nLeczenie niedoboru spowodowanego zmniejszonym spożyciem witaminy B12 w diecie (np. dietą wegetariańską).\nProdukt leczniczy Vitaminum B12 Energamma jest wskazany do stosowania u dorosłych.",
+                "tytul": "Niedobór wit. B12 u dorosłych (wchłanianie, leki, dieta)"
+              }
+            },
+            {
+              "nazwa": "Vitaminum B12 WZF",
+              "producent": "polpharma",
+              "dawki": [
+                "inj. 100 µg/ml"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 27,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/7114/characteristic",
+                "tekst": "- Niedokrwistość złośliwa Addisona-Biermera\n- Inne niedokrwistości megaloblastyczne z niedoboru witaminy B12\n\nNiedobory witaminy B12 z następujących powodów:\n- całkowite wyłączenie z diety produktów pochodzenia zwierzęcego (ścisły wegetarianizm);\n- zahamowanie (wrodzone lub nabyte) wydzielania czynnika wewnętrznego, umożliwiającego wchłanianie witaminy B12 (czynnik Castle’a);\n- brak czynnika Castle’a na skutek resekcji żołądka;\n- przewlekłe atroficzne zapalenie błony śluzowej żołądka;\n- zespoły złego wchłaniania: po resekcji jelita krętego, w przebiegu celiakii, sprue tropikalnej (psylozy), choroby Leśniowskiego-Crohna;\n- kompetycyjne wykorzystywanie witaminy B12 przez bakterie jelitowe (zespół ślepej pętli) lub przez pasożyty (zarażenie bruzdogłowcem szerokim).\n\nTest Schillinga – badanie wchłaniania witaminy B12",
+                "tytul": "Niedokrwistości megaloblastyczne i niedobory wit. B12"
+              }
+            },
+            {
+              "nazwa": "Vitaminum B12 WZF",
+              "producent": "polpharma",
+              "dawki": [
+                "inj. 500 µg/ml (1000 µg/2 ml)"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "dzieci": true,
+              "cena": 13,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/7113/characteristic",
+                "tekst": "- Niedokrwistość złośliwa Addisona-Biermera\n- Inne niedokrwistości megaloblastyczne z niedoboru witaminy B12\n\nNiedobory witaminy B12 z następujących powodów:\n- całkowite wyłączenie z diety produktów pochodzenia zwierzęcego (ścisły wegetarianizm);\n- zahamowanie (wrodzone lub nabyte) wydzielania czynnika wewnętrznego, umożliwiającego wchłanianie witaminy B12 (czynnik Castle’a);\n- brak czynnika Castle’a na skutek resekcji żołądka;\n- przewlekłe atroficzne zapalenie błony śluzowej żołądka;\n- zespoły złego wchłaniania: po resekcji jelita krętego, w przebiegu celiakii, sprue tropikalnej (psylozy), choroby Leśniowskiego-Crohna;\n- kompetycyjne wykorzystywanie witaminy B12 przez bakterie jelitowe (zespół ślepej pętli) lub przez pasożyty (zarażenie bruzdogłowcem szerokim).\n\nTest Schillinga – badanie wchłaniania witaminy B12",
+                "tytul": "Niedokrwistości megaloblastyczne i niedobory wit. B12"
+              }
+            },
+            {
+              "nazwa": "Vitaminum B12-SF",
+              "producent": "sun-farm",
+              "dawki": [
+                "1000 µg"
+              ],
+              "otc": true,
+              "refundacja": [],
+              "senior": false,
+              "cena": 48,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43241/characteristic",
+                "tekst": "- Leczenie niedoboru witaminy B12 spowodowanego niedożywieniem,\n- długotrwałe leczenie niedoboru witaminy B12, na przykład z powodu zaburzeń wchłaniania,\n- doustne leczenie niedokrwistości złośliwej i niedoboru witaminy B12 z objawami neurologicznymi, po szybkiej normalizacji biomarkerów związanych z witaminą B12 przy pozajelitowym podawaniu witaminy B12.\nW przypadku pacjentów, u których konieczna jest szybka normalizacja biomarkerów związanych z witaminą B12, należy przeprowadzić leczenie za pomocą witaminy B12 podawanej pozajelitowo do osiągnięcia remisji.",
+                "tytul": "Niedobór wit. B12 u dorosłych, także niedokrwistość złośliwa (po leczeniu pozajelitowym)"
+              }
+            },
+            {
+              "nazwa": "Vitaminum B12-SF",
+              "producent": "sun-farm",
+              "dawki": [
+                "inj. 1000 µg/ml"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 35,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/38096/characteristic",
+                "tekst": "Niedobór witaminy B12, którego nie można uzupełnić odpowiednią dietą. W szczególności:\n- niedokrwistość złośliwa Addisona-Biermera,\n- inne niedokrwistości megaloblastyczne z niedoboru witaminy B12.\n\nNiedobory witaminy B12 z następujących powodów:\n- całkowite wyłączenie z diety produktów pochodzenia zwierzęcego (ścisły wegetarianizm);\n- zahamowanie (wrodzone lub nabyte) wydzielania czynnika wewnętrznego, umożliwiającego wchłanianie witaminy B12 (czynnik Castle’a);\n- brak czynnika Castle’a na skutek resekcji żołądka;\n- przewlekłe atroficzne zapalenie błony śluzowej żołądka;\n- zespoły złego wchłaniania: po resekcji jelita krętego, w przebiegu celiakii, sprue tropikalnej (psylozy), choroby Leśniowskiego-Crohna;\n- kompetycyjne wykorzystywanie witaminy B12 przez bakterie jelitowe (zespół ślepej pętli) lub przez pasożyty (zarażenie bruzdogłowcem szerokim).\n\nTest Schillinga – badanie wchłaniania witaminy B12",
+                "tytul": "Niedobór wit. B12 nie do uzupełnienia dietą"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "kwas-foliowy",
       "nazwa": "Kwas foliowy",
       "skrot": "Kwas foliowy",
       "typ": "mono",
-      "wskazania": [],
-      "substancje": []
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Niedobór kwasu foliowego"
+          ]
+        },
+        {
+          "nr": 2,
+          "etykieta": "Choroby reumatyczne leczone metotreksatem",
+          "tekst": "Choroby reumatyczne – u pacjentów leczonych metotreksatem",
+          "tagi": [
+            "Choroby reumatyczne"
+          ],
+          "pozaChPL": true
+        },
+        {
+          "nr": 3,
+          "etykieta": "Łuszczyca leczona metotreksatem",
+          "tekst": "Łuszczyca – u pacjentów leczonych metotreksatem",
+          "tagi": [
+            "Łuszczyca"
+          ],
+          "pozaChPL": true
+        }
+      ],
+      "substancje": [
+        {
+          "id": "kwas-foliowy",
+          "nazwa": "Kwas foliowy",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Acidum Folicum Hasco",
+              "producent": "hasco",
+              "dawki": [
+                "5 mg",
+                "15 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 7,
+                "max": 12
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/11991/characteristic",
+                "tekst": "5 mg:\nKwas foliowy stosuje się profilaktycznie i leczniczo w stanach jego niedoboru:\n- w niedokrwistości megaloblastycznej\n- w zaburzeniach wchłaniania jelitowego, sprue\n- w niedożywieniu, alkoholizmie, łuszczycy\n- u pacjentów przyjmujących leki przeciwdrgawkowe lub doustne środki antykoncepcyjne\n- u pacjentów przyjmujących leki przeciwbakteryjne\n- w chorobach związanych z przewlekłą hemolizą (talasemia, niedokrwistość sierpowata) i w długo trwających dializach\n- we wtórnej profilaktyce wrodzonych wad cewy nerwowej (u kobiet ze zwiększonym ryzykiem wystąpienia wad cewy nerwowej u ich potomstwa, przez miesiąc przed planowaną ciążą i pierwsze 3 miesiące ciąży).\n\n15 mg:\nKwas foliowy stosuje się profilaktycznie i leczniczo w stanach jego niedoboru:\n- w zaburzeniach wchłaniania jelitowego, sprue",
+                "tytul": "Niedobór kwasu foliowego (15 mg: złe wchłanianie)"
+              }
+            },
+            {
+              "nazwa": "Acidum Folicum Richter",
+              "producent": "gedeon-richter",
+              "dawki": [
+                "5 mg",
+                "15 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "dzieci": true,
+              "cena": {
+                "min": 6,
+                "max": 14
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/240/characteristic",
+                "tekst": "Profilaktyka i leczenie niedoboru kwasu foliowego w organizmie w następujących stanach i chorobach:\n- przewlekłe choroby związane z hemolizą krwi (talasemie, niedokrwistość sierpowatokrwinkowa, malaria);\n- niedokrwistość megaloblastyczna;\n- przewlekłe niedożywienie, alkoholizm;\n- u pacjentów leczonych dializą oraz u pacjentów przyjmujących niektóre leki (barbiturany, prymidon, cyklosporyna, sulfasalazyna, trimetoprym);\n- u kobiet stosujących doustne środki antykoncepcyjne.",
+                "tytul": "Niedobór kwasu foliowego"
+              }
+            },
+            {
+              "nazwa": "Folik",
+              "producent": "gedeon-richter",
+              "dawki": [
+                "0,4 mg"
+              ],
+              "otc": true,
+              "refundacja": [],
+              "senior": false,
+              "cena": 12,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8506/characteristic",
+                "tekst": "Zapobieganie niedoborom kwasu foliowego u kobiet przed poczęciem i we wczesnym okresie ciąży, w celu zmniejszenia ryzyka powstawania wad cewy nerwowej u potomstwa.",
+                "tytul": "Profilaktyka wad cewy nerwowej"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "potas",
