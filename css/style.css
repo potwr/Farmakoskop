@@ -967,7 +967,9 @@ body.route-home .view-body { display: flex; flex-direction: column; }
 }
 .home-search .kbd-hint { right: 16px; }
 .js-search:focus ~ .kbd-hint { display: none; }
-.search input, .home-search input { padding-right: 120px; }
+/* odstęp = szerokość wskazówki, żeby "X" czyszczenia stał tuż obok; "Ctrl + K" jest szersze niż "⌘K" */
+.search input, .home-search input { padding-right: var(--kbd-pad, 92px); }
+.home-search input { padding-right: calc(var(--kbd-pad, 92px) + 4px); }
 /* podpowiedź skrótu znika tylko przy fokusie (wpisany tekst bez fokusu jej nie chowa) – wtedy "X" czyszczenia wraca na prawą krawędź */
 .search .js-search:focus { padding-right: 12px; }
 .home-search .js-search:focus { padding-right: 16px; }

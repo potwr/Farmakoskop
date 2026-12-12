@@ -936,6 +936,7 @@ $(function () {
     store(THEME_KEY, next);
   });
   $('#btn-menu').on('click', function () { $('body').toggleClass('nav-open'); });
+  if (IS_MAC) document.documentElement.style.setProperty('--kbd-pad', '66px');
   $('#search').after(App.kbdHint());
   $('#btn-legend').on('click', function () { App.openModal(R.legendModal(), 'modal-legend'); });
   Powiadomienia.init();

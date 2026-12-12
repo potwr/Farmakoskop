@@ -89,6 +89,7 @@ Jeśli w formularzu leku wpiszesz nowego producenta, pojawi się wybór kraju i 
         "refundacja": [ { "poziom": "30%", "wskazania": [4] } ],  // R | 30% | 50% | 100% | B
         "senior": "auto",     // "auto" = S we wszystkich wskazaniach refundacyjnych,
                               // [1, 2] = S tylko w tych (pokazuje się jako S*), false = brak S
+        "sd": true,           // suplement diety (odznaka SD); opcjonalne
         "cena": 25            // liczba, {"min": 19, "max": 28} albo null
       }]
     }]

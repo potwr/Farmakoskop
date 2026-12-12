@@ -316,7 +316,8 @@ Editor.lekForm = function (g, sid, lek, uid, opts) {
     field('Wariant / opakowanie', input('wariant', lek.wariant, 'opcjonalnie, np. 180 szt.')) +
     '</div>' +
     (vacc ? '' : field('Dawki / postacie (Enter dodaje kolejną)', Editor.tagInput('dawki', lek.dawki, 'np. 5 mg ⏎ 10 mg ⏎')) +
-      '<div class="form-row"><label class="checks"><input type="checkbox" name="otc"' + (lek.otc ? ' checked' : '') + '> OTC – lek bez recepty</label></div>') +
+      '<div class="form-row"><label class="checks"><input type="checkbox" name="otc"' + (lek.otc ? ' checked' : '') + '> OTC – lek bez recepty</label>' +
+      '<label class="checks"><input type="checkbox" name="sd"' + (lek.sd ? ' checked' : '') + '> SD – suplement diety</label></div>') +
     (vacc ? '<div class="form-grid">' +
       field('Rodzaj', input('rodzaj', lek.rodzaj, 'martwa / żywa')) +
       field('Dla kogo (wskazania kliniczne)', textarea('wskazaniaKliniczne', lek.wskazaniaKliniczne)) +
@@ -407,6 +408,7 @@ Editor.readLek = function ($f) {
   } else {
     o.dawki = Editor.tagValues($f.find('.tag-input[data-name=dawki]'));
     if ($f.find('[name=otc]').prop('checked')) o.otc = true;
+    if ($f.find('[name=sd]').prop('checked')) o.sd = true;
   }
   o.refundacja = $f.find('.rf-row').map(function () {
     return { poziom: $(this).find('[name=rfLevel]').val(), wskazania: $(this).find('[name=rfNr]:checked').map(function () { return +this.value; }).get() };

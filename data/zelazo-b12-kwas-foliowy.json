@@ -33,7 +33,69 @@
       "skrot": "Potas",
       "typ": "mono",
       "wskazania": [],
-      "substancje": []
+      "substancje": [
+        {
+          "id": "chlorek-potasu",
+          "nazwa": "Chlorek potasu",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Kaldyum",
+              "producent": "egis",
+              "dawki": [
+                "600 mg (315 mg K⁺)"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 37,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/9612/characteristic",
+                "tekst": "Profilaktyka i leczenie następstw stanów niedoboru potasu w organizmie spowodowanych różnymi stanami chorobowymi, jak wymioty, biegunka, nadczynność nadnerczy, zwiększona utrata potasu przez nerki, leczenie sodopędnymi lekami moczopędnymi i kortykosteroidami.",
+                "tytul": "Profilaktyka i leczenie niedoboru potasu"
+              }
+            },
+            {
+              "nazwa": "Kalipoz prolongatum",
+              "producent": "gsk",
+              "dawki": [
+                "391 mg K⁺"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 21,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/3275/characteristic",
+                "tekst": "Profilaktyka i leczenie stanów niedoboru potasu.\nNiedobory potasu w organizmie powstają najczęściej na skutek:\n- podawania leków moczopędnych, produktów glikokortykosteroidowych, glikozydów nasercowych,\n- przewlekłych biegunek i wymiotów,\n- przebiegu niektórych chorób nerek.\nNiedobór potasu towarzyszy także takim chorobom, jak:\n- wtórny hiperaldosteronizm,\n- marskość wątroby z wodobrzuszem,\n- choroby układu krążenia,\n- cukrzyca.",
+                "tytul": "Profilaktyka i leczenie niedoboru potasu"
+              }
+            },
+            {
+              "nazwa": "PotazeK",
+              "producent": "adamed",
+              "dawki": [
+                "610 mg (320 mg K⁺)"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 17,
+              "sd": true
+            },
+            {
+              "nazwa": "PotazeK MAX",
+              "producent": "adamed",
+              "dawki": [
+                "900 mg (472 mg K⁺)"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 20,
+              "sd": true
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "witamina-d",
