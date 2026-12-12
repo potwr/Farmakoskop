@@ -110,11 +110,6 @@
     "kraj": "DE"
   },
   {
-    "id": "dr-max-pharma",
-    "nazwa": "Dr. Max Pharma",
-    "kraj": "CZ"
-  },
-  {
     "id": "egis",
     "nazwa": "EGIS",
     "kraj": "HU"
@@ -185,11 +180,6 @@
     "kraj": "DE"
   },
   {
-    "id": "johnson-johnson",
-    "nazwa": "Johnson & Johnson",
-    "kraj": "US"
-  },
-  {
     "id": "karo-pharma",
     "nazwa": "Karo Pharma",
     "kraj": "SE"
@@ -253,11 +243,6 @@
     "id": "mundipharma",
     "nazwa": "Mundipharma",
     "kraj": "GB"
-  },
-  {
-    "id": "mylan",
-    "nazwa": "Mylan",
-    "kraj": "US"
   },
   {
     "id": "neuraxpharm",
@@ -365,11 +350,6 @@
     "kraj": "IT"
   },
   {
-    "id": "roche",
-    "nazwa": "Roche",
-    "kraj": "CH"
-  },
-  {
     "id": "s-lab",
     "nazwa": "S-LAB",
     "kraj": "PL"
@@ -423,11 +403,6 @@
     "id": "takeda-pharma",
     "nazwa": "Takeda Pharma",
     "kraj": "JP"
-  },
-  {
-    "id": "taro",
-    "nazwa": "Taro",
-    "kraj": "IL"
   },
   {
     "id": "teofarma",

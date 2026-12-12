@@ -4220,7 +4220,8 @@
           "110–120/60–70",
           "≥120/70"
         ]
-      ]
+      ],
+      "zrodlo": "Interna Szczeklika (mp.pl), grudzień 2026 r."
     },
     {
       "tytul": "Docelowe wartości BP",
@@ -4239,7 +4240,8 @@
           "Wiek ≥80 lat\nZespół kruchości (co najmniej łagodny), niezależnie od wieku\nEpizody hipotensji, zła tolerancja niższych wartości\nIzolowane skurczowe NT u osób w podeszłym wieku\nPrzewidywana długość życia <3 lat"
         ]
       ],
-      "uwagi": "Przy złej tolerancji należy dążyć do najniższych tolerowanych wartości."
+      "uwagi": "Przy złej tolerancji należy dążyć do najniższych tolerowanych wartości.",
+      "zrodlo": "Interna Szczeklika (mp.pl), grudzień 2026 r."
     },
     {
       "tytul": "Równoważne dawki leków hipotensyjnych",

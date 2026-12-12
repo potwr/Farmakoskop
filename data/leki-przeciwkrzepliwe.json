@@ -1545,7 +1545,8 @@
           "+",
           "—"
         ]
-      ]
+      ],
+      "zrodlo": "Interna Szczeklika (mp.pl), grudzień 2026 r."
     },
     {
       "tytul": "Zasady odstawiania DOAC przed planowymi zabiegami",
@@ -1605,7 +1606,8 @@
           "bez wskazań do stosowania"
         ]
       ],
-      "uwagi": "Małe / duże = ryzyko krwawienia związane z zabiegiem"
+      "uwagi": "Małe / duże = ryzyko krwawienia związane z zabiegiem",
+      "zrodlo": "Interna Szczeklika (mp.pl), grudzień 2026 r."
     }
   ]
 }
