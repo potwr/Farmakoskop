@@ -1566,5 +1566,13 @@
       ]
     }
   ],
-  "sciagi": []
+  "sciagi": [],
+  "narzedzia": [
+    {
+      "id": "zmiana-leczenia",
+      "tytul": "Zmiana leczenia przeciwdepresyjnego",
+      "opis": "Schemat zamiany jednego leku przeciwdepresyjnego na drugi albo odstawienia, dzień po dniu",
+      "zrodlo": "psychiatrienet.nl, tabela Switching Antidepressants, grudzień 2026 r."
+    }
+  ]
 }

@@ -1656,6 +1656,43 @@ textarea:focus, textarea:focus-visible, select:focus-visible,
 .mat-box-uwaga { background: var(--k-tak-bg); border-color: var(--k-tak); }
 .mat-box-info { background: var(--k-zal-bg); border-color: var(--k-zal); }
 .mat-box-t { font-weight: 700; margin-bottom: 2px; }
+
+/* ---------- zmiana leczenia przeciwdepresyjnego (js/zamiana-depresja.js) ---------- */
+.zd { padding-top: 6px; max-width: 760px; }
+.zd-form { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 10px 18px; align-items: start; margin-bottom: 16px; }
+.zd-side { display: flex; flex-direction: column; gap: 9px; min-width: 0; }
+.zd-f { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.zd-f select { width: 100%; }
+.zd-in { display: flex; align-items: center; gap: 6px; }
+.zd-in input { width: 110px; padding: 6px 9px; font: inherit; font-variant-numeric: tabular-nums; text-align: right; border: 1px solid var(--border); border-radius: 7px; background: var(--surface); color: var(--text); }
+.zd-in input:hover { border-color: var(--accent); }
+.zd-in input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.zd-in input:disabled { opacity: .55; }
+.zd-swap { margin-top: 25px; white-space: nowrap; }
+.zd-result .sc2-note { margin: 0 0 10px; }
+.zd-tw { border: 1px solid var(--border); border-radius: 10px; overflow-x: auto; margin-bottom: 10px; }
+.zd-t { width: 100%; border-collapse: collapse; font-size: max(13px, .92em); font-variant-numeric: tabular-nums; }
+.zd-t th, .zd-t td { padding: 8px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); }
+.zd-t tbody tr:last-child > * { border-bottom: 0; }
+.zd-t thead th { background: var(--surface-2); font-weight: 700; vertical-align: bottom; }
+.zd-t tbody th { width: 1%; white-space: nowrap; font-weight: 600; color: var(--muted); }
+.zd-role { display: block; font-size: max(11px, .8em); font-weight: 600; color: var(--muted); }
+.zd-pct { color: var(--muted); font-size: max(12px, .9em); }
+.zd-stop { color: var(--k-tak); }
+.zd-moce { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: max(12px, .85em); margin-bottom: 14px; }
+.zd-moce-l { color: var(--muted); }
+.zd-h { margin: 0 0 6px; }
+.zd-notes, .zd-rules ul { margin: 0 0 12px; padding-left: 20px; }
+.zd-notes li, .zd-rules li { margin-bottom: 4px; text-wrap: pretty; }
+.zd-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; margin-bottom: 14px; font-size: max(13px, .92em); }
+.zd-rules { border-top: 1px solid var(--border); padding-top: 10px; font-size: max(13px, .92em); }
+.zd-rules summary { cursor: pointer; font-weight: 600; margin-bottom: 6px; }
+@media (max-width: 640px) {
+  .zd-form { grid-template-columns: minmax(0, 1fr); }
+  .zd-swap { margin-top: 0; justify-self: start; }
+  .zd-t th, .zd-t td { padding: 7px 8px; }
+}
+@media (pointer: coarse), (max-width: 760px) { .zd-swap, .zd-actions .btn, .zd-in input { min-height: 44px; } }
 #print-root { display: none; }
 
 @media print {

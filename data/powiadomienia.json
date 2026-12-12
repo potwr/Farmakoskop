@@ -1,6 +1,16 @@
 [
   {
     "typ": "Nowość",
+    "tytul": "Zmiana leczenia przeciwdepresyjnego",
+    "data": "2026-12-12T12:00:00+01:00",
+    "opis": "Nowe narzędzie: schemat zamiany lub odstawienia leku przeciwdepresyjnego dzień po dniu, z&nbsp;przeliczeniem dawek.",
+    "link": {
+      "href": "#/k/leki-przeciwdepresyjne?tab=narzedzia&narzedzie=zmiana-leczenia",
+      "tekst": "Otwórz narzędzie"
+    }
+  },
+  {
+    "typ": "Nowość",
     "tytul": "Zasady pobierania moczu na posiew",
     "data": "2026-12-09T01:41:00+01:00",
     "opis": "Nowy materiał dla pacjentów do wydruku: jak prawidłowo pobrać mocz na&nbsp;posiew.",
