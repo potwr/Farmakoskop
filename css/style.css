@@ -378,6 +378,19 @@ body.editing .edit-only { display: inline-flex !important; }
 }
 .loading { padding: 40px; color: var(--muted); }
 
+/* dokumenty (regulamin, prywatność, konflikt interesów) i okno przy wejściu */
+.doc { max-width: 72ch; line-height: 1.6; hyphens: manual; }
+.doc h2 { margin: 22px 0 6px; font-size: 1.1rem; }
+.doc ol { margin: 0; padding-left: 1.4em; }
+.doc li { margin-bottom: 6px; }
+.gate { position: fixed; inset: 0; z-index: 300; display: flex; padding: 16px; overflow-y: auto; background: rgba(var(--scrim), .6); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.gate[hidden] { display: none; }
+.gate-box { margin: auto; width: min(480px, 100%); background: var(--surface); border: 1px solid var(--border); border-radius: 12px; box-shadow: var(--shadow-lg); padding: 20px 22px; outline: none; }
+.gate-box p { margin: 10px 0 0; }
+.gate-box .btn { white-space: normal; }
+.gate-box .gate-no { color: var(--danger); font-weight: 600; }
+body.gated { overflow: hidden; }
+
 /* ---------- nagłówki widoków ---------- */
 .crumbs { font-size: max(12px, .85em); color: var(--muted); margin-bottom: 6px; }
 .crumbs a { color: var(--muted); }

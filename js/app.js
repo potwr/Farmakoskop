@@ -63,7 +63,7 @@ App.footer = '<footer class="page-foot" role="contentinfo">' +
   '<div class="foot-bar">' +
     '<span class="foot-copy"><b>Farmakoskop</b> · wersja&nbsp;' + App.version + '</span>' +
     '<nav class="foot-links" aria-label="Informacje dodatkowe">' +
-      '<a href="#">Regulamin</a><a href="#">Polityka prywatności</a><a href="#">Konflikt interesów</a>' +
+      '<a href="#/regulamin">Regulamin</a><a href="#/prywatnosc">Polityka prywatności</a><a href="#/konflikt-interesow">Konflikt interesów</a>' +
     '</nav>' +
   '</div></footer>';
 
@@ -80,6 +80,7 @@ App.render = function (keepScroll) {
     else if (r.name === 'sciagi') html = App.viewCheats(r.query);
     else if (r.name === 'narzedzia') html = App.viewTools(r.query);
     else if (r.name === 'materialy') html = App.viewMaterials(r.query);
+    else if (Dokumenty.has(r.name)) html = Dokumenty.view(r.name);
     else if (r.name === 'producenci') html = App.viewProducers();
     else if (r.name === 'producent') html = App.viewProducer(r.params[0]);
     else if (r.name === 'ustawienia' && App.isDev) html = App.viewSettings();
@@ -940,6 +941,7 @@ $(function () {
   $('#search').after(App.kbdHint());
   $('#btn-legend').on('click', function () { App.openModal(R.legendModal(), 'modal-legend'); });
   Powiadomienia.init();
+  Dokumenty.init();
   $(document).on('focus', '.js-search', function () { $(this).attr('aria-keyshortcuts', '/ ' + (IS_MAC ? 'Meta' : 'Control') + '+K'); });
 
   DB.load().then(function () {
@@ -963,9 +965,6 @@ $(function () {
       if (DB.lekByUid[App.drawerUid]) App.openDrawer(App.drawerUid); else App.closeDrawer();
     }
   });
-
-  // linki stopki bez docelowego adresu (placeholder)
-  $(document).on('click', '.page-foot a[href="#"]', function (e) { e.preventDefault(); });
 
   // edycja (tylko na localhost)
   $('#btn-edit').prop('hidden', !App.isDev);
