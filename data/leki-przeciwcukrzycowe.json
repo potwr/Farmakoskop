@@ -2058,6 +2058,105 @@
       ],
       "uwagi": "**Uwaga:** zobacz dodatkowe czynniki modyfikujące ryzyko sercowo-naczyniowe: [Stany nieuwzględniane w SCORE2 i SCORE2-OP](#/k/leki-hipolipemizujace?tab=sciagi&sciaga=5).\nW przypadku obecności tych czynników u pacjenta z ryzykiem na granicy dwóch kategorii przydziel go do wyższej kategorii ryzyka sercowo-naczyniowego.",
       "zrodlo": "Medycyna Praktyczna (mp.pl), tabela 2.3-1, na podstawie wytycznych ESC i EAS (2025), grudzień 2026 r."
+    },
+    {
+      "tytul": "Rodzaje insulin ludzkich i ich analogów",
+      "szukaj": ["insulina", "insuliny", "analog insuliny", "analogi insuliny", "aspart", "fast aspart", "glulizyna", "lizpro", "lispro", "insulina neutralna", "neutralna", "izofanowa", "insulina izofanowa", "NPH", "detemir", "glargine", "glargina", "degludec", "degludek", "szybko działająca", "szybko działające", "krótko działająca", "krótko działające", "średnio długo działająca", "średnio długo działające", "długo działająca", "długo działające", "insulina aspart", "insulina glulizyna", "insulina lizpro", "insulina lispro", "insulina detemir", "insulina glargine", "insulina glargina", "insulina degludec", "insulina degludek", "insulina NPH", "insulina szybko działająca", "insulina krótko działająca", "insulina średnio długo działająca", "insulina długo działająca"],
+      "podtytul": "Początek, szczyt i czas działania insulin",
+      "grupyKolumn": [
+        {
+          "tekst": "",
+          "span": 1
+        },
+        {
+          "tekst": "",
+          "span": 1
+        },
+        {
+          "tekst": "Działanie",
+          "span": 3
+        }
+      ],
+      "kolumny": [
+        "Rodzaj insuliny",
+        "Insulina",
+        "Początkowe",
+        "Maksymalne",
+        "Zakres"
+      ],
+      "kolumnyNaglowkowe": 0,
+      "wiersze": [
+        [
+          {
+            "tekst": "**Analogi insuliny szybko działające**",
+            "wiersze": 4
+          },
+          "aspart",
+          "10–20 min",
+          "1–3 h",
+          "3–5 h"
+        ],
+        [
+          "fast aspart",
+          "10 min",
+          "1–2 h",
+          "3–4 h"
+        ],
+        [
+          "glulizyna",
+          "10–20 min",
+          "1–2 h",
+          "3–5 h"
+        ],
+        [
+          "lizpro (100 i 200 j./ml)",
+          "15 min",
+          "40–60 min",
+          "3–5 h"
+        ],
+        [
+          {
+            "tekst": "**Insuliny krótko działające**"
+          },
+          "neutralna",
+          "30 min",
+          "1–3 h",
+          "6–8 h"
+        ],
+        [
+          {
+            "tekst": "**Insuliny średnio długo działające**"
+          },
+          "izofanowa (NPH)",
+          "0,5–1,5 h",
+          "4–12 h",
+          "18–20 h"
+        ],
+        [
+          {
+            "tekst": "**Analogi insuliny długo działające**",
+            "wiersze": 3
+          },
+          "detemir\n[Levemir](#/k/leki-przeciwcukrzycowe/insuliny-bazalne/detemir)",
+          "1,5–2 h",
+          "3(4)–14 h",
+          "≤24 h"
+        ],
+        [
+          "glargine (100 i 300 j./ml)\n[Abasaglar](#/k/leki-przeciwcukrzycowe/insuliny-bazalne/glargine), [Lantus](#/k/leki-przeciwcukrzycowe/insuliny-bazalne/glargine), [Lantus SoloStar](#/k/leki-przeciwcukrzycowe/insuliny-bazalne/glargine), [Toujeo](#/k/leki-przeciwcukrzycowe/insuliny-bazalne/glargine) (300 j./ml)",
+          "1,5–2 h",
+          "bezszczytowa",
+          "24 h"
+        ],
+        [
+          "degludec\n[Tresiba](#/k/leki-przeciwcukrzycowe/insuliny-bazalne/degludec)",
+          "—",
+          "bezszczytowa",
+          "48–72 h"
+        ]
+      ],
+      "uwagi": "Insuliny, przy których nie podano stężenia, występują w stężeniu 100 j./ml.\nNPH – _neutral protamine Hagedorn_",
+      "zrodlo": "Interna Szczeklika, tabela 13.1-8 (mp.pl), grudzień 2026 r."
     }
   ]
 }

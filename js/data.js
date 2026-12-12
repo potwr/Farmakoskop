@@ -583,8 +583,9 @@ DB.buildSearch = function () {
     // ściągi (tabele) – wyszukiwalne po tytule
     ((DB.kat[k.id] || {}).sciagi || []).forEach(function (c, i) {
       if (!c.tytul) return;
-      idx.push({ type: 'Ściąga', label: c.tytul, sub: k.nazwa, key: norm(c.tytul + ' sciaga tabela'),
-        href: '#/k/' + k.id + '?tab=sciagi&sciaga=' + i, rank: 2 });
+      // "szukaj": hasła, po których ściąga ma być znajdowana i stać na górze wyników (np. rodzaje insulin)
+      idx.push({ type: 'Ściąga', label: c.tytul, sub: k.nazwa, key: norm([c.tytul, 'sciaga tabela'].concat(c.szukaj || []).join(' ')),
+        hasla: (c.szukaj || []).map(norm), href: '#/k/' + k.id + '?tab=sciagi&sciaga=' + i, rank: 2 });
     });
     ((DB.kat[k.id] || {}).materialy || []).forEach(function (m, i) {
       if (!m.tytul) return;
@@ -628,7 +629,9 @@ DB.search = function (q, limit) {
     if (!ok) return;
     var starts = it.key.indexOf(terms[0]) === 0 ? 0 : 1;
     var exact = norm(it.label) === terms.join(' ') ? -20 : 0;
-    res.push({ it: it, score: exact + starts * 10 + it.rank });
+    var q3 = terms.join(' ');
+    var haslo = q3.length >= 3 && (it.hasla || []).some(function (h) { return h.indexOf(q3) === 0; }) ? -40 : 0;
+    res.push({ it: it, score: haslo + exact + starts * 10 + it.rank });
   });
   res.sort(function (a, b) { return a.score - b.score || a.it.label.localeCompare(b.it.label, 'pl'); });
   return res.slice(0, limit || 30).map(function (r) { return r.it; });
