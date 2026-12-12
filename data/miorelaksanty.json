@@ -566,7 +566,24 @@
           "nerki": {
             "korekta": null
           },
-          "leki": []
+          "leki": [
+            {
+              "nazwa": "Capsagamma",
+              "producent": "worwag",
+              "dawki": [
+                "krem 53 mg/100 g"
+              ],
+              "otc": true,
+              "refundacja": [],
+              "senior": false,
+              "cena": 19,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43251/characteristic",
+                "tekst": "Capsagamma jest produktem leczniczym roślinnym stosowanym u pacjentów dorosłych w łagodzeniu bólu mięśni, takiego jak ból okolicy lędźwiowo-krzyżowej.",
+                "tytul": "Bóle mięśni (np. okolicy lędźwiowo-krzyżowej) u dorosłych"
+              }
+            }
+          ]
         }
       ]
     }

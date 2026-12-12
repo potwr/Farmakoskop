@@ -754,6 +754,24 @@ table.tbl { border-collapse: collapse; width: 100%; font-size: max(12px, .9em); 
 .cheat-grouped td, .cheat-grouped thead tr + tr th { min-width: 84px; padding-left: 8px; padding-right: 8px; }
 .cheat-grouped td { font-size: .92em; }
 /* ściąga-drabina: stopnie od lewej do prawej, każdy wyższy i ciemniejszy od poprzedniego */
+/* schemat stopniowany z góry na dół (R.cheatStages): etykieta etapu po lewej obejmuje jego stopnie */
+.stages { max-width: 1000px; padding-top: 4px; }
+.stage-group { display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 12px; }
+.stage-group-title { margin: 0; display: flex; align-items: center; justify-content: flex-end; text-align: right; padding-right: 10px; border-right: 3px solid var(--accent); font-size: .95em; line-height: 1.25; }
+.stage-step { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+.stage-name { padding: 6px 12px; font-weight: 700; color: var(--text); background: var(--surface-2); }
+.stage-row { padding: 7px 12px; border-top: 1px solid var(--border); line-height: 1.5; }
+.stage-row-link { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 12px; }
+.stage-link { flex: none; margin-left: auto; font-size: max(12px, .85em); white-space: nowrap; }
+.stage-link a { display: inline-block; padding: 1px 9px; border: 1px solid var(--border); border-radius: 999px; }
+.stage-move { display: flex; justify-content: space-around; flex-wrap: wrap; gap: 4px 16px; padding: 6px 0; font-size: max(12px, .85em); color: var(--muted); }
+.stages > .stage-move { padding-left: 144px; }
+.stage-arrow { font-size: 1.25em; color: var(--accent); }
+@media (max-width: 640px) {
+  .stage-group { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .stage-group-title { justify-content: flex-start; text-align: left; padding: 0 0 0 8px; border-right: 0; border-left: 3px solid var(--accent); }
+  .stages > .stage-move { padding-left: 0; }
+}
 .ladder { display: grid; grid-template-columns: repeat(calc(var(--steps) - 1), minmax(0, 1fr) auto) minmax(0, 1fr); align-items: start; gap: 0 6px; padding-top: 4px; }
 .ladder-step {
   padding: 12px 14px 14px; border-radius: var(--radius);

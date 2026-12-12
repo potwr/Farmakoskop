@@ -518,6 +518,77 @@
       ]
     },
     {
+      "id": "kwas-liponowy",
+      "nazwa": "Kwas α-liponowy",
+      "skrot": "Kwas α-liponowy",
+      "typ": "mono",
+      "wskazania": [],
+      "substancje": [
+        {
+          "id": "kwas-tioktynowy",
+          "nazwa": "Kwas α-liponowy (tioktynowy)",
+          "nerki": {
+            "korekta": "ostroznie",
+            "opis": "Thiogamma (ChPL): nie stosować w niewydolności nerek z powodu niewystarczających danych."
+          },
+          "leki": [
+            {
+              "nazwa": "Neurolipon-MIP 600",
+              "producent": "mip-pharma",
+              "dawki": [
+                "600 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 88,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12998/characteristic",
+                "tekst": "Dolegliwości związane z polineuropatią cukrzycową.",
+                "tytul": "Polineuropatia cukrzycowa"
+              }
+            },
+            {
+              "nazwa": "NeuroLip Extra",
+              "producent": "activlab-pharma",
+              "dawki": [
+                "600 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 29,
+              "sd": true
+            },
+            {
+              "nazwa": "Thiogamma",
+              "producent": "worwag",
+              "dawki": [
+                "600 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 55,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/28961/characteristic",
+                "tekst": "Zaburzenia czucia związane z polineuropatią cukrzycową.",
+                "tytul": "Zaburzenia czucia w polineuropatii cukrzycowej"
+              }
+            },
+            {
+              "nazwa": "Thionerv 600",
+              "producent": "solinea",
+              "dawki": [
+                "600 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 46,
+              "sd": true
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "potas",
       "nazwa": "Potas",
       "skrot": "Potas",

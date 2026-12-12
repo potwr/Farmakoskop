@@ -5,6 +5,11 @@
     "kraj": "IL"
   },
   {
+    "id": "activlab-pharma",
+    "nazwa": "Activlab Pharma",
+    "kraj": "PL"
+  },
+  {
     "id": "adamed",
     "nazwa": "Adamed",
     "kraj": "PL"
@@ -230,6 +235,11 @@
     "kraj": "US"
   },
   {
+    "id": "mip-pharma",
+    "nazwa": "MIP Pharma",
+    "kraj": "DE"
+  },
+  {
     "id": "molteni",
     "nazwa": "Molteni",
     "kraj": "IT"
@@ -268,6 +278,11 @@
     "id": "olimp-labs",
     "nazwa": "Olimp Laboratories",
     "kraj": "PL"
+  },
+  {
+    "id": "organon",
+    "nazwa": "Organon",
+    "kraj": "US"
   },
   {
     "id": "orion",

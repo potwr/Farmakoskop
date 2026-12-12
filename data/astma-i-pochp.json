@@ -1044,6 +1044,190 @@
       ]
     },
     {
+      "id": "ltra",
+      "nazwa": "Leki przeciwleukotrienowe",
+      "skrot": "LTRA",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Astma, POChP, eozynofilowe zapalenie oskrzeli",
+          "tekst": "Astma, przewlekła obturacyjna choroba płuc, eozynofilowe zapalenie oskrzeli",
+          "tagi": [
+            "Astma",
+            "POChP"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "montelukast",
+          "nazwa": "Montelukast",
+          "dawkowanie": "10 mg p.o. 1 × dz. (wieczorem)",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Astmodil",
+              "producent": "polfarmex",
+              "dawki": [
+                "4 mg",
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 16,
+                "max": 27
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/25102/characteristic",
+                "tekst": "Astmodil jest wskazany:\n- pomocniczo w leczeniu astmy u pacjentów z astmą przewlekłą łagodną lub umiarkowaną, u których leczenie za pomocą wziewnych glikokortykosteroidów i doraźnie stosowanych krótko działających β-agonistów nie daje odpowiedniej klinicznej kontroli objawów astmy,\n- zapobieganiu astmie, w której dominującym objawem jest skurcz oskrzeli wywołany wysiłkiem fizycznym.\nU pacjentów z astmą łagodzi jednocześnie objawy sezonowego alergicznego zapalenia błony śluzowej nosa.",
+                "tytul": "Astma (leczenie pomocnicze, wysiłkowa); sezonowy alergiczny nieżyt nosa"
+              }
+            },
+            {
+              "nazwa": "Milukante",
+              "producent": "adamed",
+              "dawki": [
+                "4 mg",
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 16,
+                "max": 30
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/20065/characteristic",
+                "tekst": "Milukante jest wskazany:\n- pomocniczo w leczeniu astmy u pacjentów z astmą przewlekłą o łagodnym lub umiarkowanym nasileniu, u których leczenie za pomocą wziewnych glikokortykosteroidów i stosowanych doraźnie krótko działających β-agonistów nie daje odpowiedniej klinicznej kontroli objawów astmy,\n- w leczeniu objawów sezonowego alergicznego zapalenia błony śluzowej nosa.",
+                "tytul": "Astma (leczenie pomocnicze); sezonowy alergiczny nieżyt nosa"
+              }
+            },
+            {
+              "nazwa": "Monkasta",
+              "producent": "krka",
+              "dawki": [
+                "4 mg",
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 14,
+                "max": 26
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/20140/characteristic",
+                "tekst": "Monkasta jest wskazany:\n- pomocniczo w leczeniu astmy u pacjentów z astmą przewlekłą łagodną lub umiarkowaną, u których leczenie za pomocą wziewnych glikokortykosteroidów i doraźnie stosowanych krótko działających β-agonistów nie daje odpowiedniej klinicznej kontroli objawów astmy,\n- zapobieganiu astmie, w której dominującym objawem jest skurcz oskrzeli wywołany wysiłkiem fizycznym.\nU pacjentów z astmą łagodzi jednocześnie objawy sezonowego alergicznego zapalenia błony śluzowej nosa.",
+                "tytul": "Astma (leczenie pomocnicze, wysiłkowa); sezonowy alergiczny nieżyt nosa"
+              }
+            },
+            {
+              "nazwa": "Promonta",
+              "producent": "bausch",
+              "dawki": [
+                "4 mg",
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 14,
+                "max": 26
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/20147/characteristic",
+                "tekst": "Promonta jest wskazany:\n- pomocniczo w leczeniu astmy u pacjentów z astmą przewlekłą łagodną lub umiarkowaną, u których leczenie za pomocą wziewnych glikokortykosteroidów i doraźnie stosowanych krótko działających β-agonistów nie daje odpowiedniej klinicznej kontroli objawów astmy,\n- zapobieganiu astmie, w której dominującym objawem jest skurcz oskrzeli wywołany wysiłkiem fizycznym.\nU pacjentów z astmą łagodzi jednocześnie objawy sezonowego alergicznego zapalenia błony śluzowej nosa.",
+                "tytul": "Astma (leczenie pomocnicze, wysiłkowa); sezonowy alergiczny nieżyt nosa"
+              }
+            },
+            {
+              "nazwa": "Romilast",
+              "producent": "ranbaxy",
+              "dawki": [
+                "4 mg",
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 10,
+                "max": 23
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/28607/characteristic",
+                "tekst": "Romilast jest wskazany:\n- pomocniczo w leczeniu astmy u pacjentów z astmą przewlekłą łagodną lub umiarkowaną, u których leczenie za pomocą wziewnych glikokortykosteroidów i doraźnie stosowanych krótko działających β-agonistów nie daje odpowiedniej klinicznej kontroli objawów astmy,\n- zapobieganiu astmie, w której dominującym objawem jest skurcz oskrzeli wywołany wysiłkiem fizycznym.\nU pacjentów z astmą łagodzi jednocześnie objawy sezonowego alergicznego zapalenia błony śluzowej nosa.",
+                "tytul": "Astma (leczenie pomocnicze, wysiłkowa); sezonowy alergiczny nieżyt nosa"
+              }
+            },
+            {
+              "nazwa": "Singulair",
+              "producent": "organon",
+              "dawki": [
+                "4 mg",
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 43,
+                "max": 59
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8262/characteristic",
+                "tekst": "Singulair jest wskazany:\n- pomocniczo w leczeniu astmy u pacjentów z astmą przewlekłą łagodną lub umiarkowaną, u których leczenie za pomocą wziewnych glikokortykosteroidów i doraźnie stosowanych krótko działających β-agonistów nie daje odpowiedniej klinicznej kontroli objawów astmy,\n- zapobieganiu astmie, w której dominującym objawem jest skurcz oskrzeli wywołany wysiłkiem fizycznym.\nU pacjentów z astmą łagodzi jednocześnie objawy sezonowego alergicznego zapalenia błony śluzowej nosa.",
+                "tytul": "Astma (leczenie pomocnicze, wysiłkowa); sezonowy alergiczny nieżyt nosa"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "wgks-laba",
       "nazwa": "Glikokortykosteroid wziewny + LABA",
       "skrot": "wGKS + LABA",
@@ -1973,5 +2157,88 @@
       ]
     }
   ],
-  "sciagi": []
+  "sciagi": [
+    {
+      "tytul": "Leczenie astmy",
+      "podtytul": "Stopnie intensywności leczenia",
+      "przejscie": {
+        "w_dol": "{{nieskuteczne|Brak kontroli choroby – występowanie objawów i/lub zaostrzeń.\n\n**Przed zwiększeniem intensywności leczenia należy ocenić, czy chory przyjmuje leki zgodnie z zaleceniami i czy jego technika używania inhalatorów jest prawidłowa.**}}",
+        "w_gore": "{{dobra kontrola astmy|Zmniejszenie intensywności leczenia należy rozważyć u chorych, u których astma jest dobrze kontrolowana przez ≥3 mies. i ryzyko zaostrzeń jest małe.}}"
+      },
+      "etapy": [
+        {
+          "tytul": "Astma lekka",
+          "stopnie": [
+            {
+              "nazwa": "Stopień 1",
+              "wiersze": [
+                {
+                  "tekst": "**Preferowana:** doraźnie {{[wGKS](#/k/astma-i-pochp/wgks)|glikokortykosteroid wziewny}} (mała dawka) + formoterol",
+                  "odnosnik": "[wGKS + LABA →](#/k/astma-i-pochp/wgks-laba)"
+                },
+                "**Alternatywna:** doraźnie {{[wGKS](#/k/astma-i-pochp/wgks)|glikokortykosteroid wziewny}} (mała dawka) + {{[SABA](#/k/astma-i-pochp/saba)|krótko działający β₂-mimetyk wziewny}} (brak preparatu: {{[wGKS](#/k/astma-i-pochp/wgks)|glikokortykosteroid wziewny}} (mała dawka) przy każdym przyjęciu {{[SABA](#/k/astma-i-pochp/saba)|krótko działający β₂-mimetyk wziewny}})"
+              ]
+            },
+            {
+              "nazwa": "Stopień 2",
+              "wiersze": [
+                {
+                  "tekst": "**Preferowana:** doraźnie {{[wGKS](#/k/astma-i-pochp/wgks)|glikokortykosteroid wziewny}} (mała dawka) + formoterol",
+                  "odnosnik": "[wGKS + LABA →](#/k/astma-i-pochp/wgks-laba)"
+                },
+                "**Alternatywna:** regularnie {{[wGKS](#/k/astma-i-pochp/wgks)|glikokortykosteroid wziewny}} (mała dawka), doraźnie {{[wGKS](#/k/astma-i-pochp/wgks)|glikokortykosteroid wziewny}} (mała dawka) + {{[SABA](#/k/astma-i-pochp/saba)|krótko działający β₂-mimetyk wziewny}} (brak preparatu: {{tylko SABA|Konieczne jest ścisłe monitorowanie stosowania się chorego do zaleceń dotyczących leczenia regularnego, aby uniknąć sytuacji, w której chory przyjmuje tylko SABA doraźnie.}})"
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Astma umiarkowana",
+          "stopnie": [
+            {
+              "nazwa": "Stopień 3",
+              "wiersze": [
+                {
+                  "tekst": "**Preferowana:** regularnie i doraźnie {{[wGKS](#/k/astma-i-pochp/wgks)|glikokortykosteroid wziewny}} (mała dawka) + formoterol",
+                  "odnosnik": "[wGKS + LABA →](#/k/astma-i-pochp/wgks-laba)"
+                },
+                {
+                  "tekst": "**Alternatywna:** regularnie {{[wGKS](#/k/astma-i-pochp/wgks)|glikokortykosteroid wziewny}} (mała dawka) + {{[LABA](#/k/astma-i-pochp/laba)|długo działający β₂-mimetyk wziewny}}, doraźnie {{[wGKS](#/k/astma-i-pochp/wgks)|glikokortykosteroid wziewny}} (mała dawka) + {{[SABA](#/k/astma-i-pochp/saba)|krótko działający β₂-mimetyk wziewny}} (brak preparatu: {{tylko SABA|Konieczne jest ścisłe monitorowanie stosowania się chorego do zaleceń dotyczących leczenia regularnego, aby uniknąć sytuacji, w której chory przyjmuje tylko SABA doraźnie.}})",
+                  "odnosnik": "[wGKS + LABA →](#/k/astma-i-pochp/wgks-laba)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Astma ciężka",
+          "stopnie": [
+            {
+              "nazwa": "Stopień 4",
+              "wiersze": [
+                {
+                  "tekst": "**Preferowana:** regularnie {{[wGKS](#/k/astma-i-pochp/wgks)|glikokortykosteroid wziewny}} (średnia dawka) + formoterol, doraźnie {{[wGKS](#/k/astma-i-pochp/wgks)|glikokortykosteroid wziewny}} (mała dawka) + formoterol",
+                  "odnosnik": "[wGKS + LABA →](#/k/astma-i-pochp/wgks-laba)"
+                },
+                {
+                  "tekst": "**Alternatywna:** regularnie {{[wGKS](#/k/astma-i-pochp/wgks)|glikokortykosteroid wziewny}} (średnia dawka) + {{[LABA](#/k/astma-i-pochp/laba)|długo działający β₂-mimetyk wziewny}}, doraźnie {{[wGKS](#/k/astma-i-pochp/wgks)|glikokortykosteroid wziewny}} (mała dawka) + {{[SABA](#/k/astma-i-pochp/saba)|krótko działający β₂-mimetyk wziewny}} (brak preparatu: {{tylko SABA|Konieczne jest ścisłe monitorowanie stosowania się chorego do zaleceń dotyczących leczenia regularnego, aby uniknąć sytuacji, w której chory przyjmuje tylko SABA doraźnie.}})",
+                  "odnosnik": "[wGKS + LABA →](#/k/astma-i-pochp/wgks-laba)"
+                }
+              ]
+            },
+            {
+              "nazwa": "Stopień 5",
+              "wiersze": [
+                {
+                  "tekst": "Ocena fenotypu choroby. Rozważyć:\n– dołączenie {{[LAMA](#/k/astma-i-pochp/lama)|długo działający lek przeciwcholinergiczny}}\n– próbę {{[wGKS](#/k/astma-i-pochp/wgks)|glikokortykosteroid wziewny}} (duża dawka) + {{[LABA](#/k/astma-i-pochp/laba)|długo działający β₂-mimetyk wziewny}}\n– leczenie biologiczne",
+                  "odnosnik": "[wGKS + LABA →](#/k/astma-i-pochp/wgks-laba)"
+                },
+                "**Doraźnie:** jak w stopniu 4"
+              ]
+            }
+          ]
+        }
+      ],
+      "zrodlo": "Interna Szczeklika; GINA 2026, grudzień 2026 r."
+    }
+  ]
 }

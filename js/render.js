@@ -572,7 +572,7 @@ R.cheatClass = function (v) {
 // zwinięta do tytułu (akordeon); open = rozwinięta na starcie
 R.cheat = function (c, i, open) {
   if (c.zRekordow && R.pz) c = R.pz.expand(c);   // ściąga składana z rekordów (data/przeziebienie.json)
-  var body = c.drabina ? R.cheatLadder(c) : c.tabele
+  var body = c.etapy ? R.cheatStages(c) : c.drabina ? R.cheatLadder(c) : c.tabele
     ? '<div class="cheat-multi">' + c.tabele.map(R.cheatTable).join('') + '</div>'
     : c.panel ? '<div class="cheat-with-side">' + R.cheatTable(c) + R.cheatSide(c.panel) + '</div>' : R.cheatTable(c);
   return '<details class="card cheat-card" id="sciaga-' + i + '" data-tytul="' + esc(c.tytul) + '"' + (open ? ' open' : '') + '>' +
@@ -628,6 +628,24 @@ R.tool = function (t, i, open) {
     (t.opis ? '<span class="cheat-meta tool-desc">' + esc(t.opis) + '</span>' : '') + '</summary>' +
     '<div class="cheat-body">' + (impl ? impl.render(t) : '<div class="muted small">Narzędzie w przygotowaniu.</div>') +
     (t.zrodlo ? '<div class="cheat-src"><b>Źródło:</b> ' + R.mdInline(t.zrodlo) + '</div>' : '') + '</div></details>';
+};
+// schemat stopniowany z góry na dół (np. leczenie astmy): { "etapy": [{ "tytul", "stopnie": [{ "nazwa", "wiersze": [] }] }],
+// "przejscie": { "w_dol", "w_gore" } } – etap obejmuje swoje stopnie, między stopniami strzałki w obie strony
+R.cheatStages = function (c) {
+  var t = function (s) { return R.mdInline(s || '').replace(/\n/g, '<br>'); };
+  var p = c.przejscie || {};
+  var arrows = '<div class="stage-move"><span><span class="stage-arrow" aria-hidden="true">↓</span> ' + t(p.w_dol) + '</span>' +
+    '<span><span class="stage-arrow" aria-hidden="true">↑</span> ' + t(p.w_gore) + '</span></div>';
+  return '<div class="stages">' + c.etapy.map(function (e) {
+    return '<section class="stage-group"><h4 class="stage-group-title">' + t(e.tytul) + '</h4><div class="stage-steps">' +
+      e.stopnie.map(function (s) {
+        return '<div class="stage-step"><div class="stage-name">' + t(s.nazwa) + '</div>' +
+          s.wiersze.map(function (w) {   // wiersz: tekst albo { "tekst", "odnosnik" } – odnośnik osobno po prawej
+            return w && w.odnosnik ? '<div class="stage-row stage-row-link"><span>' + t(w.tekst) + '</span><span class="stage-link">' + t(w.odnosnik) + '</span></div>'
+              : '<div class="stage-row">' + t(w) + '</div>';
+          }).join('') + '</div>';
+      }).join(arrows) + '</div></section>';
+  }).join(arrows) + '</div>';
 };
 // drabina (np. analgetyczna): { "drabina": [{ "stopien", "tytul", "tekst" }, …], "przejscie": "…" }
 // stopnie od lewej do prawej, każdy wyżej od poprzedniego; między nimi strzałka z opisem przejścia
