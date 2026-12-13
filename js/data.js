@@ -77,11 +77,6 @@ function plural(n, word) {
   var form = n === 1 ? f[0] : (d >= 2 && d <= 4 && (dd < 12 || dd > 14)) ? f[1] : f[2];
   return n + ' ' + form;
 }
-/* w grupie preparatów złożonych pozycjami są połączenia, nie pojedyncze substancje */
-function substCount(g) {
-  return plural(g.substancje.length, g.typ === 'zlozone' ? 'polaczenie' : 'substancja');
-}
-
 /* skrót klawiszowy wg systemu: „Ctrl + K” albo „⌘K” na Macu */
 var IS_MAC = /Mac|iPhone|iPad|iPod/.test(navigator.platform || navigator.userAgent || '');
 var KBD_SEARCH = IS_MAC ? '⌘K' : 'Ctrl + K';

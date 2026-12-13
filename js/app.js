@@ -286,8 +286,7 @@ App.viewCategory = function (katId, q) {
   var mats = d.materialy || [];
   var noGroups = !d.grupy.length && ((d.sciagi || []).length || DB.narzedzia(k.id).length || mats.length);
   var tab = q.tab || (noGroups ? (DB.narzedzia(k.id).length ? 'narzedzia' : (d.sciagi || []).length ? 'sciagi' : 'materialy') : 'grupy');
-  var h = '<div class="crumbs"><a href="#/">Start</a></div><div class="page-head"><div class="grow"><h1>' + esc(k.nazwa) + '</h1>' +
-    '<div class="sub">' + (noGroups ? plural((d.sciagi || []).length, 'sciaga') + ' · ' + plural(DB.narzedzia(k.id).length, 'narzedzie') + (mats.length ? ' · ' + plural(mats.length, 'material') : '') : plural(d.grupy.filter(function (g) { return !g.odnosnik; }).length, 'grupa') + ' · ' + plural(DB.leki.filter(function (e) { return e.kat === k; }).length, 'lek')) + '</div></div>' +
+  var h = '<div class="crumbs"><a href="#/">Start</a></div><div class="page-head"><div class="grow"><h1>' + esc(k.nazwa) + '</h1></div>' +
     '<button class="btn edit-only" data-act="add-grupa" data-kat="' + k.id + '">+ Grupa</button></div>';
   h += '<div class="tabs">' + (noGroups ? '' : '<div tabindex="0" role="button" class="tab' + (tab === 'grupy' ? ' active' : '') + '" data-tab="grupy">Grupy leków</div>') +
     ((d.sciagi || []).length ? '<div tabindex="0" role="button" class="tab' + (tab === 'sciagi' ? ' active' : '') + '" data-tab="sciagi">Ściągi (' + d.sciagi.length + ')</div>' : '') +
@@ -336,10 +335,10 @@ App.viewCategory = function (katId, q) {
   var right = comb.length ? '<ul class="card comb-list">' + comb.map(function (g) {
     return '<li><a class="comb-head" href="#/k/' + k.id + '/' + g.id + '"><b>' + esc(g.skrot) + '</b><span class="comb-n"' + tipAttr('Leki z refundacją / wszystkie leki w grupie') + '>' + counts(g) + '</span></a>' +
       '<div class="comb-subst">' + substLinks(g) + '</div></li>';
-  }).join('') + '</ul>' : '<div class="cat-none">Brak preparatów złożonych w bazie.</div>';
-  h += '<div class="cat-cols">' +
+  }).join('') + '</ul>' : '';
+  h += '<div class="cat-cols' + (right ? '' : ' single') + '">' +
     '<div class="cat-mono"><h2 class="cat-h2">' + (k.id === 'szczepionki' ? 'Grupy' : 'Monoterapia') + '</h2>' + left + '</div>' +
-    '<aside class="cat-comb"><h2 class="cat-h2">Preparaty złożone</h2>' + right + '</aside></div>';
+    (right ? '<aside class="cat-comb"><h2 class="cat-h2">Preparaty złożone</h2>' + right + '</aside>' : '') + '</div>';
   return h;
 };
 
@@ -353,8 +352,7 @@ App.viewGroup = function (katId, gid, sid, q) {
   var f = App.filters;
   var anyPartial = DB.leki.some(function (e) { return e.g === g && DB.seniorInfo(e.l).typ === 'partial'; });
   var h = '<div class="crumbs"><a href="#/">Start</a> › <a href="#/k/' + k.id + '">' + esc(k.nazwa) + '</a></div>' +
-    '<div class="page-head"><div class="grow"><h1>' + esc(g.nazwa) + (g.skrot !== g.nazwa ? ' <span class="muted">(' + esc(g.skrot) + ')</span>' : '') + '</h1>' +
-    '<div class="sub">' + substCount(g) + ' · ' + plural(DB.leki.filter(function (e) { return e.g === g; }).length, 'lek') + '</div></div>' +
+    '<div class="page-head"><div class="grow"><h1>' + esc(g.nazwa) + (g.skrot !== g.nazwa ? ' <span class="muted">(' + esc(g.skrot) + ')</span>' : '') + '</h1></div>' +
     '<button class="btn edit-only" data-act="edit-grupa">' + icn('edit') + 'Grupa</button><button class="btn edit-only" data-act="add-subst">+ Substancja</button></div>';
   h += '<div class="tabs"><div tabindex="0" role="button" class="tab' + (tab === 'leki' ? ' active' : '') + '" data-tab="leki">Leki</div>' +
     '<div tabindex="0" role="button" class="tab' + (tab === 'matryca' ? ' active' : '') + '" data-tab="matryca">Matryca refundacji</div></div>';
@@ -792,15 +790,20 @@ App.viewProducers = function () {
   var list = DB.producenci.slice().sort(function (a, b) { return a.nazwa.localeCompare(b.nazwa, 'pl'); });
   var h = '<div class="page-head"><div class="grow"><h1>Producenci</h1><div class="sub">Posortowani alfabetycznie.</div></div>' +
     '<button class="btn edit-only" data-act="add-prod">+ Producent</button></div>' + R.tierLegend() +
-    '<div class="table-wrap" style="margin-top:12px"><table class="tbl"><thead><tr><th>Producent</th><th>Kraj</th><th>Leki</th><th class="edit-only"></th></tr></thead><tbody>';
-  list.forEach(function (p) {
+    '<div class="prod-cols">';
+  var rows = list.map(function (p) {
     var c = DB.country(p.kraj);
     var n = DB.leki.filter(function (e) { return e.l.producent === p.id; }).length;
-    h += '<tr><td><a href="#/producent/' + p.id + '"><b>' + esc(p.nazwa) + '</b></a></td>' +
+    return '<tr><td><a href="#/producent/' + p.id + '"><b>' + esc(p.nazwa) + '</b></a></td>' +
       '<td class="nowrap">' + DB.flag(p.kraj) + esc(c.nazwa) + R.ueTag(p.kraj) + '</td><td>' + n + '</td>' +
       '<td class="edit-only"><button class="btn btn-sm" data-act="edit-prod" data-pid="' + p.id + '" aria-label="Edytuj producenta">' + icn('edit') + '</button></td></tr>';
   });
-  return h + '</tbody></table></div>';
+  // alfabetycznie: w dół lewej kolumny, potem prawej
+  var half = Math.ceil(rows.length / 2);
+  [rows.slice(0, half), rows.slice(half)].forEach(function (col) {
+    h += '<div class="table-wrap"><table class="tbl"><thead><tr><th>Producent</th><th>Kraj</th><th>Leki</th><th class="edit-only"></th></tr></thead><tbody>' + col.join('') + '</tbody></table></div>';
+  });
+  return h + '</div>';
 };
 
 App.viewProducer = function (pid) {

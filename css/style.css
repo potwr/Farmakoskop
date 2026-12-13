@@ -415,6 +415,7 @@ body.gated { overflow: hidden; }
 .card-pad { padding: 14px 16px; }
 /* widok kategorii: monoterapia | preparaty złożone */
 .cat-cols { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(280px, 1fr); gap: 24px; align-items: start; }
+.cat-cols.single { grid-template-columns: minmax(0, 1fr); }
 .cat-mono { display: grid; gap: 10px; align-content: start; }
 .cat-comb { position: sticky; top: calc(var(--top-h) + 16px); }
 .cat-h2 { font-size: 1rem; margin: 0 0 -2px; }
@@ -463,12 +464,12 @@ a.chip:hover, .chip.click:hover { border-color: var(--accent); text-decoration: 
 
 /* ---------- filtry ---------- */
 .filters {
-  display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; padding: 6px 8px; margin-bottom: 14px;
+  display: flex; flex-wrap: wrap; gap: 4px; align-items: center; padding: 6px 8px; margin-bottom: 14px;
   background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--radius);
 }
 .filters label { display: inline-flex; gap: 6px; align-items: center; cursor: pointer; white-space: nowrap; font-size: max(12px, .9em); max-width: 100%; min-width: 0; }
 .filters label:not(:has(select)) {
-  padding: 4px 8px; border-radius: 6px; color: var(--muted);
+  padding: 4px 6px; border-radius: 6px; color: var(--muted);
   transition: color .15s ease-out, background-color .15s ease-out;
 }
 .filters label:not(:has(select)):hover { color: var(--text); background: color-mix(in srgb, var(--text) 6%, transparent); }
@@ -632,6 +633,16 @@ a.chip:hover, .chip.click:hover { border-color: var(--accent); text-decoration: 
 .drug.vacc, .drug-head.vacc { grid-template-columns: minmax(100px, 1.35fr) 36px minmax(125px, 1.15fr) minmax(105px, 1.25fr) minmax(105px, .8fr) 66px 62px; }
 .drug.vacc > .s-cell, .drug-head.vacc > span:nth-child(6) { justify-self: start; justify-content: flex-start; margin-right: 0; }
 .drug.vacc .s-cell .badge:not(.s-badge) { padding: 1px 4px; letter-spacing: -.01em; }
+/* okno obok systemu gabinetowego: węższe minima kolumn, żeby „Cena” nie wychodziła poza kartę */
+@media (min-width: 861px) and (max-width: 1320px) {
+  .drug .prod .ctry { white-space: normal; }
+  .drug, .drug-head { grid-template-columns: minmax(90px, 1.35fr) 28px minmax(115px, 1.15fr) minmax(84px, 1.25fr) minmax(96px, .8fr) 28px 56px; column-gap: 8px; }
+  .drug.vacc, .drug-head.vacc { grid-template-columns: minmax(90px, 1.35fr) 28px minmax(100px, 1.15fr) minmax(84px, 1.25fr) minmax(80px, .8fr) 62px 52px; }
+}
+@media (min-width: 861px) and (max-width: 1100px) {
+  :root { --sidebar-w: 230px; }
+  .sidebar .nav-link { gap: 4px; }
+}
 .kidney { cursor: help; }
 .k-nie { color: var(--k-nie); background: var(--k-nie-bg); }
 .k-tak { color: var(--k-tak); background: var(--k-tak-bg); }
@@ -651,6 +662,9 @@ a.chpl-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 1p
 .chpl-link.no-url { cursor: help; opacity: .55; }
 .chpl-tip-txt { margin-top: 4px; }
 .chpl-full { margin-top: 4px; }
+.chpl-more { margin-top: 4px; }
+.chpl-more > summary { cursor: pointer; font-weight: 700; }
+.chpl-more > summary::marker { color: var(--muted); }
 /* listy w treści ChPL: kropki na 1. poziomie, kółka na 2. (dymek .tip domyślnie gasi znaczniki) */
 .tip .chpl-tip-txt ul, .chpl-full ul { list-style: disc; padding-left: 17px; margin: 3px 0 5px; }
 .tip .chpl-tip-txt ul ul, .chpl-full ul ul { list-style: circle; padding-left: 15px; margin: 1px 0 2px; }
@@ -725,6 +739,8 @@ table.tbl { border-collapse: collapse; width: 100%; font-size: max(12px, .9em); 
 .tbl th, .tbl td { padding: 7px 10px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
 .tbl thead th { background: var(--surface-2); font-size: max(12px, .8em); font-weight: 600; position: sticky; top: 0; }
 .tbl tr:last-child td { border-bottom: 0; }
+.prod-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; margin-top: 12px; }
+@media (max-width: 1100px) { .prod-cols { grid-template-columns: minmax(0, 1fr); } }
 .tbl .sticky { position: sticky; left: 0; background: var(--surface); z-index: 1; }
 .tbl thead .sticky { background: var(--surface-2); z-index: 2; }
 .matrix td.cell { text-align: center; white-space: nowrap; }
@@ -736,6 +752,16 @@ table.tbl { border-collapse: collapse; width: 100%; font-size: max(12px, .9em); 
 .matrix th.wcol { width: 220px; font-weight: 600; cursor: help; text-align: center; }
 .matrix tr.pl td, .matrix tr.pl td.sticky { background: var(--pl-bg); }
 .matrix tr:hover td, .matrix tr:hover td.sticky { background: var(--surface-2); }
+/* wyniki wg rozpoznania w wąskim oknie: węższe kolumny opisowe, żeby poziom refundacji był widać bez przewijania */
+@media (max-width: 1100px) {
+  .result-group .matrix thead th:nth-child(1) { width: 120px; }
+  .result-group .matrix thead th:nth-child(2) { width: 104px; }
+  .result-group .matrix thead th:nth-child(3) { width: 124px; }
+  .result-group .matrix th.wcol { width: 110px; }
+  .result-group .matrix td { overflow-wrap: anywhere; }
+  .result-group .matrix td.cell { overflow-wrap: normal; }
+  .result-group .matrix .ctry-c { white-space: normal; }
+}
 .no-s { font-size: max(12px, .72em); color: var(--s-part); font-weight: 700; margin-left: 3px; }
 
 /* ściągi */
@@ -1067,7 +1093,10 @@ body.route-home .view-body { display: flex; flex-direction: column; }
 /* ---------- responsywność ---------- */
 .group-layout > * { min-width: 0; }
 .wsk-toggle { display: none; }
-@media (max-width: 1300px) {
+@media (max-width: 1380px) {
+  .group-layout { grid-template-columns: minmax(0, 1fr) 260px; }
+}
+@media (max-width: 1180px) {
   .group-layout { grid-template-columns: 1fr; }
   .wsk-panel { position: static; max-height: none; order: -1; }
   .wsk-panel h3 { cursor: pointer; }

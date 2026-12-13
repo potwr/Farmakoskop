@@ -466,7 +466,7 @@ R.substCard = function (kat, g, s, f, hlNr) {
     if (skladLinks) h += '<div class="chips">Składniki: ' + skladLinks + '</div>';
     if (combos.length) {
       h += '<div class="chips">Preparaty złożone z tą substancją: ' + combos.map(function (c) {
-        return '<a class="chip" href="#/k/' + c.kat.id + '/' + c.g.id + '/' + c.s.id + '">' + esc(c.s.nazwa) + ' <span class="muted">' + (c.s.leki || []).length + '</span></a>';
+        return '<a class="chip" href="#/k/' + c.kat.id + '/' + c.g.id + '/' + c.s.id + '">' + esc(R.comboRest(c.s, s.id)) + ' <span class="muted">' + (c.s.leki || []).length + '</span></a>';
       }).join('') + '</div>';
     }
     h += '</div>';
@@ -475,6 +475,14 @@ R.substCard = function (kat, g, s, f, hlNr) {
     (!entries.length ? '<div class="empty small">Brak leków' + (all ? ' spełniających filtry' : '') + '</div>' : '') +
     (all && entries.length < all ? '<div class="empty small">Ukryto ' + (all - entries.length) + ' z ' + all + ' (filtry)</div>' : '') + '</div>';
   return h + '</section>';
+};
+
+/* chip na karcie substancji: tylko pozostałe składniki połączenia (tę substancję widać w nagłówku) */
+R.comboRest = function (combo, sid) {
+  var parts = combo.nazwa.split(/\s*\+\s*/);
+  if (parts.length !== combo.sklad.length) parts = combo.sklad.map(DB.skladName);
+  return parts.filter(function (p, i) { return combo.sklad[i] !== sid; })
+    .map(function (p) { return p.charAt(0).toUpperCase() + p.slice(1); }).join(' + ');
 };
 
 /* ---------- tekst wskazania podzielony na rozpoznania ----------
@@ -865,8 +873,8 @@ R.drugDetail = function (e) {
   if (l.uwagi) h += '<dt>Uwagi</dt><dd style="white-space:pre-line">' + esc(l.uwagi) + '</dd>';
   var ch = R.chplInfo(e);
   if (ch.url || ch.tekst) h += '<dt>ChPL</dt><dd>' + (ch.url ? '<a href="' + esc(ch.url) + '" target="_blank" rel="noopener">Otwórz ChPL&nbsp;↗</a>' : '') +
-    (ch.tytul ? '<div style="margin-top:4px"><b>' + esc(ch.tytul) + '</b></div>' : '') +
-    (ch.tekst ? '<div class="small chpl-full">' + R.md(R.chplNest(ch.tekst, ch.proza)) + '</div>' : '') + '</dd>';
+    (ch.tekst ? '<details class="chpl-more"><summary>' + esc(ch.tytul || 'Wskazania z ChPL') + '</summary><div class="small chpl-full">' + R.md(R.chplNest(ch.tekst, ch.proza)) + '</div></details>'
+      : ch.tytul ? '<div style="margin-top:4px"><b>' + esc(ch.tytul) + '</b></div>' : '') + '</dd>';
   h += '</dl><h3 style="margin:8px 0">Refundacja</h3>';
   if (!DB.isRefunded(l)) h += '<div class="rf-block"><div class="head">' + R.levelBadge('100%', NOREF_TIP) + '<span class="muted">pełna odpłatność</span></div></div>';
   (l.refundacja || []).forEach(function (r) {
@@ -901,7 +909,7 @@ R.drugDetail = function (e) {
   var mono = !e.s.sklad ? (DB.combosBySkladnik[e.s.id] || []) : [];
   if (mono.length) {
     h += '<h3 style="margin:18px 0 8px">Preparaty złożone z tą substancją</h3><div class="chips">' + mono.map(function (c) {
-      return '<a class="chip" data-act="close-drawer" href="#/k/' + c.kat.id + '/' + c.g.id + '/' + c.s.id + '">' + esc(c.s.nazwa) + '</a>';
+      return '<a class="chip" data-act="close-drawer" href="#/k/' + c.kat.id + '/' + c.g.id + '/' + c.s.id + '">' + esc(R.comboRest(c.s, e.s.id)) + '</a>';
     }).join('') + '</div>';
   }
   return h;
