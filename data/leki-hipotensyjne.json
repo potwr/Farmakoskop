@@ -4469,5 +4469,25 @@
       "id": "score2",
       "odnosnik": "leki-hipolipemizujace"
     }
+  ],
+  "materialy": [
+    {
+      "id": "dzienniczek-cisnien",
+      "tytul": "Dzienniczek ciśnień",
+      "podtytul": "książeczka: A4 poziomo, druk dwustronny (krótsza krawędź)",
+      "poziomo": true,
+      "tresc": [
+        {
+          "typ": "dzienniczek",
+          "dni": 25,
+          "okladka": "Dzienniczek ciśnień"
+        },
+        {
+          "typ": "dzienniczek",
+          "dni": 25,
+          "nowaStrona": true
+        }
+      ]
+    }
   ]
 }

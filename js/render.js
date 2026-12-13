@@ -593,6 +593,7 @@ R.cheat = function (c, i, open) {
      { "typ": "lista", "elementy": [], "numerowana"? }
      { "typ": "tabela", "kolumny", "wiersze", … }  – jak tabela ściągi
      { "typ": "ramka", "tytul"?, "tekst", "kolor"?: "uwaga|info" }
+     { "typ": "dzienniczek", "dni", "okladka"?, "nowaStrona"? } – strona książeczki (A4 poziomo, dwie połówki) z tabelami pomiarów ciśnienia; "okladka": tytuł nad prawą połówką (o 2 wiersze mniej)
    Na wydruku tylko tytuł i treść (bez źródła i stopki). */
 R.matBlock = function (b) {
   var t = function (s) { return R.mdInline(s).replace(/\n/g, '<br>'); };
@@ -606,8 +607,20 @@ R.matBlock = function (b) {
     case 'ramka':
       return '<div class="mat-box' + (b.kolor === 'info' ? ' mat-box-info' : ' mat-box-uwaga') + '">' +
         (b.tytul ? '<div class="mat-box-t">' + t(b.tytul) + '</div>' : '') + '<div>' + t(b.tekst) + '</div></div>';
+    case 'dzienniczek': return R.matDiary(b);
     default: return '';
   }
+};
+R.matDiary = function (b) {
+  var head = '<colgroup><col class="dz-d"><col class="dz-c"><col class="dz-t"><col class="dz-c"><col class="dz-t"></colgroup>' +
+    '<thead><tr><th rowspan="2">Data</th><th colspan="2" class="dz-sep">Rano</th><th colspan="2" class="dz-sep">Wieczór</th></tr>' +
+    '<tr><th class="dz-sep">Ciśnienie</th><th>Tętno</th><th class="dz-sep">Ciśnienie</th><th>Tętno</th></tr></thead>';
+  var row = '<tr><td></td><td class="dz-sep"></td><td></td><td class="dz-sep"></td><td></td></tr>';
+  var table = function (n) { return '<table class="dz-table">' + head + '<tbody>' + new Array(n + 1).join(row) + '</tbody></table>'; };
+  var n = b.dni || 0;
+  // okładka: lewa połówka to tył książeczki, prawa – przód z tytułem
+  var right = b.okladka ? '<div><div class="dz-title">' + esc(b.okladka) + '</div>' + table(n - 2) + '</div>' : '<div>' + table(n) + '</div>';
+  return '<div class="dz' + (b.nowaStrona ? ' dz-new' : '') + '"><div class="dz-sheet"><div>' + table(n) + '</div>' + right + '</div></div>';
 };
 R.material = function (m, id, open, target) {
   return '<details class="card cheat-card mat-card' + (target ? ' mat-target' : '') + '" id="material-' + esc(id) + '" data-tytul="' + esc(m.tytul) + '"' + (open ? ' open' : '') + '>' +

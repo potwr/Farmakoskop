@@ -1701,6 +1701,17 @@ textarea:focus, textarea:focus-visible, select:focus-visible,
 .mat-table .cheat-rowheads tbody th { white-space: normal; }
 .mat-doc.mat-land { max-width: none; }
 .mat-land .tbl th, .mat-land .tbl td { text-align: center; vertical-align: middle; border: 1px solid var(--border); }
+.mat-doc:has(.dz) { max-width: 900px; }
+.dz { margin-bottom: 18px; }
+.dz-sheet { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px 28px; align-items: end; }
+.dz-title { font-size: 1.3em; font-weight: 700; margin-bottom: 8px; }
+.dz-table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.dz-table .dz-d { width: 18%; }
+.dz-table .dz-c { width: 25%; }
+.dz-table .dz-t { width: 16%; }
+.dz-table th, .dz-table td { border: 1px solid var(--border); padding: 0; height: 24px; text-align: center; }
+.dz-table th { background: var(--surface-2); font-size: max(11px, .78em); font-weight: 700; }
+.dz-table .dz-sep { border-left-width: 2px; }
 .mat-box { margin: 8px 0 12px; padding: 10px 14px; border-radius: 8px; border: 1px solid; }
 .mat-box-uwaga { background: var(--k-tak-bg); border-color: var(--k-tak); }
 .mat-box-info { background: var(--k-zal-bg); border-color: var(--k-zal); }
@@ -1759,6 +1770,23 @@ textarea:focus, textarea:focus-visible, select:focus-visible,
   /* bez pustej strony na końcu: żadnej wysokości ani marginesu za ostatnim blokiem */
   html:has(body.printing), body.printing { height: auto !important; min-height: 0 !important; overflow: visible !important; }
   #print-root .mat-doc > :last-child, #print-root .mat-doc > :last-child > :last-child { margin-bottom: 0 !important; padding-bottom: 0; }
+  /* dzienniczek-książeczka: A4 poziomo składane na pół, bez numerów stron; wymiary w mm */
+  @page dzienniczek { size: A4 landscape; margin: 10mm 12mm; @bottom-center { content: none; } }
+  #print-root:has(.dz) { page: dzienniczek; }
+  body.printing #print-root:has(.dz) { padding: 0; }
+  #print-root .mat-doc:has(.dz) > .mat-title { display: none; }
+  #print-root .dz { margin: 0; break-inside: avoid; }
+  #print-root .dz-new { break-before: page; }
+  /* odstęp 20 mm = marginesy po obu stronach zgięcia */
+  #print-root .dz-sheet { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 20mm; width: 265mm; max-width: 100%; margin: 0 auto; }
+  #print-root .dz-title { font-size: 16pt; line-height: 1.2; height: 12.4mm; margin: 0; }
+  #print-root .dz-table th, #print-root .dz-table td { border-color: #555; height: 6.2mm; }
+  #print-root .dz-table th { height: 5mm; background: #ddd; font-size: 8pt; line-height: 1.1; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  /* Safari: kartka zostaje pionowa (obszar ok. 173 × 250 mm), więc każda strona książeczki jest obracana o 90° */
+  body.printing #print-root.rot:has(.dz) { width: auto; height: auto; overflow: visible; break-inside: auto; }
+  body.printing #print-root.rot .mat-land:has(.dz) { position: static; width: auto; transform: none; }
+  body.printing #print-root.rot .dz { position: relative; width: 170mm; height: 250mm; margin: 0 auto; overflow: hidden; }
+  body.printing #print-root.rot .dz-sheet { position: absolute; top: 5mm; left: 0; width: 245mm; max-width: none; transform-origin: 0 0; transform: translateX(170mm) rotate(90deg); }
   body.printing { background: #fff !important; color: #000; margin: 0; padding: 0; }
   /* zapas po bokach: ramki tabel i ramek „Ważne” nie mogą dochodzić do krawędzi obszaru druku (PDF ucinał kilka pikseli) */
   body.printing #print-root { display: block; font-size: 10.5pt; box-sizing: border-box; width: 100%; padding: 0 2mm; overflow: visible; }
