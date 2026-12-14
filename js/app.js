@@ -47,7 +47,7 @@ App.parseHash = function () {
   return { name: parts[0] || 'home', params: parts.slice(1), query: query };
 };
 /* stopka z zastrzeżeniem – widoczna na każdej stronie */
-App.version = '0.9 beta';
+App.version = '1.0';
 App.footer = '<footer class="page-foot" role="contentinfo">' +
   '<div class="foot-cols">' +
     '<section class="foot-col" aria-labelledby="foot-h1"><h2 id="foot-h1">Zastrzeżenie</h2><p>' +
