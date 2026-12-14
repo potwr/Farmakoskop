@@ -9,9 +9,9 @@ window.Dokumenty = (function () {
   var REG_DATA = '2026-12-12';
   var REG_DATA_PL = '12 grudnia 2026 r.';
   var KEY = 'farmakologia.regulamin';
-  // dane usługodawcy (e-mail tymczasowy)
+  // dane usługodawcy
   var AUTOR = 'Adrian Kędzierski';
-  var EMAIL = 'zy89cv2sd8@privaterelay.appleid.com';
+  var EMAIL = 'kontakt@farmakoskop.pl';
 
   var uwaga = '<a href="https://tally.so/r/rDA275" data-tally="feedback" target="_blank" rel="noopener noreferrer">„Zgłoś uwagę”</a>';
 
