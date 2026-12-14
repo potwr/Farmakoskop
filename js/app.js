@@ -99,6 +99,7 @@ App.render = function (keepScroll) {
     var impl = R.tools[$(this).data('tool')];
     if (impl && impl.bind) impl.bind($(this));
   });
+  Statystyki.hit();
   if (r.name === 'refundacja') App.tagPickerLayout();
   if (keepScroll) window.scrollTo(0, y);
   else if (r.name === 'icd' && r.query.kod) {

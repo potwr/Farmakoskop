@@ -6,8 +6,8 @@
    ========================================================= */
 /* global $, store, load */
 window.Dokumenty = (function () {
-  var REG_DATA = '2026-12-12';
-  var REG_DATA_PL = '12 grudnia 2026 r.';
+  var REG_DATA = '2026-12-14';
+  var REG_DATA_PL = '14 grudnia 2026 r.';
   var KEY = 'farmakologia.regulamin';
   // dane usługodawcy
   var AUTOR = 'Adrian Kędzierski';
@@ -81,15 +81,24 @@ window.Dokumenty = (function () {
           'Dane służą do odpowiedzi na wiadomości, obsługi reklamacji i poprawiania serwisu. Podstawą jest prawnie uzasadniony interes administratora (art. 6 ust. 1 lit. f RODO).',
           'Dane są przechowywane nie dłużej niż 12 miesięcy po zamknięciu sprawy, chyba że dłuższy czas jest potrzebny do obrony przed roszczeniami.'
         ]],
+        ['Statystyki odwiedzin', [
+          'Po akceptacji regulaminu serwis liczy odwiedziny przez GoatCounter, bez plików cookie i bez identyfikatora zapisywanego na urządzeniu.',
+          'Wysyłane są: adres otwartego widoku lub nazwa otwartej karty, adres strony odsyłającej, język, rozmiar ekranu i dane o przeglądarce. Nie są wysyłane wpisywane frazy ani wartości z kalkulatorów.',
+          'Adres IP służy do ustalenia kraju i do rozpoznania tej samej wizyty. Skrót wizyty (IP i dane o przeglądarce) pozostaje tylko w pamięci serwera, do 8 godzin; adres IP nie jest zapisywany.',
+          'Celem jest ocena, czy i z jakich części serwisu korzystają lekarze. Podstawą jest prawnie uzasadniony interes administratora (art. 6 ust. 1 lit. f RODO).',
+          'Statystyki zbiorcze są przechowywane do czasu usunięcia przez administratora; po usunięciu konta kopie zapasowe mogą istnieć jeszcze do 30 dni.',
+          'Liczenie na swoim urządzeniu możesz wyłączyć (sprzeciw), otwierając w nowej karcie adres farmakoskop.pl/#toggle-goatcounter. Potwierdzi to komunikat w przeglądarce.'
+        ]],
         ['Odbiorcy danych', [
           'Tally (Belgia): obsługa formularzy. Formularz ładuje się dopiero po kliknięciu i może korzystać z własnych plików cookie lub podobnych technologii według zasad Tally.',
           'GitHub Pages (GitHub, Inc.): hosting strony. cdnjs (Cloudflare): biblioteka jQuery. Przy wczytywaniu strony dostawcy ci otrzymują adres IP i dane o przeglądarce, także poza Europejskim Obszarem Gospodarczym, na podstawie ich własnych zabezpieczeń.',
+          'GoatCounter (Martin Tournoij, Irlandia): statystyki odwiedzin, serwery Hetzner w Finlandii i Niemczech.',
           'Dostawca poczty e-mail administratora.',
           'Strony, do których prowadzą odnośniki (np. buycoffee.to), mają własne zasady.'
         ]],
         ['Pamięć przeglądarki', [
           'Serwis zapisuje w pamięci przeglądarki (localStorage) ustawienia, ostatnio otwierane pozycje i akceptację regulaminu. Te dane zostają na Twoim urządzeniu i możesz je usunąć w ustawieniach przeglądarki.',
-          'Serwis nie używa analityki, reklam ani własnych plików cookie.'
+          'Serwis nie używa reklam ani plików cookie. Po wyłączeniu statystyk ten wybór także zapisuje się w pamięci przeglądarki.'
         ]],
         ['Twoje prawa', [
           'Masz prawo dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania i sprzeciwu. W tym celu napisz na adres ' + EMAIL + '.',
@@ -144,7 +153,7 @@ window.Dokumenty = (function () {
 
   function init() {
     accepted = load(KEY, null) === REG_DATA;
-    if (accepted) return;
+    if (accepted) return window.Statystyki.start();
     $('body').append('<div id="gate" class="gate" hidden><div id="gate-box" class="gate-box" role="dialog" aria-modal="true" aria-labelledby="gate-title" tabindex="-1">' +
       '<h2 id="gate-title">Serwis tylko dla lekarzy</h2>' +
       '<p>' + nb('Farmakoskop to pomocnicze notatki o lekach, także wydawanych na receptę. Nie jest źródłem urzędowym i nie zastępuje oceny klinicznej.') + '</p>' +
@@ -155,6 +164,7 @@ window.Dokumenty = (function () {
     $('#gate-accept').on('click', function () {
       accepted = true;
       store(KEY, REG_DATA);
+      window.Statystyki.start();
       sync();
       $('#gate').remove();
     });
