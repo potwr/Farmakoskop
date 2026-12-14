@@ -65,5 +65,26 @@ window.Statystyki = (function () {
     send({ path: p, title: p, event: true });
   });
 
+  /* wyłącznik własnych wejść. Obsługujemy go sami, a nie przez count.js:
+     działa też przed akceptacją okna, bez przeładowania i przy blokerze.
+     Adres czyścimy, żeby count.js nie przełączył drugi raz. */
+  function toggle() {
+    if (location.hash !== '#toggle-goatcounter') return;
+    history.replaceState(null, '', '#/');
+    var msg;
+    try {
+      var off = localStorage.getItem('skipgc') !== 't';
+      if (off) localStorage.setItem('skipgc', 't');
+      else localStorage.removeItem('skipgc');
+      msg = off ? 'Twoje wejścia z tej przeglądarki NIE są już liczone.'
+        : 'Twoje wejścia z tej przeglądarki są znowu liczone.';
+    } catch (e) {
+      msg = 'Przeglądarka blokuje zapis, więc nie da się wyłączyć liczenia.';
+    }
+    alert(msg);
+  }
+  $(window).on('hashchange', toggle);
+  toggle();
+
   return { start: start, hit: hit };
 })();
