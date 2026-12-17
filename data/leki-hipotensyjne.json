@@ -4473,6 +4473,7 @@
   "materialy": [
     {
       "id": "dzienniczek-cisnien",
+      "pliki": [{"plik": "materialy/dzienniczek-cisnien-a5.pdf", "opis": "książeczka A5 (druk na A4, dwustronnie wzdłuż krótszej krawędzi)"}, {"plik": "materialy/dzienniczek-cisnien-a6.pdf", "opis": "książeczka A6 (druk na A5, dwustronnie wzdłuż krótszej krawędzi)"}],
       "tytul": "Dzienniczek ciśnień",
       "podtytul": "książeczka: A4 poziomo, druk dwustronny (krótsza krawędź)",
       "poziomo": true,

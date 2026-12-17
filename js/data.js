@@ -19,7 +19,6 @@ var DB = {
 var DRAFT_KEY = 'farmakologia.szkice';
 var RECENT_KEY = 'farmakologia.ostatnie';
 var CHEAT_KEY = 'farmakologia.sciagi-otwarte'; // { idKategorii: [tytuły rozwiniętych ściąg] }
-var MAT_KEY = 'farmakologia.materialy-otwarte'; // { idKategorii: [tytuły rozwiniętych materiałów dla pacjentów] }
 var RECENT_MAX = 8;
 var OGOLNE_ID = 'ogolne'; // klucz ściąg ogólnych (spis ściąg, CHEAT_KEY)
 

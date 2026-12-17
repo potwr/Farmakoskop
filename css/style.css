@@ -503,7 +503,7 @@ a.chip:hover, .chip.click:hover { border-color: var(--accent); text-decoration: 
 .cheat-card[open] > .cheat-sum .icn { transform: rotate(90deg); color: var(--accent); }
 .cheat-title { flex: 1; min-width: 0; }
 .cheat-meta { font-size: max(12px, .8em); font-weight: 400; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
-.cheat-body { padding: 2px 16px 14px; }
+.cheat-body { padding: 12px 16px 14px; }
 @media (prefers-reduced-motion: reduce) { .cheat-sum, .cheat-sum .icn { transition: none; } }
 .subst-card.flash, .cheat-card.flash, .drug.flash { animation: flash 1.6s ease-out; }
 @keyframes flash { 0% { box-shadow: 0 0 0 3px var(--accent); } 100% { box-shadow: 0 0 0 3px transparent; } }
@@ -616,7 +616,8 @@ a.chip:hover, .chip.click:hover { border-color: var(--accent); text-decoration: 
   border: 1.5px solid var(--s-full);
 }
 .s-full { background: var(--s-badge); border-color: var(--s-badge); color: #fff; }
-.s-part { background: transparent; color: var(--s-full); }
+.s-part { background: transparent; color: var(--s-full); position: relative; }
+.s-part::after { content: ""; position: absolute; top: -4px; right: -4px; width: 7px; height: 7px; border-radius: 50%; background: var(--s-part); box-shadow: 0 0 0 1.5px var(--surface); }
 .dz-badge { background: var(--dz-badge); color: #fff; }
 .c-badge { background: var(--c-badge); color: #fff; }
 .otc-badge { background: transparent; color: var(--muted); border: 1px solid currentColor; border-radius: 4px; padding: 0 3px; font-size: max(9.5px, .68em); line-height: 1.35; cursor: help; vertical-align: 2px; }
@@ -739,6 +740,7 @@ table.tbl { border-collapse: collapse; width: 100%; font-size: max(12px, .9em); 
 .tbl th, .tbl td { padding: 7px 10px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
 .tbl thead th { background: var(--surface-2); font-size: max(12px, .8em); font-weight: 600; position: sticky; top: 0; }
 .tbl tr:last-child td { border-bottom: 0; }
+.tbl tr.pl td { background: var(--pl-bg); }
 .prod-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; margin-top: 12px; }
 @media (max-width: 1100px) { .prod-cols { grid-template-columns: minmax(0, 1fr); } }
 .tbl .sticky { position: sticky; left: 0; background: var(--surface); z-index: 1; }
@@ -973,7 +975,8 @@ table.tbl { border-collapse: collapse; width: 100%; font-size: max(12px, .9em); 
 .checklist li.lvl-2 { padding-left: 24px; }
 .checklist li.plain { padding-left: 0; font-weight: 600; }
 .checklist input { margin-top: .15em; }
-.checklist li.done span { text-decoration: line-through; color: var(--muted); }
+.checklist .ck-no { font-weight: 600; }
+.checklist li.done label span { text-decoration: line-through; color: var(--muted); }
 
 /* ---------- refundacja wg rozpoznania ---------- */
 .tag-picker { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; }
@@ -1112,6 +1115,7 @@ body.route-home .view-body { display: flex; flex-direction: column; }
     transition: transform .2s; box-shadow: var(--shadow-lg);
   }
   body.nav-open .sidebar { transform: none; }
+  body.nav-open::after { content: ""; position: fixed; inset: var(--top-h) 0 0; z-index: 44; background: rgba(var(--scrim), .35); cursor: pointer; }
   .view { padding: 14px 16px 20px; }
   .brand span { display: none; }
   .topbar { gap: 8px; padding: 0 10px; }
@@ -1149,6 +1153,9 @@ body.route-home .view-body { display: flex; flex-direction: column; }
   display: inline-flex; align-items: center; padding: 2px; margin-left: 4px; border-radius: 4px; cursor: pointer;
   color: var(--rf-50); opacity: .6;
 }
+/* nazwa kategorii zawija się razem z ikonami: ikona zostaje przy ostatnim słowie, licznik po prawej */
+.nav-name { flex: 1; min-width: 0; }
+.nav-name .nav-badge { vertical-align: middle; margin-left: 2px; }
 .nav-link .nav-badge .icn { width: 14px; height: 14px; color: currentColor; }
 .nav-link:hover .nav-badge { opacity: .9; }
 .nav-badge:hover { opacity: 1; background: var(--rf-50-bg); }
@@ -1304,6 +1311,9 @@ body.route-home .view-body { display: flex; flex-direction: column; }
 }
 .sc2-in input:hover { border-color: var(--accent); }
 .sc2-in input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.sc2-form[aria-label="Dane pacjenta"] .sc2-in { width: 200px; }
+.sc2-form[aria-label="Dane pacjenta"] .sc2-seg { width: 150px; margin-right: 50px; }
+.sc2-form[aria-label="Dane pacjenta"] .sc2-head .btn { margin-right: 50px; }
 .sc2-u { width: 44px; font-size: max(12px, .8em); color: var(--muted); }
 .sc2-seg { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: var(--surface); }
 .sc2-seg label { display: block; cursor: pointer; }
@@ -1715,9 +1725,13 @@ textarea:focus, textarea:focus-visible, select:focus-visible,
 /* =========================================================
    Materiały dla pacjentów (karty jak ściągi + druk jednego materiału)
    ========================================================= */
-.mat-print { margin-left: 4px; flex-shrink: 0; }
-.mat-print .icn { margin-right: 4px; }
-.cheat-sum .mat-print .icn { width: 1.05em; height: 1.05em; color: inherit; transform: none; }
+.mat-list { list-style: none; margin: 0 0 16px; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.mat-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 10px 14px; scroll-margin-top: calc(var(--top-h) + 12px); }
+.mat-row.flash { animation: flash 1.6s ease-out; }
+.mat-btns { display: flex; gap: 6px; flex-shrink: 0; align-items: center; }
+.mat-btns .btn { text-decoration: none; }
+.mat-name { flex: 1 1 14em; min-width: 0; font-weight: 600; text-wrap: pretty; }
+@media (pointer: coarse) { .mat-btns .btn { min-height: 44px; display: inline-flex; align-items: center; } }
 .mat-doc { max-width: 72ch; line-height: 1.55; text-wrap: pretty; }
 .mat-doc .mat-title { display: none; }
 .mat-h { font-size: 1.15em; font-weight: 700; line-height: 1.3; margin: 18px 0 8px; padding-bottom: 4px; border-bottom: 2px solid var(--accent); }

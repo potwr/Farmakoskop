@@ -307,6 +307,7 @@
   "materialy": [
     {
       "id": "leczenie-otylosci",
+      "pliki": [{"plik": "materialy/leczenie-otylosci.pdf"}],
       "tytul": "Możliwości farmakologicznego leczenia otyłości",
       "podtytul": "porównanie leków, dawki, koszty",
       "poziomo": true,

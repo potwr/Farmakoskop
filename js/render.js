@@ -148,7 +148,7 @@ R.searchBadges = function (it) {
   return h ? '<span class="sr-badges">' + h + '</span>' : '';
 };
 R.ueTag = function (code) {
-  return code && code !== 'PL' && DB.country(code).ue ? '<span class="ue-tag">UE</span>' : '';
+  return code && DB.country(code).ue ? '<span class="ue-tag">UE</span>' : '';
 };
 /** klasa ' pl' (tło) dla polskiego producenta, o ile włączono wyróżnianie w filtrach */
 R.plCls = function (l) { return App.filters.hlPL && DB.isPolish(l.producent) ? ' pl' : ''; };
@@ -190,7 +190,10 @@ R.legend = function () {
       row(badge('s-badge s-part', 'S'), 'bezpłatnie tylko w części wskazań') +
     '</dl></section>' +
     '<section><h3>Nerki – korekta dawki</h3><div class="legend">' +
-      badge('k-nie', 'Bez korekty') + badge('k-tak', 'Wymaga korekty') + badge('k-ostroznie', 'Ostrożnie') + badge('k-zalezy', 'Zależnie od wskazania') +
+      ['nie', 'tak', 'ostroznie', 'zalezy'].map(function (key) {
+        var k = KIDNEY[key];
+        return '<span class="badge kidney ' + k.cls + '"' + tipAttr('<b>' + k.long + '</b><div>Przy leku dymek pokaże progi CrCl/eGFR, jeśli są w&nbsp;bazie.</div>') + '>' + k.label + '</span>';
+      }).join('') +
     '</div></section>' +
     '<section class="legend-wide"><h3>Producenci</h3>' + R.tierLegend() + '</section>' +
   '</div>';
@@ -630,14 +633,22 @@ R.matDiary = function (b) {
   var right = b.okladka ? '<div><div class="dz-title">' + esc(b.okladka) + '</div>' + table(n - 2) + '</div>' : '<div>' + table(n) + '</div>';
   return '<div class="dz' + (b.nowaStrona ? ' dz-new' : '') + '"><div class="dz-sheet"><div>' + table(n) + '</div>' + right + '</div></div>';
 };
-R.material = function (m, id, open, target) {
-  return '<details class="card cheat-card mat-card' + (target ? ' mat-target' : '') + '" id="material-' + esc(id) + '" data-tytul="' + esc(m.tytul) + '"' + (open ? ' open' : '') + '>' +
-    '<summary class="cheat-sum">' + icn('chevron') + '<span class="cheat-title">' + esc(m.tytul) + '</span>' +
-    (m.podtytul ? '<span class="cheat-meta">' + esc(m.podtytul) + '</span>' : '') +
-    '<button type="button" class="btn btn-sm mat-print" data-act="mat-print" title="Drukuj ten materiał">' + icn('print') + 'Drukuj</button></summary>' +
-    '<div class="cheat-body"><div class="mat-doc' + (m.poziomo ? ' mat-land' : '') + '"><h1 class="mat-title">' + esc(m.tytul) + '</h1>' +
-    (m.tresc || []).map(R.matBlock).join('') + '</div>' +
-    (m.zrodlo ? '<div class="cheat-src"><b>Źródło:</b> ' + R.mdInline(m.zrodlo) + '</div>' : '') + '</div></details>';
+/* treść materiału – źródło gotowych PDF-ów; na stronie jej nie pokazujemy */
+R.matDoc = function (m) {
+  return '<div class="mat-doc' + (m.poziomo ? ' mat-land' : '') + '"><h1 class="mat-title">' + esc(m.tytul) + '</h1>' +
+    (m.tresc || []).map(R.matBlock).join('') + '</div>';
+};
+/* wiersze listy: po jednym na plik z "pliki" [{ "plik", "opis"? }]; id wiersza trafia w link ?material= */
+R.material = function (m, id, target) {
+  var files = m.pliki && m.pliki.length ? m.pliki : [null];
+  return files.map(function (f, i) {
+    var name = m.tytul + (f && f.opis ? ' – ' + f.opis : '');
+    var btns = f ? '<a class="btn btn-sm" href="' + esc(f.plik) + '" target="_blank" rel="noopener" aria-label="Otwórz: ' + esc(name) + '">Otwórz</a>' +
+      '<a class="btn btn-sm" href="' + esc(f.plik) + '" download aria-label="Pobierz: ' + esc(name) + '">Pobierz</a>'
+      : '<span class="muted small">PDF w przygotowaniu</span>';
+    return '<li class="card mat-card mat-row' + (target && !i ? ' mat-target' : '') + '"' + (i ? '' : ' id="material-' + esc(id) + '"') + '>' +
+      '<span class="mat-btns">' + btns + '</span><span class="mat-name">' + esc(name) + '</span></li>';
+  }).join('');
 };
 /* ---------- narzędzia (kalkulatory-formularze) ----------
    Dane: w pliku kategorii tablica "narzedzia": [{ "id", "tytul", "opis", "zrodlo" }].
@@ -829,7 +840,9 @@ R.checklist = function (text) {
     var t = l.text;
     var plain = l.type === 'h' || (l.type === 'p' && /:$/.test(t.replace(/\*\*|==/g, '')));
     if (plain) return '<li class="plain"><span>' + R.mdInline(t) + '</span></li>';
-    return '<li class="' + (lvl2 ? 'lvl-2' : '') + '"><input type="checkbox" id="ck' + i + '"><label for="ck' + i + '"><span>' + R.mdInline(t) + '</span></label></li>';
+    var m = t.match(/^(\d+\))\s+(.*)$/);   // „1)” zostaje poza treścią checkboxa
+    if (m) t = m[2];
+    return '<li class="' + (lvl2 ? 'lvl-2' : '') + '">' + (m ? '<span class="ck-no">' + m[1] + '</span>' : '') + '<input type="checkbox" id="ck' + i + '"><label for="ck' + i + '"><span>' + R.mdInline(t) + '</span></label></li>';
   }).join('') + '</ul>';
 };
 

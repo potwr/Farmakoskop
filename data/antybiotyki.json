@@ -2065,6 +2065,7 @@
   "materialy": [
     {
       "id": "posiew-moczu",
+      "pliki": [{"plik": "materialy/posiew-moczu.pdf"}],
       "tytul": "Zasady pobierania moczu na posiew",
       "podtytul": "przygotowanie, pobranie, transport",
       "tresc": [

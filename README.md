@@ -120,7 +120,7 @@ Materiały do wydruku i wręczenia pacjentowi. Tablica `"materialy"` w pliku kat
 }]
 ```
 
-Tekst bloków to prosty Markdown jak w ściągach (`**pogrubienie**`, `*kursywa*`, `__podkreślenie__`, `\n` = nowa linia). Przycisk „Drukuj” na karcie drukuje tylko ten materiał (A4, jasny motyw): tytuł i treść, bez źródła i stopki. `zrodlo` jest opcjonalne (jeśli jest, widać je tylko na ekranie); „Sprawdź bazę” wskazuje materiały bez treści.
+Tekst bloków to prosty Markdown jak w ściągach (`**pogrubienie**`, `*kursywa*`, `__podkreślenie__`, `\n` = nowa linia). Na stronie materiał to tylko przyciski „Otwórz” i „Pobierz” do gotowego PDF-a z folderu `materialy/`, wskazanego w polu `"pliki": [{ "plik", "opis"? }]`. PDF powstaje z `tresc` przy projektowaniu materiału (`node tools/materialy-pdf.mjs <id> <plik.pdf>`, działający serwer na porcie 8123); po zmianie treści trzeba go wygenerować ponownie. „Sprawdź bazę” wskazuje materiały bez treści.
 
 ### Przeziębienie: ściągi z rekordów i narzędzie doboru
 

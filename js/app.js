@@ -179,9 +179,9 @@ App.renderSidebar = function () {
     var nSciag = (d.sciagi || []).length;
     var nNarz = DB.narzedzia(k.id).length;
     var nMat = (d.materialy || []).length;
-    h += link('#/k/' + k.id, esc(k.nazwa) + (nSciag ? ' <span class="nav-badge" data-kat="' + k.id + '" data-tab="sciagi" title="Kliknij, aby otworzyć ściągi tej kategorii" aria-label="Ściągi">' + icn('doc') + '</span>' : '') +
+    h += link('#/k/' + k.id, '<span class="nav-name">' + esc(k.nazwa) + (nSciag ? ' <span class="nav-badge" data-kat="' + k.id + '" data-tab="sciagi" title="Kliknij, aby otworzyć ściągi tej kategorii" aria-label="Ściągi">' + icn('doc') + '</span>' : '') +
       (nNarz ? ' <span class="nav-badge" data-kat="' + k.id + '" data-tab="narzedzia" title="Kliknij, aby otworzyć narzędzia tej kategorii" aria-label="Narzędzia">' + icn('tool') + '</span>' : '') +
-      (nMat ? ' <span class="nav-badge" data-kat="' + k.id + '" data-tab="materialy" title="Kliknij, aby otworzyć materiały dla pacjentów tej kategorii" aria-label="Materiały dla pacjentów">' + icn('patient') + '</span>' : ''),
+      (nMat ? ' <span class="nav-badge" data-kat="' + k.id + '" data-tab="materialy" title="Kliknij, aby otworzyć materiały dla pacjentów tej kategorii" aria-label="Materiały dla pacjentów">' + icn('patient') + '</span>' : '') + '</span>',
       activeKat === k.id && !activeG, n || (nSciag || nNarz || nMat ? undefined : 0));
     if (activeKat === k.id && d.grupy.length) {
       h += '<div class="nav-sub">';
@@ -294,12 +294,7 @@ App.viewCategory = function (katId, q) {
     (DB.narzedzia(k.id).length ? '<div tabindex="0" role="button" class="tab' + (tab === 'narzedzia' ? ' active' : '') + '" data-tab="narzedzia">Narzędzia (' + DB.narzedzia(k.id).length + ')</div>' : '') +
     (mats.length ? '<div tabindex="0" role="button" class="tab' + (tab === 'materialy' ? ' active' : '') + '" data-tab="materialy">Materiały dla pacjentów (' + mats.length + ')</div>' : '') + '</div>';
   if (tab === 'materialy' && mats.length) {
-    // jak ściągi: rozwinięte pamiętamy per kategoria (MAT_KEY); jedyny materiał rozwinięty od razu
-    var savedM = load(MAT_KEY, {})[k.id];
-    var isOpenM = function (m, i) { return savedM ? savedM.indexOf(m.tytul) >= 0 || matMatch(q.material, m, i) : mats.length === 1 || matMatch(q.material, m, i); };
-    var allOpenM = mats.every(isOpenM);
-    return h + (mats.length > 1 ? '<div class="cheat-bar"><button class="btn btn-sm" data-act="cheat-all">' + (allOpenM ? 'Zwiń wszystkie' : 'Rozwiń wszystkie') + '</button></div>' : '') +
-      '<div class="cheat-list mat-list" data-kat="' + k.id + '">' + mats.map(function (m, i) { return R.material(m, matKey(m, i), isOpenM(m, i), matMatch(q.material, m, i)); }).join('') + '</div>';
+    h += '<ul class="mat-list">' + mats.map(function (m, i) { return R.material(m, matKey(m, i), matMatch(q.material, m, i)); }).join('') + '</ul>';
   }
   if (tab === 'narzedzia' && DB.narzedzia(k.id).length) {
     var tl = DB.narzedzia(k.id);
@@ -694,7 +689,7 @@ App.viewCheats = function (q) {
     .filter(function (s) { return s.list.length; });
   var n = secs.reduce(function (s, x) { return s + x.list.length; }, 0);
   var h = '<div class="crumbs"><a href="#/">Start</a></div><div class="page-head"><div class="grow"><h1>Ściągi</h1>' +
-    '<div class="sub">' + plural(n, 'sciaga') + ' w ' + (secs.length === 1 ? '1 sekcji' : plural(secs.length, 'sekcja')) +
+    '<div class="sub">' + plural(n, 'sciaga') + ' w ' + secs.length + (secs.length === 1 ? ' sekcji' : ' sekcjach') +
     ' · zobacz też <a href="#/icd">ściągę kodów ICD-10</a></div></div></div>';
   if (!n) return h + '<div class="empty">Brak ściąg w bazie.</div>';
   var saved = load(CHEAT_KEY, {}), allOpen = true;
@@ -711,8 +706,7 @@ App.viewCheats = function (q) {
   return h + '<div class="cheat-bar"><button class="btn btn-sm" data-act="cheat-all">' + (allOpen ? 'Zwiń wszystkie' : 'Rozwiń wszystkie') + '</button></div>' + body;
 };
 
-/* spis materiałów dla pacjentów, pogrupowany wg kategorii; bez kategorii → „Pozostałe” (na końcu).
-   Stan rozwinięcia wspólny z zakładką „Materiały dla pacjentów” kategorii (MAT_KEY). */
+/* spis materiałów dla pacjentów, pogrupowany wg kategorii; bez kategorii → „Pozostałe” (na końcu). */
 App.viewMaterials = function (q) {
   q = q || {};
   var secs = DB.kategorie.map(function (k) {
@@ -721,28 +715,22 @@ App.viewMaterials = function (q) {
     .filter(function (s) { return s.list.length; });
   var n = secs.reduce(function (s, x) { return s + x.list.length; }, 0);
   var h = '<div class="crumbs"><a href="#/">Start</a></div><div class="page-head"><div class="grow"><h1>Materiały dla pacjentów</h1>' +
-    '<div class="sub">' + plural(n, 'material') + ' w ' + (secs.length === 1 ? '1 sekcji' : plural(secs.length, 'sekcja')) + ' · do wydruku</div></div></div>';
+    '<div class="sub">' + plural(n, 'material') + ' w ' + secs.length + (secs.length === 1 ? ' sekcji' : ' sekcjach') + ' · PDF do wydruku</div></div></div>';
   if (!n) return h + '<div class="empty">Brak materiałów w bazie.</div>';
-  var saved = load(MAT_KEY, {}), allOpen = true;
-  var body = secs.map(function (s) {
-    var open = saved[s.id] || [];
+  return h + secs.map(function (s) {
     return '<div class="section-title"><h2>' + (s.href ? '<a href="' + s.href + '">' + esc(s.nazwa) + '</a>' : esc(s.nazwa)) + '</h2><span class="line"></span></div>' +
-      '<div class="cheat-list mat-list" data-kat="' + s.id + '">' + s.list.map(function (m, i) {
-        var isTarget = matMatch(q.material, m, i, s.id + '-');
-        var isOpen = open.indexOf(m.tytul) >= 0 || isTarget;
-        if (!isOpen) allOpen = false;
-        return R.material(m, s.id + '-' + matKey(m, i), isOpen, isTarget);
-      }).join('') + '</div>';
+      '<ul class="mat-list">' + s.list.map(function (m, i) {
+        return R.material(m, s.id + '-' + matKey(m, i), matMatch(q.material, m, i, s.id + '-'));
+      }).join('') + '</ul>';
   }).join('');
-  return h + '<div class="cheat-bar"><button class="btn btn-sm" data-act="cheat-all">' + (allOpen ? 'Zwiń wszystkie' : 'Rozwiń wszystkie') + '</button></div>' + body;
 };
 
-/* druk jednego materiału: kopia treści w #print-root, reszta strony ukryta (@media print, body.printing);
-   na czas druku jasny motyw */
-App.printMaterial = function ($card) {
+/* druk z danych materiału – tylko do przygotowania PDF-ów (tools/materialy-pdf.mjs): treść w #print-root,
+   reszta strony ukryta (@media print, body.printing); na czas druku jasny motyw */
+App.printMaterial = function (m) {
   var root = document.documentElement, prevTheme = root.getAttribute('data-theme');
   $('#print-root').remove();
-  $('<div id="print-root"></div>').append($card.find('.mat-doc').first().clone()).appendTo('body');
+  $('<div id="print-root"></div>').append(R.matDoc(m)).appendTo('body');
   // materiał poziomy w Safari (WebKit nie ustawia orientacji z CSS): kartka zostaje pionowa, a treść jest obracana o 90°
   var $doc = $('#print-root > .mat-land');
   if ($doc.length && /^Apple/.test(navigator.vendor || '')) $('#print-root').addClass('rot');
@@ -777,7 +765,7 @@ App.viewTools = function (q) {
   var secs = App.toolSections();
   var n = secs.reduce(function (s, x) { return s + x.list.length; }, 0);
   var h = '<div class="crumbs"><a href="#/">Start</a></div><div class="page-head"><div class="grow"><h1>Narzędzia</h1>' +
-    '<div class="sub">' + plural(n, 'narzedzie') + ' w ' + (secs.length === 1 ? '1 sekcji' : plural(secs.length, 'sekcja')) + ' · kalkulatory i formularze</div></div></div>';
+    '<div class="sub">' + plural(n, 'narzedzie') + ' w ' + secs.length + (secs.length === 1 ? ' sekcji' : ' sekcjach') + ' · kalkulatory i formularze</div></div></div>';
   if (!n) return h + '<div class="empty">Brak narzędzi w bazie.</div>';
   return h + secs.map(function (s) {
     return '<div class="section-title"><h2>' + (s.href ? '<a href="' + s.href + '">' + esc(s.nazwa) + '</a>' : esc(s.nazwa)) + '</h2><span class="line"></span></div>' +
@@ -791,11 +779,12 @@ App.viewProducers = function () {
   var list = DB.producenci.slice().sort(function (a, b) { return a.nazwa.localeCompare(b.nazwa, 'pl'); });
   var h = '<div class="page-head"><div class="grow"><h1>Producenci</h1><div class="sub">Posortowani alfabetycznie.</div></div>' +
     '<button class="btn edit-only" data-act="add-prod">+ Producent</button></div>' + R.tierLegend() +
+    '<div class="filters">' + R.plCheck(App.filters) + '</div>' +
     '<div class="prod-cols">';
   var rows = list.map(function (p) {
     var c = DB.country(p.kraj);
     var n = DB.leki.filter(function (e) { return e.l.producent === p.id; }).length;
-    return '<tr><td><a href="#/producent/' + p.id + '"><b>' + esc(p.nazwa) + '</b></a></td>' +
+    return '<tr' + (App.filters.hlPL && DB.isPolish(p.id) ? ' class="pl"' : '') + '><td><a href="#/producent/' + p.id + '"><b>' + esc(p.nazwa) + '</b></a></td>' +
       '<td class="nowrap">' + DB.flag(p.kraj) + esc(c.nazwa) + R.ueTag(p.kraj) + '</td><td>' + n + '</td>' +
       '<td class="edit-only"><button class="btn btn-sm" data-act="edit-prod" data-pid="' + p.id + '" aria-label="Edytuj producenta">' + icn('edit') + '</button></td></tr>';
   });
@@ -970,6 +959,9 @@ $(function () {
     barColor(next);
   });
   $('#btn-menu').on('click', function () { $('body').toggleClass('nav-open'); });
+  $(document).on('click', function (ev) {
+    if (!$(ev.target).closest('#sidebar, #btn-menu, .nav-fly').length) $('body').removeClass('nav-open');
+  });
   if (IS_MAC) document.documentElement.style.setProperty('--kbd-pad', '66px');
   $('#search').after(App.kbdHint());
   $('#btn-legend').on('click', function () { App.openModal(R.legendModal(), 'modal-legend'); });
@@ -1213,21 +1205,15 @@ $(function () {
   document.addEventListener('toggle', function (ev) {
     var $list = $(ev.target).closest('.cheat-list');
     if (!$(ev.target).is('.cheat-card') || !$list.length) return;
-    var key = $list.hasClass('mat-list') ? MAT_KEY : CHEAT_KEY;
-    var all = load(key, {}), $cards = $list.children('.cheat-card');
+    var all = load(CHEAT_KEY, {}), $cards = $list.children('.cheat-card');
     all[$list.data('kat')] = $cards.filter('[open]').map(function () { return $(this).attr('data-tytul'); }).get();
-    store(key, all);
+    store(CHEAT_KEY, all);
     // w spisie (#/sciagi) list jest kilka – przycisk patrzy na wszystkie
     $('[data-act="cheat-all"]').text($('.cheat-list .cheat-card').not('[open]').length ? 'Rozwiń wszystkie' : 'Zwiń wszystkie');
   }, true);
   $(document).on('click', '[data-act="cheat-all"]', function () {
     var $cards = $('.cheat-list .cheat-card');
     $cards.prop('open', $cards.not('[open]').length > 0);
-  });
-  // materiały: „Drukuj” w nagłówku karty – bez zwijania/rozwijania karty
-  $(document).on('click', '[data-act="mat-print"]', function (ev) {
-    ev.preventDefault(); ev.stopPropagation();
-    App.printMaterial($(this).closest('.mat-card'));
   });
   // znacznik „ściągi” w menu otwiera od razu zakładkę ze ściągami
   $(document).on('click', '.nav-badge', function (ev) {
