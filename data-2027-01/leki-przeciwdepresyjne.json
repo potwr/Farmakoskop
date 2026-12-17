@@ -1,0 +1,1579 @@
+{
+  "id": "leki-przeciwdepresyjne",
+  "nazwa": "Przeciwdepresyjne",
+  "skrot": "Depresja",
+  "grupy": [
+    {
+      "id": "ssri",
+      "nazwa": "Selektywne inhibitory wychwytu zwrotnego serotoniny",
+      "skrot": "SSRI",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Choroby psychiczne lub upośledzenia umysłowe",
+          "tekst": "Choroby psychiczne lub upośledzenia umysłowe",
+          "tagi": [
+            "Choroby psychiczne",
+            "Depresja",
+            "Lęk"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "fluoksetyna",
+          "nazwa": "Fluoksetyna",
+          "dawkowanie": "20 – 60 mg 1 × dz.",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Bioxetin",
+              "producent": "neuraxpharm",
+              "dawki": [
+                "20 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 20,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/1076/characteristic",
+                "tekst": "Dorośli:\nEpizody dużej depresji.\nZaburzenia obsesyjno-kompulsyjne.\nBulimia (żarłoczność psychiczna): Stosowanie produktu Bioxetin jest wskazane jako uzupełnienie psychoterapii w celu ograniczenia częstości ataków bulimii, zwracania spożytych pokarmów lub zażywania środków przeczyszczających..\nDzieci w wieku 8 lat i starsze oraz młodzież:\nEpizod dużej depresji o nasileniu umiarkowanym do ciężkiego, jeśli po 4-6 sesjach pacjent nie odpowiada na psychoterapię. Leki przeciwdepresyjne można zalecać dzieciom i młodzieży z depresją umiarkowaną lub ciężką jedynie łącznie z psychoterapią.",
+                "tytul": "depresja; OCD; bulimia"
+              }
+            },
+            {
+              "nazwa": "Fluoksetyna EGIS",
+              "producent": "egis",
+              "dawki": [
+                "10 mg (-)",
+                "20 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 16,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22595/characteristic",
+                "tekst": "Dorośli\n- Epizody dużej depresji.\n- Zaburzenia obsesyjno-kompulsyjne.\n- Bulimia (żarłoczność psychiczna): fluoksetyna jest wskazana jako uzupełnienie psychoterapii w celu ograniczenia napadów żarłoczności i częstego prowokowania wymiotów.\n**Dzieci i młodzież w wieku 8 lat i powyżej**\nUmiarkowany do ciężkiego epizod dużej depresji, jeżeli depresja nie ustępuje po 4-6 sesjach psychoterapii. U dzieci i młodych osób z depresją o nasileniu od umiarkowanego do ciężkiego leczenie przeciwdepresyjne należy stosować tylko w połączeniu z jednoczesną psychoterapią.",
+                "tytul": "depresja; OCD; bulimia"
+              }
+            },
+            {
+              "nazwa": "Fluoxetin Polpharma",
+              "producent": "polpharma",
+              "dawki": [
+                "20 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 20,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19672/characteristic",
+                "tekst": "Dorośli\n- Epizody dużej depresji.\n- Zaburzenia obsesyjno-kompulsyjne.\n- Bulimia (żarłoczność psychiczna): stosowanie produktu leczniczego jest wskazane jako uzupełnienie psychoterapii w celu zmniejszenia chęci objadania się i zwracania spożytych pokarmów.\nDzieci w wieku 8 lat i starsze oraz młodzież\n- Epizod dużej depresji o nasileniu umiarkowanym do ciężkiego, jeśli po 4-6 sesjach pacjent nie odpowiada na psychoterapię. Leki przeciwdepresyjne powinny być zalecane dzieciom i młodzieży z depresją umiarkowaną lub ciężką jedynie łącznie z psychoterapią.",
+                "tytul": "depresja; OCD; bulimia"
+              }
+            },
+            {
+              "nazwa": "Fluxemed",
+              "producent": "pro-med-cs",
+              "dawki": [
+                "20 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 15,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/21853/characteristic",
+                "tekst": "Dorośli:\nEpizody dużej depresji.\nZaburzenia obsesyjno-kompulsyjne.\nŻarłoczność psychiczna (łac. Bulimia nervosa): fluoksetyna jest wskazana jako leczenie uzupełniające psychoterapii w celu zmniejszenia napadów żarłoczności i częstości stosowania zabiegów przeczyszczających.\nDzieci i młodzież w wieku 8 lat i powyżej:\nEpizody depresji umiarkowane do ciężkich, jeśli objawy depresji nie ustępują po 4-6 sesjach psychoterapii. U dzieci i młodych osób z depresją o nasileniu od umiarkowanego do ciężkiego leczenie przeciwdepresyjne należy stosować tylko w połączeniu z jednoczesną terapią psychologiczną.",
+                "tytul": "depresja; OCD; bulimia"
+              }
+            },
+            {
+              "nazwa": "Seronil",
+              "producent": "orion",
+              "dawki": [
+                "10 mg",
+                "20 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 16,
+                "max": 34
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/6081/characteristic",
+                "tekst": "Dorośli:\n- Epizody dużej depresji.\n- Zaburzenia obsesyjno-kompulsyjne.\n- Bulimia nervosa: Seronil jest wskazany jako uzupełnienie psychoterapii w celu zmniejszenia chęci objadania się i zwracania spożytych pokarmów.\nDzieci w wieku 8 lat i starsze oraz młodzież:\n- Epizod dużej depresji o nasileniu umiarkowanym do ciężkiego, jeśli po 4-6 sesjach pacjent nie odpowiada na psychoterapię. Leki przeciwdepresyjne można zalecać dzieciom i młodzieży z depresją umiarkowaną lub ciężką jedynie łącznie z psychoterapią.",
+                "tytul": "depresja; OCD; bulimia"
+              }
+            }
+          ]
+        },
+        {
+          "id": "sertralina",
+          "nazwa": "Sertralina",
+          "dawkowanie": "50 – 200 mg 1 × dz.",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "ApoSerta",
+              "producent": "aurovitas",
+              "dawki": [
+                "50 mg",
+                "100 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 12,
+                "max": 22
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/37371/characteristic",
+                "tekst": "Sertralina jest wskazana w leczeniu:\n- Epizodów dużej depresji. Zapobieganiu nawrotowi epizodów dużej depresji.\n- Lęku napadowego z towarzyszącą (lub nie) agorafobią.\n- Zaburzeń obsesyjno-kompulsyjnych (ZO-K) u pacjentów dorosłych oraz dzieci i młodzieży w wieku 6-17 lat.\n- Zespołu lęku społecznego.\n- Zespołu stresu pourazowego (ang. Post-Traumatic Stress Disorder, PTSD).",
+                "tytul": "depresja; zapobieganie nawrotom; lęk napadowy; fobia społeczna; OCD; PTSD"
+              }
+            },
+            {
+              "nazwa": "Asentra",
+              "producent": "krka",
+              "dawki": [
+                "50 mg",
+                "100 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 14,
+                "max": 27
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/11057/characteristic",
+                "tekst": "Sertralina jest wskazana w leczeniu:\n- Epizodów dużej depresji. Zapobieganiu nawrotowi epizodów dużej depresji.\n- Lęku napadowego z towarzyszącą (lub nie) agorafobią.\n- Zaburzeń obsesyjno-kompulsyjnych (ZO-K) u pacjentów dorosłych oraz dzieci i młodzieży w wieku 6-17 lat.\n- Zespołu lęku społecznego.\n- Zespołu stresu pourazowego (PTSD)."
+              }
+            },
+            {
+              "nazwa": "Asertin",
+              "producent": "biofarm",
+              "dawki": [
+                "50 mg",
+                "100 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 15,
+                "max": 30
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/13112/characteristic",
+                "tekst": "- Epizody dużej depresji. Zapobieganie nawrotom epizodów dużej depresji.\n- Lęk napadowy z towarzyszącą (lub nie) agorafobią.\n- Zaburzenia obsesyjno-kompulsyjne (ZO-K) u dorosłych i pacjentów pediatrycznych w wieku 6-17 lat.\n- Zespół lęku społecznego.\n- Zespół lęku pourazowego, tzw. post-traumatic stress disorder (PTSD)."
+              }
+            },
+            {
+              "nazwa": "Miravil",
+              "producent": "orion",
+              "dawki": [
+                "50 mg",
+                "100 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 14,
+                "max": 26
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/23266/characteristic",
+                "tekst": "Sertralina jest wskazana w leczeniu:\n- epizodów ciężkiej depresji. Zapobieganiu nawrotowi epizodów ciężkiej depresji.\n- zaburzeń lękowych z napadami lęku (lęk paniczny) z agorafobią lub bez agorafobii\n- zaburzeń obsesyjno-kompulsyjnych (ZO-K) u dorosłych i pacjentów pediatrycznych w wieku 6-17 lat\n- fobii społecznej\n- zaburzeń stresowych pourazowych tzw. post-traumatic stress disorder (PTSD).",
+                "tytul": "depresja; zapobieganie nawrotom; fobia społeczna; PTSD"
+              }
+            },
+            {
+              "nazwa": "Sertagen",
+              "producent": "viatris",
+              "dawki": [
+                "50 mg",
+                "100 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 12,
+                "max": 23
+              },
+              "uwagi": "50 mg bez refundacji",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/17595/characteristic",
+                "tekst": "Sertralina jest wskazana w leczeniu:\nEpizodów dużej depresji. Zapobieganiu nawrotowi epizodów dużej depresji.\nLęku napadowego z towarzyszącą (lub nie) agorafobią.\nZaburzeń obsesyjno-kompulsywnych (ZO-K) u dorosłych oraz dzieci i młodzieży w wieku 6-17 lat.\nZespołu lęku społecznego.\nZespołu lęku pourazowego, tzw. Post-traumatic stress disorder (PTSD).",
+                "tytul": "depresja; zapobieganie nawrotom; lęk napadowy; fobia społeczna; OCD; PTSD"
+              }
+            },
+            {
+              "nazwa": "Sertranorm",
+              "producent": "pharma",
+              "dawki": [
+                "50 mg",
+                "100 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 14,
+                "max": 26
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19908/characteristic",
+                "tekst": "Sertralina jest wskazana w leczeniu:\n- epizodów dużej depresji; zapobieganiu nawrotowi epizodów dużej depresji\n- lęku napadowego z towarzyszącą agorafobią lub bez agorafobii\n- zaburzeń obsesyjno-kompulsyjnych (ZO-K) u dorosłych i pacjentów pediatrycznych w wieku 6-17 lat\n- zespołu lęku społecznego\n- zespołu lęku pourazowego, tzw. post-traumatic stress disorder (PTSD)",
+                "tytul": "depresja; zapobieganie nawrotom; lęk napadowy; fobia społeczna; PTSD"
+              }
+            },
+            {
+              "nazwa": "Setaloft",
+              "producent": "actavis",
+              "dawki": [
+                "50 mg",
+                "100 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 14,
+                "max": 28
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/15990/characteristic",
+                "tekst": "Sertralina jest wskazana w leczeniu następujących chorób:\nDuże epizody depresyjne. Zapobieganie nawrotom dużych epizodów depresyjnych.\nZaburzenie lękowe z napadami lęku z agorafobią lub bez agorafobii.\nZaburzenie obsesyjno-kompulsyjne (ZO-K) u pacjentów dorosłych i pacjentów pediatrycznych w wieku od 6 do 17 lat.\nFobia społeczna.\nZaburzenie stresowe pourazowe (PTSD, ang. post traumatic stress disorder).",
+                "tytul": "depresja; zapobieganie nawrotom; fobia społeczna; PTSD"
+              }
+            },
+            {
+              "nazwa": "Zoloft",
+              "producent": "viatris",
+              "dawki": [
+                "50 mg",
+                "100 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 18,
+                "max": 32
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/7971/characteristic",
+                "tekst": "Sertralina jest wskazana w leczeniu:\n- Epizodów dużej depresji. Zapobieganiu nawrotowi epizodów dużej depresji.\n- Lęku napadowego z towarzyszącą (lub nie) agorafobią.\n- Zaburzeń obsesyjno-kompulsyjnych (ZO-K) u pacjentów dorosłych oraz dzieci i młodzieży w wieku 6-17 lat.\n- Zespołu lęku społecznego.\n- Zespołu lęku pourazowego, tzw. post-traumatic stress disorder (PTSD).",
+                "tytul": "depresja; zapobieganie nawrotom; lęk napadowy; fobia społeczna; OCD; PTSD"
+              }
+            },
+            {
+              "nazwa": "Zotral",
+              "producent": "polpharma",
+              "dawki": [
+                "50 mg",
+                "100 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 19,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/13108/characteristic",
+                "tekst": "Sertralina jest wskazana w leczeniu:\n- Epizodów dużej depresji. Zapobieganiu nawrotowi epizodów dużej depresji.\n- Lęku napadowego z towarzyszącą (lub nie) agorafobią.\n- Zaburzeń obsesyjno-kompulsyjnych (ZO-K) u dorosłych i pacjentów pediatrycznych w wieku 6-17 lat.\n- Zespołu lęku społecznego.\n- Zespołu lęku pourazowego, tzw. post-traumatic stress disorder (PTSD).",
+                "tytul": "depresja; zapobieganie nawrotom; lęk napadowy; fobia społeczna; OCD; PTSD"
+              }
+            }
+          ]
+        },
+        {
+          "id": "citalopram",
+          "nazwa": "Citalopram",
+          "dawkowanie": "20 – 40 mg 1 × dz.",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Aurex",
+              "producent": "sandoz",
+              "dawki": [
+                "20 mg",
+                "40 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 48,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12250/characteristic",
+                "tekst": "- Leczenie depresji oraz zapobieganie nawrotom zaburzeń depresyjnych.\n- Leczenie zespołu lęku napadowego z agorafobią lub bez agorafobii."
+              }
+            },
+            {
+              "nazwa": "Citabax",
+              "producent": "ranbaxy",
+              "dawki": [
+                "10 mg",
+                "20 mg",
+                "40 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 18,
+                "max": 34
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12866/characteristic",
+                "tekst": "Leczenie zaburzeń depresyjnych oraz zespołu lęku napadowego z agorafobią lub bez agorafobii."
+              }
+            },
+            {
+              "nazwa": "Cital",
+              "producent": "neuraxpharm",
+              "dawki": [
+                "20 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 33,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10382/characteristic",
+                "tekst": "Leczenie depresji i profilaktyka nawrotów zaburzeń depresyjnych nawracających.\nZaburzenie lękowe z napadami lęku z agorafobią lub bez agorafobii."
+              }
+            },
+            {
+              "nazwa": "Citaxin",
+              "producent": "bausch",
+              "dawki": [
+                "20 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 34,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22258/characteristic",
+                "tekst": "Leczenie depresji i profilaktyka nawrotów zaburzeń depresyjnych nawracających.\nZaburzenie lękowe z napadami lęku z agorafobią lub bez agorafobii."
+              }
+            }
+          ]
+        },
+        {
+          "id": "escitalopram",
+          "nazwa": "Escitalopram",
+          "dawkowanie": "10 – 20 mg 1 × dz.",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Aciprex",
+              "producent": "biofarm",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 25,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22155/characteristic",
+                "tekst": "Leczenie dużych epizodów depresji.\nLeczenie zaburzeń lęku napadowego (lęku panicznego) z agorafobią lub bez agorafobii.\nLeczenie fobii społecznej.\nLeczenie zaburzenia lękowego uogólnionego.\nLeczenie zaburzeń obsesyjno-kompulsyjnych."
+              }
+            },
+            {
+              "nazwa": "Depralin",
+              "producent": "polpharma",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 39,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/21928/characteristic",
+                "tekst": "Leczenie dużych epizodów depresji.\nLeczenie zaburzeń lękowych z napadami lęku (lęk paniczny) z agorafobią lub bez agorafobii.\nLeczenie społecznego zaburzenia lękowego (fobii społecznej).\nLeczenie uogólnionego zaburzenia lękowego.\nLeczenie zaburzenia obsesyjno - kompulsyjnego."
+              }
+            },
+            {
+              "nazwa": "Depralin ODT",
+              "producent": "polpharma",
+              "dawki": [
+                "5 ustnej",
+                "10 ustnej",
+                "20 mg ulegające rozpadowi w j. ustnej"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 58,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/30365/characteristic",
+                "tekst": "Leczenie dużych epizodów depresji.\nLeczenie zaburzeń lękowych z napadami lęku (lęk paniczny) z agorafobią lub bez agorafobii.\nLeczenie społecznego zaburzenia lękowego (fobii społecznej).\nLeczenie uogólnionego zaburzenia lękowego.\nLeczenie zaburzenia obsesyjno - kompulsyjnego."
+              }
+            },
+            {
+              "nazwa": "Elicea",
+              "producent": "krka",
+              "dawki": [
+                "5 mg",
+                "10 mg",
+                "20 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 24,
+                "max": 84
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/21958/characteristic",
+                "tekst": "**Leczenie epizodów dużej depresji**\nLeczenie zaburzenia lękowego z napadami lęku (lęk paniczny) z agorafobią lub bez agorafobii Leczenie fobii społecznej Leczenie zaburzenia lękowego uogólnionego Leczenie zaburzenia obsesyjno-kompulsyjnego"
+              }
+            },
+            {
+              "nazwa": "Escipram",
+              "producent": "g-l-pharma",
+              "dawki": [
+                "10 mg",
+                "15 mg",
+                "20 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 24,
+                "max": 41
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/17869/characteristic",
+                "tekst": "Leczenie epizodów ciężkiej depresji.\nLeczenie lęku napadowego z agorafobią lub bez agorafobii.\nLeczenie fobii społecznej.\nLeczenie zaburzenia lękowego uogólnionego.\nLeczenie zaburzenia obsesyjno-kompulsyjnego."
+              }
+            },
+            {
+              "nazwa": "Escitil",
+              "producent": "egis",
+              "dawki": [
+                "10 mg",
+                "20 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 28,
+                "max": 60
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/21781/characteristic",
+                "tekst": "Leczenie epizodów dużej depresji.\nLeczenie zaburzeń lęku panicznego z agorafobią lub bez agorafobii.\nLeczenie społecznego zaburzenia lękowego (fobii społecznej).\n**Leczenie uogólnionego zaburzenia lękowego**\nLeczenie zaburzenia obsesyjno-kompulsyjnego."
+              }
+            },
+            {
+              "nazwa": "Mozarin",
+              "producent": "adamed",
+              "dawki": [
+                "10 mg",
+                "15 mg",
+                "20 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 28,
+                "max": 48
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/21681/characteristic",
+                "tekst": "Leczenie dużych epizodów depresji.\nLeczenie zaburzeń lęku napadowego (lęku panicznego) z agorafobią lub bez agorafobii.\nLeczenie zespołu lęku społecznego (fobii społecznej).\nLeczenie zaburzeń obsesyjno-kompulsyjnych."
+              }
+            },
+            {
+              "nazwa": "Mozarin Swift",
+              "producent": "adamed",
+              "dawki": [
+                "10 mg tabl. ulegające rozpadowi w j. ustnej"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 30,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/30559/characteristic",
+                "tekst": "Leczenie ciężkich epizodów depresyjnych.\nLeczenie zaburzenia lękowego z napadami lęku z agorafobią lub bez agorafobii.\nLeczenie zaburzenia lęku społecznego (fobii społecznej).\nLeczenie zaburzenia lękowego uogólnionego.\nLeczenie zaburzenia obsesyjno-kompulsyjnego."
+              }
+            },
+            {
+              "nazwa": "Nexpram",
+              "producent": "lek-am",
+              "dawki": [
+                "10 mg",
+                "20 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 24,
+                "max": 39
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/23991/characteristic",
+                "tekst": "Leczenie dużych epizodów depresyjnych.\nLeczenie zespołu lęku napadowego z agorafobią lub bez agorafobii.\nLeczenie zespołu lęku społecznego (fobii społecznej).\nLeczenie zaburzenia lękowego uogólnionego.\nLeczenie zaburzeń obsesyjno-kompulsyjnych."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "snri",
+      "nazwa": "Inhibitory wychwytu zwrotnego serotoniny i noradrenaliny",
+      "skrot": "SNRI",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Depresja u dorosłych (F32, F33)",
+          "tekst": "Leczenie epizodu depresyjnego lub zaburzeń depresyjnych nawracających u dorosłych (ICD-10 F32, F33)",
+          "tagi": [
+            "Depresja"
+          ]
+        },
+        {
+          "nr": 2,
+          "etykieta": "Choroby psychiczne lub upośledzenia umysłowe",
+          "tekst": "Choroby psychiczne lub upośledzenia umysłowe",
+          "tagi": [
+            "Choroby psychiczne",
+            "Depresja"
+          ]
+        },
+        {
+          "nr": 3,
+          "etykieta": "Bólowa polineuropatia cukrzycowa",
+          "tekst": "Bólowa polineuropatia cukrzycowa",
+          "tagi": [
+            "Ból neuropatyczny"
+          ],
+          "pozaChPL": true
+        },
+        {
+          "nr": 4,
+          "etykieta": "Neuralgia / neuropatia twarzy",
+          "tekst": "Neuralgia lub neuropatia w obrębie twarzy",
+          "tagi": [
+            "Ból neuropatyczny"
+          ],
+          "pozaChPL": true
+        }
+      ],
+      "substancje": [
+        {
+          "id": "duloksetyna",
+          "nazwa": "Duloksetyna",
+          "dawkowanie": "Zaburzenia depresyjne:\n60 – 120 mg  1 × dz.\nZaburzenia lękowe uogólnione:\n30 – 60 mg  1 × dz.\nBól neuropatyczny:\n60 – 120 mg  1 × dz.",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Depratal",
+              "producent": "adamed",
+              "dawki": [
+                "30 mg",
+                "60 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 21,
+                "max": 41
+              },
+              "seniorUwaga": "S nie obejmuje opakowania 30 mg, 28 szt.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/36470/characteristic",
+                "tekst": "Leczenie dużych zaburzeń depresyjnych.\nLeczenie bólu w obwodowej neuropatii cukrzycowej.\nLeczenie zaburzeń lękowych uogólnionych.\nProdukt leczniczy Depratal jest wskazany do stosowania u dorosłych.\nDodatkowe informacje, patrz punkt 5.1."
+              }
+            },
+            {
+              "nazwa": "Dulofor",
+              "producent": "polpharma",
+              "dawki": [
+                "30 mg",
+                "60 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 16,
+                "max": 29
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/32843/characteristic",
+                "tekst": "Leczenie dużych zaburzeń depresyjnych.\nLeczenie bólu w obwodowej neuropatii cukrzycowej.\nLeczenie zaburzeń lękowych uogólnionych.\nProdukt leczniczy Dulofor jest wskazany do stosowania u dorosłych.\nDodatkowe informacje, patrz punkt 5.1."
+              }
+            },
+            {
+              "nazwa": "Dulsevia",
+              "producent": "krka",
+              "dawki": [
+                "30 mg",
+                "60 mg",
+                "90 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 16,
+                "max": 45
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/34117/characteristic",
+                "tekst": "Leczenie dużych zaburzeń depresyjnych.\nLeczenie bólu w obwodowej neuropatii cukrzycowej.\nLeczenie zaburzeń lękowych uogólnionych.\nProdukt leczniczy Dulsevia jest wskazany do stosowania u dorosłych.\nDodatkowe informacje, patrz punkt 5.1."
+              }
+            },
+            {
+              "nazwa": "Dulxetenon",
+              "producent": "neuraxpharm",
+              "dawki": [
+                "30 mg",
+                "60 mg",
+                "90 mg",
+                "120 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 15,
+                "max": 53
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/40614/characteristic",
+                "tekst": "Leczenie dużych zaburzeń depresyjnych.\nLeczenie bólu w obwodowej neuropatii cukrzycowej.\nLeczenie zaburzeń lękowych uogólnionych.\nProdukt leczniczy Dulxetenon jest wskazany do stosowania u dorosłych.\nDodatkowe informacje, patrz punkt 5.1."
+              }
+            },
+            {
+              "nazwa": "Dutilox",
+              "producent": "farmak",
+              "dawki": [
+                "30 mg",
+                "60 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 17,
+                "max": 31
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/34354/characteristic",
+                "tekst": "Leczenie dużych zaburzeń depresyjnych.\nLeczenie bólu w obwodowej neuropatii cukrzycowej.\nLeczenie zaburzeń lękowych uogólnionych.\nProdukt leczniczy Dutilox jest wskazany do stosowania u dorosłych.\nDodatkowe informacje, patrz punkt 5.1."
+              }
+            }
+          ]
+        },
+        {
+          "id": "wenlafaksyna",
+          "nazwa": "Wenlafaksyna",
+          "dawkowanie": "Zaburzenia depresyjne:\n75 – 375 mg  1 × dz.\n\nZaburzenia lękowe uogólnione:\n75 – 225 mg  1 × dz.",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Alventa",
+              "producent": "krka",
+              "dawki": [
+                "37,5 mg",
+                "75 mg",
+                "150 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    2,
+                    3,
+                    4
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 12,
+                "max": 42
+              },
+              "seniorUwaga": "S tylko dla opakowania 75 mg, 60 szt.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/17620/characteristic",
+                "tekst": "Leczenie epizodów dużej depresji.\nZapobieganie nawrotom epizodów dużej depresji.\nLeczenie uogólnionych zaburzeń lękowych.\nLeczenie fobii społecznej.\nLeczenie lęku napadowego z lub bez towarzyszącej agorafobii."
+              }
+            },
+            {
+              "nazwa": "Axyven",
+              "producent": "exeltis",
+              "dawki": [
+                "37,5 mg",
+                "75 mg",
+                "150 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    2,
+                    3,
+                    4
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 13,
+                "max": 46
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19025/characteristic",
+                "tekst": "Leczenie epizodów dużej depresji.\nZapobieganie nawrotom epizodów dużej depresji.\nLeczenie uogólnionych zaburzeń lękowych.\nLeczenie fobii społecznej.\nLeczenie napadów paniki z agorafobią lub bez agorafobii."
+              }
+            },
+            {
+              "nazwa": "Efectin",
+              "producent": "viatris",
+              "dawki": [
+                "37,5 mg",
+                "75 mg",
+                "150 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    2,
+                    3,
+                    4
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": {
+                "min": 25,
+                "max": 44
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/9490/characteristic",
+                "tekst": "Leczenie epizodów dużej depresji.\nZapobieganie nawrotom epizodów dużej depresji.\nLeczenie uogólnionych zaburzeń lękowych.\nLeczenie fobii społecznej.\nLeczenie lęku napadowego z lub bez towarzyszącej agorafobii."
+              }
+            },
+            {
+              "nazwa": "Faxolet",
+              "producent": "adamed",
+              "dawki": [
+                "37,5 mg",
+                "75 mg",
+                "150 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    2,
+                    3,
+                    4
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": {
+                "min": 13,
+                "max": 46
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/20739/characteristic",
+                "tekst": "Leczenie epizodów dużej depresji. (ICD-10 „Umiarkowane do ciężkich epizodów depresyjnych”) Zapobieganie nawrotom epizodów dużej depresji.\nLeczenie uogólnionych zaburzeń lękowych.\nLeczenie zaburzeń lękowych o charakterze fobii społecznej.\nLeczenie lęku napadowego z lub bez towarzyszącej agorafobii."
+              }
+            },
+            {
+              "nazwa": "Oriven",
+              "producent": "orion",
+              "dawki": [
+                "37,5 mg",
+                "75 mg",
+                "150 mg",
+                "225 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    2,
+                    3,
+                    4
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": {
+                "min": 10,
+                "max": 37
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/15896/characteristic",
+                "tekst": "Oriven jest wskazany w:\n- leczeniu epizodów dużej depresji.\n- zapobieganiu nawrotom epizodów dużej depresji.\n- leczeniu zaburzenia lękowego uogólnionego.\n- leczeniu fobii społecznej.\n- leczeniu zaburzenia lękowego z napadami lęku, z agorafobią lub bez agorafobii."
+              }
+            },
+            {
+              "nazwa": "Prefaxine",
+              "producent": "polpharma",
+              "dawki": [
+                "37,5 mg",
+                "75 mg",
+                "150 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    2,
+                    3,
+                    4
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": {
+                "min": 14,
+                "max": 50
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/21543/characteristic",
+                "tekst": "Leczenie epizodów dużej depresji.\nZapobieganie nawrotom epizodów dużej depresji.\nLeczenie fobii społecznej.\nLeczenie uogólnionych zaburzeń lękowych.\nLeczenie lęku napadowego z lub bez towarzyszącej agorafobii."
+              }
+            },
+            {
+              "nazwa": "Symfaxin",
+              "producent": "farmak",
+              "dawki": [
+                "37,5 mg",
+                "75 mg",
+                "150 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    2,
+                    3,
+                    4
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": {
+                "min": 10,
+                "max": 32
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/30511/characteristic",
+                "tekst": "Leczenie epizodów dużej depresji.\nZapobieganie nawrotom epizodów dużej depresji.\nLeczenie uogólnionych zaburzeń lękowych.\nLeczenie fobii społecznej.\nLeczenie lęku napadowego, z agorafobią lub bez towarzyszącej agorafobii."
+              }
+            },
+            {
+              "nazwa": "Velaxin",
+              "producent": "proterapia",
+              "dawki": [
+                "37,5 mg",
+                "75 mg",
+                "150 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    2,
+                    3,
+                    4
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": {
+                "min": 12,
+                "max": 45
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/17773/characteristic",
+                "tekst": "Leczenie epizodów dużej depresji.\nZapobieganie nawrotom epizodów dużej depresji.\nLeczenie uogólnionych zaburzeń lękowych.\nLeczenie fobii społecznej.\nLeczenie lęku napadowego z lub bez towarzyszącej agorafobii."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nri",
+      "nazwa": "Inhibitory wychwytu zwrotnego noradrenaliny",
+      "skrot": "NRI",
+      "typ": "mono",
+      "wskazania": [],
+      "substancje": [
+        {
+          "id": "reboksetyna",
+          "nazwa": "Reboksetyna",
+          "dawkowanie": "4 mg  2 × dz.",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Edronax",
+              "producent": "pfizer",
+              "dawki": [
+                "4 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 29,
+                "max": 40
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/9832/characteristic",
+                "tekst": "Reboksetyna jest wskazana w intensywnym leczeniu depresji (w tym ciężkiej postaci) oraz w leczeniu podtrzymującym u pacjentów, którzy dobrze zareagowali na leczenie początkowe."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sari",
+      "nazwa": "Antagoniści 5-HT2 i inhibitory wychwytu zwrotnego serotoniny",
+      "skrot": "SARI",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Choroby psychiczne lub upośledzenia umysłowe",
+          "tekst": "Choroby psychiczne lub upośledzenia umysłowe",
+          "tagi": [
+            "Choroby psychiczne",
+            "Depresja"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "trazodon",
+          "nazwa": "Trazodon",
+          "dawkowanie": "75 – 150 mg  1 × dz.\nprzed snem",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Trazodone Neuraxpharm",
+              "producent": "neuraxpharm",
+              "dawki": [
+                "50 mg",
+                "100 mg",
+                "150 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 24,
+                "max": 46
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/37572/characteristic",
+                "tekst": "Epizod ciężkiej depresji u dorosłych."
+              }
+            },
+            {
+              "nazwa": "Trittico CR",
+              "producent": "angelini",
+              "dawki": [
+                "75 mg",
+                "150 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 19,
+              "seniorUwaga": "S tylko dla opakowania 75 mg, 30 szt.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10620/characteristic",
+                "tekst": "Zaburzenia depresyjne o różnej etiologii, w tym depresja przebiegająca z lękiem."
+              }
+            },
+            {
+              "nazwa": "Trittico XR",
+              "producent": "angelini",
+              "dawki": [
+                "150 mg",
+                "300 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": {
+                "min": 35,
+                "max": 65
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/30625/characteristic",
+                "tekst": "Zaburzenia depresyjne o różnej etiologii, w tym depresja przebiegająca z lękiem."
+              }
+            }
+          ],
+          "dawkowanieUwaga": "Do 300 mg w 2 dawkach podzielonych"
+        }
+      ]
+    },
+    {
+      "id": "ndri",
+      "nazwa": "Inhibitory wychwytu zwrotnego noradrenaliny i dopaminy",
+      "skrot": "NDRI",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Depresja u dorosłych (F32, F33)",
+          "tekst": "Leczenie epizodu depresyjnego lub zaburzeń depresyjnych nawracających u dorosłych (F32, F33)",
+          "tagi": [
+            "Depresja"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "bupropion",
+          "nazwa": "Bupropion",
+          "dawkowanie": "150 – 300 mg  1 × dz.",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Bucidar",
+              "producent": "ranbaxy",
+              "dawki": [
+                "150 mg",
+                "300 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": {
+                "min": 26,
+                "max": 50
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/48903/characteristic",
+                "tekst": "Produkt leczniczy Bucidar jest wskazany w leczeniu epizodów dużej depresji."
+              }
+            },
+            {
+              "nazwa": "Bupropion Neuraxpharm",
+              "producent": "neuraxpharm",
+              "dawki": [
+                "150 mg",
+                "300 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": {
+                "min": 39,
+                "max": 64
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43808/characteristic",
+                "tekst": "Bupropion Neuraxpharm jest wskazany w leczeniu dużych epizodów depresji."
+              }
+            },
+            {
+              "nazwa": "Oribion",
+              "producent": "orion",
+              "dawki": [
+                "150 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": 26,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/34536/characteristic",
+                "tekst": "Oribion jest wskazany w leczeniu ciężkich epizodów depresji."
+              }
+            },
+            {
+              "nazwa": "Welbox",
+              "producent": "pharma",
+              "dawki": [
+                "150 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": 26,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/41192/characteristic",
+                "tekst": "Welbox jest wskazany w leczeniu dużych epizodów depresji."
+              }
+            },
+            {
+              "nazwa": "Wellbutrin XR",
+              "producent": "gsk",
+              "dawki": [
+                "150 mg",
+                "300 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 96,
+                "max": 183
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/17524/characteristic",
+                "tekst": "Wellbutrin XR jest wskazany w leczeniu epizodów dużej depresji."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nassa",
+      "nazwa": "Noradrenergiczne i specyficznie serotoninergiczne leki przeciwdepresyjne",
+      "skrot": "NaSSA",
+      "typ": "mono",
+      "wskazania": [],
+      "substancje": [
+        {
+          "id": "mirtazapina",
+          "nazwa": "Mirtazapina",
+          "dawkowanie": "15 – 45 mg  1 × dz.",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Mirtagen",
+              "producent": "viatris",
+              "dawki": [
+                "15 mg",
+                "30 mg",
+                "45 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 37,
+                "max": 54
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/18036/characteristic",
+                "tekst": "Leczenie epizodów dużej depresji u dorosłych."
+              }
+            },
+            {
+              "nazwa": "Mirtor",
+              "producent": "orion",
+              "dawki": [
+                "15 mg",
+                "30 mg",
+                "45 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 49,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/17335/characteristic",
+                "tekst": "Mirtor jest wskazany do stosowania u dorosłych w leczeniu epizodów dużej depresji."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "nazwa": "Antagoniści receptora α2",
+      "skrot": "α2",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Choroby psychiczne lub upośledzenia umysłowe",
+          "tekst": "Choroby psychiczne lub upośledzenia umysłowe",
+          "tagi": [
+            "Choroby psychiczne",
+            "Depresja"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "mianseryna",
+          "nazwa": "Mianseryna",
+          "dawkowanie": "30 – 90 mg  1 × dz.",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Deprexolet",
+              "producent": "adamed",
+              "dawki": [
+                "10 mg",
+                "30 mg",
+                "60 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 10,
+                "max": 50
+              },
+              "seniorUwaga": "S nie obejmuje opakowania 10 mg, 90 szt.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/13293/characteristic",
+                "tekst": "Leczenie zespołu depresyjnego."
+              }
+            },
+            {
+              "nazwa": "Miansec",
+              "producent": "pharmaswiss",
+              "dawki": [
+                "10 mg",
+                "30 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 10,
+                "max": 28
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8442/characteristic",
+                "tekst": "Objawy depresyjne o różnym podłożu, w których wskazane jest leczenie farmakologiczne."
+              }
+            },
+            {
+              "nazwa": "Miansegen",
+              "producent": "viatris",
+              "dawki": [
+                "10 mg",
+                "30 mg",
+                "60 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 12,
+                "max": 50
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10263/characteristic",
+                "tekst": "Miansegen jest wskazany w leczeniu objawów zaburzeń depresyjnych."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tlpd",
+      "nazwa": "Trójpierścieniowe leki przeciwdepresyjne",
+      "skrot": "TLPD",
+      "typ": "mono",
+      "wskazania": [],
+      "substancje": [
+        {
+          "id": "amitryptylina",
+          "nazwa": "Amitryptylina",
+          "dawkowanie": "Zaburzenia depresyjne:\n50 – 100 mg  1 × dz.\nna noc\nZesp. jelita drażliwego:\n10 – 30 mg  1 × dz. na noc",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Amitryptylinum VP",
+              "producent": "bausch",
+              "dawki": [
+                "10 mg",
+                "25 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 21,
+                "max": 29
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12223/characteristic",
+                "tekst": "Produkt leczniczy Amitriptylinum VP jest wskazany do stosowania:\n- w leczeniu dużych zaburzeń depresyjnych u dorosłych\n- w leczeniu bólu neuropatycznego u dorosłych\n- w profilaktyce przewlekłych napięciowych bólów głowy (NBG) u dorosłych\n- w profilaktycznym leczeniu migreny u dorosłych\n- w leczeniu moczenia nocnego u dzieci w wieku 6 lat i starszych w przypadku wykluczenia patologii organicznej, takiej jak rozszczep kręgosłupa, i wobec braku odpowiedzi na inne terapie niefarmakologiczne i farmakologiczne, w tym leki przeciwskurczowe oraz wazopresynę i produkty powiązane. Niniejszy produkt leczniczy może przepisywać tylko lekarz dysponujący doświadczeniem w zakresie leczenia przetrwałej enurezy.",
+                "tytul": "depresja; ból neuropatyczny; profilaktyka migreny; moczenie nocne"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sms",
+      "nazwa": "Inhibitory wychwytu zwrotnego serotoniny i modulatory receptorów serotoninowych",
+      "skrot": "SMS",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Duża depresja po nieskutecznym SSRI/SNRI",
+          "tekst": "Leczenie dużych epizodów depresyjnych u dorosłych, u których w leczeniu bieżącego epizodu nie uzyskano poprawy mimo zastosowania leku z grupy SSRI lub z grupy SNRI",
+          "tagi": [
+            "Depresja"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "wortioksetyna",
+          "nazwa": "Wortioksetyna",
+          "dawkowanie": "10 – 20 mg  1 × dz.",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Brintellix",
+              "producent": "lundbeck",
+              "dawki": [
+                "5 mg",
+                "10 mg",
+                "20 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 79,
+                "max": 132
+              },
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/brintellix-epar-product-information_pl.pdf",
+                "tekst": "Produkt leczniczy Brintellix jest wskazany w leczeniu dużych epizodów depresyjnych u dorosłych."
+              }
+            }
+          ],
+          "dawkowanieUwaga": "Przy dobrej odpowiedzi można zmniejszyć do 5 mg 1 × dz."
+        }
+      ]
+    }
+  ],
+  "sciagi": [],
+  "narzedzia": [
+    {
+      "id": "zmiana-leczenia",
+      "tytul": "Zmiana leczenia przeciwdepresyjnego",
+      "opis": "Schemat zamiany jednego leku przeciwdepresyjnego na drugi albo odstawienia, dzień po dniu",
+      "zrodlo": "psychiatrienet.nl, tabela Switching Antidepressants, grudzień 2026 r."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "tagi": [
+    "Nadciśnienie tętnicze",
+    "Niewydolność serca",
+    "Choroba niedokrwienna serca",
+    "Migotanie przedsionków",
+    "Żylna choroba zakrzepowo-zatorowa",
+    "Cukrzyca",
+    "Otyłość",
+    "Niewydolność nerek",
+    "Dyslipidemia",
+    "Prewencja sercowo-naczyniowa",
+    "Depresja",
+    "Lęk",
+    "Choroby psychiczne",
+    "Ból neuropatyczny",
+    "Zakażenia",
+    "Insulinooporność",
+    "Półpasiec",
+    "Pneumokoki",
+    "Zakażenia RSV",
+    "Ciąża",
+    "Szczepienia",
+    "Alloplastyka",
+    "Astma",
+    "POChP",
+    "Alergia",
+    "Choroba refluksowa",
+    "Zakażenia grzybicze",
+    "Zakażenia wirusowe",
+    "Niedokrwistość",
+    "Choroby skóry",
+    "Choroby reumatyczne",
+    "Choroba zwyrodnieniowa stawów",
+    "Ból ostry",
+    "Ból nowotworowy"
+  ],
+  "tagiSkroty": {
+    "Nadciśnienie tętnicze": "NT",
+    "Niewydolność serca": "HF",
+    "Choroba niedokrwienna serca": "ChNS",
+    "Migotanie przedsionków": "AF",
+    "Żylna choroba zakrzepowo-zatorowa": "ŻChZZ",
+    "Niewydolność nerek": "PChN",
+    "Prewencja sercowo-naczyniowa": "Prewencja SN",
+    "Choroba tętnic obwodowych": "PAD",
+    "Zakażenia RSV": "RSV"
+  },
+  "obwieszczenie": {
+    "od": "01/01/2027",
+    "href": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-16-grudnia-2026-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-stycznia-2027-r"
+  }
+}

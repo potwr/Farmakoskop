@@ -960,10 +960,10 @@ Editor.exportDialog = function () {
   if (!files.length) {
     h += '<p class="muted">Brak zmian do wyeksportowania. Włącz tryb Edycji, aby dodawać i zmieniać dane.</p>';
   } else {
-    h += '<p class="small">Zmiany są na razie zapisane tylko w tej przeglądarce. Aby trafiły do bazy: pobierz lub skopiuj każdy plik i podmień go w katalogu <code>data/</code>, a potem zrób commit i push (GitHub Pages opublikuje zmiany). Po podmianie i odświeżeniu strony szkic zniknie automatycznie.</p>';
+    h += '<p class="small">Zmiany są na razie zapisane tylko w tej przeglądarce. Aby trafiły do bazy: pobierz lub skopiuj każdy plik i podmień go w katalogu <code>' + esc(DB.dir) + '/</code>, a potem zrób commit i push (GitHub Pages opublikuje zmiany). Po podmianie i odświeżeniu strony szkic zniknie automatycznie.</p>';
     files.forEach(function (f) {
       var txt = DB.serialize(f);
-      h += '<div class="export-file"><span class="name">data/' + esc(f) + '</span><span class="grow small muted">' + Math.round(txt.length / 1024) + ' KB</span>' +
+      h += '<div class="export-file"><span class="name">' + esc(DB.dir) + '/' + esc(f) + '</span><span class="grow small muted">' + Math.round(txt.length / 1024) + ' KB</span>' +
         '<button class="btn btn-sm" data-act="exp-copy" data-file="' + esc(f) + '">Kopiuj</button>' +
         '<button class="btn btn-sm btn-primary" data-act="exp-dl" data-file="' + esc(f) + '">Pobierz</button>' +
         '<button class="btn btn-sm" data-act="exp-show" data-file="' + esc(f) + '">Pokaż</button></div>';

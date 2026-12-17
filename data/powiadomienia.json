@@ -1,5 +1,25 @@
 [
   {
+    "typ": "Aktualizacja danych",
+    "tytul": "Baza zaktualizowana do listy refundacyjnej od 1 stycznia 2027 r.",
+    "data": "2027-01-01T00:00:00+01:00",
+    "opis": "Leki, refundacje i&nbsp;wskazania refundacyjne zostały zaktualizowane zgodnie z&nbsp;obwieszczeniem Ministra Zdrowia obowiązującym od&nbsp;1&nbsp;stycznia 2027&nbsp;r.",
+    "link": {
+      "href": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-16-grudnia-2026-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-stycznia-2027-r",
+      "tekst": "Obwieszczenie Ministra Zdrowia"
+    }
+  },
+  {
+    "typ": "Aktualizacja danych",
+    "tytul": "Nowa lista refundacyjna od 1 stycznia 2027 r.",
+    "data": "2026-12-17T22:30:00+01:00",
+    "opis": "Opublikowano obwieszczenie Ministra Zdrowia z&nbsp;16&nbsp;grudnia 2026&nbsp;r. Farmakoskop jest już przygotowany na&nbsp;nową listę refundacyjną obowiązującą od&nbsp;1&nbsp;stycznia 2027&nbsp;r. Zaktualizowana baza będzie dostępna od&nbsp;daty jej obowiązywania.",
+    "link": {
+      "href": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-16-grudnia-2026-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-stycznia-2027-r",
+      "tekst": "Obwieszczenie Ministra Zdrowia"
+    }
+  },
+  {
     "typ": "Nowość",
     "tytul": "Zmiana leczenia przeciwdepresyjnego",
     "data": "2026-12-12T12:00:00+01:00",

@@ -1,0 +1,2145 @@
+{
+  "id": "antybiotyki",
+  "nazwa": "Antybiotyki",
+  "skrot": "Antybiotyki",
+  "grupy": [
+    {
+      "id": "penicyliny",
+      "nazwa": "Penicyliny",
+      "skrot": "Penicyliny",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Zakażenia"
+          ]
+        },
+        {
+          "nr": 2,
+          "etykieta": "Profilaktyka zakażeń – niedobory/zaburzenia odporności",
+          "tekst": "**Amoksycylina, amoksycylina + kwas klawulanowy:** zakażenia u pacjentów z niedoborami odporności - profilaktyka\n\n**Fenoksymetylpenicylina:** zakażenia u pacjentów z zaburzeniami odporności - profilaktyka",
+          "tagi": [
+            "Zakażenia",
+            "Niedobory odporności"
+          ],
+          "pozaChPL": true
+        },
+        {
+          "nr": 3,
+          "etykieta": "Profilaktyka zakażeń po przeszczepie szpiku",
+          "tekst": "Zakażenia u pacjentów po autologicznym lub allogenicznym przeszczepie szpiku - profilaktyka",
+          "tagi": [
+            "Zakażenia",
+            "Niedobory odporności"
+          ],
+          "pozaChPL": true
+        },
+        {
+          "nr": 4,
+          "etykieta": "Profilaktyka zakażeń w chorobach rozrostowych układu krwiotwórczego",
+          "tekst": "Zakażenia u pacjentów z chorobami rozrostowymi układu krwiotwórczego - profilaktyka",
+          "tagi": [
+            "Zakażenia",
+            "Niedobory odporności"
+          ],
+          "pozaChPL": true
+        }
+      ],
+      "substancje": [
+        {
+          "id": "penicylina-v",
+          "nazwa": "Penicylina V",
+          "dawkowanie": "Paciorkowcowe zapalenie migdałków\n1,0 – 1,5 mln j.m. co 12 h | 10 dni",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Ospen",
+              "producent": "sandoz",
+              "dawki": [
+                "tabl. 1,0 mln j.m., 1,5 mln j.m.",
+                "zawiesina 150 mg/ml: 60 ml, 150 ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1,
+                    2,
+                    3,
+                    4
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": {
+                "min": 33,
+                "max": 58
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/4998/characteristic",
+                "tekst": "Produkt leczniczy Ospen wskazany jest:\n- w leczeniu następujących zakażeń o przebiegu lekkim do umiarkowanego, wywołanych przez drobnoustroje wrażliwe na penicylinę:\n- zakażenia uszu, nosa i gardła, w tym zakażenia paciorkowcowe (płonica, zapalenie gardła, zapalenie gardła i migdałków podniebiennych, ropne zapalenie błony śluzowej nosa i gardła, zapalenie zatok, ostre zapalenie ucha środkowego, angina Vincenta);\n- zakażenia dróg oddechowych: bakteryjne zapalenie oskrzeli, bakteryjne zapalenie płuc, odoskrzelowe zapalenie płuc (jako kontynuacja leczenia produktami leczniczymi podawanymi parenteralnie);\n- zakażenia skóry i tkanek miękkich: róża, różyca, ropne zapalenie skóry (np. liszajec, czyraczność), ropnie, ropowica;\n- w zapobieganiu gorączce reumatycznej.\nW leczeniu ciężkiego zapalenia płuc, ropniaka opłucnej, posocznicy, zapalenia osierdzia, zapalenia wsierdzia, zapalenia opon mózgowo-rdzeniowych, zapalenia stawów i zapalenia szpiku, penicylinę należy podawać parenteralnie w ostrej fazie zakażenia.\n2 HR/H/xxxx/WS/036",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; skóra i tkanki miękkie; kości i stawy; zapalenie wsierdzia"
+              }
+            },
+            {
+              "nazwa": "Polcylin",
+              "producent": "polfa-tarchomin",
+              "dawki": [
+                "zawiesina 100 mg/ml: 60 ml, 125 ml"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 22,
+                "max": 42
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/48483/characteristic",
+                "tekst": "Zapalenie gardła i migdałków, ostre zapalenie zatok, ostre zapalenie ucha środkowego, pozaszpitalne zapalenie płuc, niepowikłane zakażenia skóry i tkanek miękkich, ostre boreliozy skórne (rumień wędrujący), ropnie zębowe u dzieci.\nNależy uwzględniać oficjalne wytyczne dotyczące właściwego stosowania leków przeciwbakteryjnych."
+              }
+            }
+          ]
+        },
+        {
+          "id": "amoksycylina",
+          "nazwa": "Amoksycylina",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Amotaks",
+              "producent": "polfa-tarchomin",
+              "dawki": [
+                "tabl. 500 mg, 1000 mg",
+                "zawiesina 100 mg/ml: 60 ml, 100 ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 14,
+                "max": 39
+              },
+              "seniorUwaga": "S tylko tabletki i kapsułki (bez zawiesiny).",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/530/characteristic",
+                "tekst": "Amotaks wskazany jest do leczenia następujących zakażeń u dzieci i dorosłych (patrz punkty 4.2, 4.4 i 5.1):\n- ostre bakteryjne zapalenie zatok\n- ostre zapalenie ucha środkowego\n- ostre paciorkowcowe zapalenie migdałków i zapalenie gardła\n- zaostrzenie przewlekłego zapalenia oskrzeli\n- pozaszpitalne zapalenie płuc\n- ostre zapalenie pęcherza moczowego\n- bezobjawowy bakteriomocz w okresie ciąży\n- ostre odmiedniczkowe zapalenie nerek\n- dur brzuszny i dur rzekomy\n- ropień okołozębowy z szerzącym się zapaleniem tkanki łącznej\n- zakażenia związane z protezowaniem stawów\n- eradykacja Helicobacter pylori\n- choroba z Lyme Amotaks jest również wskazany w zapobieganiu zapaleniu wsierdzia.\nNależy uwzględnić oficjalne wytyczne dotyczące właściwego stosowania leków przeciwbakteryjnych.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; kości i stawy; H. pylori; borelioza; zęby / przyzębie; zapalenie wsierdzia"
+              }
+            },
+            {
+              "nazwa": "Amotaks Dis",
+              "producent": "polfa-tarchomin",
+              "dawki": [
+                "tabl. 500 mg, 750 mg, 1000 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 14,
+                "max": 26
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12152/characteristic",
+                "tekst": "Amotaks Dis wskazany jest do leczenia następujących zakażeń u dzieci i dorosłych (patrz punkty 4.2, 4.4 i 5.1):\n- ostre bakteryjne zapalenie zatok\n- ostre zapalenie ucha środkowego\n- ostre paciorkowcowe zapalenie migdałków i zapalenie gardła\n- zaostrzenie przewlekłego zapalenia oskrzeli\n- pozaszpitalne zapalenie płuc\n- ostre zapalenie pęcherza moczowego\n- bezobjawowy bakteriomocz w okresie ciąży\n- ostre odmiedniczkowe zapalenie nerek\n- dur brzuszny i dur rzekomy\n- ropień okołozębowy z szerzącym się zapaleniem tkanki łącznej\n- zakażenia związane z protezowaniem stawów\n- eradykacja Helicobacter pylori\n- choroba z Lyme PL_dodanieHDPE_18.03.2025 v1 Amotaks Dis jest również wskazany w zapobieganiu zapaleniu wsierdzia.\nNależy uwzględnić oficjalne wytyczne dotyczące właściwego stosowania leków przeciwbakteryjnych.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; kości i stawy; H. pylori; borelioza; zęby / przyzębie; zapalenie wsierdzia"
+              }
+            },
+            {
+              "nazwa": "Duomox",
+              "producent": "cheplapharm",
+              "dawki": [
+                "tabl. 500 mg, 750 mg, 1000 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 23,
+                "max": 27
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/2079/characteristic",
+                "tekst": "Duomox wskazany jest do leczenia następujących zakażeń u dzieci i dorosłych (patrz punkty 4.2, 4.4 i 5.1):\n- Ostre bakteryjne zapalenie zatok - Ostre zapalenie ucha środkowego - Ostre paciorkowcowe zapalenie migdałków i zapalenie gardła - Zaostrzenie przewlekłego zapalenia oskrzeli - Pozaszpitalne zapalenie płuc - Ostre zapalenie pęcherza moczowego - Bezobjawowy bakteriomocz w okresie ciąży - Ostre odmiedniczkowe zapalenie nerek - Dur brzuszny i dur rzekomy - Ropień okołozębowy z szerzącym się zapaleniem tkanki łącznej - Zakażenia związane z protezowaniem stawów - Eradykacja Helicobacter pylori - Choroba z Lyme Duomox jest również wskazany w zapobieganiu zapaleniu wsierdzia.\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego stosowania leków przeciwbakteryjnych.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; kości i stawy; H. pylori; borelioza; zęby / przyzębie; zapalenie wsierdzia"
+              }
+            },
+            {
+              "nazwa": "Ospamox",
+              "producent": "sandoz",
+              "dawki": [
+                "tabl. 1000 mg",
+                "zawiesina 50 mg/ml: 60 ml",
+                "zawiesina 100 mg/ml: 60 ml, 100 ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 13,
+                "max": 35
+              },
+              "seniorUwaga": "S tylko tabletki 1000 mg (bez zawiesin).",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/4997/characteristic",
+                "tekst": "Leczenie następujących zakażeń u dzieci i dorosłych (patrz punkty 4.2, 4.4 i 5.1):\n- ostre bakteryjne zapalenie zatok - ostre zapalenie ucha środkowego - ostre paciorkowcowe zapalenie migdałków i zapalenie gardła - zaostrzenie przewlekłego zapalenia oskrzeli - pozaszpitalne zapalenie płuc - ostre zapalenie pęcherza moczowego - bezobjawowy bakteriomocz w okresie ciąży - ostre odmiedniczkowe zapalenie nerek - dur brzuszny i dur rzekomy - ropień okołozębowy z szerzącym się zapaleniem tkanki łącznej - zakażenia związane z protezowaniem stawów 2 PSUSA/00000187/202203 - eradykacja Helicobacter pylori - choroba z Lyme.\nAmoksycylina jest również wskazana w zapobieganiu zapaleniu wsierdzia.\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego stosowania leków przeciwbakteryjnych.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; kości i stawy; H. pylori; borelioza; zęby / przyzębie; zapalenie wsierdzia"
+              }
+            }
+          ]
+        },
+        {
+          "id": "amoksycylina-kw-klawulanowy",
+          "nazwa": "Amoksycylina + Kw. klawulanowy",
+          "sklad": [
+            "amoksycylina",
+            "kwas-klawulanowy"
+          ],
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Amoksiklav",
+              "producent": "sandoz",
+              "dawki": [
+                "tabl. 500/125 mg, 875/125 mg",
+                "zawiesina 80/11,4 mg/ml: 35 ml, 70 ml, 140 ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": {
+                "min": 13,
+                "max": 44
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/522/characteristic",
+                "tekst": "Amoksiklav jest wskazany w leczeniu następujących zakażeń bakteryjnych u dorosłych i u dzieci (patrz punkty 4.2, 4.4 i 5.1):\n- ostre bakteryjne zapalenie zatok (właściwie rozpoznane);\n- ostre zapalenie ucha środkowego;\n- zaostrzenie przewlekłego zapalenia oskrzeli (właściwie rozpoznane);\n- pozaszpitalne zapalenie płuc;\n- zapalenie pęcherza moczowego;\n- odmiedniczkowe zapalenie nerek;\n- zakażenia skóry i tkanek miękkich, zwłaszcza zapalenie tkanki łącznej, zakażenia po ukąszeniach zwierząt, ciężki ropień okołozębowy z szerzącym się zapaleniem tkanki łącznej;\n- zakażenia kości i stawów, zwłaszcza zapalenie kości i szpiku.\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego stosowania leków przeciwbakteryjnych.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; skóra i tkanki miękkie; kości i stawy; zęby / przyzębie"
+              }
+            },
+            {
+              "nazwa": "Amoksiklav ES",
+              "producent": "sandoz",
+              "dawki": [
+                "zawiesina 120/8,58 mg/ml: 50 ml, 100 ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": {
+                "min": 23,
+                "max": 37
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42198/characteristic",
+                "tekst": "Amoksiklav ES jest wskazany w leczeniu następujących zakażeń wywołanych lub uznanych za prawdopodobnie wywołane przez Streptococcus pneumoniae opornego na penicylinę, u dzieci w wieku co najmniej 3 miesięcy i masie ciała mniejszej niż 40 kg (patrz punkty 4.2, 4.4 i 5.1):\n- ostre zapalenie ucha środkowego - pozaszpitalne zapalenie płuc Należy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego stosowania leków przeciwbakteryjnych.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło"
+              }
+            },
+            {
+              "nazwa": "Auglavin PPH",
+              "producent": "polpharma",
+              "dawki": [
+                "tabl. 500/125 mg, 875/125 mg",
+                "zawiesina 80/11,4 mg/ml: 70 ml, 140 ml",
+                "saszetki 875/125 mg/sasz."
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": {
+                "min": 17,
+                "max": 33
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/39868/characteristic",
+                "tekst": "Amoksycylina z kwasem klawulanowym wskazana jest do leczenia następujących zakażeń bakteryjnych u dzieci i dorosłych (patrz punkty 4.2, 4.4 i 5.1):\n- ostre bakteryjne zapalenie zatok (właściwie rozpoznane);\n- ostre zapalenie ucha środkowego;\n- zaostrzenie przewlekłego zapalenia oskrzeli (właściwie rozpoznane);\n- pozaszpitalne zapalenie płuc;\n- zapalenie pęcherza moczowego;\n- odmiedniczkowe zapalenie nerek;\n- zakażenia skóry i tkanek miękkich, zwłaszcza zapalenie tkanki łącznej, zakażenia po ukąszeniu przez zwierzęta, ciężki ropień okołozębowy z szerzącym się zapaleniem tkanki łącznej;\n- zakażenia kości i stawów, zwłaszcza zapalenie kości i szpiku.\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego stosowania leków przeciwbakteryjnych.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; skóra i tkanki miękkie; kości i stawy; zęby / przyzębie"
+              }
+            },
+            {
+              "nazwa": "Auglavin PPH Extra",
+              "producent": "polpharma",
+              "dawki": [
+                "zawiesina 120/8,58 mg/ml: 100 ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": 33,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/34965/characteristic",
+                "tekst": "Auglavin PPH Extra wskazany jest do leczenia następujących zakażeń bakteryjnych, wywołanych lub uznanych za prawdopodobnie wywołane przez Streptococcus pneumoniae opornego na penicylinę, u dzieci w wieku od 3 miesięcy i masie ciała mniejszej niż 40 kg (patrz punkty 4.2, 4.4 i 5.1):\n- ostre zapalenie ucha środkowego;\n- pozaszpitalne zapalenie płuc.\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego stosowania leków przeciwbakteryjnych.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło"
+              }
+            },
+            {
+              "nazwa": "Augmentin",
+              "producent": "gsk",
+              "dawki": [
+                "tabl. 250/125 mg, 500/125 mg, 875/125 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": {
+                "min": 15,
+                "max": 42
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/829/characteristic",
+                "tekst": "Augmentin wskazany jest do leczenia następujących zakażeń bakteryjnych u dzieci i dorosłych (patrz punkty 4.2, 4.4 i 5.1):\n- ostre bakteryjne zapalenie zatok (właściwie rozpoznane);\n- zapalenie pęcherza moczowego;\n- odmiedniczkowe zapalenie nerek;\n- zapalenie tkanki łącznej;\n- ukąszenia przez zwierzęta;\n- ciężki ropień okołozębowy z szerzącym się zapaleniem tkanki łącznej.\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego stosowania leków przeciwbakteryjnych.",
+                "tytul": "ucho / zatoki / gardło; ZUM; zęby / przyzębie"
+              }
+            },
+            {
+              "nazwa": "Augmentin ES",
+              "producent": "gsk",
+              "dawki": [
+                "zawiesina 120/8,58 mg/ml: 50ml, 100 ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": {
+                "min": 19,
+                "max": 31
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/16256/characteristic",
+                "tekst": "Augmentin ES wskazany jest do leczenia następujących zakażeń bakteryjnych, wywołanych lub uznanych za prawdopodobnie wywołane przez Streptococcus pneumoniae opornego na penicylinę, u dzieci w wieku od 3 miesięcy i masie ciała mniejszej niż 40 kg (patrz punkty 4.2, 4.4 i 5.1):\n- ostre zapalenie ucha środkowego;\n- pozaszpitalne zapalenie płuc.\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego stosowania leków przeciwbakteryjnych.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło"
+              }
+            },
+            {
+              "nazwa": "Augmentin MFF",
+              "producent": "gsk",
+              "dawki": [
+                "zawiesina 80/11,4 mg/ml: 35 ml, 70 ml, 140 ml"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 33,
+                "max": 78
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/37178/characteristic",
+                "tekst": "Augmentin MFF wskazany jest do leczenia następujących zakażeń bakteryjnych u dzieci i dorosłych (patrz punkty 4.2, 4.4 i 5.1):\n- ostre bakteryjne zapalenie zatok (właściwie rozpoznane);\n- ostre zapalenie ucha środkowego;\n- zaostrzenie przewlekłego zapalenia oskrzeli (właściwie rozpoznane);\n- pozaszpitalne zapalenie płuc;\n- zapalenie pęcherza moczowego;\n- odmiedniczkowe zapalenie nerek;\n- zakażenia skóry i tkanek miękkich szczególnie zapalenie tkanki łącznej, ukąszenia przez zwierzęta, ciężki ropień okołozębowy z szerzącym się zapaleniem tkanki łącznej;\n- zakażenia kości i stawów, w szczególności zapalenie kości i szpiku.\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego stosowania leków przeciwbakteryjnych.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; skóra i tkanki miękkie; kości i stawy; zęby / przyzębie"
+              }
+            },
+            {
+              "nazwa": "Taromentin",
+              "producent": "polfa-tarchomin",
+              "dawki": [
+                "tabl. 500/125 mg, 875/125 mg",
+                "zawiesina 80/11,4 mg/ml: 35 ml, 70 ml, 140 ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": {
+                "min": 14,
+                "max": 53
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8812/characteristic",
+                "tekst": "Taromentin wskazany jest do leczenia następujących zakażeń bakteryjnych u dzieci i dorosłych (patrz punkty 4.2, 4.4 i 5.1):\n- ostre bakteryjne zapalenie zatok (właściwie rozpoznane);\n- ostre zapalenie ucha środkowego;\n- zaostrzenie przewlekłego zapalenia oskrzeli (właściwie rozpoznane);\n- pozaszpitalne zapalenie płuc;\n- zapalenie pęcherza moczowego;\n- odmiedniczkowe zapalenie nerek;\n- zakażenia skóry i tkanek miękkich, szczególnie zapalenie tkanki łącznej, ukąszenia przez zwierzęta, ciężki ropień okołozębowy z szerzącym się zapaleniem tkanki łącznej;\n- zakażenia kości i stawów, szczególnie zapalenie kości i szpiku.\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego stosowania leków przeciwbakteryjnych.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; skóra i tkanki miękkie; kości i stawy; zęby / przyzębie"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kloksacylina",
+          "nazwa": "Kloksacylina",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Syntarpen",
+              "producent": "polfa-tarchomin",
+              "dawki": [
+                "tabl. 500 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 40,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/6487/characteristic",
+                "tekst": "Kloksacylinę stosuje się w niżej wymienionych zakażeniach wywoływanych przez gronkowce.\n- Zakażenia skóry i tkanek miękkich (czyraczność).\n- Zakażenia dolnych dróg oddechowych.\n- Ropne powikłania pooparzeniowe i pooperacyjne.\n- Zakażenia kości i szpiku, głównie pourazowe - postać doustną podaje się w późniejszym etapie leczenia.\nPrzed rozpoczęciem leczenia należy wziąć pod uwagę oficjalne wytyczne dotyczące stosowania antybiotyków.",
+                "tytul": "drogi oddechowe; skóra i tkanki miękkie; kości i stawy"
+              }
+            }
+          ]
+        },
+        {
+          "id": "piwmecylinam",
+          "nazwa": "Piwmecylinam",
+          "dawkowanie": "ZUM: 3x1 tabl. przez 3 dni",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "X-Systo",
+              "producent": "karo-pharma",
+              "dawki": [
+                "tabl. 400 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 63,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/32887/characteristic",
+                "tekst": "Produkt leczniczy X-Systo jest wskazany do stosowania u dorosłych w leczeniu ostrego niepowikłanego zapalenia pęcherza moczowego podatnego na leczenie mecylinamem (patrz punkt 5.1).\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego stosowania przeciwbakteryjnych produktów leczniczych."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cefalosporyny",
+      "nazwa": "Cefalosporyny",
+      "skrot": "Cefalosporyny",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Zakażenia"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "cefadroksyl-i",
+          "nazwa": "Cefadroksyl (I)",
+          "dawkowanie": "500 mg co 12 h",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Duracef",
+              "producent": "bausch",
+              "dawki": [
+                "kaps. 500 mg",
+                "zaw. 50 mg/ml: 60, 100 ml",
+                "zaw. 100 mg/ml: 60, 100 ml",
+                "tabl. do sporz. zaw. doustnej 1 g"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 70,
+                "max": 81
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/2091/characteristic",
+                "tekst": "Cefadroksyl jest wskazany w leczeniu następujących zakażeń, jeśli są wywołane przez wrażliwe szczepy bakteryjne:\n- górnych i dolnych dróg oddechowych, a w szczególności zapalenia gardła i migdałków podniebiennych spowodowanego przez paciorkowce beta-hemolizujące z grupy A,\n- układu moczowego, wywołanych przez E. coli, P. mirabilis i Klebsiella spp.,\n- skóry i tkanek miękkich powodowanych przez gronkowce i (lub) paciorkowce,\n- zapalenia szpiku,\n- bakteryjnego zapalenia stawów.\n(Wykazano, że w zapobieganiu gorączce reumatycznej skuteczne jest podawanie penicyliny drogą domięśniową. Duracef na ogół skutecznie usuwa paciorkowce z jamy ustnej i gardła. Jednak nie ma danych na temat skuteczności produktu leczniczego Duracef w zapobieganiu nawrotom gorączki reumatycznej).",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; skóra i tkanki miękkie; kości i stawy"
+              }
+            }
+          ]
+        },
+        {
+          "id": "cefaklor-ii",
+          "nazwa": "Cefaklor (II)",
+          "dawkowanie": "0,25 – 0,5 g co 8 h",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Ceclor",
+              "producent": "teva",
+              "dawki": [
+                "zaw. 25 mg/ml: 75 ml, 100 ml",
+                "zaw. 50 mg/ml: 75 ml, 100 ml",
+                "zaw. 75 mg/ml: 75 ml, 100 ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": {
+                "min": 21,
+                "max": 60
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/1323/characteristic",
+                "tekst": "Cefaklor jest wskazany do stosowania w następujących zakażeniach spowodowanych przez wrażliwe szczepy wymienionych bakterii:\nZakażenia górnych dróg oddechowych w tym zapalenie gardła i migdałków wywołane przez Streptococcus pyogenes (paciorkowce β-hemolizujące grupy A) i Moraxella catarrhalis.\nZapalenie ucha środkowego i zatok:\nspowodowane przez Streptococcus pneumoniae, Haemophilus influenzae, gronkowce, Streptococcus pyogenes (paciorkowce β-hemolizujące grupy A) i Moraxella catarrhalis.\nZakażenia dolnych dróg oddechowych w tym zapalenie płuc, wywołane przez Streptococcus pneumoniae, Haemophilus influenzae, Streptococcus pyogenes (paciorkowce β-hemolizujące grupy A) i Moraxella catarrhalis.\n**Uwaga**\nLekiem z wyboru w leczeniu i profilaktyce zakażeń paciorkowcowych, w tym w zapobieganiu gorączce reumatycznej, jest penicylina.\nZazwyczaj cefaklor jest skuteczny w zwalczaniu paciorkowców w nosogardzieli, ale brak danych dotyczących skuteczności w zapobieganiu następstwom zakażeń paciorkowcowych, czyli chorobie reumatycznej i zapaleniu wsierdzia.\nZakażenia dróg moczowych w tym odmiedniczkowe zapalenie nerek i zapalenie pęcherza wywołane przez Escherichia coli, Proteus mirabilis, Klebsiella spp. i gronkowce koagulazo-ujemne.\nWykazano, że cefaklor jest skuteczny zarówno w ostrych jak i przewlekłych zakażeniach np. w rzeżączkowym zapaleniu cewki moczowej.\nZakażenie skóry i tkanek miękkich wywołane przez Staphylococcus aureus i Streptococcus pyogenes.\nPrzed rozpoczęciem leczenia należy wykonać odpowiednie badania w celu wykazania wrażliwości drobnoustrojów na cefaklor.\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego stosowania produktów przeciwbakteryjnych.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; skóra i tkanki miękkie; STI; zapalenie wsierdzia"
+              }
+            },
+            {
+              "nazwa": "Ceclor MR",
+              "producent": "teva",
+              "dawki": [
+                "tabl. o przedł. dz. 375 mg, 500 mg, 750 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": {
+                "min": 25,
+                "max": 47
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/1325/characteristic",
+                "tekst": "Cefaklor jest wskazany do stosowania w następujących zakażeniach spowodowanych przez wrażliwe szczepy wymienionych bakterii:\n- Ostre zapalenie oskrzeli i zaostrzenie przewlekłego zapalenia oskrzeli spowodowane przez Streptococcus pneumoniae (szczepy o obniżonej wrażliwości na penicylinę są oporne), Haemophilus influenzae (w tym szczepy wytwarzające β-laktamazy), Haemophilus parainfluenzae, Moraxella catarrhalis (w tym szczepy wytwarzające β-laktamazy), Staphylococcus aureus (szczepy oporne na metycylinę są oporne).\n- Zapalenie gardła i zapalenie migdałków wywołane przez Streptococcus pyogenes (paciorkowce grupy A).\n- Zapalenie płuc wywołane przez Streptococcus pneumoniae (szczepy o obniżonej wrażliwości na penicylinę są oporne), Haemophilus influenzae (w tym szczepy wytwarzające β-laktamazę) i Moraxella catarrhalis (w tym szczepy wytwarzające β-laktamazę).\n- Zapalenie zatok wywołane przez Streptococcus pneumoniae (tylko szczepy wrażliwe na penicylinę), Haemophilus influenzae (w tym szczepy wytwarzające β-laktamazę), Moraxella catarrhalis (w tym szczepy wytwarzające β-laktamazę).\n- Zakażenia dolnego odcinka układu moczowego niepowikłane, w tym zapalenie pęcherza i bakteriuria bezobjawowa wywołane przez Escherichia coli, Klebsiella pneumoniae, Proteus mirabilis i Staphylococcus saprophyticus.\n- Zapalenie skóry i przydatków skórnych wywołanych przez Streptococcus pyogenes, (paciorkowce grupy A), Staphylococcus aureus (w tym szczepy wytwarzające β-laktamazę, szczepy oporne na metycylinę są oporne) i Staphylococcus epidermidis (w tym szczepy wytwarzajace β-laktamazę, szczepy oporne na metycylinę są oporne).\nPrzed rozpoczęciem leczenia należy wykonać odpowiednie badania w celu identyfikacji drobnoustroju chorobotwórczego i wykazania jego wrażliwości na cefaklor. Przed uzyskaniem wyników badań można rozpocząć podawanie leku, ale po otrzymaniu wyników należy w razie potrzeby zweryfikować sposób leczenia.\nZazwyczaj cefaklor jest skuteczny w zwalczaniu paciorkowców w nosogardzieli, ale brak danych dotyczących skuteczności w zapobieganiu następstwom zakażeń paciorkowcowych, czyli chorobie reumatycznej i zapaleniu wsierdzia.\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego stosowania produktów przeciwbakteryjnych.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; skóra i tkanki miękkie; zapalenie wsierdzia"
+              }
+            }
+          ]
+        },
+        {
+          "id": "cefuroksymu-aksetyl-ii",
+          "nazwa": "Cefuroksymu aksetyl (II)",
+          "dawkowanie": "0,5 g co 12 h",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Bioracef",
+              "producent": "polpharma",
+              "dawki": [
+                "tabl. 250 mg, 500 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 31,
+                "max": 53
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/1056/characteristic",
+                "tekst": "Bioracef jest wskazany w leczeniu wymienionych poniżej zakażeń u dorosłych i dzieci w wieku powyżej 5 lat (patrz punkty 4.4 i 5.1):\n- Ostre paciorkowcowe zapalenie gardła i migdałków.\n- Bakteryjne zapalenie zatok przynosowych.\n- Ostre zapalenie ucha środkowego.\n- Zaostrzenie przewlekłego zapalenia oskrzeli.\n- Zapalenie pęcherza moczowego.\n- Odmiedniczkowe zapalenie nerek.\n- Niepowikłane zakażenia skóry i tkanek miękkich.\n- Leczenie wczesnej postaci choroby z Lyme (boreliozy).\nNależy wziąć pod uwagę oficjalne zalecenia dotyczące właściwego stosowania leków przeciwbakteryjnych.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; skóra i tkanki miękkie; borelioza"
+              }
+            },
+            {
+              "nazwa": "Cefox",
+              "producent": "s-lab",
+              "dawki": [
+                "tabl. 250 mg, 500 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 20,
+                "max": 50
+              },
+              "seniorUwaga": "S nie obejmuje opakowania 500 mg, 10 szt.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/34677/characteristic",
+                "tekst": "Cefox jest wskazany w leczeniu wymienionych poniżej zakażeń u dorosłych i dzieci w wieku od 3 miesięcy (patrz punkt 4.4 oraz 5.1).\n- Ostre paciorkowcowe zapalenie gardła i migdałków.\n- Bakteryjne zapalenie zatok przynosowych.\n- Ostre zapalenie ucha środkowego.\n- Zaostrzenie przewlekłego zapalenia oskrzeli.\n- Zapalenie pęcherza moczowego.\n- Odmiedniczkowe zapalenie nerek.\n- Niepowikłane zakażenia skóry i tkanek miękkich.\n- Leczenie wczesnej postaci choroby z Lyme (boreliozy).\nNależy wziąć pod uwagę oficjalne zalecenia dotyczące właściwego stosowania leków przeciwbakteryjnych.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; skóra i tkanki miękkie; borelioza"
+              }
+            },
+            {
+              "nazwa": "Zinnat",
+              "producent": "sandoz",
+              "dawki": [
+                "tabl. 125 mg, 250 mg, 500 mg",
+                "zaw. 25 mg/ml: 50, 100 ml",
+                "zaw. 50 mg/ml: 50 ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 15,
+                "max": 51
+              },
+              "seniorUwaga": "S tylko tabletki (bez zawiesin).",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/7439/characteristic",
+                "tekst": "Zinnat jest wskazany w leczeniu wymienionych poniżej zakażeń u dorosłych i dzieci w wieku od 3 miesięcy (patrz punkt 4.4 oraz 5.1).\n- Ostre paciorkowcowe zapalenie gardła i migdałków.\n- Bakteryjne zapalenie zatok przynosowych.\n- Ostre zapalenie ucha środkowego.\n- Zaostrzenie przewlekłej obturacyjnej choroby płuc. .\n- Zapalenie pęcherza moczowego.\n- Odmiedniczkowe zapalenie nerek.\n2 IE/H/XXXX/WS/157+IE/H/0716/003-005/IB/039\n- Niepowikłane zakażenia skóry i tkanek miękkich.\n- Leczenie wczesnej postaci choroby z Lyme (boreliozy).\nNależy wziąć pod uwagę oficjalne zalecenia dotyczące właściwego stosowania leków przeciwbakteryjnych.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; skóra i tkanki miękkie; borelioza"
+              }
+            }
+          ]
+        },
+        {
+          "id": "cefiksym",
+          "nazwa": "Cefiksym",
+          "dawkowanie": "400 mg co 12 h",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Cetix",
+              "producent": "aflofarm",
+              "dawki": [
+                "tabl. 400 mg",
+                "zaw. 20 mg/ml: 60 ml, 100 ml"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 59,
+                "max": 82
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/29746/characteristic",
+                "tekst": "Produkt leczniczy Cetix jest wskazany w leczeniu następujących zakażeń wywołanych przez wrażliwe drobnoustroje (patrz punkt 4.4 i punkt 5.1.):\n- Zaostrzenie przewlekłego zapalenia oskrzeli;\n- pozaszpitalne zapalenie płuc;\n- zapalenie dolnych dróg moczowych;\n- odmiedniczkowe zapalenie nerek;\noraz w leczeniu:\n- zapalenia ucha środkowego;\n- zapalenia zatok;\n- zapalenia gardła.\nNależy przestrzegać oficjalnych zaleceń dotyczących właściwego stosowania przeciwbakteryjnych produktów leczniczych.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "makrolidy",
+      "nazwa": "Makrolidy",
+      "skrot": "Makrolidy",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Zakażenia"
+          ]
+        },
+        {
+          "nr": 2,
+          "etykieta": "Mukowiscydoza",
+          "tekst": "Mukowiscydoza",
+          "tagi": [
+            "Mukowiscydoza"
+          ],
+          "pozaChPL": true
+        }
+      ],
+      "substancje": [
+        {
+          "id": "azytromycyna",
+          "nazwa": "Azytromycyna",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "AzitroLEK",
+              "producent": "sandoz",
+              "dawki": [
+                "tabl. 250 mg, 500 mg",
+                "zaw. 20 mg/ml: 20 ml",
+                "zaw. 40 mg/ml: 20, 30, 37,5 ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 17,
+                "max": 53
+              },
+              "seniorUwaga": "S tylko tabletki (bez zawiesin).",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/18992/characteristic",
+                "tekst": "Produkt leczniczy AzitroLEK jest wskazany w leczeniu następujących zakażeń (patrz punkty 4.4 i 5.1):\nDzieci i młodzież w wieku 6 miesięcy i starsze oraz o masie ciała poniżej 45 kg:\n- ostre paciorkowcowe zapalenie migdałków i zapalenie gardła\n- ostre bakteryjne zapalenie zatok\n- ostre bakteryjne zapalenie ucha środkowego\n- pozaszpitalne zapalenie płuc (PZP)\n- ostre bakteryjne zakażenia skóry i tkanek miękkich (ang. acute bacterial skin and skin structure infections, ABSSSI) Dorośli i młodzież o masie ciała co najmniej 45 kg oraz niezdolni do połykania stałych postaci farmaceutycznych:\nOprócz wskazań wymienionych powyżej produkt leczniczy jest również wskazany do stosowania 2 NL/H/xxxx/WS/1357 w leczeniu następujących chorób:\n- zpalenie cewki moczowej i szyjki macicy wywołane przez Chlamydia trachomatis\n- dorośli pacjenci z ostrym zaostrzeniem przewlekłego zapalenia oskrzeli Należy uwzględnić oficjalne wytyczne dotyczące właściwego stosowania leków przeciwbakteryjnych.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; skóra i tkanki miękkie; STI"
+              }
+            },
+            {
+              "nazwa": "Azycyna",
+              "producent": "adamed",
+              "dawki": [
+                "tabl. 250 mg, 500 mg",
+                "zaw. 40 mg/ml: 20, 30 ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 18,
+                "max": 71
+              },
+              "seniorUwaga": "S tylko tabletki (bez zawiesiny).",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12931/characteristic",
+                "tekst": "Azycyna, 250 mg, tabletki powlekane, jest wskazana w leczeniu niżej wymienionych zakażeń wywołanych przez drobnoustroje wrażliwe na azytromycynę (patrz punkt 5.1).\n- Zakażenia górnych dróg oddechowych: bakteryjne zapalenie gardła, zapalenie migdałków, zapalenie zatok (patrz także punkt 4.4).\n- Ostre zapalenie ucha środkowego.\n- Zakażenia dolnych dróg oddechowych: ostre zapalenie oskrzeli, zaostrzenie przewlekłego zapalenia oskrzeli, lekkie do umiarkowanie ciężkiego zapalenie płuc, w tym śródmiąższowe.\n- Zakażenia skóry i tkanek miękkich: róża, liszajec oraz wtórne ropne zapalenie skóry; rumień wędrujący - Erythema migrans (pierwszy objaw boreliozy z Lyme).\n- Choroby przenoszone drogą płciową: niepowikłane zakażenia wywołane przez Chlamydia trachomatis.\nNależy uwzględnić oficjalne miejscowe wytyczne dotyczące prawidłowego stosowania leków przeciwbakteryjnych.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; skóra i tkanki miękkie; borelioza; STI"
+              }
+            },
+            {
+              "nazwa": "Sumamed",
+              "producent": "teva",
+              "dawki": [
+                "tabl. 125 mg, 250 mg, 500 mg",
+                "zaw. 20 mg/ml 20 ml",
+                "tabl. do sporz. zaw. 500 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 17,
+                "max": 37
+              },
+              "seniorUwaga": "S tylko tabletki i kapsułki (bez zawiesiny i tabletek do sporządzania zawiesiny).",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/7866/characteristic",
+                "tekst": "Produkt leczniczy Sumamed, 250 mg, kapsułki twarde, jest wskazany w leczeniu następujących zakażeń u dorosłych i młodzieży o masie ciała co najmniej 45 kg (patrz punkty 4.4 i 5.1):\n- Ostre paciorkowcowe zapalenie migdałków i zapalenie gardła\n- Ostre bakteryjne zapalenie zatok\n- Ostre bakteryjne zapalenie ucha środkowego\n- Pozaszpitalne zapalenie płuc (PZP)\n- Ostre bakteryjne zakażenia skóry i tkanek miękkich (ang. acute bacterial skin and skin structure infections, ABSSSI)\n- Rumień wędrujący (wczesna miejscowa borelioza)\n- Choroby przenoszone drogą płciową: niepowikłane zakażenia wywołane przez Chlamydia trachomatis.\nProdukt leczniczy Sumamed jest wskazany w leczeniu dorosłych pacjentów z ostrym zaostrzeniem przewlekłego zapalenia oskrzeli.\nNależy uwzględnić oficjalne wytyczne dotyczące prawidłowego stosowania leków przeciwbakteryjnych.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; skóra i tkanki miękkie; borelioza; STI"
+              }
+            }
+          ]
+        },
+        {
+          "id": "erytromycyna",
+          "nazwa": "Erytromycyna",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Aknemycin",
+              "producent": "almirall-hermal",
+              "dawki": [
+                "maść 20 mg/g (2%)",
+                "płyn 20 mg/g (2%)"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 37,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/341/characteristic",
+                "tekst": "Wszelkie postaci trądziku zwyczajnego, szczególnie postaci zapalne, z obecnością grudek i krostek."
+              }
+            },
+            {
+              "nazwa": "Cusi Erythromycin 0,5%",
+              "producent": "pharm-supply",
+              "dawki": [
+                "Ung. ophth. 5mg/g (5%)"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 33,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/4884/characteristic",
+                "tekst": "Leczenie powierzchownych zakażeń oka wywołanych mikroorganizmami wrażliwymi na erytromycynę.\nProfilaktyka zapalenia gałki ocznej u noworodków, wywołanego szczepami bakterii N. gonorrhoeae lub C. trachomatis."
+              }
+            },
+            {
+              "nazwa": "Erythromycinum TZF",
+              "producent": "polfa-tarchomin",
+              "dawki": [
+                "tabl. 500 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 34,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/2259/characteristic",
+                "tekst": "Erytromycynę w postaci tabletek powlekanych stosuje się w następujących zakażeniach wywołanych wrażliwymi drobnoustrojami.\n- Zakażenia górnych dróg oddechowych - zapalenie migdałków, ropień okołomigdałkowy, zapalenie gardła, zapalenie krtani, zapalenie zatok, wtórne zakażenia bakteryjne w przebiegu grypy lub przeziębień.\n- Zakażenia dolnych dróg oddechowych - zapalenie tchawicy, ostre zapalenie oskrzeli lub zaostrzenie przewlekłego zapalenia oskrzeli, zapalenie płuc (płatowe, odoskrzelowe, pierwotne atypowe zapalenie płuc), rozstrzenie oskrzeli, choroba legionistów.\n- Zakażenia ucha środkowego i zewnętrznego.\n- Zapalenie dziąseł, angina Vincenta.\n- Zapalenie powiek.\n- Zakażenia skóry i tkanek miękkich: czyraki, czyraki mnogie, zapalenie tkanki łącznej, róża.\n- Zakażenia przewodu pokarmowego - zapalenie pęcherzyka żółciowego, gronkowcowe zapalenie jelita cienkiego i okrężnicy.\n- Zapobieganie zakażeniom okołooperacyjnym, wtórnym zakażeniom w przebiegu oparzeń, zapaleniu wsierdzia u osób poddawanych zabiegom stomatologicznym.\n- Inne zakażenia: zapalenie szpiku, zapalenie cewki moczowej, rzeżączka, kiła pierwotna, ziarniniak weneryczny pachwin, błonica, płonica.\nPrzed rozpoczęciem leczenia należy wziąć pod uwagę miejscowe oficjalne wytyczne dotyczące stosowania antybiotyków.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; skóra i tkanki miękkie; STI; zapalenie wsierdzia; oko; przewód pokarmowy; profilaktyka okołooperacyjna"
+              }
+            }
+          ]
+        },
+        {
+          "id": "klarytromycyna",
+          "nazwa": "Klarytromycyna",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Klabax",
+              "producent": "ranbaxy",
+              "dawki": [
+                "tabl. 250 mg, 500 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 21,
+                "max": 38
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/17547/characteristic",
+                "tekst": "Należy przestrzegać oficjalnych wytycznych dotyczących właściwego stosowania leków przeciwbakteryjnych.\nKlarytromycyna jest wskazana do stosowania u dorosłych i młodzieży w wieku powyżej 12 lat w leczeniu zakażeń wywołanych przez drobnoustroje wrażliwe na klarytromycynę. Do zakażeń tych zaliczamy:\n- zakażenia dolnych dróg oddechowych: np. zapalenie oskrzeli oraz zapalenie płuc (patrz punkt 4.4 i 5.1 badanie wrażliwości drobnoustrojów)\n- zakażenia górnych dróg oddechowych: np. zapalenie zatok oraz zapalenie gardła\n- ostre zapalenie ucha środkowego\n- zakażenia skóry i tkanek miękkich (np. liszajec zakaźny, zapalenie mieszków włosowych, zapalenie tkanki łącznej, ropnie) (patrz punkty 4.4 i 5.1 badanie wrażliwości drobnoustrojów)\n- zakażenia zębów i jamy ustnej (np. ropień okołowierzchołkowy, zapalenie ozębnej)\n- rozsiane lub zlokalizowane zakażenia Mycobacterium avium lub Mycobacterium intracellulare;\nzlokalizowane zakażenia Mycobacterium chelonae, Mycobacterium fortuitum lub Mycobacterium kansasii U pacjentów zakażonych HIV (liczba limfocytów CD4 ≤100/mm3) klarytromycyna jest wskazana do zapobiegania rozsianym zakażeniom wywołanym przez kompleks Mycobacterium avium (MAC).\nU pacjentów z owrzodzeniem dwunastnicy i potwierdzonym diagnostycznie zakażeniem Helicobacter pylori zaleca się leczenie klarytromycyną jednocześnie z preparatami hamującymi wydzielanie soku żołądkowego oraz innym antybiotykiem.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; skóra i tkanki miękkie; H. pylori; zęby / przyzębie"
+              }
+            },
+            {
+              "nazwa": "Klabax EC",
+              "producent": "ranbaxy",
+              "dawki": [
+                "zaw. 25 mg/ml: 60 ml, 100 ml",
+                "zaw. 50 mg/ml: 60 ml, 100 ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": {
+                "min": 18,
+                "max": 54
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/38916/characteristic",
+                "tekst": "Produkt leczniczy Klabax EC jest wskazany do stosowania u dzieci w wieku od 6 miesięcy do 12 lat.\nProdukt leczniczy Klabax EC jest wskazany do leczenia zakażeń wywoływanych przez wrażliwe organizmy. Wskazania obejmują:\n- bakteryjne zapalenie gardła - ostre zapalenie ucha środkowego - ostre bakteryjne zapalenie zatok - ostre bakteryjne zaostrzenie przewlekłego zapalenia oskrzeli - łagodne lub umiarkowane pozaszpitalne zapalenie płuc - zakażenia skóry i tkanek miękkich o łagodnym lub umiarkowanym stopniu ciężkości np. zapalenie mieszków włosowych, zapalenie tkanki łącznej czy róża.\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego stosowania produktów przeciwbakteryjnych.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; skóra i tkanki miękkie; kości i stawy"
+              }
+            },
+            {
+              "nazwa": "Klabion Uno",
+              "producent": "polpharma",
+              "dawki": [
+                "tabl. o przedł. dz. 500 mg: 5 szt., 7 szt."
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 33,
+                "max": 45
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/27012/characteristic",
+                "tekst": "Produkt Klabion UNO jest wskazany do stosowania w leczeniu następujących zakażeń spowodowanych przez mikroorganizmy wrażliwe na klarytromycynę (patrz punkty 4.4 i 5.1).\n- Ostre zaostrzenie przewlekłego zapalenia oskrzeli\n- Pozaszpitalne zapalenie płuc o nasileniu łagodnym do umiarkowanego\n- Ostre bakteryjne zapalenie zatok (odpowiednio rozpoznane)\n- Bakteryjne zapalenie gardła\n- Zakażenia skóry i tkanki podskórnej o nasileniu łagodnym do umiarkowanego Należy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego stosowania środków przeciwbakteryjnych.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; skóra i tkanki miękkie"
+              }
+            },
+            {
+              "nazwa": "Klacid",
+              "producent": "viatris",
+              "dawki": [
+                "tabl. 250 mg, 500 mg",
+                "zaw. 25 mg/ml: 60 ml, 100 ml",
+                "zaw. 50 mg/ml: 60 ml, 100 ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 17,
+                "max": 59
+              },
+              "seniorUwaga": "S tylko tabletki (bez zawiesin).",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/7567/characteristic",
+                "tekst": "Klarytromycyna jest wskazana do stosowania u dorosłych i dzieci w wieku powyżej 12 lat w leczeniu zakażeń wywołanych przez drobnoustroje wrażliwe na klarytromycynę. Do zakażeń tych zaliczamy:\n- zakażenia górnych dróg oddechowych (np. zapalenie gardła wywołane przez paciorkowce, zapalenie zatok)\n- zakażenia dolnych dróg oddechowych (np. zapalenie oskrzeli, zapalenie płuc) (patrz punkt 4.4 i 5.1 odnośnie oceny wrażliwości)\n- ostre zapalenie ucha środkowego\n- zakażenia skóry i tkanek miękkich (np. liszajec zakaźny, zapalenie mieszków włosowych, zapalenie tkanki łącznej, ropnie) (patrz punkt 4.4 i 5.1 odnośnie oceny wrażliwości)\n- rozsiane lub zlokalizowane zakażenia Mycobacterium avium lub Mycobacterium intracellulare;\nzlokalizowane zakażenia Mycobacterium chelonae, Mycobacterium fortuitum lub Mycobacterium kansasii U pacjentów zakażonych HIV (liczba limfocytów CD4 ≤100/mm3) klarytromycyna jest wskazana do zapobiegania rozsianym zakażeniom wywołanym przez kompleks Mycobacterium avium (MAC).\nU pacjentów z owrzodzeniem dwunastnicy i potwierdzonym diagnostycznie zakażeniem Helicobacter pylori zaleca się leczenie klarytromycyną jednocześnie z preparatami hamującymi wydzielanie soku żołądkowego oraz innym antybiotykiem.\nNależy uwzględnić oficjalne wytyczne dotyczące prawidłowego stosowania antybiotyków.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; skóra i tkanki miękkie; H. pylori"
+              }
+            },
+            {
+              "nazwa": "Klacid Uno",
+              "producent": "viatris",
+              "dawki": [
+                "tabl. o przedł. dz. 500 mg: 5 szt., 7 szt."
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 52,
+                "max": 66
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8292/characteristic",
+                "tekst": "Klarytromycyna w postaci tabletek o zmodyfikowanym uwalnianiu jest wskazana do stosowania u dorosłych i dzieci w wieku powyżej 12 lat w leczeniu zakażeń wywołanych przez drobnoustroje wrażliwe na klarytromycynę. Do zakażeń tych zaliczamy:\n- zakażenia górnych dróg oddechowych (np. zapalenie gardła wywołane przez paciorkowce, zapalenie zatok)\n- zakażenia dolnych dróg oddechowych (np. zapalenie oskrzeli, zapalenie płuc) (patrz punkt 4.4 i 5.1 odnośnie oceny wrażliwości)\n- ostre zapalenie ucha środkowego\n- zakażenia skóry i tkanek miękkich (np. liszajec zakaźny, zapalenie mieszków włosowych, zapalenie tkanki łącznej, róża, ropnie) (patrz punkt 4.4 i 5.1 odnośnie oceny wrażliwości) Należy uwzględnić oficjalne wytyczne dotyczące prawidłowego stosowania antybiotyków.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; skóra i tkanki miękkie"
+              }
+            },
+            {
+              "nazwa": "Taclar",
+              "producent": "polfa-tarchomin",
+              "dawki": [
+                "tabl. 500 mg 14 szt."
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 35,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/11949/characteristic",
+                "tekst": "Klarytromycyna jest wskazana do stosowania u dorosłych i dzieci powyżej 12 lat w leczeniu zakażeń wywołanych przez drobnoustroje wrażliwe na klarytromycynę. Do zakażeń tych zaliczamy:\n- zakażenia górnych dróg oddechowych (np. zapalenie gardła wywołane przez paciorkowce, zapalenie zatok)\n- zakażenia dolnych dróg oddechowych (np. zapalenie oskrzeli, zapalenie płuc) (patrz punkt 4.4 i 5.1 odnośnie oceny wrażliwości)\n- ostre zapalenie ucha środkowego\n- zakażenia skóry i tkanek miękkich (np. liszajec zakaźny, zapalenie mieszków włosowych, zapalenie tkanki łącznej, ropnie) (patrz punkt 4.4 i 5.1 odnośnie oceny wrażliwości)\n- rozsiane lub zlokalizowane zakażenia Mycobacterium avium lub Mycobacterium intracellulare;\nzlokalizowane zakażenia Mycobacterium chelonae, Mycobacterium fortuitum lub Mycobacterium kansasii U pacjentów zakażonych HIV (liczba limfocytów CD4 ≤100/mm3) klarytromycyna jest wskazana do zapobiegania rozsianym zakażeniom wywołanym przez kompleks Mycobacterium avium (MAC).\nU pacjentów z owrzodzeniem dwunastnicy i potwierdzonym diagnostycznie zakażeniem Helicobacter pylori zaleca się leczenie klarytromycyną jednocześnie z preparatami hamującymi wydzielanie soku żołądkowego oraz innym antybiotykiem.\nNależy uwzględnić oficjalne wytyczne dotyczące prawidłowego stosowania antybiotyków.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; skóra i tkanki miękkie; H. pylori"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "linkozamidy",
+      "nazwa": "Linkozamidy",
+      "skrot": "Linkozamidy",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Zakażenia"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "klindamycyna",
+          "nazwa": "Klindamycyna",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Clindacne",
+              "producent": "bausch",
+              "dawki": [
+                "żel 10 mg/g"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 36,
+                "max": 44
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10671/characteristic",
+                "tekst": "Produkt leczniczy Clindacne przeznaczony jest do miejscowego leczenia łagodnych i umiarkowanie nasilonych postaci trądziku pospolitego."
+              }
+            },
+            {
+              "nazwa": "Clindalin",
+              "producent": "ziaja",
+              "dawki": [
+                "żel 10 mg/g"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 26,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/36689/characteristic",
+                "tekst": "Leczenie miejscowe trądziku pospolitego."
+              }
+            },
+            {
+              "nazwa": "Clindavag",
+              "producent": "aristo-pharma",
+              "dawki": [
+                "glob. vag. 100 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 49,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/41543/characteristic",
+                "tekst": "Produkt leczniczy Clindavag jest wskazany w leczeniu waginozy bakteryjnej (wcześniej określanej jako zapalenie pochwy wywołane przez bakterie z rodzaju Haemophilus, Gardnerella lub Corynebacterium;\nniespecyficzne zapalenie pochwy lub waginoza wywołana przez bakterie beztlenowe)."
+              }
+            },
+            {
+              "nazwa": "Dalacin",
+              "producent": "pfizer",
+              "dawki": [
+                "krem dopochwowy 20 mg/g + 7 aplikatorów"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 98,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/7504/characteristic",
+                "tekst": "Krem dopochwowy Dalacin stosuje się w leczeniu bakteryjnego zapalenia pochwy, wywołanego przez wrażliwe drobnoustroje."
+              }
+            },
+            {
+              "nazwa": "Dalacin C",
+              "producent": "pfizer",
+              "dawki": [
+                "kaps. 75 mg, 150 mg, 300 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 9,
+                "max": 22
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/1691/characteristic",
+                "tekst": "Wykazano, że klindamycyna jest skuteczna w leczeniu zakażeń bakteryjnych wywołanych przez drobnoustroje wrażliwe na klindamycynę:\n- zakażenia kości i stawów;\n- zapalenie ucha środkowego, gardła, zatok;\n- zakażenia zębów i jamy ustnej;\n- zakażenia dolnych dróg oddechowych;\n- zakażenia w obrębie miednicy i jamy brzusznej;\n- zakażenia żeńskich narządów płciowych;\n- zakażenia skóry i tkanek miękkich;\n- płonica;\n- posocznica i zapalenie wsierdzia.\nZastosowanie produktu w postaci dożylnej wskazane jest w przypadku ciężkiego przebiegu choroby.\nU chorych na zapalenie wsierdzia lub posocznicę zaleca się rozpoczynanie leczenia od dożylnego podania klindamycyny.\nDalacin C należy stosować wyłącznie w leczeniu ciężkich zakażeń bakteryjnych.\nPlanując zastosowanie produktu Dalacin C lekarz powinien wziąć pod uwagę rodzaj zakażenia oraz rozważyć ryzyko biegunki. Notowano bowiem przypadki zapalenia okrężnicy, występującego nawet 2 lub 3 tygodnie po podaniu produktu (patrz punkt 4.4).",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; skóra i tkanki miękkie; kości i stawy; jama brzuszna; zęby / przyzębie; zapalenie wsierdzia; przewód pokarmowy"
+              }
+            },
+            {
+              "nazwa": "Klindacin T",
+              "producent": "polfa-tarchomin",
+              "dawki": [
+                "żel 10 mg/g"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 38,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10967/characteristic",
+                "tekst": "Miejscowe leczenie trądziku pospolitego."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aminoglikozydy",
+      "nazwa": "Aminoglikozydy",
+      "skrot": "Aminoglikozydy",
+      "typ": "mono",
+      "wskazania": [],
+      "substancje": [
+        {
+          "id": "gentamycyna",
+          "nazwa": "Gentamycyna",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Gentamicin WZF 0,3%",
+              "producent": "polpharma",
+              "dawki": [
+                "Gutt. 0,3%"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 16,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/2640/characteristic",
+                "tekst": "- Bakteryjne ostre i przewlekłe zapalenia spojówek, krawędzi powiek, woreczka łzowego.\n- Zapalenia i owrzodzenia rogówki spowodowane przez bakterie wrażliwe na gentamycynę (patrz punkt 5.1).\n- Profilaktycznie przed i po zabiegach chirurgicznych na gałce ocznej."
+              }
+            }
+          ]
+        },
+        {
+          "id": "netylmycyna",
+          "nazwa": "Netylmycyna",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Netenax",
+              "producent": "sifi",
+              "dawki": [
+                "Gutt. 3 mg/ml"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 37,
+                "max": 51
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43973/characteristic",
+                "tekst": "Produkt leczniczy Netenax jest wskazany w leczeniu zewnętrznych zakażeń oka i jego przydatków, wywołanych przez bakterie wrażliwe na netylmycynę.\nNależy brać pod uwagę oficjalne zalecenia dotyczące właściwego stosowania środków przeciwbakteryjnych."
+              }
+            }
+          ]
+        },
+        {
+          "id": "tobramycyna",
+          "nazwa": "Tobramycyna",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Tobrex",
+              "producent": "novartis",
+              "dawki": [
+                "Gutt. 3 mg/ml",
+                "Ung. ophth. 3mg/g"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 53,
+                "max": 55
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/6705/characteristic",
+                "tekst": "Leczenie zewnętrznych zakażeń oka i jego przydatków u dorosłych i dzieci w wieku 1 roku i powyżej wywołanych przez bakterie wrażliwe na tobramycynę (patrz punkt 5.1)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ansamycyny",
+      "nazwa": "Ansamycyny",
+      "skrot": "Ansamycyny",
+      "typ": "mono",
+      "wskazania": [],
+      "substancje": [
+        {
+          "id": "ryfaksymina",
+          "nazwa": "Ryfaksymina",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Xifaxan",
+              "producent": "alfasigma",
+              "dawki": [
+                "tabl. 200 mg, 400 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 76,
+                "max": 100
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/13652/characteristic",
+                "tekst": "Leczenie chorób przewodu pokarmowego, takich jak:\nU dorosłych i dzieci powyżej 12 lat:\n- zakażenia jelitowe, bakteriami wrażliwymi na ryfaksyminę z wyjątkiem biegunek przebiegających z gorączką i (lub) krwią w kale i także gdy liczba nieuformowanych stolców jest równa lub przekracza 8 na dobę,\n- biegunka podróżnych, z wyjątkiem biegunek przebiegających z gorączką i (lub) krwią w kale i także gdy liczba nieuformowanych stolców jest równa lub przekracza 8 na dobę;\nU dorosłych:\n- encefalopatia wątrobowa,\n- objawowa, niepowikłana choroba uchyłkowa jelita grubego u pacjentów dorosłych stosujących dietę bogatoresztkową.",
+                "tytul": "przewód pokarmowy; encefalopatia wątrobowa"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kotrimoksazol",
+      "nazwa": "Kotrimoksazol",
+      "skrot": "Kotrimoksazol",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Zakażenia"
+          ]
+        },
+        {
+          "nr": 2,
+          "etykieta": "Profilaktyka zakażeń po przeszczepie szpiku",
+          "tekst": "Zakażenia u pacjentów po przeszczepie szpiku – profilaktyka",
+          "tagi": [
+            "Zakażenia",
+            "Niedobory odporności"
+          ],
+          "pozaChPL": true
+        },
+        {
+          "nr": 3,
+          "etykieta": "Profilaktyka zakażeń przy leczeniu cyklofosfamidem",
+          "tekst": "Zakażenia u pacjentów leczonych cyklofosfamidem - profilaktyka",
+          "tagi": [
+            "Zakażenia",
+            "Niedobory odporności"
+          ],
+          "pozaChPL": true
+        }
+      ],
+      "substancje": [
+        {
+          "id": "trimetoprim",
+          "nazwa": "Trimetoprim",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Urotrim",
+              "producent": "polpharma",
+              "dawki": [
+                "tabl. 100 mg, 200 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 47,
+                "max": 50
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/9787/characteristic",
+                "tekst": "- Leczenie ostrych niepowikłanych zakażeń dróg moczowych, wywołanych przez wrażliwe szczepy bakterii (Escherichia coli, Proteus mirabilis, Klebsiella pneumoniae i koagulazo-ujemne Staphylococcus spp., w tym Staphylococcus saprophyticus).\n- Zapobieganie nawracającym zakażeniom dróg moczowych.\n- Leczenie zakażeń dróg oddechowych, wywołanych przez szczepy wrażliwe na trimetoprim.\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego stosowania produktów przeciwbakteryjnych.",
+                "tytul": "drogi oddechowe; ZUM"
+              }
+            }
+          ]
+        },
+        {
+          "id": "trimetoprim-sulfametoksazol",
+          "nazwa": "Trimetoprim + Sulfametoksazol",
+          "sklad": [
+            "trimetoprim",
+            "sulfametoksazol"
+          ],
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Bactrim",
+              "producent": "eumedica",
+              "dawki": [
+                "tabl. 400+80 mg",
+                "syrop 40+8 mg/ml 100 ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": 22,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/868/characteristic",
+                "tekst": "Produkt leczniczy Bactrim można zastosować po rozważeniu stosunku korzyści do ryzyka, sprawdzeniu danych epidemiologicznych i oporności bakterii.\nWskazania lecznicze są ograniczone do zakażeń wywołanych przez drobnoustroje wrażliwe na kotrimoksazol (patrz punkt 5).\nPodejmując decyzję o leczeniu produktem Bactrim należy uwzględnić oficjalne zalecenia dotyczące właściwego stosowania leków przeciwbakteryjnych.\nProdukt Bactrim należy stosować w celu leczenia lub zapobiegania zakażeniom, wyłącznie w przypadkach, w których potwierdzono lub istnieje uzasadnione podejrzenie, że zostały wywołane przez bakterie lub inne drobnoustroje wrażliwe na kotrimoksazol. W przypadku braku takich danych, w procesie empirycznego wyboru właściwej antybiotykoterapii należy uwzględnić lokalne uwarunkowania epidemiologiczne i dotyczące lekowrażliwości drobnoustrojów.\nProdukt Bactrim jest wskazany w leczeniu dorosłych i młodzieży w wieku powyżej 12 lat.\nWskazania do stosowania:\n- zakażenie dróg oddechowych - w przypadku zaostrzenia przewlekłego zapalenia oskrzeli;\n- zapalenie ucha środkowego;\n- zakażenie przewodu pokarmowego, w tym dur brzuszny i biegunki podróżnych;\n- leczenie i profilaktyka (pierwotna i wtórna) zapalenia płuc wywołanego przez Pneumocystis jirovecii u dorosłych i młodzieży, w szczególności u osób z ciężkimi zaburzeniami odporności;\nBactrim-ChPL-clean.docx 2\n- zakażenie układu moczowego i wrzód miękki.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; przewód pokarmowy"
+              }
+            },
+            {
+              "nazwa": "Bactrim forte",
+              "producent": "eumedica",
+              "dawki": [
+                "tabl. 800+160 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": 22,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/869/characteristic",
+                "tekst": "Produkt leczniczy Bactrim Forte można zastosować po rozważeniu stosunku korzyści do ryzyka, sprawdzeniu danych epidemiologicznych i oporności bakterii.\nWskazania lecznicze są ograniczone do zakażeń wywołanych przez drobnoustroje wrażliwe na kotrimoksazol (patrz punkt 5).\nPodejmując decyzję o leczeniu produktem Bactrim Forte należy uwzględnić oficjalne zalecenia dotyczące właściwego stosowania leków przeciwbakteryjnych.\nProdukt Bactrim Forte należy stosować w celu leczenia lub zapobiegania zakażeniom, wyłącznie w przypadkach, w których potwierdzono lub istnieje uzasadnione podejrzenie, że zostały wywołane przez bakterie lub inne drobnoustroje wrażliwe na kotrimoksazol. W przypadku braku takich danych, w procesie empirycznego wyboru właściwej antybiotykoterapii należy uwzględnić lokalne uwarunkowania epidemiologiczne i dotyczące lekowrażliwości drobnoustrojów.\nProdukt Bactrim Forte jest wskazany w leczeniu dorosłych i młodzieży w wieku powyżej 12 lat.\nWskazania do stosowania:\n- zakażenie dróg oddechowych - w przypadku zaostrzenia przewlekłego zapalenia oskrzeli\n- zapalenie ucha środkowego;\n- zakażenie przewodu pokarmowego, w tym dur brzuszny i biegunki podróżnych;\n- leczenie i profilaktyka (pierwotna i wtórna) zapalenia płuc wywołanego przez Pneumocystis jirovecii u dorosłych i młodzieży, w szczególności u osób z ciężkimi zaburzeniami odporności;\nBactrim-Forte-ChPL-clean.docx 2\n- zakażenie układu moczowego i wrzód miękki.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; przewód pokarmowy"
+              }
+            },
+            {
+              "nazwa": "Biseptol",
+              "producent": "adamed",
+              "dawki": [
+                "tabl. 100+20 mg, 400+80 mg, 800+160 mg",
+                "zaw. 40+8 mg/ml 100 ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": {
+                "min": 11,
+                "max": 28
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/1082/characteristic",
+                "tekst": "Produkt leczniczy Biseptol można zastosować po rozważeniu stosunku korzyści do ryzyka w porównaniu z innymi dostępnymi produktami leczniczymi, sprawdzeniu danych epidemiologicznych i oporności bakterii. Wskazania lecznicze są ograniczone do zakażeń wywołanych przez drobnoustroje wrażliwe na kotrimoksazol (patrz punkt 5.1).\nProdukt leczniczy Biseptol jest przeznaczony do stosowania u dorosłych, młodzieży, dzieci i niemowląt w wieku powyżej 6 tygodni.\n- Zakażenia dróg oddechowych - nagłe zaostrzenie przewlekłego zapalenia oskrzeli, jeśli są powody przemawiające za zastosowaniem sulfametoksazolu i trimetoprimu zamiast jednoskładnikowego antybiotyku.\n- Zapalenie zatok, ostre zapalenie ucha środkowego - wyłącznie po badaniu bakteriologicznym.\n- Ostre i przewlekłe zakażenia układu moczowego i gruczołu krokowego.\n- Zakażenia przenoszone drogą płciową: wrzód miękki.\n- Zakażenia przewodu pokarmowego: dur brzuszny i paradury, czerwonka bakteryjna, cholera (jako leczenie wspomagające obok uzupełniania płynów i elektrolitów), biegunka podróżnych wywołana przez enterotoksyczne szczepy E. coli.\n- Inne zakażenia bakteryjne (leczenie możliwie w połączeniu z innymi antybiotykami), na przykład nokardioza.\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego stosowania leków przeciwbakteryjnych.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; gruczoł krokowy; przewód pokarmowy"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nitroimidazole",
+      "nazwa": "Nitroimidazole",
+      "skrot": "Nitroimidazole",
+      "typ": "mono",
+      "wskazania": [],
+      "substancje": [
+        {
+          "id": "metronidazol",
+          "nazwa": "Metronidazol",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Metronidazol Polpharma",
+              "producent": "polpharma",
+              "dawki": [
+                "tabl. 250 mg, 500 mg",
+                "tabl. dopochwowe 500 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 91,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/4351/characteristic",
+                "tekst": "Metronidazol jest wskazany do stosowania u dorosłych i dzieci w przedstawionych niżej wskazaniach.\n- Leczenie zakażeń bakteriami beztlenowymi z rodzaju Bacteroides, Fusobacterium, Clostridium, Eubacterium, ziarniaki beztlenowe i Gardnerella vaginalis, a także pierwotniakami Trichomonas, Entamoeba histolytica, Giardia lamblia i Balantidium.\n- Zapobieganie zakażeniom pooperacyjnym wywołanym bakteriami beztlenowymi, szczególnie gatunkami z rodzaju Bacteroides i Streptococcus.\n- Leczniczo w zakażeniach wywołanych bakteriami beztlenowymi (posocznica, bakteriemia, zapalenie otrzewnej, ropień mózgu, zapalenie płuc, zapalenie szpiku, gorączka połogowa, ropień w obrębie miednicy mniejszej, zapalenie przymacicza, zakażenia ran po zabiegach chirurgicznych).\n- Rzęsistkowica układu moczowo-płciowego zarówno u kobiet, jak i u mężczyzn.\n- Bakteryjne zapalenie pochwy.\n- Pełzakowica (ameboza).\n- Giardiaza (lamblioza).\n- Ostre wrzodziejące zapalenie dziąseł.\n- Ostre zakażenia okołozębowe.\n- Owrzodzenia kończyn dolnych i odleżyny (zakażenia bakteriami beztlenowymi).\n- W skojarzeniu z innymi zalecanymi produktami leczniczymi w leczeniu wrzodu trawiennego z jednoczesnym zakażeniem Helicobacter pylori.\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego stosowania leków przeciwbakteryjnych.",
+                "tytul": "drogi oddechowe; ZUM; H. pylori; jama brzuszna; zęby / przyzębie; pochwa"
+              }
+            },
+            {
+              "nazwa": "Metronidazol Ziaja",
+              "producent": "ziaja",
+              "dawki": [
+                "żel 10 mg/g 15 g"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 16,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44848/characteristic",
+                "tekst": "- Trądzik różowaty,\n- Wyprysk łojotokowy,\n- Mieszane zakażenia bakteryjne skóry twarzy,\n- Zapalenie skóry wokół ust (dermatitis perioralis),\n- Trądzik różowaty posteroidowy."
+              }
+            },
+            {
+              "nazwa": "Vilantrin",
+              "producent": "farmina",
+              "dawki": [
+                "glob. 500 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 51,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42361/characteristic",
+                "tekst": "Leczenie:\n- rzęsistkowicy wywołanej przez Trichomonas vaginalis;\n- bakteryjnego zapalenia pochwy wywołanego przez Gardnerella vaginalis, Bacteroides spp., Mycoplasma hominis."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nitrofurany",
+      "nazwa": "Nitrofurany",
+      "skrot": "Nitrofurany",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Zakażenia"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "furazydyna",
+          "nazwa": "Furazydyna",
+          "dawkowanie": "I doba: 0,1 g co 6 h;\npotem co 8 h (5 dni)",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Dafurag",
+              "producent": "aflofarm",
+              "dawki": [
+                "zaw. 10 mg/ml 140 ml"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 71,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/38772/characteristic",
+                "tekst": "Leczenie ostrych i przewlekłych niepowikłanych zakażeń dolnych dróg moczowych, wywołanych przez bakterie z gatunku pałeczki okrężnicy (Escherichia coli) u dzieci i dorosłych."
+              }
+            },
+            {
+              "nazwa": "Furaginum Adamed",
+              "producent": "adamed",
+              "dawki": [
+                "tabl. 50 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 6,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/2538/characteristic",
+                "tekst": "Leczenie ostrych i przewlekłych niepowikłanych zakażeń dolnych dróg moczowych wywołanych przez pałeczki okrężnicy (Escherichia coli)."
+              }
+            },
+            {
+              "nazwa": "Furaginum Hasco",
+              "producent": "hasco",
+              "dawki": [
+                "tabl. 50 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 16,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/38456/characteristic",
+                "tekst": "Lek wskazany jest do stosowania w leczeniu ostrych oraz nawracających niepowikłanych zakażeń dolnych dróg moczowych."
+              }
+            },
+            {
+              "nazwa": "Furaginum Hasco Max",
+              "producent": "hasco",
+              "dawki": [
+                "tabl. 100 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 16,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/38455/characteristic",
+                "tekst": "Lek wskazany jest do stosowania w leczeniu ostrych oraz nawracających niepowikłanych zakażeń dolnych dróg moczowych."
+              }
+            },
+            {
+              "nazwa": "Furazek",
+              "producent": "adamed",
+              "dawki": [
+                "tabl. 100 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 11,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/37673/characteristic",
+                "tekst": "- Leczenie niepowikłanych zakażeń dolnych dróg moczowych, w tym nawracających zakażeń układu moczowego u kobiet wywołanych przez drobnoustroje Escherichia coli."
+              }
+            },
+            {
+              "nazwa": "neoFuragina",
+              "producent": "teva",
+              "dawki": [
+                "tabl. 50 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 15,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/32256/characteristic",
+                "tekst": "Zakażenie dolnych dróg moczowych."
+              }
+            },
+            {
+              "nazwa": "neoFuragina Max",
+              "producent": "teva",
+              "dawki": [
+                "tabl. 100 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 16,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/35953/characteristic",
+                "tekst": "Leczenie zakażeń dolnych dróg moczowych."
+              }
+            },
+            {
+              "nazwa": "uroFuraginum",
+              "producent": "adamed",
+              "dawki": [
+                "tabl. 50 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 12,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/25344/characteristic",
+                "tekst": "Zakażenie dolnych dróg moczowych."
+              }
+            },
+            {
+              "nazwa": "uroFuraginum Max",
+              "producent": "adamed",
+              "dawki": [
+                "tabl. 100 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 12,
+                "max": 13
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/37790/characteristic",
+                "tekst": "- Zakażenie dolnych dróg moczowych."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fluorochinolony",
+      "nazwa": "Fluorochinolony",
+      "skrot": "Fluorochinolony",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Zakażenia"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "ciprofloksacyna",
+          "nazwa": "Ciprofloksacyna",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Cetraxal",
+              "producent": "tactica",
+              "dawki": [
+                "krople do uszu 2 mg/ml"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 46,
+                "max": 60
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/27992/characteristic",
+                "tekst": "Produkt Cetraxal wskazany jest przy leczeniu ostrego zapalenia ucha zewnętrznego u dorosłych i dzieci powyżej 1 roku u których błona bębenkowa jest nieuszkodzona, wywołanego przez mikroorganizmy wrażliwe na działanie cyprofloksacyny (patrz punkt 4.4 oraz 5.1).\nNależy dokładnie przeanalizować oficjalne informacje dotyczące prawidłowego zastosowania leków przeciwbakteryjnych.",
+                "tytul": "ucho / zatoki / gardło"
+              }
+            },
+            {
+              "nazwa": "Ciloxan",
+              "producent": "novartis",
+              "dawki": [
+                "Gutt. ophth. 3 mg/ml"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 40,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10541/characteristic",
+                "tekst": "Owrzodzenia rogówki i powierzchniowe zakażenia oka (oczu) oraz jego przydatków spowodowane przez wrażliwe szczepy bakterii tych gatunków, co do których wykazano, że reagują na cyprofloksacynę (patrz punkt 5.1)."
+              }
+            },
+            {
+              "nazwa": "Ciprinol",
+              "producent": "krka",
+              "dawki": [
+                "tabl. 250 mg, 500 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 8,
+                "max": 12
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/1448/characteristic",
+                "tekst": "Produkt leczniczy Ciprinol jest wskazany do leczenia następujących zakażeń (patrz punkty 4.4 i 5.1).\nPrzed rozpoczęciem terapii należy zwrócić szczególną uwagę na dostępne informacje dotyczące oporności na cyprofloksacynę.\nDorośli\n- Zakażenia dolnych dróg oddechowych wywołane przez bakterie Gram-ujemne:\n- zaostrzenia przewlekłej obturacyjnej choroby płuc W zaostrzeniu przewlekłej obturacyjnej choroby płuc produkt Ciprinol należy stosować tylko wtedy, gdy użycie innych leków przeciwbakteryjnych powszechnie zalecanych do leczenia tych zakażeń uzna się za niewłaściwe.\n- zakażenia płucno-oskrzelowe w przebiegu mukowiscydozy lub rozstrzenie oskrzeli\n- pozaszpitalne zapalenie płuc.\n- Przewlekłe ropne zapalenie ucha środkowego.\n- Zaostrzenie przewlekłego zapalenia zatok, szczególnie spowodowane przez bakterie Gram-ujemne.\n- Niepowikłane ostre zapalenie pęcherza moczowego.\nW niepowikłanym ostrym zapaleniu pęcherza moczowego produkt Ciprinol należy stosować tylko wtedy, gdy użycie innych leków przeciwbakteryjnych powszechnie zalecanych do leczenia tych zakażeń uzna się za niewłaściwe.\n- Ostre odmiedniczkowe zapalenie nerek.\n- Powikłane zakażenia układu moczowego.\n- Bakteryjne zapalenie gruczołu krokowego.\n- Zakażenia układu moczowo-płciowego:\n- rzeżączkowe zapalenie cewki moczowej lub szyjki macicy wywołane przez wrażliwe szczepy Neisseria gonorrhoeae\n- zapalenie jądra i najądrza, w tym przypadki wywołane przez wrażliwe szczepy Neisseria gonorrhoeae\n- zapalenie narządów miednicy mniejszej, w tym wywołane przez wrażliwe szczepy Neisseria gonorrhoeae.\nW przypadku podejrzenia lub rozpoznania etiologii rzeżączkowej wyżej wymienionych zakażeń układu moczowo-płciowego, należy uzyskać informację dotyczącą lokalnego rozpowszechnienia oporności Neisseria gonorrhoeae na cyprofloksacynę oraz potwierdzić wrażliwość odpowiednimi badaniami laboratoryjnymi.\n- Zakażenia układu pokarmowego (np. biegunka podróżnych).\n- Zakażenia w obrębie jamy brzusznej.\n- Zakażenia skóry i tkanek miękkich wywołane przez bakterie Gram-ujemne.\n- Złośliwe zapalenie ucha zewnętrznego.\n- Zakażenia kości i stawów.\n- Zapobieganie inwazyjnym zakażeniom wywołanym przez Neisseria meningitidis.\n- Płucna postać wąglika (zapobieganie zakażeniom po kontakcie z bakteriami i leczenie).\nCyprofloksacynę można stosować w leczeniu pacjentów z neutropenią z gorączką, która przypuszczalnie jest skutkiem zakażenia bakteryjnego.\nDzieci i młodzież\n- Zakażenia płucno-oskrzelowe wywołane przez Pseudomonas aeruginosa u pacjentów z mukowiscydozą.\n- Powikłane zakażenia układu moczowego i ostre odmiedniczkowe zapalenie nerek.\n- Płucna postać wąglika (zapobieganie zakażeniom po kontakcie z bakteriami i leczenie).\nCyprofloksacynę można także zastosować do leczenia ciężkich zakażeń u dzieci i młodzieży, jeżeli uzna się to za konieczne.\nLeczenie powinni zalecać wyłącznie lekarze, którzy mają doświadczenie w leczeniu mukowiscydozy i (lub) ciężkich zakażeń u dzieci i młodzieży (patrz punkty 4.4 i 5.1).\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego stosowania leków przeciwbakteryjnych.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; skóra i tkanki miękkie; kości i stawy; STI; jama brzuszna; gruczoł krokowy; przewód pokarmowy; wąglik"
+              }
+            },
+            {
+              "nazwa": "Cipronex",
+              "producent": "polpharma",
+              "dawki": [
+                "tabl. 250 mg, 500 mg",
+                "Gutt. ophth. 3 mg/ml"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 8,
+                "max": 37
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/1455/characteristic",
+                "tekst": "Produkt Cipronex w postaci tabletek powlekanych jest wskazany do leczenia następujących zakażeń (patrz punkt 4.4 i 5.1). Przed rozpoczęciem terapii należy zwrócić szczególną uwagę na dostępne informacje dotyczące oporności na cyprofloksacynę.\nDorośli\n- Zakażenia dolnych dróg oddechowych wywołane przez bakterie Gram-ujemne\n- zaostrzenia przewlekłej obturacyjnej choroby płuc;\nW zaostrzeniu przewlekłej obturacyjnej choroby płuc produkt Cipronex należy stosować tylko wtedy, gdy użycie innych leków przeciwbakteryjnych powszechnie zalecanych do leczenia tych zakażeń uzna się za niewłaściwe.\n- zakażenia płucno-oskrzelowe w przebiegu mukowiscydozy lub rozstrzenie oskrzeli;\n- pozaszpitalne zapalenie płuc.\n- Przewlekłe ropne zapalenie ucha środkowego.\n- Zaostrzenie przewlekłego zapalenia zatok, szczególnie spowodowane przez bakterie Gram-ujemne.\n- Niepowikłane ostre zapalenie pęcherza moczowego.\nW niepowikłanym ostrym zapaleniu pęcherza moczowego produkt Cipronex należy stosować tylko wtedy, gdy użycie innych leków przeciwbakteryjnych powszechnie zalecanych do leczenia tego zakażenia uzna się za niewłaściwe.\n- Ostre odmiedniczkowe zapalenie nerek.\n- Powikłane zakażenia układu moczowego.\n- Bakteryjne zapalenie gruczołu krokowego.\n- Rzeżączkowe zapalenie cewki moczowej i zapalenie szyjki macicy wywołane przez wrażliwe szczepy Neisseria gonorrhoeae.\n- Zapalenie jądra i najądrza, w tym wywołane przez wrażliwe szczepy Neisseria gonorrhoeae.\n- Zapalenie narządów miednicy mniejszej, w tym wywołane przez Neisseria gonorrhoeae.\nJeżeli podejrzewa się lub rozpozna, że wyżej wymienione zakażenia układu płciowego wywołane są przez Neisseria gonorrhoeae, to szczególnie istotne jest uzyskanie lokalnych danych na temat rozpowszechnienia oporności na cyprofloksacynę i potwierdzenie wrażliwości na podstawie badań laboratoryjnych.\n- Zakażenia układu pokarmowego (np. biegunka podróżnych).\n- Zakażenia w obrębie jamy brzusznej.\n- Zakażenia skóry i tkanek miękkich wywołane przez bakterie Gram-ujemne.\n- Złośliwe zapalenie ucha zewnętrznego.\n- Zakażenia kości i stawów.\n- Zapobieganie inwazyjnym zakażeniom wywołanym przez Neisseria meningitidis.\n- Płucna postać wąglika (zapobieganie zakażeniom po kontakcie z bakteriami i leczenie).\nCyprofloksacynę można stosować w leczeniu pacjentów z neutropenią z gorączką, która przypuszczalnie jest wywołana przez zakażenie bakteryjne.\nDzieci i młodzież\n- Zakażenia płucno-oskrzelowe wywołane przez Pseudomonas aeruginosa u pacjentów z mukowiscydozą.\n- Powikłane zakażenia układu moczowego i ostre odmiedniczkowe zapalenie nerek.\n- Płucna postać wąglika (zapobieganie zakażeniom po kontakcie z bakteriami i leczenie).\nCyprofloksacynę można także zastosować do leczenia ciężkich zakażeń u dzieci i młodzieży, jeżeli uzna się to za konieczne.\nLeczenie powinni zalecać wyłącznie lekarze, którzy mają doświadczenie w leczeniu mukowiscydozy i (lub) ciężkich zakażeń u dzieci i młodzieży (patrz punkty 4.4 i 5.1).\nNależy uwzględnić oficjalne wytyczne dotyczące właściwego stosowania leków przeciwbakteryjnych.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; skóra i tkanki miękkie; kości i stawy; STI; jama brzuszna; gruczoł krokowy; przewód pokarmowy; wąglik"
+              }
+            }
+          ]
+        },
+        {
+          "id": "lewofloksacyna",
+          "nazwa": "Lewofloksacyna",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Levalox",
+              "producent": "krka",
+              "dawki": [
+                "tabl. 250 mg, 500 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 36,
+                "max": 39
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/33693/characteristic",
+                "tekst": "Levalox jest wskazany do stosowania u osób dorosłych w leczeniu wymienionych poniżej zakażeń (patrz punkty 4.4 i 5.1):\n- Ostre odmiedniczkowe zapalenie nerek i powikłane zakażenia układu moczowego (patrz punkt 4.4)\n- Przewlekłe bakteryjne zapalenie gruczołu krokowego\n- Płucna postać wąglika: zapobieganie zakażeniom po kontakcie z bakteriami i leczenie (patrz punkt 4.4) W przypadku wymienionych poniżej zakażeń, Levalox należy stosować tylko wtedy, gdy użycie innych leków przeciwbakteryjnych powszechnie zalecanych do leczenia tych zakażeń uzna się za niewłaściwe.\n- Ostre bakteryjne zapalenie zatok\n- Ostre nasilenie przewlekłej obturacyjnej choroby płuc, w tym zapalenia oskrzeli\n- Pozaszpitalne zapalenie płuc\n- Powikłane zakażenia skóry i tkanek miękkich\n- Niepowikłane zakażenia pęcherza moczowego (patrz punkt 4.4) Produkt leczniczy Levalox może być również stosowany w celu ukończenia leczenia u pacjentów, u których nastąpiła poprawa po początkowym leczeniu dożylnym lewofloksacyną.\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego stosowania leków przeciwbakteryjnych.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; skóra i tkanki miękkie; gruczoł krokowy; wąglik"
+              }
+            },
+            {
+              "nazwa": "Levomer",
+              "producent": "adamed",
+              "dawki": [
+                "Gutt. ophth. 5 mg/ml"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 44,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/34967/characteristic",
+                "tekst": "Levomer, 5 mg/ml, krople do oczu jest wskazany do stosowania w miejscowym leczeniu powierzchniowych bakteryjnych zakażeń oczu wywołanych przez drobnoustroje wrażliwe na lewofloksacynę u pacjentów od ukończenia pierwszego roku życia (patrz również punkty 4.4. i 5.1).\nLevomer, 5 mg/ml, krople do oczu jest wskazany do stosowania u dorosłych, dzieci od ukończenia pierwszego roku życia do 12 lat oraz młodzieży w wieku od 12 do 18 lat.\nNależy przestrzegać oficjalnych wytycznych dotyczących właściwego stosowania leków przeciwbakteryjnych.",
+                "tytul": "oko"
+              }
+            },
+            {
+              "nazwa": "Levoxa",
+              "producent": "actavis",
+              "dawki": [
+                "tabl. 250 mg, 500 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 46,
+                "max": 48
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19375/characteristic",
+                "tekst": "Lewofloksacyna jest wskazana do stosowania u dorosłych w leczeniu niżej wymienionych zakażeń (patrz punkty 4.4 i 5.1):\n- ostre odmiedniczkowe zapalenie nerek i powikłane zakażenia układu moczowego (patrz punkt 4.4)\n- przewlekłe bakteryjne zapalenie gruczołu krokowego\n- płucna postać wąglika: zapobieganie zakażeniom po kontakcie z bakteriami i leczenie (patrz punkt 4.4).\nW przypadku wymienionych poniżej zakażeń, lewofloksacynę należy stosować tylko wtedy, gdy użycie innych leków przeciwbakteryjnych powszechnie zalecanych do leczenia tych zakażeń uzna się za niewłaściwe.\n- ostre bakteryjne zapalenie zatok\n- ostre nasilenia przewlekłej obturacyjnej choroby płuc, w tym zapalenia oskrzeli\n- pozaszpitalne zapalenie płuc\n- powikłane zakażenie skóry i tkanek miękkich\n- niepowikłane zapalenie pęcherza moczowego (patrz punkt 4.4) Produkt leczniczy Levoxa, tabletki powlekane może być także stosowany w celu ukończenia leczenia u pacjentów, u których nastąpiła poprawa po początkowym leczeniu lewofloksacyną w postaci dożylnej.\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego stosowania leków przeciwbakteryjnych.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; skóra i tkanki miękkie; gruczoł krokowy; wąglik"
+              }
+            },
+            {
+              "nazwa": "Xyvelam",
+              "producent": "pharma",
+              "dawki": [
+                "tabl. 250 mg, 500 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 45,
+                "max": 55
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/24585/characteristic",
+                "tekst": "Produkt leczniczy Xyvelam jest wskazany do stosowania u osób dorosłych w leczeniu następujących zakażeń (patrz punkty 4.4 i 5.1):\n- ostre odmiedniczkowe zapalenie nerek i powikłane zakażenia układu moczowego (patrz punkt 4.4)\n- przewlekłe bakteryjne zapalenie gruczołu krokowego\n- płucna postać wąglika: zapobieganie zakażeniom po kontakcie z bakteriami i leczenie (patrz punkt 4.4) W wymienionych poniżej zakażeniach produkt leczniczy Xyvelam należy stosować tylko wtedy, gdy użycie innych leków przeciwbakteryjnych powszechnie zalecanych do leczenia tych zakażeń uzna się za niewłaściwe:\n- ostre bakteryjne zapalenie zatok\n- ostre nasilenie przewlekłej obturacyjnej choroby płuc, w tym zapalenia oskrzeli\n- pozaszpitalne zapalenie płuc\n- powikłane zakażenia skóry i tkanek miękkich\n- niepowikłane zakażenia układu moczowego (patrz punkt 4.4) Produkt leczniczy Xyvelam może być także stosowany w celu ukończenia leczenia u pacjentów, u których nastąpiła poprawa po początkowym leczeniu lewofloksacyną w postaci dożylnej.\nNależy uwzględnić oficjalne wytyczne dotyczące właściwego stosowania leków przeciwbakteryjnych.",
+                "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; skóra i tkanki miękkie; gruczoł krokowy; wąglik"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "miejscowe",
+      "nazwa": "Miejscowe przeciwgronkowcowe i przeciwpaciorkowcowe",
+      "skrot": "Miejscowe",
+      "typ": "mono",
+      "wskazania": [],
+      "substancje": [
+        {
+          "id": "mupirocyna",
+          "nazwa": "Mupirocyna",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Bactroban",
+              "producent": "gsk",
+              "dawki": [
+                "maść, maść do nosa"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 84,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/870/characteristic",
+                "tekst": "Produkt Bactroban maść wskazany jest do miejscowego leczenia pierwotnych i wtórnych bakteryjnych zakażeń skóry, wywołanych wrażliwymi na mupirocynę szczepami Staphylococcus aureus, w tym szczepami metycylinoopornymi oraz Streptococcus pyogenes.\nBactroban maść jest stosowany w pierwotnych zakażeniach skóry, takich jak liszajec, zakażenia mieszków włosowych, czyraczność, we wtórnych zakażeniach w przebiegu różnych dermatoz oraz może być stosowany w profilaktyce zakażeń zmian urazowych skóry, takich jak niewielkie rany szarpane, rany szyte lub otarcia naskórka.",
+                "tytul": "skóra i tkanki miękkie"
+              }
+            },
+            {
+              "nazwa": "Mupirox",
+              "producent": "bausch",
+              "dawki": [
+                "maść"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 37,
+                "max": 51
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10375/characteristic",
+                "tekst": "Produkt leczniczy Mupirox wskazany jest w miejscowym leczeniu bakteryjnych zakażeń skóry wywołanych wrażliwymi na mupirocynę szczepami Staphylococcus aureus, w tym szczepami metycylinoopornymi oraz innymi gronkowcami i paciorkowcami.\nMupirox stosuje się:\n- w miejscowym leczeniu liszajca, zapalenia mieszków włosowych oraz czyraków, wywołanych przez Staphylococcus aureus, inne gronkowce oraz paciorkowce;\n- w miejscowym leczeniu wtórnych zakażeń skóry.",
+                "tytul": "skóra i tkanki miękkie"
+              }
+            },
+            {
+              "nazwa": "Taconal",
+              "producent": "aflofarm",
+              "dawki": [
+                "maść"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 34,
+                "max": 47
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12908/characteristic",
+                "tekst": "Miejscowe leczenie bakteryjnych zakażeń skóry (np. liszajca, zapalenia mieszków włosowych oraz czyraczności) wywołanych przez Staphylococcus aureus, w tym przez szczepy metycylinooporne oraz inne gronkowce lub paciorkowce."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kwas-fusydowy",
+          "nazwa": "Kwas fusydowy",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Fusacid",
+              "producent": "chema-elektromet",
+              "dawki": [
+                "maść"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 33,
+                "max": 42
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/17859/characteristic",
+                "tekst": "W miejscowym leczeniu zakażeń wywołanych przez drobnoustroje wrażliwe na kwas fusydynowy, zwłaszcza Staphylococcus aureus."
+              }
+            },
+            {
+              "nazwa": "Hylosept",
+              "producent": "aristo-pharma",
+              "dawki": [
+                "maść"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 47,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/27482/characteristic",
+                "tekst": "Leczenie łagodnych, powierzchownych, nierozległych, pierwotnych zakażeń skóry wywołanych przez drobnoustroje wrażliwe na kwas fusydynowy, szczególnie zakażeń wywołanych przez bakterie z rodzaju Staphylococcus (patrz punkt 5.1).\nOczekuje się odpowiedzi na leczenie kwasem fusydynowym stosowanym miejscowo w przypadku pierwotnych zakażeń skóry obejmujących: liszajec zakaźny, powierzchowne zapalenie mieszków włosowych, figówkę brody, zanokcicę i łupież rumieniowaty.\nNależy uwzględnić oficjalne wytyczne dotyczące prawidłowego stosowania produktów przeciwbakteryjnych.",
+                "tytul": "skóra i tkanki miękkie"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "miejscowe-2",
+      "nazwa": "Miejscowe",
+      "skrot": "Miejscowe",
+      "typ": "zlozone",
+      "wskazania": [],
+      "substancje": [
+        {
+          "id": "kw-fusydowy-hydrokortyzon",
+          "nazwa": "Kw. fusydowy + Hydrokortyzon",
+          "sklad": [
+            "kwas-fusydowy",
+            "hydrokortyzon"
+          ],
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Fusacid H",
+              "producent": "chema-elektromet",
+              "dawki": [
+                "krem"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 45,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/29716/characteristic",
+                "tekst": "Miejscowe leczenie stanów zapalnych skóry z obecnym lub możliwym zakażeniem bakteryjnym, wywołanym przez bakterie wrażliwe na kwas fusydynowy."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sciagi": [
+    {
+      "tytul": "Czas trwania antybiotykoterapii wybranych zakażeń",
+      "kolumny": [
+        "Zakażenie",
+        "Długość terapii",
+        "Uwagi"
+      ],
+      "wiersze": [
+        [
+          "Angina paciorkowcowa",
+          "10 dni",
+          "w przypadku azytromycyny leczenie trwa 5 dni; zarezerwowane dla osób z reakcją natychmiastową na β-laktamy"
+        ],
+        [
+          "Ostre zapalenie ucha środkowego",
+          "**≤2. rż.:** 10 dni\n**>2. rż.:** 5 dni",
+          ""
+        ],
+        [
+          "Zapalenie pęcherza moczowego",
+          "**kobiety:**\nfosfomycyna – jednorazowo\nfurazydyna – 5 dni\npiwmecylinam – 3 dni\n**mężczyźni:** 7 dni",
+          "u kobiet długość zależy od antybiotyku"
+        ],
+        [
+          "Zakażenie górnego odcinka układu moczowego",
+          "7–10 dni",
+          "w rzadkich sytuacjach czas leczenia wydłuża się do 10–14 dni"
+        ],
+        [
+          "Zapalenie płuc",
+          "7–10 dni",
+          "w przypadku lekkiego przebiegu 5 dni"
+        ],
+        [
+          "Zapalenie płuc o etiologii nietypowej leczone azytromycyną",
+          "5 dni",
+          ""
+        ]
+      ],
+      "szerokosci": [
+        "28%",
+        "30%",
+        "42%"
+      ],
+      "zrodlo": "Interna Szczeklika (mp.pl), grudzień 2026 r."
+    }
+  ],
+  "materialy": [
+    {
+      "id": "posiew-moczu",
+      "pliki": [{"plik": "materialy/posiew-moczu.pdf"}],
+      "tytul": "Zasady pobierania moczu na posiew",
+      "podtytul": "przygotowanie, pobranie, transport",
+      "tresc": [
+        {
+          "typ": "akapit",
+          "tekst": "Staranne przygotowanie się do pobrania moczu na posiew i prawidłowe jego pobranie ma duże znaczenie dla uzyskania właściwego wyniku badania i jego interpretacji. Nieprawidłowe pobranie materiału (w tym zanieczyszczenie) lub nieprawidłowe jego przechowywanie może zaburzyć wynik badania."
+        },
+        {
+          "typ": "naglowek",
+          "tekst": "Przygotowanie do badania"
+        },
+        {
+          "typ": "tabela",
+          "kolumny": [
+            "Kobiety",
+            "Mężczyźni"
+          ],
+          "kolumnyNaglowkowe": 0,
+          "szerokosci": [
+            "50%",
+            "50%"
+          ],
+          "wiersze": [
+            [
+              "• Umyć dokładnie wodą z mydłem okolicę krocza i ujścia cewki moczowej.\n• Wytrzeć jednorazowym ręcznikiem lub gazikiem, w kierunku od przodu do tyłu.\n• Podczas oddawania moczu rozchylić wargi sromowe.",
+              "• Odciągnąć napletek i umyć wodą z mydłem okolicę ujścia cewki moczowej.\n• Wytrzeć jednorazowym ręcznikiem lub gazikiem."
+            ]
+          ]
+        },
+        {
+          "typ": "naglowek",
+          "tekst": "Zasady ogólne"
+        },
+        {
+          "typ": "akapit",
+          "tekst": "Do wykonania posiewu wystarczy ok. 3 ml moczu. Należy pobrać **mocz poranny** lub mocz oddany co najmniej **4 godziny** od ostatniego oddania moczu."
+        },
+        {
+          "typ": "naglowek",
+          "tekst": "Pobieranie moczu ze środkowego strumienia"
+        },
+        {
+          "typ": "lista",
+          "numerowana": true,
+          "elementy": [
+            "Pierwszą porcję moczu oddać do toalety – wypłukuje ona cewkę moczową.",
+            "__Nie przerywając strumienia__, pobrać środkową porcję moczu do jałowego pojemnika.",
+            "Szczelnie zamknąć pojemnik."
+          ]
+        },
+        {
+          "typ": "ramka",
+          "tytul": "Ważne",
+          "tekst": "Nie wolno używać żadnych naczyń pośrednich (basen, kaczka) – mocz oddaje się bezpośrednio do jałowego pojemnika."
+        },
+        {
+          "typ": "naglowek",
+          "tekst": "Pobieranie moczu od niemowląt i małych dzieci"
+        },
+        {
+          "typ": "lista",
+          "numerowana": true,
+          "elementy": [
+            "Osoba pobierająca dokładnie myje ręce wodą z mydłem i osusza je jednorazowym ręcznikiem.",
+            "Rozchylić nóżki dziecka i dokładnie umyć okolicę cewki moczowej, sromu i odbytu (zawsze w kierunku do tyłu), także fałdy skórne.",
+            "Jeśli to możliwe, postarać się, aby dziecko oddało mocz bezpośrednio do jałowego pojemnika. W pozostałych przypadkach przykleić jałowy woreczek, nie dotykając jego brzegów.",
+            "Obserwować dziecko i natychmiast po oddaniu moczu odkleić woreczek.",
+            "Zamknąć woreczek, nie dotykając jego wewnętrznej powierzchni ani brzegów, i od razu wstawić go do lodówki."
+          ]
+        },
+        {
+          "typ": "ramka",
+          "tytul": "Ważne",
+          "tekst": "Nie wolno przelewać moczu z woreczka do innego pojemnika ani zostawiać przyklejonego woreczka bez stałej obserwacji dziecka."
+        },
+        {
+          "typ": "naglowek",
+          "tekst": "Przechowywanie i transport do pracowni bakteriologicznej"
+        },
+        {
+          "typ": "akapit",
+          "tekst": "Mocz w jałowym pojemniku dostarczyć do pracowni **w ciągu 2 godz.** od pobrania. Jeśli to niemożliwe, do czasu transportu przechowywać go w lodówce (4–8 °C) **do 4 godz.**"
+        }
+      ]
+    }
+  ]
+}

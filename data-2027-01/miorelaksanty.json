@@ -1,0 +1,600 @@
+{
+  "id": "miorelaksanty",
+  "nazwa": "Miorelaksanty",
+  "skrot": "Miorelaksanty",
+  "grupy": [
+    {
+      "id": "miorelaksanty",
+      "nazwa": "Leki zmniejszające napięcie mięśni",
+      "skrot": "Miorelaksanty",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Stwardnienie rozsiane",
+          "tekst": "",
+          "tagi": []
+        }
+      ],
+      "substancje": [
+        {
+          "id": "tyzanidyna",
+          "nazwa": "Tyzanidyna",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Sirdalud",
+              "producent": "sandoz",
+              "dawki": [
+                "4 mg",
+                "6 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 39,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/24788/characteristic",
+                "tekst": "Bolesne skurcze mięśni\n związane ze statycznymi i czynnościowymi schorzeniami kręgosłupa (zespoły szyjne i lędźwiowe),  w następstwie zabiegu chirurgicznego, np. przepukliny jądra miażdżystego lub zapalenia stawu biodrowego.\nZwiększone napięcie mięśni w chorobach neurologicznych np. stwardnieniu rozsianym, przewlekłych chorobach rdzenia kręgowego, chorobach zwyrodnieniowych rdzenia kręgowego, w następstwie udaru mózgu oraz w mózgowym porażeniu dziecięcym*.\n* u dorosłych, u których wcześniej rozpoznano porażenie mózgowe dziecięce",
+                "tytul": "Bolesne skurcze mięśni w chorobach kręgosłupa; spastyczność w chorobach neurologicznych (SM, udar)"
+              }
+            },
+            {
+              "nazwa": "Tizagelan",
+              "producent": "g-l-pharma",
+              "dawki": [
+                "2 mg",
+                "4 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 16,
+                "max": 30
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43210/characteristic",
+                "tekst": "Skurcze mięśni szkieletowych\n- związane z zaburzeniami statycznymi i czynnościowymi kręgosłupa (zespoły szyjno-lędźwiowe),\n- po zabiegach chirurgicznych na narządzie ruchu, m.in. przepuklina dysku lub zaburzenia stawu biodrowego.\nSpastyczność spowodowana zaburzeniami neurologicznymi, takimi jak\n- stwardnienie rozsiane, przewlekła mielopatia, choroba zwyrodnieniowa rdzenia kręgowego, udary mózgowo-naczyniowe i pora żenie mózgowe.",
+                "tytul": "Bolesne skurcze mięśni w chorobach kręgosłupa; spastyczność w chorobach neurologicznych (SM, udar)"
+              }
+            },
+            {
+              "nazwa": "Tizanor",
+              "producent": "orion",
+              "dawki": [
+                "2 mg",
+                "4 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 19,
+                "max": 30
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22808/characteristic",
+                "tekst": "Bolesne skurcze mięśni\n- spowodowane statycznymi i czynnościowymi chorobami kręgosłupa (zespoły szyjne i lędźwiowe)\n- w następstwie zabiegu chirurgicznego, np. przepukliny jądra miażdżystego lub zapalenia stawu biodrowego.\nZwiększone napięcie mięśni w chorobach neurologicznych\n- np. w stwardnieniu rozsianym, przewlekłych chorobach rdzenia kręgowego, chorobach zwyrodnieniowych rdzenia kręgowego, w następstwie udaru mózgu oraz w mózgowym porażeniu*.\n* u osób dorosłych, u których wcześniej rozpoznano porażenie mózgowe dziecięce.",
+                "tytul": "Bolesne skurcze mięśni w chorobach kręgosłupa; spastyczność w chorobach neurologicznych (SM, udar)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "prydynol",
+          "nazwa": "Prydynol",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Myditin",
+              "producent": "sun-farm",
+              "dawki": [
+                "3 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 36,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43083/characteristic",
+                "tekst": "Skurcze mięśni pochodzenia ośrodkowego i obwodowego u dorosłych: bóle kręgosłupa w części lędźwiowej, kręcz szyi, ogólny ból mięśni.",
+                "tytul": "Skurcze mięśni (ból lędźwiowy kręgosłupa, kręcz szyi)"
+              }
+            },
+            {
+              "nazwa": "Pridinol Zentiva",
+              "producent": "zentiva",
+              "dawki": [
+                "5 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 53,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/4886/characteristic",
+                "tekst": "Choroba Parkinsona.\nJako leczenie wspomagające we wszystkich postaciach parkinsonizmu.\nZespoły spastyczne (wzmożone napięcie mięśniowe) pochodzenia ośrodkowego i obwodowego.\nWspomagająco w leczeniu i zapobieganiu nocnym skurczom mięśni.\nLeczenie objawowe ślinotoku w przebiegu różnych schorzeń (m.in. SLA - postępujące porażenie opuszkowe).",
+                "tytul": "Choroba Parkinsona (wspomagająco); zespoły spastyczne; nocne skurcze mięśni; ślinotok"
+              }
+            }
+          ]
+        },
+        {
+          "id": "metokarbamol",
+          "nazwa": "Metokarbamol",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Methocarbamol Espefa",
+              "producent": "espefa",
+              "dawki": [
+                "500 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 39,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/4303/characteristic",
+                "tekst": "Leczenie objawowe zaburzeń mięśniowo-szkieletowych z bólem w wyniku zwiększonego napięcia mięśni (zapalenia mięśni, stawów, ścięgien, zespół dyskowo-korzonkowy, po urazach i zabiegach chirurgicznych). Ułatwianie wykonywania zabiegów rehabilitacyjnych lub umożliwianie wcześniejszego ich rozpoczęcia.",
+                "tytul": "Zaburzenia mięśniowo-szkieletowe z bólem i wzmożonym napięciem mięśni"
+              }
+            }
+          ]
+        },
+        {
+          "id": "tiokolchikozyd",
+          "nazwa": "Tiokolchikozyd",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Tiocolis",
+              "producent": "biofarm",
+              "dawki": [
+                "8 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 40,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/36999/characteristic",
+                "tekst": "Leczenie wspomagające bolesnych przykurczów mięśni w ostrych chorobach kręgosłupa, u dorosłych i młodzieży w wieku od 16 lat.",
+                "tytul": "Bolesne przykurcze mięśni w ostrych chorobach kręgosłupa"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leki-przeciwdrgawkowe",
+      "nazwa": "Leki przeciwdrgawkowe",
+      "skrot": "Leki przeciwdrgawkowe",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Ból neuropatyczny w nowotworach",
+          "tekst": "Leczenie dorosłych pacjentów z bólem neuropatycznym spowodowanym procesem nowotworowym",
+          "tagi": [
+            "Ból neuropatyczny",
+            "Ból nowotworowy"
+          ]
+        },
+        {
+          "nr": 2,
+          "etykieta": "Padaczka oporna na leczenie",
+          "tekst": "",
+          "tagi": [
+            "Padaczka"
+          ]
+        },
+        {
+          "nr": 3,
+          "etykieta": "Ból nowotworowy – leczenie wspomagające",
+          "tekst": "Ból inny niż określony w ChPL – leczenie wspomagające u chorych na nowotwory",
+          "tagi": [
+            "Ból nowotworowy"
+          ],
+          "pozaChPL": true
+        }
+      ],
+      "substancje": [
+        {
+          "id": "pregabalina",
+          "nazwa": "Pregabalina",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Egzysta",
+              "producent": "adamed",
+              "dawki": [
+                "25 mg",
+                "50 mg",
+                "75 mg",
+                "150 mg",
+                "300 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 19,
+                "max": 69
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/34175/characteristic",
+                "tekst": "Ból neuropatyczny\nProdukt Egzysta jest wskazany w leczeniu bólu neuropatycznego pochodzenia obwodowego i ośrodkowego u osób dorosłych.\nPadaczka\nProdukt Egzysta jest wskazany w leczeniu skojarzonym napadów częściowych u dorosłych, które są lub nie są wtórnie uogólnione.\nUogólnione zaburzenia lękowe\nProdukt Egzysta jest wskazany w leczeniu uogólnionych zaburzeń lękowych (Generalised Anxiety Disorder – GAD) u osób dorosłych.",
+                "tytul": "Ból neuropatyczny; padaczka (napady częściowe); uogólnione zaburzenia lękowe"
+              }
+            },
+            {
+              "nazwa": "Linefor",
+              "producent": "polpharma",
+              "dawki": [
+                "50 mg",
+                "75 mg",
+                "150 mg",
+                "300 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 22,
+                "max": 69
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/36294/characteristic",
+                "tekst": "Ból neuropatyczny\nLinefor jest wskazany w leczeniu bólu neuropatycznego pochodzenia obwodowego i ośrodkowego u osób dorosłych.\nPadaczka\nLinefor jest wskazany w leczeniu skojarzonym napadów częściowych u dorosłych, które są lub nie są wtórnie uogólnione.\nUogólnione zaburzenia lękowe\nLinefor jest wskazany w leczeniu uogólnionych zaburzeń lękowych (Generalised Anxiety Disorder - GAD) u osób dorosłych.",
+                "tytul": "Ból neuropatyczny; padaczka (napady częściowe); uogólnione zaburzenia lękowe"
+              }
+            },
+            {
+              "nazwa": "Lynagex XR",
+              "producent": "exeltis",
+              "dawki": [
+                "82,5 mg",
+                "165 mg",
+                "330 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 57,
+                "max": 106
+              },
+              "uwagi": "82,5 mg i 165 mg bez refundacji",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47248/characteristic",
+                "tekst": "Produkt leczniczy Lynagex XR jest wskazany w leczeniu bólu neuropatycznego pochodzenia obwodowego i ośrodkowego u pacjentów dorosłych.",
+                "tytul": "Ból neuropatyczny"
+              }
+            },
+            {
+              "nazwa": "Naxalgan",
+              "producent": "vipharm",
+              "dawki": [
+                "75 mg",
+                "150 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 56,
+                "max": 105
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/38801/characteristic",
+                "tekst": "Ból neuropatyczny\nProdukt Naxalgan jest wskazany w leczeniu bólu neuropatycznego pochodzenia obwodowego i ośrodkowego u osób dorosłych.\nPadaczka\nProdukt Naxalgan jest wskazany w leczeniu skojarzonym napadów częściowych u dorosłych, które są lub nie są wtórnie uogólnione.\nUogólnione zaburzenia lękowe\nProdukt Naxalgan jest wskazany w leczeniu uogólnionych zaburzeń lękowych (ang. Generalised Anxiety Disorder – GAD) u osób dorosłych.",
+                "tytul": "Ból neuropatyczny; padaczka (napady częściowe); uogólnione zaburzenia lękowe"
+              }
+            },
+            {
+              "nazwa": "Pragiola",
+              "producent": "krka",
+              "dawki": [
+                "25 mg",
+                "50 mg",
+                "75 mg",
+                "100 mg",
+                "150 mg",
+                "200 mg",
+                "300 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 20,
+                "max": 58
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/34119/characteristic",
+                "tekst": "Ból neuropatyczny\nProdukt leczniczy Pragiola jest wskazany w leczeniu bólu neuropatycznego pochodzenia obwodowego i ośrodkowego u osób dorosłych.\nPadaczka\nProdukt leczniczy Pragiola jest wskazany w leczeniu skojarzonym napadów częściowych u dorosłych, które są lub nie są wtórnie uogólnione.\nZaburzenia lękowe uogólnione\nProdukt leczniczy Pragiola jest wskazany w leczeniu zaburzeń lękowych uogólnionych (ang.\nGeneralised Anxiety Disorder - GAD) u osób dorosłych.",
+                "tytul": "Ból neuropatyczny; padaczka (napady częściowe); uogólnione zaburzenia lękowe"
+              }
+            },
+            {
+              "nazwa": "Preato",
+              "producent": "neuraxpharm",
+              "dawki": [
+                "75 mg",
+                "100 mg",
+                "150 mg",
+                "200 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 22,
+                "max": 56
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/39463/characteristic",
+                "tekst": "Ból neuropatyczny\nProdukt leczniczy Preato jest wskazany w leczeniu bólu neuropatycznego pochodzenia obwodowego i ośrodkowego u osób dorosłych.\nPadaczka\nProdukt leczniczy Preato jest wskazany u osób dorosłych w leczeniu skojarzonym napadów częściowych, które są lub nie są wtórnie uogólnione.\nUogólnione zaburzenia lękowe\nProdukt lecz niczy Preato jest wskazany w leczeniu uogólnionych zaburzeń lękowych (Generalised Anxiety Disorder – GAD) u osób dorosłych.",
+                "tytul": "Ból neuropatyczny; padaczka (napady częściowe); uogólnione zaburzenia lękowe"
+              }
+            },
+            {
+              "nazwa": "Pregabalin Sandoz",
+              "producent": "sandoz",
+              "dawki": [
+                "50 mg",
+                "75 mg",
+                "150 mg",
+                "300 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 18,
+                "max": 102
+              }
+            }
+          ]
+        },
+        {
+          "id": "gabapentyna",
+          "nazwa": "Gabapentyna",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Epigapent",
+              "producent": "neuraxpharm",
+              "dawki": [
+                "600 mg",
+                "800 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 81,
+                "max": 111
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/39013/characteristic",
+                "tekst": "Padaczka\nProdukt leczniczy Epigapent wskazany jest jako lek wspomagający w leczeniu napadów częściowych, z lub bez napadów wtórnie uogólnionych, u dorosłych i dzieci w wieku 6 lat i starszych (patrz punkt 5.1).\nProdukt leczniczy Epigapent wskazany jest w monoterapii napadów częściowych, z lub bez napadów wtórnie uogólnionych, u dorosłych i młodzieży w wieku 12 lat i starszych.\nLeczenie obwodowego bólu neuropatycznego\nProdukt leczniczy Epigapent wskazany jest w leczeniu obwodowego bólu neuropatycznego, takiego jak bolesna neuropatia cukrzycowa i nerwoból po przebytym półpaścu u dorosłych.",
+                "tytul": "Padaczka (napady częściowe); obwodowy ból neuropatyczny"
+              }
+            },
+            {
+              "nazwa": "Gabapentin Aurovitas",
+              "producent": "aurovitas",
+              "dawki": [
+                "100 mg",
+                "300 mg",
+                "400 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    2,
+                    3
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 18,
+                "max": 62
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/35402/characteristic",
+                "tekst": "Padaczka\nGabapentyna wskazana jest jako lek wspomagający w leczeniu napadów częściowych, z lub bez napadów wtórnie uogólnionych, u dorosłych i dzieci w wieku 6 lat i starszych (patrz punkt 5.1).\nGabapentyna wskazana jest do stosowania w monoterapii napadów częściowych, z lub bez napadów wtórnie uogólnionych, u dorosłych i młodzieży w wieku 12 lat i starszych.\nLeczenie obwodowego bólu neuropatycznego\nGabapentyna wskazana jest do stosowania w leczeniu obwodowego bólu neuropatycznego, np. bolesnej neuropatii cukrzycowej i nerwobólu po przebytym półpaścu u dorosłych.",
+                "tytul": "Padaczka (napady częściowe); obwodowy ból neuropatyczny"
+              }
+            },
+            {
+              "nazwa": "Gabapentin Teva",
+              "producent": "teva",
+              "dawki": [
+                "100 mg",
+                "300 mg",
+                "400 mg",
+                "600 mg",
+                "800 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    2,
+                    3
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 19,
+                "max": 134
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/14537/characteristic",
+                "tekst": "Padaczka\nGabapentyna jest wskazana jako lek wspomagający w leczeniu napadów częściowych z napadami wtórnie uogólnionymi lub bez nich u dorosłych i dzieci w wieku 6 lat i starszych (patrz punkt 5.1).\nGabapentyna wskazana jest do stosowania w monoterapii napadów częściowych z napadami wtórnie uogólnionymi lub bez nich u dorosłych i młodzieży w wieku 12 lat i starszej.\nLeczenie obwodowego bólu neuropatycznego\nGabapentyna wskazana jest do stosowania w leczeniu obwodowego bólu neuropatycznego, np. bolesnej neuropatii cukrzycowej i nerwobólu po przebytym półpaścu u dorosłych.",
+                "tytul": "Padaczka (napady częściowe); obwodowy ból neuropatyczny"
+              }
+            },
+            {
+              "nazwa": "Neurontin",
+              "producent": "upjohn",
+              "dawki": [
+                "100 mg",
+                "300 mg",
+                "400 mg",
+                "600 mg",
+                "800 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    2,
+                    3
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 24,
+                "max": 135
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8127/characteristic",
+                "tekst": "Padaczka\nNeurontin wskazany jest jako produkt leczniczy wspomagający w leczeniu napadów częściowych, z lub bez napadów wtórnie uogólnionych, u dorosłych i dzieci w wieku 6 lat i starszych (patrz punkt 5.1).\nNeurontin wskazany jest do stosowania w monoterapii napadów częściowych, z lub bez napadów wtórnie uogólnionych, u dorosłych i młodzieży w wieku 12 lat i starszych.\nLeczenie obwodowego bólu neuropatycznego\nNeurontin wskazany jest do stosowania w leczeniu obwodowego bólu neuropatycznego, np. bolesnej neuropatii cukrzycowej i nerwobólu po przebytym półpaścu u dorosłych.",
+                "tytul": "Padaczka (napady częściowe); obwodowy ból neuropatyczny"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "antydepresanty",
+      "odnosnik": "leki-przeciwdepresyjne",
+      "nazwa": "Leki przeciwdepresyjne",
+      "skrot": "Antydepresanty",
+      "typ": "mono",
+      "wskazania": [],
+      "substancje": []
+    },
+    {
+      "id": "gks",
+      "odnosnik": "dermatologiczne-miejscowe",
+      "nazwa": "Glikokortykosteroidy",
+      "skrot": "GKS",
+      "typ": "mono",
+      "wskazania": [],
+      "substancje": []
+    },
+    {
+      "id": "miejscowe",
+      "nazwa": "Leki przeciwbólowe działające miejscowo",
+      "skrot": "Miejscowe",
+      "typ": "mono",
+      "wskazania": [],
+      "substancje": [
+        {
+          "id": "lidokaina",
+          "nazwa": "Lidokaina",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Versatis",
+              "producent": "grunenthal",
+              "dawki": [
+                "plaster 700 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 83,
+                "max": 405
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/24104/characteristic",
+                "tekst": "Produkt leczniczy Versatis jest wskazany w objawowym leczeniu bólu neuropatycznego związanego z przebytym zakażeniem wirusem Herpes zoster (neuralgia popółpaścowa, ang. post-herpetic neuralgia, PHN) u dorosłych.",
+                "tytul": "Neuralgia popółpaścowa"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kapsaicyna",
+          "nazwa": "Kapsaicyna",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Capsagamma",
+              "producent": "worwag",
+              "dawki": [
+                "krem 53 mg/100 g"
+              ],
+              "otc": true,
+              "refundacja": [],
+              "senior": false,
+              "cena": 19,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43251/characteristic",
+                "tekst": "Capsagamma jest produktem leczniczym roślinnym stosowanym u pacjentów dorosłych w łagodzeniu bólu mięśni, takiego jak ból okolicy lędźwiowo-krzyżowej.",
+                "tytul": "Bóle mięśni (np. okolicy lędźwiowo-krzyżowej) u dorosłych"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sciagi": []
+}

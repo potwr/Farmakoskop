@@ -458,6 +458,8 @@ a.chip:hover, .chip.click:hover { border-color: var(--accent); text-decoration: 
   display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: flex-start; padding: 10px 14px; border-radius: 9px; margin: 0 0 14px;
   background: var(--rf-50-bg); color: var(--text); border: 1px solid color-mix(in srgb, var(--rf-50) 35%, transparent);
 }
+.baza-pasek { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 0 0 14px; padding: 10px 14px; border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent); border-radius: var(--radius, 8px); background: var(--accent-soft); font-size: .92rem; }
+.baza-pasek > span { flex: 1 1 260px; }
 .banner.info { background: var(--accent-soft); border-color: color-mix(in srgb, var(--accent) 30%, transparent); }
 .banner b { white-space: nowrap; }
 .banner > span { flex: 1 1 260px; }

@@ -16,7 +16,8 @@ var DB = {
   prodById: {}, leki: [], lekByUid: {}, subst: [], combosBySkladnik: {}, monoBySlug: {}, searchIndex: []
 };
 
-var DRAFT_KEY = 'farmakologia.szkice';
+var DRAFT_KEY = 'farmakologia.szkice'; // przy bazie zapowiedzianej dostaje końcówkę z nazwą katalogu (DB.wybierzBaze)
+var BAZA_KEY = 'farmakologia.baza';    // sessionStorage: podgląd bazy zapowiedzianej, tylko w tej karcie
 var RECENT_KEY = 'farmakologia.ostatnie';
 var CHEAT_KEY = 'farmakologia.sciagi-otwarte'; // { idKategorii: [tytuły rozwiniętych ściąg] }
 var RECENT_MAX = 8;
@@ -83,9 +84,42 @@ var KBD_SEARCH = IS_MAC ? '⌘K' : 'Ctrl + K';
 /* ---------- wczytywanie ---------- */
 DB.fileOfKat = function (katId) { return katId + '.json'; };
 
-DB.fetchText = function (file, attempt) {
+/* ---------- wybór bazy ----------
+   data/ – baza obowiązująca. data/ustawienia.json może mieć „zapowiedz”: { katalog: "data-2027-01", od: "2027-01-01", etykieta, obwieszczenie }.
+   Katalog zapowiedzi zawiera tylko pliki, które różnią się od data/; ich nazwy wymienia „pliki” (reszta jest brana z data/).
+   Zapowiedź staje się bazą z dniem „od” (czas lokalny) albo w podglądzie: ?baza=<katalog bez „data-”>, zapamiętane w tej karcie; ?baza=biezaca wraca. */
+DB.dir = 'data';
+DB.zapowiedz = null;   // wpis „zapowiedz” z data/ustawienia.json
+DB.podglad = false;    // true: oglądamy zapowiedź przed datą wejścia w życie
+DB.zapowiedzAktywna = function (z) {
+  var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(z && z.od || '');
+  return !!m && Date.now() >= new Date(+m[1], +m[2] - 1, +m[3]).getTime();
+};
+DB.wybierzBaze = function () {
+  return $.ajax({ url: 'data/ustawienia.json', dataType: 'json', cache: false }).then(function (u) {
+    var z = u && u.zapowiedz;
+    if (!z || !/^data-[\w-]+$/.test(z.katalog || '')) return;
+    DB.zapowiedz = z;
+    var id = z.katalog.replace(/^data-/, '');
+    var q = /[?&]baza=([^&#]*)/.exec(location.search);
+    var arg = q ? decodeURIComponent(q[1]) : null;
+    try {
+      if (arg === id) sessionStorage.setItem(BAZA_KEY, id);
+      else if (arg === 'biezaca') sessionStorage.removeItem(BAZA_KEY);
+    } catch (e) { /* brak sessionStorage – podgląd tylko z adresu */ }
+    var zapamietane = null;
+    try { zapamietane = sessionStorage.getItem(BAZA_KEY); } catch (e) {}
+    if (DB.zapowiedzAktywna(z)) DB.dir = z.katalog;
+    else if (arg === id || (arg !== 'biezaca' && zapamietane === id)) { DB.dir = z.katalog; DB.podglad = true; }
+    if (DB.dir !== 'data') DRAFT_KEY = 'farmakologia.szkice.' + DB.dir;
+  }, function () { /* brak ustawień – błąd zgłosi właściwe wczytywanie */ });
+};
+
+DB.fetchText = function (file, attempt, dir) {
   attempt = attempt || 1;
-  return $.ajax({ url: 'data/' + file, dataType: 'text', cache: false }).then(function (txt) {
+  dir = dir || DB.dir;
+  if (dir !== 'data' && DB.zapowiedz && DB.zapowiedz.pliki && DB.zapowiedz.pliki.indexOf(file) < 0) dir = 'data';
+  return $.ajax({ url: dir + '/' + file, dataType: 'text', cache: false }).then(function (txt) {
     DB.original[file] = txt;
     try { return JSON.parse(txt); } catch (e) {
       return $.Deferred().reject({ file: file, msg: 'błąd składni JSON: ' + e.message });
@@ -94,9 +128,11 @@ DB.fetchText = function (file, attempt) {
     // przerwane połączenie (status 0) – spróbuj ponownie do 3 razy
     if (!xhr.status && attempt < 3 && location.protocol !== 'file:') {
       var d = $.Deferred();
-      setTimeout(function () { DB.fetchText(file, attempt + 1).then(d.resolve, d.reject); }, 300 * attempt);
+      setTimeout(function () { DB.fetchText(file, attempt + 1, dir).then(d.resolve, d.reject); }, 300 * attempt);
       return d.promise();
     }
+    // plik, którego nie ma w katalogu zapowiedzi, jest taki sam jak w data/
+    if (xhr.status === 404 && dir !== 'data') return DB.fetchText(file, 1, 'data');
     return $.Deferred().reject({ file: file, msg: 'nie można pobrać pliku (HTTP ' + (xhr.status || '—') + ' ' + (xhr.statusText || '') + ')' });
   });
 };
@@ -112,6 +148,9 @@ DB.narzedzia = function (katId) {
 };
 
 DB.load = function () {
+  return DB.wybierzBaze().then(function () { return DB.loadFiles(); });
+};
+DB.loadFiles = function () {
   return $.when(
     DB.fetchText('kategorie.json'), DB.fetchText('kraje.json'),
     DB.fetchText('producenci.json'), DB.fetchText('ustawienia.json')

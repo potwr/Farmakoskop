@@ -45,5 +45,23 @@
     "Prewencja sercowo-naczyniowa": "Prewencja SN",
     "Choroba tętnic obwodowych": "PAD",
     "Zakażenia RSV": "RSV"
+  },
+  "obwieszczenie": {
+    "od": "01/10/2026",
+    "href": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-16-wrzesnia-2026-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-pazdziernika-2026-r"
+  },
+  "zapowiedz": {
+    "katalog": "data-2027-01",
+    "od": "2027-01-01",
+    "etykieta": "1 stycznia 2027 r.",
+    "pliki": [
+      "antybiotyki.json",
+      "leki-hipotensyjne.json",
+      "leki-przeciwcukrzycowe.json",
+      "leki-przeciwdepresyjne.json",
+      "miorelaksanty.json",
+      "przeciwhistaminowe.json",
+      "ustawienia.json"
+    ]
   }
 }

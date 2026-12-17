@@ -1,0 +1,4501 @@
+{
+  "id": "leki-hipotensyjne",
+  "nazwa": "Hipotensyjne",
+  "skrot": "NT",
+  "grupy": [
+    {
+      "id": "acei",
+      "nazwa": "Inhibitory konwertazy angiotensyny",
+      "skrot": "ACEI",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Nadciśnienie tętnicze"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "ramipryl",
+          "nazwa": "Ramipryl",
+          "dawkowanie": "2,5 – 5 mg 1 × dz. (maks. 10 mg)",
+          "nerki": {
+            "korekta": "tak",
+            "opis": "eGFR 30-60: maks. 5 mg/d\neGFR 10-30: dawka pocz. 1,25 mg, maks. 5 mg/d\nHemodialliza: 1,25 - 5,0 mg, podawane kilka godzin po dializie"
+          },
+          "leki": [
+            {
+              "nazwa": "Ampril",
+              "producent": "krka",
+              "dawki": [
+                "2,5 mg",
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 10,
+                "max": 18
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/15973/characteristic",
+                "tekst": "Leczenie nadciśnienia tętniczego.\nProfilaktyka chorób układu sercowo-naczyniowego: zmniejszenie chorobowości i umieralności z przyczyn sercowo-naczyniowych u pacjentów z:\n- jawną chorobą układu sercowo-naczyniowego o etiologii miażdżycowej (choroba niedokrwienna serca, udar lub choroba naczyń obwodowych w wywiadzie) lub\n- cukrzycą i przynajmniej jednym sercowo-naczyniowym czynnikiem ryzyka (patrz punkt 5.1).\nLeczenie chorób nerek:\n- Początkowe stadium glomerulopatii cukrzycowej stwierdzone na podstawie występowania mikroalbuminurii.\n- Jawna glomerulopatia cukrzycowa stwierdzona na podstawie białkomoczu u pacjentów z przynajmniej jednym czynnikiem ryzyka sercowo-naczyniowego (patrz punkt 5.1).\n- Jawna glomerulopatia o etiologii innej niż cukrzycowa stwierdzona na podstawie białkomoczu ≥3 g/dobę (patrz punkt 5.1).\nLeczenie objawowej niewydolności serca.\nProfilaktyka wtórna u pacjentów po ostrym zawale mięśnia sercowego: zmniejszenie umieralności w ostrej fazie zawału mięśnia sercowego u pacjentów z objawami klinicznymi niewydolności serca - produkt leczniczy Ampril należy włączyć do leczenia w okresie >48 godzin od wystąpienia ostrego zawału mięśnia sercowego.",
+                "tytul": "NT; HF; stan po zawale; prewencja SN; choroby nerek"
+              }
+            },
+            {
+              "nazwa": "Ramipril Aurovitas",
+              "producent": "aurovitas",
+              "dawki": [
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 11,
+                "max": 21
+              },
+              "chpl": {
+                "url": "https://leki.urpl.gov.pl/files/47_Ramipril_Aurovitas_tabl_2_5_mg_23916.pdf",
+                "tekst": "- Leczenie nadciśnienia tętniczego.\n- Zapobieganie chorobom układu sercowo-naczyniowego: zmniejszenie chorobowości i umieralności z przyczyn sercowo-naczyniowych u pacjentów z:\n   - jawną chorobą układu sercowo-naczyniowego o etiologii miażdżycowej (choroba niedokrwienna serca lub udar bądź choroba naczyń obwodowych w wywiadzie) lub\n   - cukrzycą i przynajmniej jednym sercowo-naczyniowym czynnikiem ryzyka (patrz punkt 5.1).\n- Leczenie chorób nerek:\n   - Początkowy okres cukrzycowej nefropatii kłębuszkowej rozpoznany na podstawie mikroalbuminurii.\n   - Jawna nefropatia cukrzycowa rozpoznana na podstawie białkomoczu u pacjentów z przynajmniej jednym czynnikiem ryzyka sercowo-naczyniowego (patrz punkt 5.1).\n   - Jawna nefropatia kłębuszkowa o etiologii innej niż cukrzycowa rozpoznana na podstawie białkomoczu ≥3 g/dobę (patrz punkt 5.1).\n- Leczenie objawowej niewydolności serca.\n- Prewencja wtórna u pacjentów po ostrym zawale serca: zmniejszenie umieralności w ostrej fazie zawału u pacjentów z objawami klinicznymi niewydolności serca – należy rozpocząć leczenie produktem w okresie >48 godzin od wystąpienia ostrego zawału serca.",
+                "tytul": "NT; HF; stan po zawale; prewencja SN; choroby nerek"
+              }
+            },
+            {
+              "nazwa": "Axtil",
+              "producent": "adamed",
+              "dawki": [
+                "2,5 mg",
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 6,
+                "max": 22
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/14524/characteristic",
+                "tekst": "- Leczenie nadciśnienia tętniczego.\n- Profilaktyka chorób układu sercowo-naczyniowego: zmniejszenie chorobowości i umieralności z przyczyn sercowo-naczyniowych u pacjentów z:\n- jawną chorobą układu sercowo-naczyniowego o etiologii miażdżycowej (choroba niedokrwienna serca lub udar bądź choroba naczyń obwodowych w wywiadzie) lub\n- cukrzycą i przynajmniej jednym sercowo-naczyniowym czynnikiem ryzyka (patrz punkt 5.1).\n- Leczenie schorzeń nerek.\n- Cukrzycowa nefropatia kłębuszkowa w początkowej fazie rozpoznana na podstawie mikroalbuminurii.\n- Rozwinięta cukrzycowa nefropatia kłębuszkowa rozpoznana na podstawie białkomoczu u pacjentów z co najmniej jednym czynnikiem ryzyka schorzeń sercowo-naczyniowych (patrz punkt 5.1).\n- Rozwinięta niecukrzycowa nefropatia kłębuszkowa rozpoznana na podstawie białkomoczu co najmniej 3 g na dobę (patrz punkt 5.1).\n- Leczenie objawowej niewydolności serca.\n- Prewencja wtórna w przypadku ostrego zawału mięśnia sercowego: zmniejszenie śmiertelności związanej z fazą ostrą zawału mięśnia sercowego u pacjentów z objawami klinicznymi niewydolności serca; rozpoczęcie stosowania > 48 godzin po ostrym zawale mięśnia sercowego.",
+                "tytul": "NT; HF; stan po zawale; prewencja SN; choroby nerek"
+              }
+            },
+            {
+              "nazwa": "Piramil",
+              "producent": "sandoz",
+              "dawki": [
+                "1,25 mg",
+                "2,5 mg",
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 7,
+                "max": 20
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/13306/characteristic",
+                "tekst": "- Leczenie nadciśnienia tętniczego.\n- Zapobieganie chorobom układu sercowo-naczyniowego: zmniejszenie zachorowalności i umieralności z przyczyn sercowo-naczyniowych u pacjentów z:\n- jawną chorobą układu sercowo-naczyniowego pochodzenia miażdżycowego (z chorobą niedokrwienną serca lub udarem mózgu, lub z chorobą naczyń obwodowych w wywiadzie) lub\n- cukrzycą i co najmniej jednym czynnikiem ryzyka dla choroby sercowo-naczyniowej (patrz punkt 5.1).\n- Leczenie chorób nerek:\n- początkowe stadium cukrzycowej nefropatii kłębuszkowej stwierdzone na podstawie obecności mikroalbuminurii\n- jawna cukrzycowa nefropatia kłębuszkowa stwierdzona na podstawie białkomoczu u pacjentów z co najmniej jednym czynnikiem ryzyka dla choroby sercowo-naczyniowej (patrz punkt 5.1)\n- jawna niecukrzycowa nefropatia kłębuszkowa, w której białkomocz wynosi co najmniej 3 g/dobę (patrz punkt 5.1).\n- Leczenie objawowej niewydolności serca.\n- Prewencja wtórna po ostrym zawale mięśnia sercowego: zmniejszenie umieralności u pacjentów z klinicznymi objawami niewydolności serca po ostrej fazie zawału mięśnia sercowego. Produkt leczniczy należy włączyć do leczenia po upływie 48 godzin od ostrej fazy zawału.",
+                "tytul": "NT; HF; stan po zawale; prewencja SN; choroby nerek"
+              }
+            },
+            {
+              "nazwa": "Polpril",
+              "producent": "polpharma",
+              "dawki": [
+                "2,5 mg",
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 6,
+                "max": 22
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/11308/characteristic",
+                "tekst": "- Leczenie nadciśnienia tętniczego.\n- Profilaktyka chorób układu sercowo-naczyniowego: zmniejszenie chorobowości i umieralności z przyczyn sercowo-naczyniowych u pacjentów z:\n- jawną chorobą układu sercowo-naczyniowego o etiologii miażdżycowej (choroba niedokrwienna serca lub udar bądź choroba naczyń obwodowych w wywiadzie) lub\n- cukrzycą i przynajmniej jednym sercowo-naczyniowym czynnikiem ryzyka (patrz punkt 5.1).\n- Leczenie chorób nerek:\n- Początkowe stadium cukrzycowej nefropatii kłębuszkowej stwierdzone na podstawie obecności mikroalbuminurii.\n- Jawna nefropatia cukrzycowa stwierdzona na podstawie białkomoczu u pacjentów z przynajmniej jednym czynnikiem ryzyka sercowo-naczyniowego (patrz punkt 5.1).\n- Jawna nefropatia kłębuszkowa o etiologii innej niż cukrzycowa stwierdzona na podstawie białkomoczu ≥3 g na dobę (patrz punkt 5.1).\n- Leczenie objawowej niewydolności serca.\n- Prewencja wtórna u pacjentów po ostrym zawale serca: zmniejszenie umieralności w ostrej fazie zawału u pacjentów z objawami klinicznymi niewydolności serca - produkt należy włączyć do leczenia w okresie >48 godzin od wystąpienia ostrego zawału serca (od trzeciej doby po zawale).",
+                "tytul": "NT; HF; stan po zawale; prewencja SN; choroby nerek"
+              }
+            },
+            {
+              "nazwa": "Tritace",
+              "producent": "sanofi",
+              "dawki": [
+                "2,5 mg",
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 9,
+                "max": 21
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10587/characteristic",
+                "tekst": "- Leczenie nadciśnienia tętniczego.\n- Profilaktyka chorób układu sercowo-naczyniowego: zmniejszenie zachorowalności i umieralności z przyczyn sercowo-naczyniowych u pacjentów z:\no jawną chorobą układu sercowo-naczyniowego o etiologii miażdżycowej (choroba niedokrwienna serca lub udar bądź choroba naczyń obwodowych w wywiadzie) lub o cukrzycą i przynajmniej jednym sercowo-naczyniowym czynnikiem ryzyka (patrz punkt 5.1).\n- Leczenie chorób nerek:\no Początkowe stadium cukrzycowej nefropatii kłębuszkowej stwierdzone na podstawie obecności mikroalbuminurii.\no Jawna nefropatia cukrzycowa stwierdzona na podstawie białkomoczu u pacjentów z przynajmniej jednym czynnikiem ryzyka sercowo-naczyniowego (patrz punkt 5.1).\no Jawna nefropatia kłębuszkowa o etiologii innej niż cukrzycowa stwierdzona na podstawie białkomoczu ≥3 g na dobę (patrz punkt 5.1).\n- Leczenie objawowej niewydolności serca.\n- Prewencja wtórna u pacjentów po ostrym zawale mięśnia sercowego: zmniejszenie umieralności w ostrej fazie zawału u pacjentów z objawami klinicznymi niewydolności serca - produkt leczniczy należy włączyć do leczenia w okresie > 48 godzin od wystąpienia ostrego zawału mięśnia sercowego.",
+                "tytul": "NT; HF; stan po zawale; prewencja SN; choroby nerek"
+              }
+            },
+            {
+              "nazwa": "Vivace",
+              "producent": "actavis",
+              "dawki": [
+                "2,5 mg",
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 6,
+                "max": 22
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/16191/characteristic",
+                "tekst": "- Leczenie nadciśnienia tętniczego\n- Profilaktyka chorób układu sercowo-naczyniowego: zmniejszenie zachorowalności i umieralności z przyczyn sercowo-naczyniowych u pacjentów z:\n- jawną chorobą układu sercowo-naczyniowego o etiologii miażdżycowej (choroba niedokrwienna serca lub udar bądź choroba naczyń obwodowych w wywiadzie) lub\n- cukrzycą i przynajmniej jednym sercowo-naczyniowym czynnikiem ryzyka (patrz punkt 5.1).\n- Leczenie chorób nerek:\n- początkowe stadium cukrzycowej nefropatii kłębuszkowej stwierdzone na podstawie obecności mikroalbuminurii SPC UK - July 2000 / MDS V5-1 – 14.01.2000\n- jawna nefropatia cukrzycowa stwierdzona na podstawie białkomoczu u pacjentów z przynajmniej jednym czynnikiem ryzyka sercowo-naczyniowego (patrz punkt 5.1)\n- jawna nefropatia kłębuszkowa o etiologii innej niż cukrzycowa stwierdzona na podstawie białkomoczu ≥3 g na dobę (patrz punkt 5.1)\n- Leczenie objawowej niewydolności serca\n- Prewencja wtórna u pacjentów po ostrym zawale serca: zmniejszenie umieralności w ostrej fazie zawału u pacjentów z objawami klinicznymi niewydolności serca - produkt należy włączyć do leczenia w okresie >48 godzin od wystąpienia ostrego zawału serca (od trzeciej doby po zawale).",
+                "tytul": "NT; HF; stan po zawale; prewencja SN; choroby nerek"
+              }
+            }
+          ]
+        },
+        {
+          "id": "peryndopryl",
+          "nazwa": "Peryndopryl",
+          "dawkowanie": "4(5) – 8(10) mg 1 × dz.\nu starszych od 2 mg",
+          "nerki": {
+            "korekta": "tak",
+            "opis": "Maks. dawki:\neGFR 60-90: 4 mg\neGFR 30-60: 2 mg\neGFR 15-30: 2 mg co drugi dzień\nDializowani, eGFR <15: 2 mg w dzien hemodializy"
+          },
+          "leki": [
+            {
+              "nazwa": "Perindopril Teva",
+              "producent": "teva",
+              "dawki": [
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 18,
+                "max": 29
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/29547/characteristic",
+                "tekst": "Nadciśnienie tętnicze:\nLeczenie nadciśnienia tętniczego.\n**Moc 5 mg**\nNiewydolność serca:\nLeczenie objawowej niewydolności serca.\n**Stabilna choroba niedokrwienna serca**\nZmniejszenie ryzyka zdarzeń sercowych u pacjentów z zawałem mięśnia serca i (lub) rewaskularyzacją w wywiadzie."
+              }
+            },
+            {
+              "nazwa": "Prenessa",
+              "producent": "krka",
+              "dawki": [
+                "4 mg",
+                "8 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 13,
+                "max": 25
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/16132/characteristic",
+                "tekst": "**Nadciśnienie tętnicze**\nLeczenie nadciśnienia tętniczego.\n**Niewydolność serca**\nLeczenie objawowej niewydolności serca.\n**Stabilna choroba wieńcowa**\nZmniejszenie ryzyka wystąpienia incydentów sercowych u pacjentów z zawałem serca i (lub) rewaskularyzacją w wywiadzie."
+              }
+            },
+            {
+              "nazwa": "Prestarium",
+              "producent": "servier",
+              "dawki": [
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 22,
+                "max": 35
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/14492/characteristic",
+                "tekst": "**Nadciśnienie tętnicze**\nLeczenie nadciśnienia tętniczego.\n**Stabilna choroba wieńcowa**\nZmniejszenie ryzyka incydentów sercowych u pacjentów z zawałem mięśnia serca i (lub) rewaskularyzacją w wywiadzie."
+              }
+            }
+          ]
+        },
+        {
+          "id": "enalapryl",
+          "nazwa": "Enalapryl",
+          "dawkowanie": "5 – 20 mg 1–2 × dz.",
+          "nerki": {
+            "korekta": "ostroznie",
+            "opis": "Modyfikacja dawki początkowej:\neGFR 30-80: 5-10 mg\neGFR 10-30: 2,5 mg\neGFR <10: 2,5 mg w dniach dializy"
+          },
+          "leki": [
+            {
+              "nazwa": "Enarenal",
+              "producent": "polpharma",
+              "dawki": [
+                "5 mg",
+                "10 mg",
+                "20 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 5,
+                "max": 13
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/2197/characteristic",
+                "tekst": "- Leczenie nadciśnienia tętniczego.\n- Leczenie objawowej niewydolności serca.\n- Zapobieganie objawowej niewydolności serca u pacjentów z bezobjawowym zaburzeniem czynności (dysfunkcją) lewej komory serca (frakcja wyrzutowa - 35%).\n(Patrz punkt 5.1)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "cilazapryl",
+          "nazwa": "Cilazapryl",
+          "dawkowanie": "2,5 – 5 mg 1 × dz.",
+          "nerki": {
+            "korekta": "tak",
+            "opis": "eGFR >40: 1-5 mg\neGFR 10-40: 0,5-2,5 mg\neGFR <10: Niezalecane"
+          },
+          "leki": [
+            {
+              "nazwa": "Cilan",
+              "producent": "polfarmex",
+              "dawki": [
+                "1 mg",
+                "2,5 mg",
+                "5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 12,
+                "max": 27
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/17905/characteristic",
+                "tekst": "Nadciśnienie tętnicze: leczenie nadciśnienia tętniczego.\nPrzewlekła niewydolność serca: leczenie przewlekłej niewydolności serca."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arb",
+      "nazwa": "Antagoniści receptora angiotensyny II (sartany)",
+      "skrot": "ARB",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Nadciśnienie tętnicze"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "walsartan",
+          "nazwa": "Walsartan",
+          "dawkowanie": "80 – 320 mg 1 × dz.",
+          "nerki": {
+            "korekta": "nie",
+            "opis": "Bez modyfikacji przy eGFR >10"
+          },
+          "leki": [
+            {
+              "nazwa": "Valsacor",
+              "producent": "krka",
+              "dawki": [
+                "80 mg",
+                "160 mg",
+                "320 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 14,
+                "max": 51
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/18059/characteristic",
+                "tekst": "**Nadciśnienie tętnicze**\nLeczenie nadciśnienia tętniczego pierwotnego u dorosłych oraz nadciśnienia tętniczego u dzieci i młodzieży w wieku od 6 do poniżej 18 lat.\n**Świeży zawał mięśnia sercowego**\nLeczenie dorosłych pacjentów stabilnych klinicznie z objawową niewydolnością serca lub bezobjawowymi zaburzeniami kurczliwości lewej komory po świeżym (12 godzin-10 dni) zawale mięśnia sercowego (patrz punkty 4.4 i 5.1).\n**Niewydolność serca**\nLeczenie dorosłych pacjentów z objawową niewydolnością serca, gdy inhibitory ACE nie są tolerowane, lub u pacjentów nietolerujących beta-adrenolityków jako terapia wspomagająca leczenie inhibitorami ACE wówczas, gdy nie można zastosować antagonistów receptora mineralokortykoidowego (patrz punkty 4.2, 4.4, 4.5 i 5.1).",
+                "tytul": "NT; HF; stan po zawale"
+              }
+            },
+            {
+              "nazwa": "Valzek",
+              "producent": "celon",
+              "dawki": [
+                "80 mg",
+                "160 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 13,
+                "max": 25
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/33213/characteristic",
+                "tekst": "**Nadciśnienie tętnicze**\nLeczenie samoistnego nadciśnienia tętniczego u dorosłych pacjentów oraz nadciśnienia u dzieci i młodzieży w wieku od 6 do 18 lat.\n**Stan po świeżo przebytym zawale mięśnia sercowego**\nLeczenie dorosłych pacjentów w stabilnym stanie klinicznym z objawową niewydolnością serca lub bezobjawową niewydolnością skurczową lewej komory po świeżo przebytym (12 godzin do 10 dni) zawale mięśnia sercowego (patrz punkty 4.4 i 5.1).\n**Niewydolność serca**\nLeczenie objawowej niewydolności serca u dorosłych pacjentów, w przypadku, gdy inhibitory konwertazy angiotensyny (ACE) nie są tolerowane lub u pacjentów nietolerujących beta-adrenolityków, jako leczenie skojarzone z inhibitorami konwertazy angiotensyny (ACE), jeśli nie można zastosować antagonistów receptora mineralokortykoidowego (patrz punkty 4.2, 4.4, 4.5 i 5.1).",
+                "tytul": "NT; HF; stan po zawale"
+              }
+            },
+            {
+              "nazwa": "Avasart",
+              "producent": "polfarmex",
+              "dawki": [
+                "80 mg",
+                "160 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 14,
+                "max": 27
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22492/characteristic",
+                "tekst": "**Nadciśnienie tętnicze**\nLeczenie samoistnego nadciśnienia tętniczego.\n**Niewydolność serca**\nLeczenie dorosłych pacjentów z objawową niewydolnością serca, gdy inhibitory ACE nie są tolerowane, lub u pacjentów nietolerujących beta-adrenolityków jako terapia wspomagająca leczenie inhibitorami ACE wówczas, gdy nie można zastosować antagonistów receptora mineralokortykoidowego (patrz punkty 4.2, 4.4, 4.5 i 5.1).",
+                "tytul": "NT; HF"
+              }
+            },
+            {
+              "nazwa": "Vanatex",
+              "producent": "polpharma",
+              "dawki": [
+                "80 mg",
+                "160 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 14,
+                "max": 27
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/23773/characteristic",
+                "tekst": "**Nadciśnienie tętnicze**\nLeczenie samoistnego nadciśnienia tętniczego u dorosłych pacjentów oraz u dzieci i młodzieży w wieku od 6 do 18 lat.\n**Stan po świeżo przebytym zawale mięśnia sercowego**\nLeczenie dorosłych pacjentów w stanie stabilnym klinicznie z objawową niewydolnością serca lub bezobjawową niewydolnością skurczową lewej komory po świeżo przebytym (12 godzin do 10 dni) zawale mięśnia sercowego (patrz punkty 4.4 i 5.1).\n**Niewydolność serca**\nLeczenie dorosłych pacjentów z objawową niewydolnością serca, gdy inhibitory konwertazy angiotensyny (ACE) nie są tolerowane, lub u pacjentów nietolerujących leków blokujących receptory β-adrenergiczne jako terapia wspomagająca leczenie inhibitorami ACE wówczas, gdy nie można zastosować antagonistów receptora mineralokortykoidowego (patrz punkty 4.2, 4.4, 4.5 i 5.1).",
+                "tytul": "NT; HF; stan po zawale"
+              }
+            }
+          ]
+        },
+        {
+          "id": "telmisartan",
+          "nazwa": "Telmisartan",
+          "dawkowanie": "40 – 80 mg 1 × dz.",
+          "nerki": {
+            "korekta": "nie",
+            "opis": "Bez modyfikacji. Przy ciężkiej niewydolności ostrożność"
+          },
+          "leki": [
+            {
+              "nazwa": "Polsart",
+              "producent": "polpharma",
+              "dawki": [
+                "40 mg",
+                "80 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 17,
+                "max": 33
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/26850/characteristic",
+                "tekst": "Nadciśnienie tętnicze.\nLeczenie samoistnego nadciśnienia tętniczego u dorosłych.\n**Zapobieganie chorobom sercowo-naczyniowym**\nZmniejszenie częstości zachorowań z przyczyn sercowo-naczyniowych u osób dorosłych z:\n- jawną chorobą miażdżycową (choroba niedokrwienna serca, udar mózgu lub choroba tętnic obwodowych w wywiadzie) lub\n- cukrzycą typu 2 z udokumentowanymi powikłaniami narządowymi.",
+                "tytul": "NT; prewencja SN"
+              }
+            },
+            {
+              "nazwa": "Telmisartan Aurovitas",
+              "producent": "aurovitas",
+              "dawki": [
+                "40 mg",
+                "80 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 20,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43642/characteristic",
+                "tekst": "**Nadciśnienie tętnicze**\nLeczenie samoistnego nadciśnienia tętniczego u dorosłych.\n**Zapobieganie chorobom sercowo-naczyniowym**\nZmniejszenie częstości zachorowań z przyczyn sercowo-naczyniowych u dorosłych z:\n- jawną chorobą miażdżycową (choroba niedokrwienna serca, udar mózgu lub choroba tętnic obwodowych w wywiadzie) lub\n- cukrzycą typu 2 z udokumentowanymi powikłaniami dotyczącymi narządów docelowych",
+                "tytul": "NT; prewencja SN"
+              }
+            },
+            {
+              "nazwa": "Telmisartan Bluefish",
+              "producent": "bluefish",
+              "dawki": [
+                "40 mg",
+                "80 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 12,
+                "max": 23
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/39271/characteristic",
+                "tekst": "**Nadciśnienie tętnicze**\nLeczenie nadciśnienia tętniczego samoistnego u osób dorosłych.\n**Zapobieganie chorobom układu sercowo-naczyniowego**\nZmniejszenie częstości zachorowań z przyczyn sercowo-naczyniowych u osób dorosłych z:\n- jawną chorobą miażdżycową (choroba wieńcowa, udar mózgu lub choroba tętnic obwodowych w wywiadzie) lub\n- cukrzycą typu 2 z udokumentowanymi powikłaniami dotyczącymi narządów docelowych.",
+                "tytul": "NT; prewencja SN"
+              }
+            },
+            {
+              "nazwa": "Telmisartan EGIS",
+              "producent": "egis",
+              "dawki": [
+                "40 mg",
+                "80 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 14,
+                "max": 26
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/29160/characteristic",
+                "tekst": "**Nadciśnienie tętnicze**\nLeczenie samoistnego nadciśnienia tętniczego u dorosłych.\n**Zapobieganie chorobom sercowo-naczyniowym**\nZmniejszenie chorobowości sercowo-naczyniowej u dorosłych pacjentów z:\n- jawną miażdżycą naczyń (choroba niedokrwienna serca, udar mózgu lub choroba tętnic obwodowych w wywiadzie) lub\n- cukrzycą typu 2 z udokumentowanym uszkodzeniem narządów docelowych.",
+                "tytul": "NT; prewencja SN"
+              }
+            },
+            {
+              "nazwa": "Telmix",
+              "producent": "biofarm",
+              "dawki": [
+                "40 mg",
+                "80 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 16,
+                "max": 31
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/27928/characteristic",
+                "tekst": "**Nadciśnienie tętnicze**\nLeczenie samoistnego nadciśnienia tętniczego u dorosłych (patrz punkty 4.3, 4.4, 4.5 i 5.1).\n**Zapobieganie chorobom sercowo-naczyniowym**\nZmniejszenie częstości zachorowań z przyczyn sercowo-naczyniowych u osób dorosłych z:\n- jawną chorobą miażdżycową (choroba niedokrwienna serca, udar mózgu lub choroba tętnic obwodowych w wywiadzie) lub - cukrzycą typu 2 z udokumentowanymi powikłaniami dotyczącymi narządów docelowych.",
+                "tytul": "NT; prewencja SN"
+              }
+            },
+            {
+              "nazwa": "Telmizek",
+              "producent": "adamed",
+              "dawki": [
+                "40 mg",
+                "80 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 17,
+                "max": 32
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/25405/characteristic",
+                "tekst": "Nadciśnienie tętnicze.\nLeczenie samoistnego nadciśnienia tętniczego u dorosłych.\nZapobieganie chorobom sercowo-naczyniowym.\nZmniejszenie częstości zachorowań z przyczyn sercowo-naczyniowych u pacjentów z:\ni) jawną chorobą miażdżycową (choroba niedokrwienna serca, udar mózgu lub choroba tętnic obwodowych w wywiadzie) lub ii) cukrzycą typu 2 z udokumentowanymi powikłaniami narządowymi.",
+                "tytul": "NT; prewencja SN"
+              }
+            },
+            {
+              "nazwa": "Tezeo",
+              "producent": "zentiva",
+              "dawki": [
+                "40 mg",
+                "80 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 13,
+                "max": 25
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/23578/characteristic",
+                "tekst": "**Nadciśnienie tętnicze**\nLeczenie samoistnego nadciśnienia tętniczego u dorosłych.\n**Zapobieganie chorobom sercowo-naczyniowym**\nZmniejszenie częstości zachorowań z przyczyn sercowo-naczyniowych u dorosłych z:\n- jawną chorobą miażdżycową (choroba niedokrwienna serca, udar mózgu lub choroba tętnic obwodowych w wywiadzie) lub\n- cukrzycą typu 2 z udokumentowanymi powikłaniami dotyczącymi narządów docelowych.",
+                "tytul": "NT; prewencja SN"
+              }
+            }
+          ]
+        },
+        {
+          "id": "losartan",
+          "nazwa": "Losartan",
+          "dawkowanie": "50 – 100 mg 1 × dz.\nlub w 2 dawkach podzielonych",
+          "nerki": {
+            "korekta": "nie",
+            "opis": "Bez dostosowania dawki początkowej"
+          },
+          "leki": [
+            {
+              "nazwa": "Lorista",
+              "producent": "krka",
+              "dawki": [
+                "25 mg",
+                "50 mg",
+                "100 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 14,
+                "max": 27
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/9591/characteristic",
+                "tekst": "- Leczenie pierwotnego nadciśnienia tętniczego u dorosłych oraz dzieci i młodzieży w wieku od 6 do 18 lat.\n- Leczenie chorób nerek u pacjentów dorosłych z nadciśnieniem tętniczym i cukrzycą typu 2 z białkomoczem ≥0,5 g/dobę, jako składowa leczenia przeciwnadciśnieniowego (patrz punkty 4.3, 4.4, 4.5 i 5.1).\n- Leczenie przewlekłej niewydolności serca (u dorosłych pacjentów), gdy leczenie inhibitorami konwertazy angiotensyny (ACE) nie jest właściwe z powodu występowania złej tolerancji, zwłaszcza kaszlu, lub przeciwwskazania. U pacjentów z niewydolnością serca, których stan został ustabilizowany podczas stosowania inhibitora ACE, nie należy zmieniać leczenia na losartan. Frakcja wyrzutowa lewej komory serca u pacjentów powinna wynosić ≤40%, a ich stan kliniczny powinien być ustabilizowany podczas leczenia zgodnego ze standardami dla przewlekłej niewydolności serca.\n- Zmniejszenie ryzyka wystąpienia udaru mózgu u pacjentów dorosłych z nadciśnieniem tętniczym i przerostem lewej komory serca potwierdzonym w EKG (patrz punkt 5.1 Badanie LIFE, Rasa).",
+                "tytul": "NT; HF; prewencja SN; choroby nerek"
+              }
+            },
+            {
+              "nazwa": "Losacor",
+              "producent": "biofarm",
+              "dawki": [
+                "50 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 16,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12270/characteristic",
+                "tekst": "- Leczenie pierwotnego nadciśnienia tętniczego u osób dorosłych oraz u dzieci i młodzieży w wieku 6 do 18 lat.\n- Leczenie chorób nerek u pacjentów dorosłych z nadciśnieniem tętniczym i cukrzycą typu 2 z białkomoczem - 0,5 g/dobę jako składowa leczenia przeciwnadciśnieniowego.\n- Leczenie przewlekłej niewydolności serca u pacjentów dorosłych, gdy leczenie inhibitorami konwertazy angiotensyny (ACE) nie jest właściwe z powodu występowania złej tolerancji, zwłaszcza kaszlu, lub przeciwwskazania. U pacjentów z niewydolnością serca, których stan został ustabilizowany podczas stosowania inhibitora ACE, nie należy zmieniać leczenia na losartan. Frakcja wyrzutowa lewej komory serca u pacjentów powinna wynosić ≤ 40%, a ich stan kliniczny powinien być ustabilizowany podczas leczenia zgodnego ze standardami dla przewlekłej niewydolności serca.\n- Zmniejszenie ryzyka wystąpienia udaru mózgu u pacjentów dorosłych z nadciśnieniem tętniczym i przerostem lewej komory serca potwierdzonym w EKG (patrz punkt 5.1, Badanie LIFE, Rasa).",
+                "tytul": "NT; HF; prewencja SN; choroby nerek"
+              }
+            },
+            {
+              "nazwa": "Losartan Genoptim",
+              "producent": "synoptis",
+              "dawki": [
+                "50 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 7,
+                "max": 10
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/37025/characteristic",
+                "tekst": "- Leczenie pierwotnego nadciśnienia tętniczego u dorosłych oraz dzieci i młodzieży w wieku od 6 do 18 lat.\n- Leczenie chorób nerek u pacjentów dorosłych z nadciśnieniem tętniczym i cukrzycą typu 2, z białkomoczem ≥ 0,5 g/dobę, jako składowa leczenia przeciwnadciśnieniowego (patrz punkty 4.3, 4.4, 4.5 i 5.1).\n- Leczenie przewlekłej niewydolności serca u dorosłych pacjentów, jeśli leczenie inhibitorami enzymu konwertującego angiotensynę (ACE) nie jest właściwe, z powodu występowania złej tolerancji, zwłaszcza kaszlu, lub przeciwwskazania. U pacjentów z niewydolnością serca, których stan został ustabilizowany podczas stosowania inhibitora ACE, nie należy zmieniać leczenia na losartan. Frakcja wyrzutowa lewej komory serca u pacjentów powinna wynosić ≤ 40%, a ich stan kliniczny powinien być ustabilizowany podczas leczenia zgodnego ze standardami dla przewlekłej niewydolności serca.\n- Zmniejszenie ryzyka wystąpienia udaru mózgu u pacjentów dorosłych z nadciśnieniem tętniczym i przerostem lewej komory serca potwierdzonym w EKG (patrz punkt 5.1 Badanie LIFE, Rasa).",
+                "tytul": "NT; HF; prewencja SN; choroby nerek"
+              }
+            },
+            {
+              "nazwa": "Lozap",
+              "producent": "zentiva",
+              "dawki": [
+                "50 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 15,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/16044/characteristic",
+                "tekst": "- Leczenie pierwotnego nadciśnienia tętniczego u dorosłych oraz u dzieci i młodzieży w wieku od 6 do 18 lat.\n- Leczenie chorób nerek u dorosłych pacjentów z nadciśnieniem tętniczym i cukrzycą typu 2 z białkomoczem ≥ 0,5 g/dobę jako składowa leczenia przeciwnadciśnieniowego (patrz punkty 4.3, 4.4, 4.5 i 5.1).\n- Leczenie przewlekłej niewydolności serca u dorosłych pacjentów, gdy leczenie inhibitorami konwertazy angiotensyny (ACE) nie wydaje się być odpowiednie z powodu niezgodności, zwłaszcza kaszlu, lub przeciwwskazania. U pacjentów z niewydolnością serca, których stan został ustabilizowany inhibitorem ACE, nie należy zmieniać terapii na losartan. Frakcja wyrzutowa lewej komory serca u pacjentów powinna wynosić ≤ 40%, a ich stan powinien być klinicznie stabilny i na ustalonym schemacie leczenia przewlekłej niewydolności serca.\n- W celu zmniejszenia ryzyka wystąpienia udaru mózgu u dorosłych pacjentów z nadciśnieniem tętniczym i przerostem lewej komory serca potwierdzonym w EKG (patrz punkt 5.1 Badanie LIFE, Rasa).",
+                "tytul": "NT; HF; prewencja SN; choroby nerek"
+              }
+            },
+            {
+              "nazwa": "Presartan",
+              "producent": "bausch",
+              "dawki": [
+                "50 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 12,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/21464/characteristic",
+                "tekst": "- Leczenie pierwotnego nadciśnienia tętniczego.\n- Leczenie chorób nerek u pacjentów z nadciśnieniem tętniczym i cukrzycą typu 2 z białkomoczem ≥ 0,5 g/dobę jako składowa leczenia przeciwnadciśnieniowego.\n- Leczenie przewlekłej niewydolności serca (u pacjentów w wieku ≥ 60 lat), gdy leczenie inhibitorami ACE nie wydaje się być odpowiednie z powodu złej tolerancji, zwłaszcza kaszlu, lub przeciwwskazania. U pacjentów z niewydolnością serca, których stan został ustabilizowany inhibitorem ACE, nie należy zmieniać terapii na losartan. Frakcja wyrzutowa lewej komory serca u pacjentów powinna wynosić ≤ 40%, a ich stan powinien być ustabilizowany podczas leczenia przewlekłej niewydolności serca.\n- W celu zmniejszenia ryzyka wystąpienia udaru mózgu u pacjentów z nadciśnieniem tętniczym i przerostem lewej komory serca potwierdzonym w EKG (patrz punkt 5.1 Badanie LIFE, Rasa).",
+                "tytul": "NT; HF; prewencja SN; choroby nerek"
+              }
+            },
+            {
+              "nazwa": "Xartan",
+              "producent": "adamed",
+              "dawki": [
+                "50 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 23,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/9355/characteristic",
+                "tekst": "- Leczenie pierwotnego nadciśnienia tętniczego u dorosłych oraz dzieci oraz młodzieży w wieku od 6 do 18 lat.\n- Leczenie chorób nerek u pacjentów dorosłych z nadciśnieniem tętniczym i cukrzycą typu 2 z białkomoczem ≥ 0,5 g/dobę jako składowa leczenia przeciwnadciśnieniowego.\n- Leczenie przewlekłej niewydolności serca (u dorosłych pacjentów), gdy leczenie inhibitorami enzymu konwertującego angiotensynę (ACE) nie jest właściwe z powodu występowania działań niepożądanych, zwłaszcza kaszlu lub przeciwwskazania. U pacjentów z niewydolnością serca, których stan został ustabilizowany podczas stosowania inhibitora ACE, nie należy zmieniać leczenia na losartan. Frakcja wyrzutowa lewej komory serca u pacjentów powinna wynosić ≤ 40%, a ich stan powinien być ustabilizowany podczas leczenia przewlekłej niewydolności serca.\n- Zmniejszenie ryzyka wystąpienia udaru mózgu u pacjentów dorosłych z nadciśnieniem tętniczym i przerostem lewej komory serca potwierdzonym w EKG (patrz punkt 5.1 Badanie LIFE, Rasa).",
+                "tytul": "NT; HF; prewencja SN; choroby nerek"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kandesartan",
+          "nazwa": "Kandesartan",
+          "dawkowanie": "8 – 32 mg 1 × dz.",
+          "nerki": {
+            "korekta": "tak",
+            "opis": "Przy niewydolności nerek i dializie dawka pocz. 4 mg\nBrak danych dla eGFR <15"
+          },
+          "leki": [
+            {
+              "nazwa": "Candepres",
+              "producent": "sandoz",
+              "dawki": [
+                "8 mg",
+                "16 mg",
+                "32 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 14,
+                "max": 44
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/21799/characteristic",
+                "tekst": "Candepres wskazany jest w:\n- leczeniu samoistnego nadciśnienia tętniczego u dorosłych;\n- leczeniu nadciśnienia tętniczego u dzieci i młodzieży w wieku od 6 do <18 lat;\n2 NO/H/0345/002-004/IA/066 - leczeniu dorosłych pacjentów z niewydolnością serca i zaburzoną czynnością skurczową lewej komory (frakcja wyrzutowa lewej komory ≤40%), gdy inhibitory konwertazy angiotensyny (ACE) nie są tolerowane lub jako lek pomocniczy w skojarzeniu z inhibitorami konwertazy angiotensyny (ACE) u pacjentów z objawami niewydolności serca mimo optymalnej terapii, gdy leki z grupy antagonistów receptorów dla mineralokortykosteroidów nie są tolerowane (patrz punkty 4.2, 4.4, 4.5 i 5.1).",
+                "tytul": "NT; HF"
+              }
+            },
+            {
+              "nazwa": "Carzap",
+              "producent": "zentiva",
+              "dawki": [
+                "8 mg",
+                "16 mg",
+                "32 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 14,
+                "max": 49
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8201/characteristic",
+                "tekst": "Carzap jest wskazany w:\n- leczeniu pierwotnego nadciśnienia tętniczego u dorosłych;\n- leczeniu dorosłych pacjentów z niewydolnością serca i zaburzoną czynnością skurczową lewej komory (frakcja wyrzutowa lewej komory ≤ 40%), gdy inhibitory ACE nie są tolerowane lub jako lek dodany do inhibitora ACE u pacjentów z utrzymującymi się objawami niewydolności serca, pomimo optymalnej terapii, wówczas gdy antagoniści receptora mineralokortykoidowego nie są tolerowani (patrz punkty 4.2, 4.4, 4.5 i 5.1);\n- leczeniu nadciśnienia tętniczego u dzieci i młodzieży w wieku od 6 do 18 lat.",
+                "tytul": "NT; HF"
+              }
+            },
+            {
+              "nazwa": "Kandesar",
+              "producent": "orion",
+              "dawki": [
+                "8 mg",
+                "16 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 13,
+                "max": 26
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/27615/characteristic",
+                "tekst": "Kandesar wskazany jest w:\n- leczeniu samoistnego nadciśnienia tętniczego u dorosłych, - leczeniu dorosłych pacjentów z niewydolnością serca i zaburzoną czynnością skurczową lewej komory (frakcja wyrzutowa lewej komory ≤ 40%), gdy inhibitory ACE nie są tolerowane lub jako lek dodany do inhibitora ACE u pacjentów z objawami niewydolności serca, pomimo optymalnej terapii, gdy antagoniści receptora mineralokortykoidowego nie są tolerowani (patrz punkty 4.2, 4.4, 4.5 i 5.1), - leczeniu nadciśnienia u dzieci i młodzieży w wieku od 6 do < 18 lat.\n1 (19)",
+                "tytul": "NT; HF"
+              }
+            },
+            {
+              "nazwa": "Karbis",
+              "producent": "krka",
+              "dawki": [
+                "8 mg",
+                "16 mg",
+                "32 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 15,
+                "max": 49
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/5414/characteristic",
+                "tekst": "Produkt leczniczy Karbis wskazany jest w:\n- leczeniu nadciśnienia tętniczego pierwotnego u dorosłych,\n- leczeniu nadciśnienia tętniczego u dzieci i młodzieży w wieku od 6 do <18 lat,\n- leczeniu dorosłych pacjentów z niewydolnością serca i zaburzoną czynnością skurczową lewej komory (frakcja wyrzutowa lewej komory ≤40%), gdy inhibitory ACE nie są tolerowane lub jako lek dodany do inhibitora ACE u pacjentów z utrzymującymi się objawami niewydolności serca, pomimo optymalnej terapii, wówczas gdy antagoniści receptora mineralokortykoidowego nie są tolerowani (patrz punkty 4.2, 4.4, 4.5 i 5.1).",
+                "tytul": "NT; HF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ccb",
+      "nazwa": "Blokery kanału wapniowego",
+      "skrot": "CCB",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Nadciśnienie tętnicze"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "amlodypina",
+          "nazwa": "Amlodypina",
+          "dawkowanie": "2,5 – 10 mg 1 × dz.",
+          "nerki": {
+            "korekta": "nie"
+          },
+          "leki": [
+            {
+              "nazwa": "Adipine",
+              "producent": "bausch",
+              "dawki": [
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 8,
+                "max": 14
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19211/characteristic",
+                "tekst": "**Nadciśnienie tętnicze**\n**Przewlekła, stabilna dławica piersiowa**\nNaczynioskurczowa dławica piersiowa (typu Prinzmetala)"
+              }
+            },
+            {
+              "nazwa": "Agen",
+              "producent": "zentiva",
+              "dawki": [
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 8,
+                "max": 15
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12945/characteristic",
+                "tekst": "- Nadciśnienie tętnicze\n- Przewlekła, stabilna dławica piersiowa\n- Naczynioskurczowa dławica piersiowa (typu Prinzmetala)"
+              }
+            },
+            {
+              "nazwa": "Amlopin",
+              "producent": "sandoz",
+              "dawki": [
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 10,
+                "max": 19
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/17661/characteristic",
+                "tekst": "Nadciśnienie tętnicze.\nPrzewlekła stabilna dławica piersiowa.\nNaczynioskurczowa dławica piersiowa (typu Prinzmetala)."
+              }
+            },
+            {
+              "nazwa": "Amlozek",
+              "producent": "adamed",
+              "dawki": [
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 14,
+                "max": 20
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/9/characteristic",
+                "tekst": "Nadciśnienie tętnicze.\nPrzewlekła, stabilna dławica piersiowa.\nNaczynioskurczowa dławica piersiowa (typu Prinzmetala)."
+              }
+            },
+            {
+              "nazwa": "ApoAmlo",
+              "producent": "aurovitas",
+              "dawki": [
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 6,
+                "max": 11
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/35634/characteristic",
+                "tekst": "Nadciśnienie tętnicze.\nPrzewlekła, stabilna dławica piersiowa.\nNaczynioskurczowa dławica piersiowa (typu Prinzmetala)."
+              }
+            },
+            {
+              "nazwa": "Cardilopin",
+              "producent": "proterapia",
+              "dawki": [
+                "2,5 mg",
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 6,
+                "max": 15
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10503/characteristic",
+                "tekst": "**Nadciśnienie tętnicze**\n**Przewlekła, stabilna dławica piersiowa**\nNaczynioskurczowa dławica piersiowa (typu Prinzmetala)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "lacydypina",
+          "nazwa": "Lacydypina",
+          "dawkowanie": "4 – 6 mg 1 × dz.",
+          "nerki": {
+            "korekta": "tak",
+            "opis": "Ostrożnie w PChN przy dawce 20 mg.\nNie stosować przy eGFR <30 ml/min, w tym przy dializoterapii"
+          },
+          "leki": [
+            {
+              "nazwa": "Lacipil",
+              "producent": "gsk",
+              "dawki": [
+                "2 mg",
+                "4 mg",
+                "6 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 16,
+                "max": 24
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/76/characteristic",
+                "tekst": "Lacipil przeznaczony jest do leczenia nadciśnienia tętniczego. Może być stosowany w monoterapii lub w skojarzeniu z innymi lekami obniżającymi ciśnienie tętnicze, takimi jak: beta-adrenolityki, leki moczopędne albo inhibitory konwertazy angiotensyny (ACE)."
+              }
+            },
+            {
+              "nazwa": "Lacydyna",
+              "producent": "holsten",
+              "dawki": [
+                "2 mg",
+                "4 mg",
+                "6 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 13,
+                "max": 21
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/31263/characteristic",
+                "tekst": "Lacydypina jest wskazana do stosowania w leczeniu pierwotnego nadciśnienia tętniczego w monoterapii lub w skojarzeniu z innymi produktami przeciwnadciśnieniowymi, w tym z beta-adrenolitykami, lekami moczopędnymi i inhibitorami konwertazy angiotensyny."
+              }
+            },
+            {
+              "nazwa": "Lapixen",
+              "producent": "biofarm",
+              "dawki": [
+                "2 mg",
+                "4 mg",
+                "6 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 8,
+                "max": 24
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/31467/characteristic",
+                "tekst": "Produkt leczniczy Lapixen jest wskazany do leczenia pierwotnego nadciśnienia tętniczego.\nMoże być stosowany w monoterapii lub w skojarzeniu z innymi lekami obniżającymi ciśnienie tętnicze, takimi jak: beta-adrenolityki, leki moczopędne lub inhibitory konwertazy angiotensyny."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lerkanidypina",
+          "nazwa": "Lerkanidypina",
+          "dawkowanie": "10 – 20 mg 1 × dz.",
+          "nerki": {
+            "korekta": "nie"
+          },
+          "leki": [
+            {
+              "nazwa": "Lapress",
+              "producent": "s-lab",
+              "dawki": [
+                "10 mg",
+                "20 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 22,
+                "max": 28
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43755/characteristic",
+                "tekst": "Produkt leczniczy Lapress jest wskazany u dorosłych w leczeniu łagodnego do umiarkowanego pierwotnego nadciśnienia tętniczego."
+              }
+            },
+            {
+              "nazwa": "Lecalpin",
+              "producent": "actavis",
+              "dawki": [
+                "10 mg",
+                "20 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 22,
+                "max": 40
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22512/characteristic",
+                "tekst": "Produkt leczniczy Lecalpin jest wskazany w leczeniu łagodnego do umiarkowanego nadciśnienia tętniczego samoistnego."
+              }
+            },
+            {
+              "nazwa": "Lerakta",
+              "producent": "polpharma",
+              "dawki": [
+                "10 mg",
+                "20 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 24,
+                "max": 40
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42861/characteristic",
+                "tekst": "Produkt leczniczy Lerakta jest wskazany w leczeniu łagodnego do umiarkowanego nadciśnienia tętniczego samoistnego u dorosłych."
+              }
+            },
+            {
+              "nazwa": "Lercan",
+              "producent": "recordati",
+              "dawki": [
+                "10 mg",
+                "20 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 23,
+                "max": 32
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/13595/characteristic",
+                "tekst": "Produkt leczniczy Lercan jest przeznaczony do leczenia łagodnego lub umiarkowanego nadciśnienia tętniczego samoistnego, u osób dorosłych."
+              }
+            },
+            {
+              "nazwa": "Primacor",
+              "producent": "berlin-chemie",
+              "dawki": [
+                "10 mg",
+                "20 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 23,
+                "max": 44
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10714/characteristic",
+                "tekst": "Produkt leczniczy Primacor jest przeznaczony do leczenia łagodnego do umiarkowanego nadciśnienia tętniczego samoistnego u osób dorosłych."
+              }
+            }
+          ]
+        },
+        {
+          "id": "nitrendypina",
+          "nazwa": "Nitrendypina",
+          "dawkowanie": "10 – 20 mg 1 × dz. (maks. 20 mg 2 × dz.)",
+          "nerki": {
+            "korekta": "nie"
+          },
+          "leki": [
+            {
+              "nazwa": "Nitrendypina EGIS",
+              "producent": "egis",
+              "dawki": [
+                "10 mg",
+                "20 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 6,
+                "max": 9
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/4755/characteristic",
+                "tekst": "Leczenie nadciśnienia tętniczego samoistnego."
+              }
+            }
+          ]
+        },
+        {
+          "id": "werapamil",
+          "nazwa": "Werapamil",
+          "dawkowanie": "40 – 120 mg\n3 – 4 × dz.",
+          "nerki": {
+            "korekta": "ostroznie",
+            "opis": "Zachować ostrożność"
+          },
+          "leki": [
+            {
+              "nazwa": "Isoptin",
+              "producent": "viatris",
+              "dawki": [
+                "40 mg",
+                "80 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 20,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/1033/characteristic",
+                "tekst": "Isoptin 40 i Isoptin 80 jest wskazany do stosowania u dorosłych, dzieci i młodzieży w leczeniu:\n- nadciśnienia tętniczego,\n- choroby wieńcowej (stany charakteryzujące się niewystarczającym zaopatrzeniem mięśnia sercowego w tlen), w tym:\n- przewlekłej stabilnej dławicy piersiowej,\n- niestabilnej dławicy piersiowej (z narastającym bólem, z bólem w spoczynku),\n- dławicy Prinzmetala,\n- dławicy po zawale mięśnia sercowego bez niewydolności serca, gdy nie jest wskazane stosowanie leków β-adrenolitycznych,\n- zaburzeń rytmu serca, takich jak:\n- napadowy częstoskurcz nadkomorowy, migotanie/trzepotanie przedsionków z szybkim przewodzeniem przedsionkowo-komorowym (z wyjątkiem zespołu Wolffa-Parkinsona-White’a [WPW] lub zespołu Lowna-Ganonga-Levine’a [LGL]).",
+                "tytul": "NT; dławica / ChNS; stan po zawale; zaburzenia rytmu"
+              }
+            },
+            {
+              "nazwa": "Staveran",
+              "producent": "polpharma",
+              "dawki": [
+                "40 mg",
+                "80 mg",
+                "120 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 4,
+                "max": 9
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/1139/characteristic",
+                "tekst": "Staveran jest wskazany do stosowania u dorosłych, dzieci i młodzieży:\n- w leczeniu nadciśnienia tętniczego,\n- w profilaktyce i leczeniu choroby wieńcowej, w tym:\n- przewlekłej stabilnej dławicy piersiowej,\n- niestabilnej dławicy piersiowej,\n- dławicy Prinzmetala,\n- dławicy po zawale mięśnia sercowego bez niewydolności serca, gdy nie jest wskazane stosowanie leków β-adrenolitycznych,\n- w leczeniu zaburzeń rytmu serca, takich jak:\n- napadowy częstoskurcz nadkomorowy, migotanie lub trzepotanie przedsionków z szybkim przewodzeniem przedsionkowo-komorowym (z wyjątkiem zespołu Wolffa-Parkinsona-White’a [WPW] lub zespołu Lowna-Ganonga-Levine’a [LGL]).",
+                "tytul": "NT; dławica / ChNS; stan po zawale; zaburzenia rytmu"
+              }
+            }
+          ]
+        },
+        {
+          "id": "werapamil-sr",
+          "nazwa": "Werapamil SR",
+          "dawkowanie": "120 – 240 mg\n1 – 2 × dz.",
+          "nerki": {
+            "korekta": "ostroznie",
+            "opis": "Zachować ostrożność"
+          },
+          "leki": [
+            {
+              "nazwa": "Isoptin SR",
+              "producent": "viatris",
+              "dawki": [
+                "120 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 31,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/3143/characteristic",
+                "tekst": "Isoptin SR jest wskazany do stosowania u dorosłych w leczeniu:\n- nadciśnienia tętniczego\n- choroby wieńcowej (stany charakteryzujące się niewystarczającym zaopatrzeniem mięśnia sercowego w tlen), w tym:\n- przewlekłej stabilnej dławicy piersiowej,\n- niestabilnej dławicy piersiowej (z narastającym bólem, z bólem w spoczynku),\n- dławicy Prinzmetala,\n- dławicy po zawale mięśnia sercowego bez niewydolności serca, gdy nie jest wskazane stosowanie leków β-adrenolitycznych,\n- zaburzeń rytmu serca, takich jak:\n- napadowy częstoskurcz nadkomorowy, migotanie/trzepotanie przedsionków z szybkim przewodzeniem przedsionkowo-komorowym (z wyjątkiem zespołu Wolffa-Parkinsona-White’a [WPW] lub zespołu Lowna-Ganonga-Levine’a [LGL]).",
+                "tytul": "NT; dławica / ChNS; stan po zawale; zaburzenia rytmu"
+              }
+            },
+            {
+              "nazwa": "Isoptin SR-E 240",
+              "producent": "viatris",
+              "dawki": [
+                "240 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 35,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/3239/characteristic",
+                "tekst": "Isoptin SR-E 240 jest wskazany do stosowania u dorosłych w leczeniu:\n- nadciśnienia tętniczego,\n- choroby wieńcowej (stany charakteryzujące się niewystarczającym zaopatrzeniem mięśnia sercowego w tlen), w tym:\n- przewlekłej stabilnej dławicy piersiowej,\n- niestabilnej dławicy piersiowej (z narastającym bólem, z bólem w spoczynku),\n- dławicy Prinzmetala,\n- dławicy po zawale mięśnia sercowego bez niewydolności serca, gdy nie jest wskazane stosowanie leków β-adrenolitycznych,\n- zaburzeń rytmu serca, takich jak:\n- napadowy częstoskurcz nadkomorowy, migotanie/trzepotanie przedsionków z szybkim przewodzeniem przedsionkowo-komorowym (z wyjątkiem zespołu Wolffa-Parkinsona-White’a [WPW] lub zespołu Lowna-Ganonga-Levine’a [LGL]).",
+                "tytul": "NT; dławica / ChNS; stan po zawale; zaburzenia rytmu"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "diuretyki",
+      "nazwa": "Diuretyki",
+      "skrot": "Diuretyki",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Nadciśnienie tętnicze"
+          ]
+        },
+        {
+          "nr": 2,
+          "etykieta": "Pozawałowa dysfunkcja skurczowa LK",
+          "tekst": "Pozawałowa dysfunkcja skurczowa lewej komory",
+          "tagi": [
+            "Niewydolność serca"
+          ],
+          "pozaChPL": true
+        },
+        {
+          "nr": 3,
+          "etykieta": "Niewydolność mięśnia sercowego",
+          "tekst": "Niewydolność mięśnia sercowego",
+          "tagi": [
+            "Niewydolność serca"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "hydrochlorotiazyd",
+          "nazwa": "Hydrochlorotiazyd",
+          "dawkowanie": "12,5–50 mg 1 × dz.",
+          "nerki": {
+            "korekta": "tak",
+            "opis": "P/wskazane przy eGFR <=30 ml/min; kontrola potasu przy PChN"
+          },
+          "leki": [
+            {
+              "nazwa": "Hydrochlorothiazide",
+              "producent": "aurovitas",
+              "dawki": [
+                "12,5 mg",
+                "25 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 16,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/40237/characteristic",
+                "tekst": "Produkt leczniczy Hydrochlorothiazide Aurovitas jest wskazany u dorosłych w leczeniu:\n- obrzęków pochodzenia sercowego lub nerkowego;\n- obrzęków pochodzenia wątrobowego, zwykle w połączeniu z lekiem moczopędnym oszczędzającym potas;\n- nadciśnienia tętniczego."
+              }
+            },
+            {
+              "nazwa": "Hydrochlorothiazidum",
+              "producent": "polpharma",
+              "dawki": [
+                "12,5 mg",
+                "25 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 36,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/2972/characteristic",
+                "tekst": "Obrzęki o różnej etiologii\n- w zastoinowej niewydolności serca\n- w marskości wątroby\n- w zaburzeniach czynności nerek (np. w zespole nerczycowym, w ostrym kłębuszkowym zapaleniu nerek) Nadciśnienie tętnicze Produkt stosuje się zwykle w skojarzeniu z innymi lekami moczopędnymi oszczędzającymi potas lub z innymi lekami hipotensyjnymi."
+              }
+            }
+          ]
+        },
+        {
+          "id": "indapamid",
+          "nazwa": "Indapamid",
+          "dawkowanie": "2,5 mg 1 × dz.",
+          "nerki": {
+            "korekta": "tak",
+            "opis": "P/wskazane przy eGFR <30 ml/min"
+          },
+          "leki": [
+            {
+              "nazwa": "Indapen",
+              "producent": "polpharma",
+              "dawki": [
+                "2,5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 10,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10020/characteristic",
+                "tekst": "Nadciśnienie tętnicze samoistne."
+              }
+            },
+            {
+              "nazwa": "Indapres",
+              "producent": "gedeon-richter",
+              "dawki": [
+                "2,5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 13,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10434/characteristic",
+                "tekst": "Leczenie nadciśnienia tętniczego samoistnego u osób dorosłych. Produkt leczniczy Indapres można stosować w monoterapii lub w skojarzeniu z innymi lekami przeciwnadciśnieniowymi."
+              }
+            }
+          ]
+        },
+        {
+          "id": "indapamid-sr",
+          "nazwa": "Indapamid SR",
+          "dawkowanie": "1,5 mg 1 × dz.",
+          "nerki": {
+            "korekta": "tak",
+            "opis": "P/wskazane przy eGFR <30 ml/min"
+          },
+          "leki": [
+            {
+              "nazwa": "Diuresin SR",
+              "producent": "polfarmex",
+              "dawki": [
+                "1,5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 12,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/11186/characteristic",
+                "tekst": "Nadciśnienie tętnicze pierwotne, w monoterapii lub w skojarzeniu z innymi lekami przeciwnadciśnieniowymi."
+              }
+            },
+            {
+              "nazwa": "Indapamide SR Genoptim",
+              "producent": "synoptis",
+              "dawki": [
+                "1,5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 8,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/23164/characteristic",
+                "tekst": "Indapamide SR jest wskazany w pierwotnym nadciśnieniu tętniczym u dorosłych."
+              }
+            },
+            {
+              "nazwa": "Indapen SR",
+              "producent": "polpharma",
+              "dawki": [
+                "1,5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 12,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/35/characteristic",
+                "tekst": "Nadciśnienie tętnicze pierwotne."
+              }
+            },
+            {
+              "nazwa": "Indix SR",
+              "producent": "teva",
+              "dawki": [
+                "1,5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 8,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/11972/characteristic",
+                "tekst": "Nadciśnienia tętnicze samoistne."
+              }
+            },
+            {
+              "nazwa": "Tertensif SR",
+              "producent": "servier",
+              "dawki": [
+                "1,5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 14,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/7828/characteristic",
+                "tekst": "Nadciśnienie tętnicze samoistne."
+              }
+            }
+          ]
+        },
+        {
+          "id": "spironolakton",
+          "nazwa": "Spironolakton",
+          "dawkowanie": "25–50 mg 1–2 × dz.",
+          "nerki": {
+            "korekta": "tak",
+            "opis": "P/wskazane przy eGFR <30 ml/min"
+          },
+          "leki": [
+            {
+              "nazwa": "Finospir",
+              "producent": "orion",
+              "dawki": [
+                "25 mg",
+                "50 mg",
+                "100 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 9,
+                "max": 23
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/27705/characteristic",
+                "tekst": "- leczenie przewlekłej skurczowej niewydolności serca (grupa III-IV NYHA) jako uzupełnienie standardowego leczenia\n- leczenie obrzęków spowodowanych zespołem nerczycowym, gdy inne sposoby leczenia obrzęków nie przyniosły skutku, w szczególności w przypadku podejrzenia hiperaldosteronizmu\n- leczenie puchliny brzusznej i obrzęków związanych z niewyrównaną marskością wątroby lub nadciśnieniem wrotnym i innymi chorobami wątroby, gdy inne sposoby leczenia obrzęków nie przyniosły skutku, w szczególności w przypadku podejrzenia hiperaldosteronizmu\n- w leczeniu nadciśnienia tętniczego jako lek dodatkowy u pacjentów niereagujących dostatecznie na inne leki przeciwnadciśnieniowe\n- pierwotny hiperaldosteronizm.\nLeczenie dzieci należy prowadzić wyłącznie pod nadzorem lekarza pediatry. Dane dotyczące stosowania u dzieci i młodzieży są ograniczone (patrz punkty 5.1 i 5.2).",
+                "tytul": "NT; HF; obrzęki; hiperaldosteronizm"
+              }
+            },
+            {
+              "nazwa": "Spironol",
+              "producent": "gedeon-richter",
+              "dawki": [
+                "25 mg",
+                "50 mg",
+                "100 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 12,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/6268/characteristic",
+                "tekst": "- Zastoinowa niewydolność serca.\n- Marskość wątroby z wodobrzuszem i obrzękiem.\n- Wodobrzusze w przebiegu nowotworu złośliwego.\n- Zespół nerczycowy.\n- Diagnostyka i leczenie pierwotnego hiperaldosteronizmu.\n- Leczenie nadciśnienia tętniczego, jako dodatkowy produkt leczniczy u pacjentów niereagujących dostatecznie na inne leki przeciwnadciśnieniowe.\nLeczenie dzieci należy prowadzić wyłącznie pod nadzorem lekarza pediatry. Dane dotyczące stosowania u dzieci i młodzieży są ograniczone (patrz punkty 5.1 i 5.2).",
+                "tytul": "NT; HF; obrzęki; hiperaldosteronizm"
+              }
+            }
+          ]
+        },
+        {
+          "id": "furosemid",
+          "nazwa": "Furosemid",
+          "dawkowanie": "20–40 mg 1 × dz.",
+          "nerki": {
+            "korekta": "nie",
+            "opis": "Bezmocz lub niewydolność nerek przebiegająca z bezmoczem, nie reagujące na furosemid"
+          },
+          "leki": [
+            {
+              "nazwa": "Furosemid Medreg",
+              "producent": "medreg",
+              "dawki": [
+                "40 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 10,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42789/characteristic",
+                "tekst": "Leczenie obrzęku pochodzenia sercowego.\nLeczenie obrzęku pochodzenia wątrobowego.\nLeczenie obrzęku pochodzenia nerkowego (w przypadku zespołu nerczycowego niezbędne jest leczenie pierwotnej choroby).\nNadciśnienie tętnicze.\nProdukt leczniczy Furosemid Medreg jest wskazany dla dorosłych, młodzieży i dzieci."
+              }
+            },
+            {
+              "nazwa": "Furosemidum Aurovitas",
+              "producent": "aurovitas",
+              "dawki": [
+                "40 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 9,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/39297/characteristic",
+                "tekst": "Furosemid jest silnym lekiem moczopędnym o szybkim działaniu.\nFurosemid w postaci tabletek stosuje się w celu:\n1) leczenia retencji płynów związanych z marskością wątroby i chorobą nerek, 2) leczenia łagodnego do umiarkowanego nadciśnienia tętniczego."
+              }
+            },
+            {
+              "nazwa": "Furosemidum Polfarmex",
+              "producent": "polfarmex",
+              "dawki": [
+                "40 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 10,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10647/characteristic",
+                "tekst": "- obrzęki, będące objawem chorób układu krążenia (np. zastoinowa niewydolność serca),\n- obrzęki na skutek retencji płynów w przypadku przewlekłych chorób nerek (np. w zespole nerczycowym),\n- obrzęki na skutek retencji płynów w przypadku chorób wątroby,\n- nadciśnienie tętnicze łagodne lub umiarkowane (ograniczenia stosowania patrz punkt 4.4)."
+              }
+            },
+            {
+              "nazwa": "Furosemidum Polpharma",
+              "producent": "polpharma",
+              "dawki": [
+                "40 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 10,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/2542/characteristic",
+                "tekst": "- Leczenie obrzęków Furosemid stosowany jest u dorosłych i dzieci w leczeniu obrzęków związanych z zastoinową niewydolnością krążenia, z marskością wątroby i chorobami nerek, gdy wskazane jest zastosowanie leków moczopędnych o silnym i szybkim działaniu.\n- Leczenie nadciśnienia tętniczego Furosemid stosuje się w leczeniu nadciśnienia tętniczego u dorosłych, głównie w skojarzeniu z innymi lekami przeciwnadciśnieniowymi.",
+                "tytul": "NT; choroby nerek; obrzęki"
+              }
+            }
+          ]
+        },
+        {
+          "id": "torasemid",
+          "nazwa": "Torasemid",
+          "dawkowanie": "2,5–10 mg 1 × dz.",
+          "nerki": {
+            "korekta": "nie",
+            "opis": "Zaburzenia czynności nerek z bezmoczem"
+          },
+          "leki": [
+            {
+              "nazwa": "Diured",
+              "producent": "biofarm",
+              "dawki": [
+                "5 mg",
+                "10 mg",
+                "20 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    3
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 16,
+                "max": 30
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/21677/characteristic",
+                "tekst": "Nadciśnienie pierwotne.\nObrzęki spowodowane zastoinową niewydolnością serca, obrzęk płuc, obrzęki pochodzenia wątrobowego, obrzęki pochodzenia nerkowego."
+              }
+            },
+            {
+              "nazwa": "Diuver",
+              "producent": "teva",
+              "dawki": [
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    3
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 22,
+                "max": 27
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/11463/characteristic",
+                "tekst": "- nadciśnienie pierwotne;\n- obrzęki spowodowane zastoinową niewydolnością serca, obrzęk płuc, obrzęki pochodzenia wątrobowego, obrzęki pochodzenia nerkowego."
+              }
+            },
+            {
+              "nazwa": "Toramide",
+              "producent": "polpharma",
+              "dawki": [
+                "2,5 mg",
+                "5 mg",
+                "10 mg",
+                "20 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    3
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 13,
+                "max": 31
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/14010/characteristic",
+                "tekst": "Nadciśnienie tętnicze pierwotne.\nObrzęki pochodzenia wątrobowego i nerkowego.\nObrzęki związane z zastoinową niewydolnością serca, obrzęk płuc."
+              }
+            },
+            {
+              "nazwa": "Torsemed",
+              "producent": "sandoz",
+              "dawki": [
+                "5 mg",
+                "10 mg",
+                "20 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    3
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 8,
+                "max": 30
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22957/characteristic",
+                "tekst": "- Samoistne nadciśnienie tętnicze.\n- Obrzęki spowodowane zastoinową niewydolnością serca, przewlekłą niewydolnością nerek lub niewydolnością wątroby."
+              }
+            },
+            {
+              "nazwa": "Trifas",
+              "producent": "menarini",
+              "dawki": [
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 26,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/9245/characteristic",
+                "tekst": "Zapobieganie obrzękom oraz leczenie obrzęków i przesięków w przebiegu niewydolności serca.\nProdukt Trifas 10 jest wskazany do stosowania u dorosłych."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b-bloker",
+      "nazwa": "β-adrenolityki",
+      "skrot": "β-blokery",
+      "aliasy": [
+        "BB",
+        "beta-bloker"
+      ],
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Nadciśnienie tętnicze"
+          ]
+        },
+        {
+          "nr": 2,
+          "etykieta": "Tachyarytmie nadkomorowe >6 r.ż.",
+          "tekst": "Tachyarytmie nadkomorowe - u pacjentów powyżej 6 roku życia",
+          "tagi": [
+            "Arytmie"
+          ],
+          "pozaChPL": true
+        },
+        {
+          "nr": 3,
+          "etykieta": "HF NYHA II–IV",
+          "tekst": "Udokumentowana niewydolność serca w klasach NYHA II – NYHA IV",
+          "tagi": [
+            "Niewydolność serca"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "bisoprolol",
+          "nazwa": "Bisoprolol",
+          "dawkowanie": "2,5 – 10 mg 1 × dz. (maks. 20 mg/d)",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Bibloc",
+              "producent": "sandoz",
+              "dawki": [
+                "1,25 mg",
+                "2,5 mg",
+                "3,75 mg",
+                "5 mg",
+                "7,5 mg",
+                "10 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 15,
+                "max": 28
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/20803/characteristic",
+                "tekst": "Leczenie stabilnej, przewlekłej niewydolności serca z zaburzoną czynnością skurczową lewej komory w skojarzeniu z inhibitorami ACE, lekami moczopędnymi i, w razie potrzeby, z glikozydami naparstnicy (informacje dodatkowe – patrz punkt 5.1)."
+              }
+            },
+            {
+              "nazwa": "Bicardef",
+              "producent": "hasco",
+              "dawki": [
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 13,
+                "max": 24
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/23620/characteristic",
+                "tekst": "- Nadciśnienie tętnicze.\n- Choroba niedokrwienna serca (dławica piersiowa).\n- Stabilna, przewlekła niewydolność serca z zaburzoną czynnością skurczową lewej komory."
+              }
+            },
+            {
+              "nazwa": "Bisocard",
+              "producent": "pharmaswiss",
+              "dawki": [
+                "1,25 mg",
+                "2,5 mg",
+                "3,75 mg",
+                "5 mg",
+                "7,5 mg",
+                "10 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 21,
+                "max": 37
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/153/characteristic",
+                "tekst": "Nadciśnienie tętnicze.\nDławica piersiowa.\nStabilna, umiarkowana do ciężkiej, przewlekła niewydolność serca z zaburzoną czynnością skurczową lewej komory (frakcja wyrzutowa - 35% w ocenie echokardiograficznej), w skojarzeniu z inhibitorami ACE, lekami moczopędnymi oraz, w razie konieczności, z glikozydami naparstnicy."
+              }
+            },
+            {
+              "nazwa": "Bisoprolol VP",
+              "producent": "bausch",
+              "dawki": [
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 12,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/13817/characteristic",
+                "tekst": "Nadciśnienie tętnicze.\nPrzewlekła, stabilna choroba wieńcowa."
+              }
+            },
+            {
+              "nazwa": "Bisopromerck",
+              "producent": "merck",
+              "dawki": [
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 18,
+                "max": 30
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/9430/characteristic",
+                "tekst": "- Leczenie nadciśnienia tętniczego.\n- Leczenie choroby niedokrwiennej serca (angina pectoris)."
+              }
+            },
+            {
+              "nazwa": "Bisoratio",
+              "producent": "teva",
+              "dawki": [
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 12,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22862/characteristic",
+                "tekst": "Leczenie stabilnej, przewlekłej niewydolności serca z zaburzoną czynnością skurczową lewej komory serca, w skojarzeniu z inhibitorami ACE i lekami moczopędnymi a także, w razie konieczności, z glikozydami nasercowymi (informacje dodatkowe patrz punkt 5.1)."
+              }
+            },
+            {
+              "nazwa": "Blocard",
+              "producent": "polpharma",
+              "dawki": [
+                "2,5 mg",
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 15,
+                "max": 37
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/38555/characteristic",
+                "tekst": "Leczenie stabilnej, przewlekłej niewydolności serca z zaburzoną czynnością skurczową lewej komory."
+              }
+            },
+            {
+              "nazwa": "Concor",
+              "producent": "merck",
+              "dawki": [
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 29,
+                "max": 47
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/1556/characteristic",
+                "tekst": "- Leczenie nadciśnienia tętniczego.\n- Leczenie choroby niedokrwiennej serca (angina pectoris)."
+              }
+            },
+            {
+              "nazwa": "Concor Cor",
+              "producent": "merck",
+              "dawki": [
+                "1,25 mg",
+                "2,5 mg",
+                "3,75 mg",
+                "5 mg",
+                "7,5 mg",
+                "10 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 21,
+                "max": 45
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10001/characteristic",
+                "tekst": "- Leczenie stabilnej, przewlekłej niewydolności serca z zaburzoną czynnością skurczową lewej komory.\n- Leczenie nadciśnienia tętniczego.\n- Leczenie dławicy piersiowej."
+              }
+            },
+            {
+              "nazwa": "Coronal",
+              "producent": "zentiva",
+              "dawki": [
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 7,
+                "max": 11
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/17255/characteristic",
+                "tekst": "- Leczenie nadciśnienia tętniczego\n- Leczenie choroby niedokrwiennej serca (angina pectoris)"
+              }
+            },
+            {
+              "nazwa": "Sobycor",
+              "producent": "krka",
+              "dawki": [
+                "2,5 mg",
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 7,
+                "max": 26
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/30714/characteristic",
+                "tekst": "Leczenie nadciśnienia tętniczego.\nLeczenie choroby niedokrwiennej serca (dławicy piersiowej).\nLeczenie przewlekłej stabilnej niewydolności serca z osłabieniem czynności skurczowej lewej komory w skojarzeniu z inhibitorami konwertazy angiotensyny (inhibitorami ACE), lekami moczopędnymi i ewentualnie glikozydami naparstnicy (w celu uzyskania dodatkowych informacji, patrz punkt 5.1).",
+                "tytul": "NT; dławica / ChNS; HF"
+              }
+            }
+          ]
+        },
+        {
+          "id": "metoprolol-sr",
+          "nazwa": "Metoprolol SR",
+          "dawkowanie": "50–100 mg 1 × dz. (do 200 mg 1 × dz.)",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Betaloc ZOK",
+              "producent": "recordati",
+              "dawki": [
+                "25 mg",
+                "50 mg",
+                "100 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 23,
+                "max": 39
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/7778/characteristic",
+                "tekst": "- Nadciśnienie tętnicze: w celu obniżenia ciśnienia tętniczego i zmniejszenia śmiertelności z przyczyn sercowo-naczyniowych i wieńcowych (w tym ryzyka nagłego zgonu) oraz chorobowości.\n- Dławica piersiowa.\n- Leczenie objawowej, łagodnej do ciężkiej przewlekłej niewydolności serca, jako uzupełnienie standardowego leczenia niewydolności serca: w celu zwiększenia przeżycia, zmniejszenia liczby hospitalizacji, poprawienia czynności lewej komory, poprawienia klasy wg klasyfikacji NYHA oraz w celu polepszenia jakości życia.\n- Zapobieganie wystąpieniu nagłego zgonu sercowego lub ponownego zawału mięśnia sercowego u pacjentów po przebyciu ostrej fazy zawału.\n- Zaburzenia rytmu serca, zwłaszcza częstoskurcz nadkomorowy, skurcze dodatkowe pochodzenia komorowego i migotanie przedsionków, w celu zwolnienia czynności komór.\n- Czynnościowe zaburzenia serca z kołataniem serca.\n- Profilaktyka migreny.\nDzieci i młodzież w wieku od 6 do 18 lat\n- Nadciśnienie tętnicze",
+                "tytul": "NT; dławica / ChNS; HF; stan po zawale; zaburzenia rytmu; profilaktyka migreny"
+              }
+            },
+            {
+              "nazwa": "Beto ZK",
+              "producent": "sandoz",
+              "dawki": [
+                "25 mg",
+                "50 mg",
+                "100 mg",
+                "150 mg",
+                "200 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 17,
+                "max": 45
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/13700/characteristic",
+                "tekst": "**Beto 25 ZK**\nStabilna przewlekła łagodna do umiarkowanej niewydolność serca z zaburzoną czynnością skurczową komór (frakcja wyrzutowa ≤ 40%) - jako uzupełnienie standardowej terapii inhibitorami ACE i lekami moczopędnymi oraz ewentualnie glikozydami nasercowymi (więcej informacji, patrz punkt 5.1).\n**Dzieci i młodzież w wieku od 6 do 18 lat**\nNadciśnienie tętnicze.\nBeto 50 ZK, 100 ZK, 150 ZK, 200 ZK - Nadciśnienie tętnicze.\n- Dławica piersiowa.\n- Zaburzenia rytmu serca, zwłaszcza częstoskurcz nadkomorowy.\n- Zapobieganie zgonowi z przyczyn sercowych i ponownemu zawałowi mięśnia sercowego po przebytej ostrej fazie zawału serca.\n- Kołatanie serca spowodowane zaburzeniami czynnościowymi serca.\n- Zapobieganie migrenie.\n- Stabilna przewlekła łagodna do umiarkowanej niewydolność serca z zaburzoną czynnością skurczową komór (frakcja wyrzutowa ≤ 40%) - oprócz standardowego leczenia inhibitorami ACE i lekami moczopędnymi oraz ewentualnie glikozydami nasercowymi (więcej informacji w punkcie 5.1).\n**Dzieci i młodzież w wieku od 6 do 18 lat**\nNadciśnienie tętnicze.\n3 DE/H/xxxx/WS/2981",
+                "tytul": "NT; dławica / ChNS; HF; stan po zawale; zaburzenia rytmu; profilaktyka migreny"
+              }
+            },
+            {
+              "nazwa": "Metocard ZK",
+              "producent": "polpharma",
+              "dawki": [
+                "25 mg",
+                "50 mg",
+                "100 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 19,
+                "max": 35
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/20852/characteristic",
+                "tekst": "Dorośli:\n- Nadciśnienie tętnicze\n- Dławica piersiowa\n- Zaburzenia rytmu serca, zwłaszcza częstoskurcz nadkomorowy\n- Profilaktyka zgonu z przyczyn sercowych i ponownego zawału serca po przebytej ostrej fazie zawału mięśnia sercowego\n- Kołatanie serca spowodowane czynnościowymi zaburzeniami pracy serca\n- Profilaktyka migreny\n- Stabilna objawowa niewydolność serca (klasa II-IV według NYHA, frakcja wyrzutowa lewej komory < 40%), w skojarzeniu z innymi metodami leczenia niewydolności serca (patrz punkt 5.1) Dzieci i młodzież w wieku 6 do 18 lat\n- Nadciśnienie tętnicze",
+                "tytul": "NT; dławica / ChNS; HF; stan po zawale; zaburzenia rytmu; profilaktyka migreny"
+              }
+            }
+          ]
+        },
+        {
+          "id": "nebiwolol",
+          "nazwa": "Nebiwolol",
+          "dawkowanie": "5 mg 1 × dz.",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Ebivol",
+              "producent": "actavis",
+              "dawki": [
+                "5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 13,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19887/characteristic",
+                "tekst": "**Nadciśnienie tętnicze**\nLeczenie nadciśnienia tętniczego samoistnego.\n**Przewlekła niewydolność serca**\nLeczenie stabilnej, łagodnej i umiarkowanej, przewlekłej niewydolności serca jako leczenie uzupełniające standardową terapię u pacjentów w podeszłym wieku (70 lat lub więcej).\n**Choroba wieńcowa**\nLeczenie objawowej, stabilnej choroby wieńcowej.",
+                "tytul": "NT; dławica / ChNS; HF"
+              }
+            },
+            {
+              "nazwa": "Nebicard",
+              "producent": "biofarm",
+              "dawki": [
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 17,
+                "max": 24
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19155/characteristic",
+                "tekst": "**Nadciśnienie tętnicze**\nLeczenie nadciśnienia tętniczego samoistnego.\n**Przewlekła niewydolność serca**\nLeczenie stabilnej, łagodnej i umiarkowanej, przewlekłej niewydolności serca, jako uzupełnienie standardowej terapii u pacjentów w podeszłym wieku (70 lat lub więcej).\n**Choroba wieńcowa**\nLeczenie objawowej stabilnej choroby wieńcowej"
+              }
+            },
+            {
+              "nazwa": "Nebilenin",
+              "producent": "adamed",
+              "dawki": [
+                "5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 18,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/20699/characteristic",
+                "tekst": "**Nadciśnienie tętnicze**\nLeczenie nadciśnienia tętniczego samoistnego.\n**Przewlekła niewydolność serca**\nLeczenie łagodnej i umiarkowanej stabilnej przewlekłej niewydolności serca jako leczenie uzupełniające standardową terapię u pacjentów w podeszłym wieku (70 lat lub więcej).\n**Choroba wieńcowa**\nLeczenie objawowej stabilnej choroby wieńcowej"
+              }
+            },
+            {
+              "nazwa": "Nebilet",
+              "producent": "berlin-chemie",
+              "dawki": [
+                "5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 17,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8485/characteristic",
+                "tekst": "**Nadciśnienie tętnicze**\nLeczenie pierwotnego nadciśnienia tętniczego.\nPrzewlekła niewydolność serca (CHF) Leczenie stabilnej łagodnej i umiarkowanej przewlekłej niewydolności serca, jako uzupełnienie standardowej terapii u pacjentów w podeszłym wieku (≥ 70 lat)."
+              }
+            },
+            {
+              "nazwa": "Nebivolol Aurovitas",
+              "producent": "aurovitas",
+              "dawki": [
+                "5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 13,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/37679/characteristic",
+                "tekst": "**Nadciśnienie tętnicze**\nLeczenie nadciśnienia tętniczego pierwotnego.\nPrzewlekła niewydolność serca (CHF) Leczenie stabilnej, łagodnej i umiarkowanej, przewlekłej niewydolności serca, jako uzupełnienie standardowej terapii u pacjentów w podeszłym wieku ≥ 70 lat."
+              }
+            },
+            {
+              "nazwa": "Nebivolol Genoptim",
+              "producent": "synoptis",
+              "dawki": [
+                "5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 12,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/37920/characteristic",
+                "tekst": "**Nadciśnienie tętnicze**\nLeczenie pierwotnego nadciśnienia tętniczego.\nPrzewlekła niewydolność serca (CHF) Leczenie stabilnej, łagodnej i umiarkowanej, przewlekłej niewydolności serca, jako uzupełnienie standardowej terapii u pacjentów w podeszłym wieku (≥70 lat)."
+              }
+            },
+            {
+              "nazwa": "Nebivolol Krka",
+              "producent": "krka",
+              "dawki": [
+                "5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 13,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/41104/characteristic",
+                "tekst": "**Nadciśnienie tętnicze**\nLeczenie pierwotnego nadciśnienia tętniczego u dorosłych.\nPrzewlekła niewydolność serca (CHF, ang. chronic heart failure) Leczenie stabilnej łagodnej i umiarkowanej przewlekłej niewydolności serca, jako uzupełnienie standardowej terapii u pacjentów w podeszłym wieku (≥70 r.ż.)."
+              }
+            },
+            {
+              "nazwa": "Nedal",
+              "producent": "polpharma",
+              "dawki": [
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 19,
+                "max": 23
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19226/characteristic",
+                "tekst": "**Nadciśnienie tętnicze**\nLeczenie nadciśnienia tętniczego samoistnego.\n**Przewlekła niewydolność serca**\nLeczenie stabilnej, łagodnej i umiarkowanej, przewlekłej niewydolności serca, jako uzupełnienie standardowej terapii u pacjentów w podeszłym wieku (70 lat lub więcej).\n**Choroba wieńcowa**\nLeczenie objawowe stabilnej choroby wieńcowej serca."
+              }
+            }
+          ]
+        },
+        {
+          "id": "karwedilol",
+          "nazwa": "Karwedilol",
+          "dawkowanie": "6,25–25 mg 1–2 × dz.",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Avedol",
+              "producent": "polpharma",
+              "dawki": [
+                "6,25 mg",
+                "12,5 mg",
+                "25 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    3
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 8,
+                "max": 15
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/17993/characteristic",
+                "tekst": "Nadciśnienie tętnicze samoistne.\nPrzewlekła, stabilna dławica piersiowa.\nLeczenie wspomagające umiarkowanej do ciężkiej stabilnej niewydolności serca."
+              }
+            },
+            {
+              "nazwa": "Carvetrend",
+              "producent": "teva",
+              "dawki": [
+                "3,125 mg",
+                "6,25 mg",
+                "12,5 mg",
+                "25 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    3
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 8,
+                "max": 15
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/11870/characteristic",
+                "tekst": "- Przewlekła niewydolność serca.\nLeczenie stabilnej postaci łagodnej, umiarkowanej i ciężkiej przewlekłej niewydolności serca jako uzupełnienie standardowego leczenia podstawowego inhibitorami konwertazy angiotensyny (ACE), lekami moczopędnymi i digoksyną u pacjentów z prawidłową objętością wewnątrznaczyniową.\n- Nadciśnienie tętnicze.\nLeczenie nadciśnienia tętniczego.\n- Choroba wieńcowa.\nProfilaktyczne leczenie stabilnej choroby wieńcowej.\n- Zaburzenia czynności lewej komory po ostrym zawale mięśnia serca.\nLeczenie pacjentów po przebytym zawale mięśnia sercowego ze stwierdzonymi zaburzeniami czynności lewej komory (LVEF ≤ 40%).",
+                "tytul": "NT; dławica / ChNS; HF; stan po zawale"
+              }
+            },
+            {
+              "nazwa": "Vivacor",
+              "producent": "proterapia",
+              "dawki": [
+                "6,25 mg",
+                "12,5 mg",
+                "25 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    3
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 8,
+                "max": 15
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8243/characteristic",
+                "tekst": "**Objawowa, przewlekła niewydolność serca**\nKarwedylol jest wskazany w leczeniu stabilnej postaci łagodnej, umiarkowanej i ciężkiej przewlekłej niewydolności serca dodatkowo do leczenia standardowego tj. inhibitorami ACE, lekami moczopędnymi i digoksyną u pacjentów z prawidłową objętością wewnątrznaczyniową.\n**Nadciśnienie tętnicze**\nKarwedylol jest wskazany w leczeniu nadciśnienia tętniczego.\n**Dławica piersiowa**\nKarwedylol jest wskazany w profilaktycznym leczeniu stabilnej dławicy piersiowej.\n**Dysfunkcja lewej komory po ostrym zawale mięśnia serca**\nKarwedilol jest wskazany w leczeniu pacjentów po zawale mięśnia serca z potwierdzonymi zaburzeniami czynności lewej komory (LVEF < 40%).",
+                "tytul": "NT; dławica / ChNS; HF; stan po zawale"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acei-ccb",
+      "nazwa": "ACEI + bloker kanału wapniowego",
+      "skrot": "ACEI + CCB",
+      "typ": "zlozone",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Nadciśnienie tętnicze"
+          ]
+        },
+        {
+          "nr": 2,
+          "etykieta": "NT u dorosłych poza ChPL",
+          "tekst": "Nadciśnienie tętnicze u osób dorosłych, w przypadkach innych niż określono w ChPL",
+          "tagi": [
+            "Nadciśnienie tętnicze"
+          ],
+          "pozaChPL": true
+        }
+      ],
+      "substancje": [
+        {
+          "id": "peryndopryl-amlodypina",
+          "nazwa": "Peryndopryl + Amlodypina",
+          "sklad": [
+            "peryndopryl",
+            "amlodypina"
+          ],
+          "leki": [
+            {
+              "nazwa": "Aldan Combo",
+              "producent": "polfarmex",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 12,
+                "max": 24
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/48900/characteristic",
+                "tekst": "Stosowanie produktu Aldan Combo jest wskazane jako leczenie substytucyjne w terapii nadciśnienia tętniczego samoistnego i (lub) stabilnej choroby wieńcowej u pacjentów, u których uzyskano kontrolę peryndoprylem i amlodypiną w takich samych dawkach."
+              }
+            },
+            {
+              "nazwa": "Amlessa",
+              "producent": "krka",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 15,
+                "max": 29
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/25676/characteristic",
+                "tekst": "Produkt leczniczy Amlessa jest wskazany w leczeniu nadciśnienia tętniczego samoistnego i (lub) stabilnej choroby wieńcowej, jako leczenie zastępcze u pacjentów, u których objawy są kontrolowane podczas jednoczesnego podawania peryndoprylu i amlodypiny, w takich samych dawkach jak w produkcie Amlessa."
+              }
+            },
+            {
+              "nazwa": "Co-Prestarium",
+              "producent": "servier",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 21,
+                "max": 32
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/20089/characteristic",
+                "tekst": "Stosowanie produktu Co-Prestarium jest wskazane jako leczenie substytucyjne w terapii nadciśnienia tętniczego samoistnego i (lub) stabilnej choroby wieńcowej u pacjentów, którzy już stosują peryndopryl i amlodypinę w takich samych dawkach."
+              }
+            },
+            {
+              "nazwa": "Prestozek Combi",
+              "producent": "adamed",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 15,
+                "max": 29
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/33916/characteristic",
+                "tekst": "Produkt Prestozek Combi jest wskazany w leczeniu zastępczym samoistnego nadciśnienia tętniczego i (lub) stabilnej choroby wieńcowej u pacjentów, u których uzyskano kontrolę stosując jednocześnie peryndopryl i amlodypinę w takich samych dawkach (patrz punkty 4.3, 4.4, 4.5 i 5.1)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ramipryl-amlodypina",
+          "nazwa": "Ramipryl + Amlodypina",
+          "sklad": [
+            "ramipryl",
+            "amlodypina"
+          ],
+          "leki": [
+            {
+              "nazwa": "Egiramlon",
+              "producent": "proterapia",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 12,
+                "max": 18
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/26852/characteristic",
+                "tekst": "Egiramlon jest wskazany w leczeniu zastępczym nadciśnienia tętniczego u pacjentów, u których uzyskano odpowiednią kontrolę ciśnienia podczas jednoczesnego stosowania poszczególnych substancj czynnych w takich samych dawkach jak w tym preparacie złożonym, ale w oddzielnych produktach."
+              }
+            },
+            {
+              "nazwa": "Ramizek Combi",
+              "producent": "adamed",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 9,
+                "max": 18
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/31773/characteristic",
+                "tekst": "Leczenie nadciśnienia tętniczego u osób dorosłych.\nRamizek Combi jest wskazany w terapii substytucyjnej u pacjentów z ciśnieniem tętniczym odpowiednio kontrolowanym podczas jednoczesnego stosowania ramiprylu i amlodypiny w takich samych dawkach jak w produkcie Ramizek Combi."
+              }
+            },
+            {
+              "nazwa": "Rimal",
+              "producent": "polpharma",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 9,
+                "max": 18
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/34127/characteristic",
+                "tekst": "Rimal jest wskazany w leczeniu zastępczym nadciśnienia tętniczego u dorosłych pacjentów, u których uzyskano odpowiednią kontrolę ciśnienia podczas jednoczesnego stosowania poszczególnych substancji czynnych w takich samych dawkach jak w tym produkcie złożonym, ale w oddzielnych produktach."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arb-ccb",
+      "nazwa": "ARB + bloker kanału wapniowego",
+      "skrot": "ARB + CCB",
+      "typ": "zlozone",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Nadciśnienie tętnicze"
+          ]
+        },
+        {
+          "nr": 2,
+          "etykieta": "NT u dorosłych poza ChPL",
+          "tekst": "Nadciśnienie tętnicze u osób dorosłych, w przypadkach innych niż określono w ChPL",
+          "tagi": [
+            "Nadciśnienie tętnicze"
+          ],
+          "pozaChPL": true
+        }
+      ],
+      "substancje": [
+        {
+          "id": "kandesartan-amlodypina",
+          "nazwa": "Kandesartan + Amlodypina",
+          "sklad": [
+            "kandesartan",
+            "amlodypina"
+          ],
+          "leki": [
+            {
+              "nazwa": "Candezek Combi",
+              "producent": "adamed",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 17,
+                "max": 34
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/34645/characteristic",
+                "tekst": "Candezek Combi jest wskazany w leczeniu zastępczym pierwotnego nadciśnienia tętniczego u dorosłych pacjentów, u których uzyskano kontrolę ciśnienia tętniczego stosując jednocześnie kandesartan i amlodypinę, w takich samych dawkach."
+              }
+            },
+            {
+              "nazwa": "Caramlo",
+              "producent": "zentiva",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 12,
+                "max": 23
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/32642/characteristic",
+                "tekst": "Caramlo jest wskazany jako leczenie zastępcze w leczeniu nadciśnienia tętniczego u pacjentów dorosłych, u których uzyskano odpowiednią kontrolę ciśnienia w wyniku stosowania amlodypiny i kandesartanu w takich samych dawkach jak w produkcie Caramlo, ale w postaci oddzielnych tabletek."
+              }
+            }
+          ]
+        },
+        {
+          "id": "losartan-amlodypina",
+          "nazwa": "Losartan + Amlodypina",
+          "sklad": [
+            "losartan",
+            "amlodypina"
+          ],
+          "leki": [
+            {
+              "nazwa": "Alortia",
+              "producent": "krka",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 16,
+                "max": 31
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/31266/characteristic",
+                "tekst": "Leczenie nadciśnienia tętniczego pierwotnego.\nProdukt leczniczy Alortia jest wskazany w leczeniu zastępczym pacjentów, u których ciśnienie tętnicze jest odpowiednio kontrolowane podczas jednoczesnego stosowania losartanu i amlodypiny w takich samych dawkach jak w produkcie złożonym."
+              }
+            }
+          ]
+        },
+        {
+          "id": "telmisartan-amlodypina",
+          "nazwa": "Telmisartan + Amlodypina",
+          "sklad": [
+            "telmisartan",
+            "amlodypina"
+          ],
+          "leki": [
+            {
+              "nazwa": "Telam",
+              "producent": "polpharma",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 12,
+                "max": 23
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/41181/characteristic",
+                "tekst": "Leczenie samoistnego nadciśnienia tętniczego u dorosłych:\n**Leczenie uzupełniające**\nProdukt leczniczy Telam 40 mg + 5 mg jest wskazany w leczeniu dorosłych pacjentów, których ciśnienie tętnicze nie jest odpowiednio kontrolowane podczas stosowania amlodypiny 5 mg w monoterapii.\nProdukt leczniczy Telam 40 mg + 10 mg jest wskazany w leczeniu dorosłych pacjentów, których ciśnienie tętnicze nie jest odpowiednio kontrolowane podczas stosowania amlodypiny 10 mg w monoterapii.\nProdukt leczniczy Telam 80 mg + 5 mg jest wskazany w leczeniu dorosłych pacjentów, których ciśnienie tętnicze nie jest odpowiednio kontrolowane podczas stosowania Telam 40 mg + 5 mg.\nProdukt leczniczy Telam 80 mg + 10 mg jest wskazany w leczeniu dorosłych pacjentów, których ciśnienie tętnicze nie jest odpowiednio kontrolowane podczas stosowania produktu leczniczego Telam 40 mg + 10 mg lub Telam 80 mg + 5 mg.\n**Leczenie zastępcze**\nDorośli pacjenci przyjmujący telmisartan i amlodypinę w oddzielnych tabletkach mogą zastąpić te produkty produktem leczniczym Telam zawierającym takie same dawki obu składników.",
+                "tytul": "NT"
+              }
+            },
+            {
+              "nazwa": "Teldipin",
+              "producent": "krka",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 13,
+                "max": 26
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/37510/characteristic",
+                "tekst": "Produkt leczniczy Teldipin jest wskazany w leczeniu zastępczym nadciśnienia tętniczego pierwotnego u pacjentów, u których ciśnienie tętnicze jest odpowiednio kontrolowane podczas jednoczesnego stosowania telmisartanu i amlodypiny w takich samych dawkach jak w produkcie złożonym."
+              }
+            }
+          ]
+        },
+        {
+          "id": "walsartan-amlodypina",
+          "nazwa": "Walsartan + Amlodypina",
+          "sklad": [
+            "walsartan",
+            "amlodypina"
+          ],
+          "leki": [
+            {
+              "nazwa": "Avasart Plus",
+              "producent": "polfarmex",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 13,
+                "max": 24
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/33747/characteristic",
+                "tekst": "Leczenie samoistnego nadciśnienia tętniczego.\nProdukt leczniczy Avasart Plus jest wskazany do stosowania u osób dorosłych, u których ciśnienie tętnicze nie jest odpowiednio kontrolowane podczas monoterapii amlodypiną lub walsartanem."
+              }
+            },
+            {
+              "nazwa": "Dipperam",
+              "producent": "sandoz",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 13,
+                "max": 25
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/37394/characteristic",
+                "tekst": "Leczenie samoistnego nadciśnienia tętniczego.\nProdukt leczniczy Dipperam jest wskazany do stosowania u osób dorosłych, u których ciśnienie tętnicze nie jest odpowiednio kontrolowane podczas monoterapii amlodypiną lub walsartanem."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acei-d",
+      "nazwa": "ACEI + diuretyk tiazydowy / tiazydopodobny",
+      "skrot": "ACEI + D",
+      "typ": "zlozone",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Nadciśnienie tętnicze"
+          ]
+        },
+        {
+          "nr": 2,
+          "etykieta": "NT u dorosłych poza ChPL",
+          "tekst": "Nadciśnienie tętnicze u osób dorosłych, w przypadkach innych niż określono w ChPL",
+          "tagi": [
+            "Nadciśnienie tętnicze"
+          ],
+          "pozaChPL": true
+        }
+      ],
+      "substancje": [
+        {
+          "id": "peryndopryl-indapamid",
+          "nazwa": "Peryndopryl + Indapamid",
+          "sklad": [
+            "peryndopryl",
+            "indapamid"
+          ],
+          "leki": [
+            {
+              "nazwa": "Co-Prenessa",
+              "producent": "krka",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 16,
+                "max": 26
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/24299/characteristic",
+                "tekst": "Produkt leczniczy Co-Prenessa wskazany jest w leczeniu pierwotnego nadciśnienia tętniczego u pacjentów, u których skojarzone leczenie peryndoprylem i indapamidem, w tych samych dawkach, pozwoliło uzyskać kontrolę ciśnienia tętniczego."
+              }
+            },
+            {
+              "nazwa": "Indix Combi",
+              "producent": "teva",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 8,
+                "max": 26
+              },
+              "uwagi": "Wskazanie 2 (NT poza ChPL) nie obejmuje dawki 2,5+0,625 mg.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/29572/characteristic",
+                "tekst": "Nadciśnienie tętnicze samoistne."
+              }
+            },
+            {
+              "nazwa": "Noliprel",
+              "producent": "servier",
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "cena": 48,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/11849/characteristic",
+                "tekst": "Produkt Noliprel jest wskazany w nadciśnieniu tętniczym u dorosłych."
+              }
+            },
+            {
+              "nazwa": "Noliprel Forte",
+              "producent": "servier",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 27,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/17744/characteristic",
+                "tekst": "Leczenie nadciśnienia tętniczego samoistnego u dorosłych.\nStosowanie produktu Noliprel Forte jest wskazane u pacjentów, u których ciśnienie tętnicze nie jest odpowiednio kontrolowane podczas stosowania peryndoprylu w monoterapii."
+              }
+            },
+            {
+              "nazwa": "Tertensif Kombi",
+              "producent": "servier",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 27,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/17761/characteristic",
+                "tekst": "Leczenie nadciśnienia tętniczego samoistnego u dorosłych.\nStosowanie produktu Tertensif Kombi jest wskazane u pacjentów, u których ciśnienie tętnicze nie jest odpowiednio kontrolowane podczas stosowania peryndoprylu w monoterapii."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ramipryl-hydrochlorotiazyd",
+          "nazwa": "Ramipryl + Hydrochlorotiazyd",
+          "sklad": [
+            "ramipryl",
+            "hydrochlorotiazyd"
+          ],
+          "leki": [
+            {
+              "nazwa": "Ampril",
+              "producent": "krka",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 11,
+                "max": 15
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/16017/characteristic",
+                "tekst": "Leczenie nadciśnienia tętniczego.\nProdukt złożony jest wskazany u pacjentów, u których ciśnienie krwi nie jest odpowiednio kontrolowane za pomocą samego ramiprylu lub hydrochlorotiazydu."
+              }
+            },
+            {
+              "nazwa": "Tritace 2,5/5 comb",
+              "producent": "sanofi",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 10,
+                "max": 14
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10283/characteristic",
+                "tekst": "Leczenie nadciśnienia tętniczego.\nTakie skojarzenie stałej dawki jest wskazane u pacjentów, u których kontrola ciśnienia krwi za pomocą monoterapii ramiprylem lub hydrochlorotiazydem jest niewystarczająca."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arb-d",
+      "nazwa": "ARB + diuretyk tiazydowy / tiazydopodobny",
+      "skrot": "ARB + D",
+      "typ": "zlozone",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Nadciśnienie tętnicze"
+          ]
+        },
+        {
+          "nr": 2,
+          "etykieta": "NT u dorosłych poza ChPL",
+          "tekst": "Nadciśnienie tętnicze u osób dorosłych, w przypadkach innych niż określono w ChPL",
+          "tagi": [
+            "Nadciśnienie tętnicze"
+          ],
+          "pozaChPL": true
+        }
+      ],
+      "substancje": [
+        {
+          "id": "kandesartan-hct",
+          "nazwa": "Kandesartan + HCT",
+          "sklad": [
+            "kandesartan",
+            "hydrochlorotiazyd"
+          ],
+          "leki": [
+            {
+              "nazwa": "Candepres HCT",
+              "producent": "sandoz",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 14,
+                "max": 49
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/23192/characteristic",
+                "tekst": "Candepres HCT wskazany jest w:\n- leczeniu samoistnego nadciśnienia tętniczego u dorosłych, u których ciśnienie tętnicze nie jest wystarczająco kontrolowane kandesartanem cyleksetylem lub hydrochlorotiazydem w monoterapii."
+              }
+            },
+            {
+              "nazwa": "Carzap HCT",
+              "producent": "zentiva",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 14,
+                "max": 48
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10091/characteristic",
+                "tekst": "Carzap HCT wskazany jest w:\n- leczeniu pierwotnego nadciśnienia tętniczego u dorosłych, którego nie można uregulować stosując monoterapię kandesartanem cyleksetylu lub hydrochlorotiazydem."
+              }
+            },
+            {
+              "nazwa": "Karbicombi",
+              "producent": "krka",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 14,
+                "max": 53
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/24730/characteristic",
+                "tekst": "Karbicombi wskazany jest w:\n- leczeniu nadciśnienia tętniczego pierwotnego u dorosłych pacjentów, u których nie osiągnięto optymalnej kontroli ciśnienia tętniczego krwi podczas monoterapii kandesartanem cyleksetylu lub hydrochlorotiazydem."
+              }
+            }
+          ]
+        },
+        {
+          "id": "losartan-hct",
+          "nazwa": "Losartan + HCT",
+          "sklad": [
+            "losartan",
+            "hydrochlorotiazyd"
+          ],
+          "leki": [
+            {
+              "nazwa": "Lorista",
+              "producent": "krka",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 14,
+                "max": 27
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/14510/characteristic",
+                "tekst": "Produkt leczniczy Lorista H wskazany jest w leczeniu nadciśnienia tętniczego pierwotnego u pacjentów, których ciśnienie tętnicze nie jest odpowiednio kontrolowane podczas stosowania losartanu lub hydrochlorotiazydu w monoterapii."
+              }
+            },
+            {
+              "nazwa": "Lozap HCT",
+              "producent": "zentiva",
+              "dawki": [
+                "50+12,5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 15,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/16225/characteristic",
+                "tekst": "Lozap HCT jest wskazany w leczeniu pierwotnego nadciśnienia tętniczego u pacjentów, których ciśnienie krwi nie jest wystarczająco kontrolowane podczas monoterapii losartanem lub hydrochlorotiazydem."
+              }
+            },
+            {
+              "nazwa": "Presartan",
+              "producent": "bausch",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 15,
+                "max": 29
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/21402/characteristic",
+                "tekst": "Presartan H jest wskazany w leczeniu pierwotnego nadciśnienia tętniczego u pacjentów, których ciśnienie krwi nie jest wystarczająco kontrolowane podczas leczenia losartanem lub hydrochlorotiazydem w monoterapii."
+              }
+            }
+          ]
+        },
+        {
+          "id": "telmisartan-hct",
+          "nazwa": "Telmisartan + HCT",
+          "sklad": [
+            "telmisartan",
+            "hydrochlorotiazyd"
+          ],
+          "leki": [
+            {
+              "nazwa": "Polsart Plus",
+              "producent": "polpharma",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 16,
+                "max": 31
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/30234/characteristic",
+                "tekst": "Leczenie samoistnego nadciśnienia tętniczego.\nZłożony produkt leczniczy Polsart Plus (zawierający telmisartan w dawce 40 mg i hydrochlorotiazyd w dawce 12,5 mg) jest wskazany do stosowania u osób dorosłych, u których ciśnienie tętnicze nie jest kontrolowane w sposób wystarczający po zastosowaniu samego telmisartanu.\nZłożony produkt leczniczy Polsart Plus (zawierający telmisartan w dawce 80 mg i hydrochlorotiazyd w dawce 12,5 mg) jest wskazany do stosowania u osób dorosłych, u których ciśnienie tętnicze nie jest kontrolowane w sposób wystarczający po zastosowaniu samego telmisartanu.\nZłożony produkt leczniczy Polsart Plus (zawierający telmisartan w dawce 80 mg i hydrochlorotiazyd w dawce 25 mg) jest wskazany do stosowania u osób dorosłych, u których ciśnienie tętnicze nie jest kontrolowane w wystarczający sposób produktem Polsart Plus, 80 mg + 12,5 mg (zawierającym telmisartan w dawce 80 mg i hydrochlorotiazyd w dawce 12,5 mg) lub u osób dorosłych, które wcześniej były ustabilizowane za pomocą telmisartanu i hydrochlorotizaydu podawanych osobno.",
+                "tytul": "NT"
+              }
+            },
+            {
+              "nazwa": "Telmix Plus",
+              "producent": "biofarm",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 14,
+                "max": 28
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/39643/characteristic",
+                "tekst": "Leczenie samoistnego nadciśnienia tętniczego.\nZłożony produkt leczniczy Telmix Plus o mocy 40 mg + 12,5 mg (zawierający 40 mg telmisartanu i 12,5 mg hydrochlorotiazydu) jest wskazany do stosowania u osób dorosłych, u których ciśnienie tętnicze nie jest wystarczająco kontrolowane podczas monoterapii telmisartanem.\nZłożony produkt leczniczy Telmix Plus o mocy 80 mg + 12,5 mg (zawierający 80 mg telmisartanu i 12,5 mg hydrochlorotiazydu) jest wskazany do stosowania u osób dorosłych, u których ciśnienie tętnicze nie jest wystarczająco kontrolowane podczas monoterapii telmisartanem.\nZłożony produkt leczniczy Telmix Plus o mocy 80 mg + 25 mg (zawierający 80 mg telmisartanu i 25 mg hydrochlorotiazydu) jest wskazany do stosowania u osób dorosłych, u których ciśnienie tętnicze nie jest wystarczająco kontrolowane podczas stosowania produktu Telmix Plus o mocy 80 mg + 12,5 mg (zawierającego 80 mg telmisartanu i 12,5 mg hydrochlorotiazydu) lub u osób dorosłych, u których uzyskano kontrolę ciśnienia tętniczego podczas jednoczesnego stosowania telmisartanu i hydrochlorotiazydu w oddzielnych produktach.",
+                "tytul": "NT"
+              }
+            },
+            {
+              "nazwa": "Telmizek HCT",
+              "producent": "adamed",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 17,
+                "max": 33
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/30298/characteristic",
+                "tekst": "Leczenie samoistnego nadciśnienia tętniczego.\nZłożony produkt leczniczy Telmizek HCT (zawierający telmisartan w dawce 40 mg i hydrochlorotiazyd w dawce 12,5 mg) jest wskazany do stosowania u osób dorosłych, u których ciśnienie tętnicze nie jest kontrolowane w sposób wystarczający po zastosowaniu samego telmisartanu.\nZłożony produkt leczniczy Telmizek HCT (zawierający telmisartan w dawce 80 mg i hydrochlorotiazyd w dawce 12,5 mg) jest wskazany do stosowania u osób dorosłych, u których ciśnienie tętnicze nie jest kontrolowane w sposób wystarczający po zastosowaniu samego telmisartanu.\nZłożony produkt leczniczy Telmizek HCT (zawierający telmisartan w dawce 80 mg i hydrochlorotiazyd w dawce 25 mg) jest wskazany do stosowania u osób dorosłych, u których ciśnienie tętnicze nie jest kontrolowane w wystarczający sposób produktem Telmizek HCT 80 mg/12,5 mg (zawierającym telmisartan w dawce 80 mg i hydrochlorotiazyd w dawce 12,5 mg) lub u osób dorosłych, które wcześniej były ustabilizowane za pomocą telmisartanu i hydrochlorotiazydu podawanych osobno.",
+                "tytul": "NT"
+              }
+            },
+            {
+              "nazwa": "Tezeo HCT",
+              "producent": "zentiva",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 15,
+                "max": 29
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/30670/characteristic",
+                "tekst": "Leczenie samoistnego nadciśnienia tętniczego.\nZłożony produkt leczniczy Tezeo HCT, 40 mg + 12,5 mg (zawierający 40 mg telmisartanu oraz 12,5 mg hydrochlorotiazydu [HCTZ]) jest wskazany do stosowania u osób dorosłych, u których ciśnienie tętnicze nie jest wystarczająco kontrolowane po zastosowaniu samego telmisartanu."
+              }
+            }
+          ]
+        },
+        {
+          "id": "walsartan-hct",
+          "nazwa": "Walsartan + HCT",
+          "sklad": [
+            "walsartan",
+            "hydrochlorotiazyd"
+          ],
+          "leki": [
+            {
+              "nazwa": "Co-Dipper",
+              "producent": "sandoz",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 14,
+                "max": 48
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/23795/characteristic",
+                "tekst": "Leczenie samoistnego nadciśnienia tętniczego u dorosłych.\nProdukt Co-Dipper o ustalonej dawce jest wskazany w leczeniu pacjentów, u których ciśnienie tętnicze krwi nie jest wystarczająco kontrolowane podczas monoterapii walsartanem lub hydrochlorotiazydem."
+              }
+            },
+            {
+              "nazwa": "Co-Valsacor",
+              "producent": "krka",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 13,
+                "max": 51
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/21813/characteristic",
+                "tekst": "Leczenie nadciśnienia tętniczego pierwotnego u osób dorosłych.\nProdukt złożony Co-Valsacor jest wskazany u pacjentów, u których ciśnienie tętnicze nie jest odpowiednio kontrolowane podczas monoterapii walsartanem lub hydrochlorotiazydem."
+              }
+            },
+            {
+              "nazwa": "Tensart HCT",
+              "producent": "egis",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 25,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/21018/characteristic",
+                "tekst": "Leczenie samoistnego nadciśnienia tętniczego u osób dorosłych.\nProdukt złożony Tensart HCT o ustalonej dawce jest wskazany do stosowania u pacjentów, u których ciśnienie tętnicze krwi nie jest wystarczająco kontrolowane za pomocą monoterapii walsartanem lub hydrochlorotiazydem."
+              }
+            },
+            {
+              "nazwa": "Vanatex HCT",
+              "producent": "polpharma",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 14,
+                "max": 28
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/24591/characteristic",
+                "tekst": "Leczenie samoistnego nadciśnienia tętniczego u osób dorosłych.\nProdukt złożony Vanatex HCT jest wskazany do stosowania u pacjentów, u których ciśnienie tętnicze nie jest wystarczająco kontrolowane podczas monoterapii walsartanem lub hydrochlorotiazydem (patrz punkty 4.3, 4.4, 4.5 i 5.1)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "telmisartan-indapamid",
+          "nazwa": "Telmisartan + Indapamid",
+          "sklad": [
+            "telmisartan",
+            "indapamid"
+          ],
+          "leki": [
+            {
+              "nazwa": "Ylpio",
+              "producent": "pro-med-cs",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 30,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/40660/characteristic",
+                "tekst": "Produkt leczniczy YLPIO jest wskazany w leczeniu zastępczym nadciśnienia tętniczego samoistnego u dorosłych pacjentów, u których ciśnienie tętnicze jest odpowiednio kontrolowane podczas jednoczesnego stosowania telmisartanu i indapamidu w takich samych dawkach, jak w produkcie złożonym."
+              }
+            }
+          ]
+        },
+        {
+          "id": "walsartan-indapamid",
+          "nazwa": "Walsartan + Indapamid",
+          "sklad": [
+            "walsartan",
+            "indapamid"
+          ],
+          "leki": [
+            {
+              "nazwa": "Vabinxo",
+              "producent": "krka",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 17,
+                "max": 34
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47881/characteristic",
+                "tekst": "Produkt leczniczy Vabinxo jest wskazany w leczeniu nadciśnienia tętniczego samoistnego, jako leczenie substytucyjne u dorosłych pacjentów odpowiednio kontrolowanych za pomocą walsartanu i indapamidu podawanych jednocześnie w takiej samej dawce jak w skojarzeniu, ale w postaci oddzielnych tabletek."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b-bloker-acei",
+      "nazwa": "β-adrenolityk + ACEI",
+      "skrot": "β-bloker + ACEI",
+      "typ": "zlozone",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Nadciśnienie tętnicze"
+          ]
+        },
+        {
+          "nr": 2,
+          "etykieta": "Substytucja: przewlekły zespół wieńcowy lub HFrEF",
+          "tekst": "Leczenie substytucyjne przewlekłego zespołu wieńcowego (po przebytym zawale mięśnia sercowego lub rewaskularyzacji) lub przewlekłej niewydolności serca ze zmniejszoną czynnością skurczową lewej komory u dorosłych pacjentów odpowiednio kontrolowanych za pomocą ramiprylu i bisoprololu podawanych jednocześnie w tej samej dawce, jak w skojarzeniu, ale w postaci oddzielnych tabletek",
+          "tagi": [
+            "Choroba niedokrwienna serca",
+            "Niewydolność serca"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "bisoprolol-peryndopryl",
+          "nazwa": "Bisoprolol + Peryndopryl",
+          "sklad": [
+            "bisoprolol",
+            "peryndopryl"
+          ],
+          "leki": [
+            {
+              "nazwa": "Bympero",
+              "producent": "krka",
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 19,
+                "max": 28
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/50514/characteristic",
+                "tekst": "Produkt Bympero jest wskazany jako terapia zastępcza, w leczeniu nadciśnienia tętniczego i (lub) stabilnej choroby wieńcowej (u pacjentów z zawałem mięśnia sercowego w wywiadzie i (lub) rewaskularyzacją), i (lub) stabilnej przewlekłej niewydolności serca ze zmniejszoną czynnością skurczową lewej komory u dorosłych pacjentów odpowiednio kontrolowanych za pomocą bisoprololu i peryndoprylu, jednocześnie podawanych w tych samych dawkach.",
+                "tytul": "NT; dławica / ChNS; HF; stan po zawale"
+              }
+            },
+            {
+              "nazwa": "Prestilol",
+              "producent": "servier",
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 43,
+                "max": 61
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/33078/characteristic",
+                "tekst": "Produkt Prestilol jest wskazany jako terapia zastępcza, w leczeniu nadciśnienia tętniczego i (lub) stabilnej choroby wieńcowej (u pacjentów z zawałem serca w wywiadzie i (lub) rewaskularyzacją), i (lub) stabilnej przewlekłej niewydolności serca ze zmniejszoną czynnością skurczową lewej komory u dorosłych pacjentów odpowiednio kontrolowanych za pomocą bisoprololu i peryndoprylu, jednocześnie podawanych w tych samych dawkach.",
+                "tytul": "NT; dławica / ChNS; HF; stan po zawale"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bisoprolol-ramipryl",
+          "nazwa": "Bisoprolol + Ramipryl",
+          "sklad": [
+            "bisoprolol",
+            "ramipryl"
+          ],
+          "leki": [
+            {
+              "nazwa": "ACEBIS",
+              "producent": "bausch",
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 34,
+                "max": 48
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44532/characteristic",
+                "tekst": "Moc: 2,5 mg + 2,5 mg; 5 mg + 2,5 mg; 5 mg + 5 mg; 10 mg + 5 mg; 10 mg + 10 mg Lek ACEBIS jest wskazany jako terapia substytucyjna w leczeniu nadciśnienia tętniczego i (lub) nadciśnienia tętniczego ze współistniejącym przewlekłym zespołem wieńcowym:\n- u pacjentów z jawną chorobą układu sercowo-naczyniowego o etiologii miażdżycowej (choroba wieńcowa serca, udar mózgu, choroba naczyń obwodowych w wywiadzie) lub\n- u pacjentów z cukrzycą i co najmniej jednym sercowo-naczyniowym czynnikiem ryzyka i (lub) przewlekłą niewydolnością serca ze zmniejszoną czynnością skurczową lewej komory serca (prewencja wtórna po ostrym zawale mięśnia sercowego: zmniejszenie śmiertelności w ostrej fazie zawału u pacjentów z objawami klinicznymi niewydolności serca, która rozpoczęła się po > 48 godzinach od wystąpienia ostrego zawału mięśnia sercowego).\nU dorosłych pacjentów odpowiednio kontrolowanych ramiprylem i bisoprololem podczas jednoczesnego stosowania w takich samych dawkach.\n**Moc: 2,5 mg + 1,25 mg**\nLek ACEBIS jest wskazany jako terapia substytucyjna w przewlekłym zespole wieńcowym (u pacjentów po przebytym zawale mięśnia sercowego i (lub) rewaskularyzacji) i (lub) przewlekłej niewydolności serca ze zmniejszoną czynnością skurczową lewej komory u dorosłych pacjentów odpowiednio kontrolowanych za pomocą ramiprylu i bisoprololu podawanych jednocześnie w tej samej dawce.",
+                "tytul": "NT; HF; stan po zawale"
+              }
+            },
+            {
+              "nazwa": "Ladinorm",
+              "producent": "egis",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 22,
+                "max": 29
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/46089/characteristic",
+                "tekst": "Złożony produkt leczniczy Ladinorm jest wskazany jako terapia substytucyjna w leczeniu nadciśnienia tętniczego lub nadciśnienia tętniczego ze współistniejącym przewlekłym zespołem wieńcowym:\n- u pacjentów z jawną klinicznie chorobą sercowo-naczyniową na tle miażdżycowym (choroba wieńcowa lub udar mózgu, lub choroba naczyń obwodowych w wywiadzie) lub\n- u pacjentów z cukrzycą i co najmniej jednym czynnikiem ryzyka sercowo-naczyniowego, i (lub) przewlekłą niewydolnością serca ze zmniejszoną czynnością skurczową lewej komory (prewencja wtórna po ostrym zawale mięśnia sercowego: zmniejszanie śmiertelności w ostrej fazie zawału mięśnia sercowego u pacjentów z klinicznymi objawami niewydolności serca przy rozpoczynaniu leczenia po upływie >48 godzin od ostrego zawału mięśnia sercowego).\nU dorosłych pacjentów, u których odpowiednią kontrolę ciśnienia tętniczego zapewniały podawane jednocześnie ramiryl i bisoprolol w analogicznych dawkach.",
+                "tytul": "NT; HF; stan po zawale"
+              }
+            },
+            {
+              "nazwa": "Piramil Biso",
+              "producent": "sandoz",
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 18,
+                "max": 34
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44538/characteristic",
+                "tekst": "Piramil Biso, 2,5 mg + 2,5 mg; 5 mg + 2,5 mg; 5 mg + 5 mg; 10 mg + 5 mg; 10 mg + 10 mg Produkt leczniczy Piramil Biso wskazany jest jako leczenie zastępcze w nadciśnieniu tętniczym i (lub) 3 PL/H/0754/001-006/IB/003 nadciśnieniu tętniczym z współistniejącym przewlekłym zespołem wieńcowym:\n- u pacjentów z jawną chorobą układu sercowo-naczyniowego o etiologii miażdżycowej (choroba wieńcowa serca, udar mózgu, choroba naczyń obwodowych w wywiadzie) lub\n- u pacjentów z cukrzycą i co najmniej jednym sercowo-naczyniowym czynnikiem ryzyka i (lub) przewlekłą niewydolnością serca ze zmniejszoną czynnością skurczową lewej komory serca (prewencja wtórna po ostrym zawale mięśnia sercowego: zmniejszenie śmiertelności w ostrej fazie zawału u pacjentów z objawami klinicznymi niewydolności serca, która rozpoczęła się po > 48 godzinach od wystąpienia ostrego zawału mięśnia sercowego).\nU dorosłych pacjentów odpowiednio kontrolowanych ramiprylem i bisoprololem podczas jednoczesnego stosowania w takich samych dawkach Piramil Biso, 2,5 mg + 1,25 mg Produkt leczniczy Piramil Biso wskazany jest jako leczenie zastępcze przewlekłej choroby wieńcowej (u pacjentów z zawałem mięśnia sercowego w wywiadzie i (lub) rewaskularyzacją) i (lub) przewlekłej niewydolności serca ze zmniejszoną czynnością skurczową lewej komory u dorosłych pacjentów, u których uzyskano właściwą kontrolę za pomocą bisoprololu i ramiprylu, podawanych jednocześnie w tych samych dawkach.",
+                "tytul": "NT; HF; stan po zawale"
+              }
+            },
+            {
+              "nazwa": "Ramizek Plus",
+              "producent": "adamed",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 12,
+                "max": 28
+              },
+              "uwagi": "Dawka 2,5+1,25 mg: tylko wskazanie 2. Pozostałe dawki: wskazanie 1.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44526/characteristic",
+                "tekst": "Moc: 2,5 mg + 2,5 mg; 5 mg + 2,5 mg; 5 mg + 5 mg; 10 mg + 5 mg; 10 mg + 10 mg Lek Ramizek Plus jest wskazany jako terapia substytucyjna w leczeniu nadciśnienia tętniczego i (lub) nadciśnienia tętniczego ze współistniejącym przewlekłym zespołem wieńcowym:\n- u pacjentów z jawną chorobą układu sercowo-naczyniowego o etiologii miażdżycowej (choroba wieńcowa serca, udar mózgu, choroba naczyń obwodowych w wywiadzie) lub\n- u pacjentów z cukrzycą i co najmniej jednym sercowo-naczyniowym czynnikiem ryzyka i (lub) przewlekłą niewydolnością serca ze zmniejszoną czynnością skurczową lewej komory serca (prewencja wtórna po ostrym zawale mięśnia sercowego: zmniejszenie śmiertelności w ostrej fazie zawału u pacjentów z objawami klinicznymi niewydolności serca, która rozpoczęła się po > 48 godzinach od wystąpienia ostrego zawału mięśnia sercowego).\nU dorosłych pacjentów odpowiednio kontrolowanych ramiprylem i bisoprololem podczas jednoczesnego stosowania w takich samych dawkach.\n**Moc: 2,5 mg + 1,25 mg**\nLek Ramizek Plus jest wskazany jako terapia substytucyjna w leczeniu przewlekłego zespołu wieńcowego (u pacjentów po przebytym zawale mięśnia sercowego i (lub) rewaskularyzacji) i (lub) przewlekłej niewydolności serca ze zmniejszoną czynnością skurczową lewej komory u dorosłych pacjentów odpowiednio kontrolowanych za pomocą ramiprylu i bisoprololu podawanych jednocześnie w tej samej dawce.",
+                "tytul": "NT; HF; stan po zawale"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b-bloker-d",
+      "nazwa": "β-adrenolityk + diuretyk tiazydowy",
+      "skrot": "β-bloker + D",
+      "typ": "zlozone",
+      "wskazania": [],
+      "substancje": [
+        {
+          "id": "nebiwolol-hct",
+          "nazwa": "Nebiwolol + HCT",
+          "sklad": [
+            "nebiwolol",
+            "hydrochlorotiazyd"
+          ],
+          "leki": [
+            {
+              "nazwa": "Nebilet HCT",
+              "producent": "menarini",
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "cena": 36,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/21826/characteristic",
+                "tekst": "Leczenie samoistnego nadciśnienia tętniczego.\nNEBILET HCT to produkt złożony zawierający 5 mg nebiwololu i 12,5 mg hydrochlorotiazydu, jest stosowany jako zamiennik u pacjentów, u których ciśnienie krwi jest właściwie kontrolowane za pomocą jednocześnie podawanych nebiwololu w dawce 5 mg i hydrochlorotiazydu w dawce 12,5 mg."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b-bloker-ccb",
+      "nazwa": "β-adrenolityk + bloker kanału wapniowego",
+      "skrot": "β-bloker + CCB",
+      "typ": "zlozone",
+      "wskazania": [],
+      "substancje": [
+        {
+          "id": "bisoprolol-amlodypina",
+          "nazwa": "Bisoprolol + Amlodypina",
+          "sklad": [
+            "bisoprolol",
+            "amlodypina"
+          ],
+          "leki": [
+            {
+              "nazwa": "Concoram",
+              "producent": "merck",
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 36,
+                "max": 52
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/26183/characteristic",
+                "tekst": "M:\\REG_AFFAIRS\\1 - MEDICINAL PRODUCTS\\1 - MEDICINAL PRODUCTS\\Concoram_DC\\3-VARIATIONS\\IB-050_Add pack sizes 10 and 60_2025\\4-LABELLING\\PL\\PL_Concoram_IB-050 add pack sizes_SPC_Dec 2025_clean Concoram jest wskazany w leczeniu substytucyjnym nadciśnienia tętniczego u pacjentów, u których uzyskano kontrolę ciśnienia tętniczego podczas jednoczesnego podawania poszczególnych substancji czynnych w takich samych dawkach jak w produkcie leczniczym Concoram, lecz w oddzielnych tabletkach.",
+                "tytul": "NT"
+              }
+            },
+            {
+              "nazwa": "Sobycombi",
+              "producent": "krka",
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 19,
+                "max": 38
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/32544/characteristic",
+                "tekst": "Produkt leczniczy Sobycombi jest wskazany w leczeniu nadciśnienia tętniczego samoistnego i (lub) stabilnej choroby wieńcowej, jako leczenie zastępcze u pacjentów, u których uzyskano odpowiednią kontrolę podczas jednoczesnego stosowania bisoprololu i amlodypiny w takich samych dawkach jak w produkcie złożonym Sobycombi."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3-leki",
+      "nazwa": "Preparaty trójskładnikowe",
+      "skrot": "3 leki",
+      "typ": "zlozone",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Nadciśnienie tętnicze"
+          ]
+        },
+        {
+          "nr": 2,
+          "etykieta": "NT u dorosłych poza ChPL",
+          "tekst": "Nadciśnienie tętnicze u osób dorosłych, w przypadkach innych niż określono w ChPL",
+          "tagi": [
+            "Nadciśnienie tętnicze"
+          ],
+          "pozaChPL": true
+        }
+      ],
+      "substancje": [
+        {
+          "id": "peryndopryl-indapamid-amlodypina",
+          "nazwa": "Peryndopryl + Indapamid + Amlodypina",
+          "sklad": [
+            "peryndopryl",
+            "indapamid",
+            "amlodypina"
+          ],
+          "leki": [
+            {
+              "nazwa": "Co-Amlessa",
+              "producent": "krka",
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 24,
+                "max": 37
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/30754/characteristic",
+                "tekst": "Produkt leczniczy Co-Amlessa jest wskazany w terapii zastępczej w leczeniu nadciśnienia tętniczego pierwotnego u pacjentów, którzy już wcześniej byli leczeni peryndoprylem/indapamidem oraz amlodypiną w tych samych dawkach co w produkcie złożonym."
+              }
+            },
+            {
+              "nazwa": "POLTRIQ",
+              "producent": "polpharma",
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 20,
+                "max": 30
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/46552/characteristic",
+                "tekst": "Produkt Poltriq jest wskazany w leczeniu substytucyjnym nadciśnienia tętniczego samoistnego, u pacjentów, u których uzyskano kontrolę ciśnienia podczas stosowania peryndoprylu i indapamidu w produkcie złożonym oraz amlodypiny w oddzielnym produkcie, w takich samych dawkach jak w produkcie leczniczym Poltriq."
+              }
+            },
+            {
+              "nazwa": "Triplixam",
+              "producent": "servier",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 48,
+                "max": 62
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/31497/characteristic",
+                "tekst": "Produkt Triplixam jest wskazany w leczeniu substytucyjnym nadciśnienia tętniczego samoistnego, u pacjentów, u których uzyskano kontrolę ciśnienia podczas stosowania peryndoprylu i indapamidu w produkcie złożonym oraz amlodypiny w oddzielnym preparacie, w takich samych dawkach jak w produkcie leczniczym Triplixam.\n￼ ￼ ￼ ￼ ￼ ￼ ￼ ￼"
+              }
+            },
+            {
+              "nazwa": "IPAM",
+              "producent": "teva",
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 20,
+                "max": 26
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45746/characteristic",
+                "tekst": "IPAM jest wskazany w leczeniu substytucyjnym nadciśnienia tętniczego samoistnego, u pacjentów, u których uzyskano kontrolę ciśnienia podczas stosowania peryndoprylu i indapamidu w produkcie złożonym oraz amlodypiny w oddzielnym produkcie, w takich samych dawkach jak w produkcie leczniczym IPAM."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ramipryl-hct-amlodypina",
+          "nazwa": "Ramipryl + HCT + Amlodypina",
+          "sklad": [
+            "ramipryl",
+            "hydrochlorotiazyd",
+            "amlodypina"
+          ],
+          "leki": [
+            {
+              "nazwa": "Sumilar HCT",
+              "producent": "sandoz",
+              "dawki": [],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 37,
+                "max": 48
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/39068/characteristic",
+                "tekst": "Produkt leczniczy Sumilar HCT wskazany jest w leczeniu nadciśnienia tętniczego, jako leczenie zastępcze, u pacjentów, u których uzyskano właściwą kontrolę ciśnienia stosując każdą z substancji 2 PL/H/0490/002-003-005-006/IA/009 czynnych w takiej samej dawce, jak w produkcie złożonym, ale w postaci oddzielnych tabletek (patrz punkty 4.3, 4.4, 4.5 i 5.1).",
+                "tytul": "NT"
+              }
+            }
+          ]
+        },
+        {
+          "id": "telmisartan-hct-amlodypina",
+          "nazwa": "Telmisartan + HCT + Amlodypina",
+          "sklad": [
+            "telmisartan",
+            "hydrochlorotiazyd",
+            "amlodypina"
+          ],
+          "leki": [
+            {
+              "nazwa": "Tolutris",
+              "producent": "krka",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 20,
+                "max": 38
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47866/characteristic",
+                "tekst": "Produkt leczniczy Tolutris jest wskazany w terapii zastępczej w leczeniu samoistnego nadciśnienia tętniczego u dorosłych pacjentów, u których ciśnienie tętnicze jest kontrolowane w odpowiedni sposób podczas jednoczesnego stosowania produktów leczniczych złożonych zawierających 2 substancje czynne: telmisartan i hydrochlorotiazyd oraz produktów leczniczych zawierających 1 substancję czynną amlodypinę, podawanych w takich samych dawkach, jak w skojarzeniu, ale w postaci oddzielnych tabletek.",
+                "tytul": "NT"
+              }
+            }
+          ]
+        },
+        {
+          "id": "walsartan-hct-amlodypina",
+          "nazwa": "Walsartan + HCT + Amlodypina",
+          "sklad": [
+            "walsartan",
+            "hydrochlorotiazyd",
+            "amlodypina"
+          ],
+          "leki": [
+            {
+              "nazwa": "Dipperam HCT",
+              "producent": "sandoz",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 22,
+                "max": 25
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/39981/characteristic",
+                "tekst": "Leczenie samoistnego nadciśnienia tętniczego, jako terapia zastępcza u dorosłych, u których ciśnienie tętnicze jest odpowiednio kontrolowane za pomocą amlodypiny, walsartanu i hydrochlorotiazydu (HCT) podawanych jako trzy osobne produkty lecznicze lub jako dwa produkty lecznicze, z których jeden zawiera dwie substancje czynne, a drugi zawiera pozostałą substancję czynną.",
+                "tytul": "NT"
+              }
+            },
+            {
+              "nazwa": "Valtricom",
+              "producent": "krka",
+              "dawki": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 26,
+                "max": 55
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/40078/characteristic",
+                "tekst": "Leczenie samoistnego nadciśnienia tętniczego u dorosłych pacjentów, u których uzyskano odpowiednią kontrolę ciśnienia tętniczego podczas leczenia skojarzonego amlodypiną, walsartanem i hydrochlorotiazydem (HCTZ), jako leczenie zastępujące przyjmowanie tych substancji czynnych w trzech oddzielnych preparatach lub w dwóch preparatach, z których jeden zawiera dwie substancje czynne, a drugi pozostałą substancję czynną.",
+                "tytul": "NT"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sciagi": [
+    {
+      "tytul": "Rozpoznanie NT",
+      "podtytul": "Wartości graniczne nadciśnienia tętniczego",
+      "kolumny": [
+        "Metoda pomiaru",
+        "Optymalne",
+        "Podwyższone",
+        "Nadciśnienie"
+      ],
+      "wiersze": [
+        [
+          "Pomiar gabinetowy",
+          "<120/<70",
+          "120–139/70–89",
+          "≥140/90"
+        ],
+        [
+          "Pomiar domowy",
+          "<120/<70",
+          "120–135/70–85",
+          "≥135/85"
+        ],
+        [
+          "ABPM – średnia (24h)",
+          "<115/65",
+          "115–130/65–80",
+          "≥130/80"
+        ],
+        [
+          "ABPM – średnia (dzień)",
+          "<120/70",
+          "120–135/70–85",
+          "≥135/85"
+        ],
+        [
+          "ABPM – średnia (noc)",
+          "<110/60",
+          "110–120/60–70",
+          "≥120/70"
+        ]
+      ],
+      "zrodlo": "Interna Szczeklika (mp.pl), grudzień 2026 r."
+    },
+    {
+      "tytul": "Docelowe wartości BP",
+      "podtytul": "Docelowe wartości ciśnienia tętniczego krwi w nadciśnieniu tętniczym",
+      "kolumny": [
+        "Cel BP [mmHg]",
+        "Dla kogo"
+      ],
+      "wiersze": [
+        [
+          "**120–129/70–79**",
+          "Większość pacjentów"
+        ],
+        [
+          "**<140/90**",
+          "Wiek ≥80 lat\nZespół kruchości (co najmniej łagodny), niezależnie od wieku\nEpizody hipotensji, zła tolerancja niższych wartości\nIzolowane skurczowe NT u osób w podeszłym wieku\nPrzewidywana długość życia <3 lat"
+        ]
+      ],
+      "uwagi": "Przy złej tolerancji należy dążyć do najniższych tolerowanych wartości.",
+      "zrodlo": "Interna Szczeklika (mp.pl), grudzień 2026 r."
+    },
+    {
+      "tytul": "Równoważne dawki leków hipotensyjnych",
+      "tabele": [
+        {
+          "kolumny": [
+            "ACE-I",
+            "Dawka [mg]"
+          ],
+          "wiersze": [
+            [
+              "Peryndopryl z argininą",
+              "2,5"
+            ],
+            [
+              "Peryndopryl z tert-butyloaminą",
+              "2"
+            ],
+            [
+              "Ramipryl",
+              "2,5"
+            ],
+            [
+              "Cilazapryl",
+              "2,5"
+            ],
+            [
+              "Enalapryl",
+              "5"
+            ],
+            [
+              "Lizynopryl",
+              "10"
+            ],
+            [
+              "Kaptopryl",
+              "3 × 12,5"
+            ]
+          ]
+        },
+        {
+          "kolumny": [
+            "Sartan",
+            "Dawka [mg]"
+          ],
+          "wiersze": [
+            [
+              "Kandesartan",
+              "8"
+            ],
+            [
+              "Olmesartan",
+              "20"
+            ],
+            [
+              "Telmisartan",
+              "40"
+            ],
+            [
+              "Losartan",
+              "50"
+            ],
+            [
+              "Walsartan",
+              "80"
+            ]
+          ]
+        },
+        {
+          "kolumny": [
+            "Antagonista wapnia",
+            "Dawka [mg]"
+          ],
+          "wiersze": [
+            [
+              "Amlodypina",
+              "10"
+            ],
+            [
+              "Lacydypina",
+              "4"
+            ],
+            [
+              "Lerkanidypina",
+              "20"
+            ],
+            [
+              "Nitrendypina",
+              "40"
+            ]
+          ]
+        }
+      ],
+      "uwagi": "Dawki są równoważne tylko w obrębie danej grupy leków."
+    },
+    {
+      "tytul": "Kategorie ryzyka sercowo-naczyniowego i docelowe LDL-C",
+      "podtytul": "Kryteria kategorii ryzyka i docelowe stężenie cholesterolu LDL",
+      "kolumny": [
+        "Kategoria ryzyka",
+        "Kryteria",
+        "Docelowe stężenie LDL-C"
+      ],
+      "szerokosci": [
+        "16%",
+        "62%",
+        "22%"
+      ],
+      "wiersze": [
+        [
+          "**Ekstremalne**",
+          "– {{ChSN|choroba sercowo-naczyniowa}} na podłożu miażdżycy z nawracającymi zdarzeniami naczyniowymi przy przyjmowaniu statyny w maksymalnej tolerowanej dawce\n– miażdżyca w wielu łożyskach tętniczych (np. choroba wieńcowa i choroba tętnic obwodowych)",
+          {
+            "tekst": "**<40 mg/dl**\n(1,0 mmol/l)",
+            "kolor": "czerwony"
+          }
+        ],
+        [
+          "**{{Bardzo duże|Dotyczy prewencji pierwotnej i wtórnej.}}**",
+          "– {{ChSN|choroba sercowo-naczyniowa}} na podłożu miażdżycy {{udokumentowana klinicznie|- przebyty ostry zespół wieńcowy (**zawał serca** lub **niestabilna dławica piersiowa**)\n- przewlekły zespół wieńcowy\n- rewaskularyzacja wieńcowa lub zabieg rewaskularyzacji innych tętnic\n- udar mózgu lub napad {{TIA|przemijające niedokrwienie mózgu}}\n- choroba tętnic obwodowych}} lub {{udokumentowana jednoznacznie na podstawie badań obrazowych|- istotne blaszki miażdżycowe (zwężające światło o **>50%**) w:\n  - koronarografii\n  - USG tętnic szyjnych lub udowych\n  - angio-TK tętnic wieńcowych\n- znacznie zwiększony wskaźnik uwapnienia tętnic wieńcowych (**>300**)\n\nNie obejmuje wskaźników takich jak grubość kompleksu błony wewnętrznej i środkowej tętnicy szyjnej.}}\n– cukrzyca z {{uszkodzeniem narządowym|- mikroalbuminuria\n- retinopatia\n- neuropatia}} lub z ≥3 głównymi czynnikami ryzyka s-n (palenie tytoniu, dyslipidemia lub nadciśnienie tętnicze) lub cukrzyca typu 1 o wczesnym początku (trwająca >20 lat)\n– hipercholesterolemia rodzinna z {{ChSN|choroba sercowo-naczyniowa}} na podłożu miażdżycy lub z innym głównym czynnikiem ryzyka\n– ciężka PChN (GFR <30 ml/min/1,73 m²)\n– ryzyko bardzo duże w skali SCORE2, SCORE2-OP lub innej skali ryzyka",
+          {
+            "tekst": "**<55 mg/dl**\n(1,4 mmol/l)",
+            "kolor": "rozowy"
+          }
+        ],
+        [
+          "**Duże**",
+          "– znacznie nasilony pojedynczy czynnik ryzyka, szczególnie stężenie cholesterolu całkowitego >310 mg/dl (8 mmol/l) lub LDL-C >190 mg/dl (4,9 mmol/l), lub ciśnienie tętnicze ≥180/110 mm Hg\n– chorzy na cukrzycę bez {{uszkodzenia narządowego|- mikroalbuminuria\n- retinopatia\n- neuropatia}}, z cukrzycą od ≥10 lat lub z dodatkowym czynnikiem ryzyka\n– hipercholesterolemia rodzinna bez innych głównych czynników ryzyka\n– umiarkowana PChN (GFR 30–59 ml/min/1,73 m²)\n– ryzyko duże w skali SCORE2, SCORE2-OP lub innej skali ryzyka",
+          {
+            "tekst": "**<70 mg/dl**\n(1,8 mmol/l)\ni zmniejszenie {{stężenia wyjściowego|Stężenie wyjściowe to LDL-C u osoby **nieprzyjmującej leków hipolipemizujących**.\n\nU osoby leczonej oszacuj wyjściowe LDL-C (bez leczenia) na podstawie średniej skuteczności przyjmowanego leku lub skojarzenia leków zmniejszających LDL-C.}} o ≥50%",
+            "kolor": "pomaranczowy"
+          }
+        ],
+        [
+          "**Umiarkowane**",
+          "– ryzyko umiarkowane w skali SCORE2, SCORE2-OP lub innej skali ryzyka\n– młodzi chorzy na cukrzycę (<35. rż. w cukrzycy typu 1 i <50. rż. w cukrzycy typu 2) od <10 lat, bez innych czynników ryzyka",
+          {
+            "tekst": "**<100 mg/dl**\n(2,6 mmol/l)",
+            "kolor": "zolty"
+          }
+        ],
+        [
+          "**Małe**",
+          "wynik w skali SCORE2 lub SCORE2-OP <2%",
+          {
+            "tekst": "**<116 mg/dl**\n(3,0 mmol/l)",
+            "kolor": "zielony"
+          }
+        ]
+      ],
+      "uwagi": "**Uwaga:** zobacz dodatkowe czynniki modyfikujące ryzyko sercowo-naczyniowe: [Stany nieuwzględniane w SCORE2 i SCORE2-OP](#/k/leki-hipotensyjne?tab=sciagi&sciaga=4).\nW przypadku obecności tych czynników u pacjenta z ryzykiem na granicy dwóch kategorii przydziel go do wyższej kategorii ryzyka sercowo-naczyniowego.",
+      "zrodlo": "Medycyna Praktyczna (mp.pl), tabela 2.3-1, na podstawie wytycznych ESC i EAS (2025), grudzień 2026 r."
+    },
+    {
+      "tytul": "Stany nieuwzględniane w SCORE2 i SCORE2-OP",
+      "podtytul": "Czynniki zwiększające ryzyko sercowo-naczyniowe poza kartą SCORE2",
+      "tabele": [
+        {
+          "kolumny": [
+            "Czynniki demograficzne i kliniczne"
+          ],
+          "kolumnyNaglowkowe": 0,
+          "wiersze": [
+            [
+              "Wczesne występowanie w rodzinie {{ChSN|choroba sercowo-naczyniowa}} na podłożu miażdżycy"
+            ],
+            [
+              "Deprywacja społeczno-ekonomiczna"
+            ],
+            [
+              "Duże natężenie stresu i obciążenie psychospołeczne"
+            ],
+            [
+              "Otyłość"
+            ],
+            [
+              "Brak aktywności fizycznej"
+            ],
+            [
+              "Pochodzenie etniczne związane z dużym ryzykiem sercowo-naczyniowym, np. z Azji Południowej"
+            ],
+            [
+              "Przewlekłe choroby autoimmunologiczne i zapalne"
+            ],
+            [
+              "Zakażenie HIV"
+            ],
+            [
+              "Poważne zaburzenia psychiczne (epizod depresji, zaburzenia dwubiegunowe, schizofrenia)"
+            ],
+            [
+              "Przedwczesna menopauza"
+            ],
+            [
+              "Stan przedrzucawkowy i inne stany nadciśnieniowe w ciąży"
+            ],
+            [
+              "Obturacyjny bezdech senny"
+            ]
+          ],
+          "paski": true
+        },
+        {
+          "kolumny": [
+            "Czynniki laboratoryjne"
+          ],
+          "kolumnyNaglowkowe": 0,
+          "wiersze": [
+            [
+              "Trwale zwiększone stężenie hs-CRP > 2 mg/l"
+            ],
+            [
+              "Lipoproteina(a) > 50 mg/dl (105 nmol/l)"
+            ]
+          ],
+          "paski": true
+        }
+      ],
+      "uwagi": "**W przypadku obecności powyższych czynników u pacjenta z ryzykiem na granicy dwóch kategorii przydziel go do wyższej kategorii ryzyka sercowo-naczyniowego.**",
+      "zrodlo": "Wytyczne ESC i EAS (2025), grudzień 2026 r."
+    }
+  ],
+  "narzedzia": [
+    {
+      "id": "score2",
+      "odnosnik": "leki-hipolipemizujace"
+    }
+  ],
+  "materialy": [
+    {
+      "id": "dzienniczek-cisnien",
+      "pliki": [{"plik": "materialy/dzienniczek-cisnien-a5.pdf", "opis": "książeczka A5 (druk na A4, dwustronnie wzdłuż krótszej krawędzi)"}, {"plik": "materialy/dzienniczek-cisnien-a6.pdf", "opis": "książeczka A6 (druk na A5, dwustronnie wzdłuż krótszej krawędzi)"}],
+      "tytul": "Dzienniczek ciśnień",
+      "podtytul": "książeczka: A4 poziomo, druk dwustronny (krótsza krawędź)",
+      "poziomo": true,
+      "tresc": [
+        {
+          "typ": "dzienniczek",
+          "dni": 25,
+          "okladka": "Dzienniczek ciśnień"
+        },
+        {
+          "typ": "dzienniczek",
+          "dni": 25,
+          "nowaStrona": true
+        }
+      ]
+    }
+  ]
+}

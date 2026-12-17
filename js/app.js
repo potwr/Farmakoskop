@@ -48,6 +48,19 @@ App.parseHash = function () {
 };
 /* stopka z zastrzeżeniem – widoczna na każdej stronie */
 App.version = '1.0';
+/* obwieszczenie, na którym opiera się wczytana baza (data/ustawienia.json → „obwieszczenie”) */
+App.OBWIESZCZENIE_DOMYSLNE = { od: '01/10/2026', href: 'https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-16-wrzesnia-2026-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-pazdziernika-2026-r' };
+App.footerHtml = function () {
+  var o = $.extend({}, App.OBWIESZCZENIE_DOMYSLNE, (DB.ustawienia || {}).obwieszczenie);
+  return App.footer.replace('{{OD}}', esc(o.od)).replace('{{HREF}}', esc(o.href));
+};
+/* pasek podglądu bazy zapowiedzianej (?baza=…) – widoczny tylko przed datą wejścia listy w życie */
+App.podgladHtml = function () {
+  if (!DB.podglad || !DB.zapowiedz) return '';
+  return '<div class="baza-pasek" role="status"><b>Podgląd bazy</b><span>Dane według listy refundacyjnej obowiązującej od&nbsp;' +
+    esc(DB.zapowiedz.etykieta || DB.zapowiedz.od) + ' (dane robocze, jeszcze nie obowiązują).</span>' +
+    '<a class="btn btn-sm" href="?baza=biezaca' + esc(location.hash) + '">Wróć do bieżącej bazy</a></div>';
+};
 App.footer = '<footer class="page-foot" role="contentinfo">' +
   '<div class="foot-cols">' +
     '<section class="foot-col" aria-labelledby="foot-h1"><h2 id="foot-h1">Zastrzeżenie</h2><p>' +
@@ -57,8 +70,8 @@ App.footer = '<footer class="page-foot" role="contentinfo">' +
       'a&nbsp;dawkowanie&nbsp;– w&nbsp;ChPL. ' +
       'Serwis nie zastępuje indywidualnej oceny klinicznej.</p></section>' +
     '<section class="foot-col" aria-labelledby="foot-h2"><h2 id="foot-h2">Podstawa danych</h2><p>' +
-      'Lista leków i&nbsp;refundacje na&nbsp;podstawie listy refundacyjnej obowiązującej od&nbsp;dnia <b>01/10/2026&nbsp;r.</b><br>' +
-      '<a href="https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-16-wrzesnia-2026-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-pazdziernika-2026-r" target="_blank" rel="noopener">Obwieszczenie Ministra Zdrowia&nbsp;↗</a></p></section>' +
+      'Lista leków i&nbsp;refundacje na&nbsp;podstawie listy refundacyjnej obowiązującej od&nbsp;dnia <b>{{OD}}&nbsp;r.</b><br>' +
+      '<a href="{{HREF}}" target="_blank" rel="noopener">Obwieszczenie Ministra Zdrowia&nbsp;↗</a></p></section>' +
   '</div>' +
   '<div class="foot-bar">' +
     '<span class="foot-copy"><b>Farmakoskop</b> · wersja&nbsp;' + App.version + '</span>' +
@@ -91,7 +104,7 @@ App.render = function (keepScroll) {
     html = '<div class="empty">Błąd widoku: ' + esc(err.message) + '</div>';
   }
   $('body').toggleClass('route-home', r.name === 'home');
-  $('#view').html('<div class="view-body">' + html + '</div>' + App.footer);
+  $('#view').html('<div class="view-body">' + App.podgladHtml() + html + '</div>' + App.footerHtml());
   App.renderSidebar();
   App.hideTip();
   // narzędzia (kalkulatory): podpięcie obsługi zarejestrowanych formularzy
