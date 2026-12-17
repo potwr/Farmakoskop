@@ -84,6 +84,7 @@ App.render = function (keepScroll) {
   App.route = App.parseHash();
   var r = App.route, html;
   var y = window.scrollY;
+  var wskY = $('#wsk-panel').scrollTop(); // panel wskazań ma własny scroll – render go zeruje
   try {
     if (r.name === 'k' && r.params.length >= 2) html = App.viewGroup(r.params[0], r.params[1], r.params[2], r.query);
     else if (r.name === 'k' && r.params.length === 1) html = App.viewCategory(r.params[0], r.query);
@@ -115,6 +116,8 @@ App.render = function (keepScroll) {
   Statystyki.hit();
   if (r.name === 'refundacja') App.tagPickerLayout();
   if (keepScroll) window.scrollTo(0, y);
+  if (r.name === 'k') App.wskPanelScroll(keepScroll ? wskY : 0);
+  if (keepScroll) { /* bez przewijania strony */ }
   else if (r.name === 'icd' && r.query.kod) {
     var $row = $('.icd-row[data-kod="' + $.escapeSelector(r.query.kod) + '"]');
     if (r.query.nazwa) $row = $row.filter(function () { return $(this).data('nazwa') === r.query.nazwa; });
@@ -149,6 +152,18 @@ App.render = function (keepScroll) {
   if (r.name === 'home' && !keepScroll && !window.matchMedia('(pointer: coarse)').matches) $('#home-search').trigger('focus');
   $('body').removeClass('nav-open');
 };
+// przywraca scroll panelu wskazań i dopilnowuje, by zaznaczone wskazanie było w całości widoczne
+App.wskPanelScroll = function (y) {
+  var $p = $('#wsk-panel');
+  if (!$p.length) return;
+  $p.scrollTop(y);
+  var $on = $p.find('.wsk-item.on').first();
+  if (!$on.length || $p[0].scrollHeight <= $p[0].clientHeight) return;
+  var pr = $p[0].getBoundingClientRect(), ir = $on[0].getBoundingClientRect();
+  if (ir.top < pr.top) $p.scrollTop($p.scrollTop() - (pr.top - ir.top));
+  else if (ir.bottom > pr.bottom) $p.scrollTop($p.scrollTop() + Math.min(ir.bottom - pr.bottom, ir.top - pr.top));
+};
+
 App.setQuery = function (q) {
   var r = App.route, base = '#/' + [r.name].concat(r.params).map(encodeURIComponent).join('/');
   var qs = Object.keys(q).filter(function (k) { return q[k] !== '' && q[k] !== undefined && q[k] !== null; })
