@@ -215,7 +215,7 @@ Don't:
 - Don't używaj kolorów kodów danych (refundacja, nerki, S) do dekoracji, nagłówków ani akcentów marki.
 - Don't używaj emoji flag w interfejsie; tylko `DB.flag()`.
 - Don't wprowadzaj drugiego koloru interakcji ani gradientów.
-- Don't dodawaj webfontów, frameworków CSS ani narzędzi budowania; jeden arkusz, HTML/CSS/JS/jQuery.
+- Don't dodawaj webfontów bez potrzeby; stack technologiczny jest dowolny (decyzja z 17.12.2026), ale wygląd ma pozostać spójny.
 - Don't zmieniaj kodu S* na wypełnioną odznakę; jego pustość jest znaczeniem.
 - Don't przenoś szczegółów do nowych widoków, gdy mieszczą się w tooltipie lub szufladzie.
 Map: css/style.css

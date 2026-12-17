@@ -30,7 +30,7 @@ Baza jest prowadzona przez praktykującego lekarza pod jego sposób pracy. Wskaz
 
 ## Capabilities and Constraints
 
-- **Stack:** statyczny HTML, CSS, czysty JavaScript i jQuery 3.7.1 (cdnjs). Bez frameworków, npm, kroku budowania i TypeScriptu. Autor sam utrzymuje kod i zna tylko te technologie. Python służy wyłącznie do jednorazowych narzędzi (`tools/xlsx_to_json.py`).
+- **Stack:** obecnie statyczny HTML, CSS, JavaScript i jQuery 3.7.1 (cdnjs). Od 17.12.2026 brak ograniczeń technologicznych: języki, frameworki i narzędzia dobiera Claude wg uznania, bo autor i tak nie utrzymuje kodu samodzielnie. Python służy m.in. do narzędzi (`tools/xlsx_to_json.py`).
 - **Dane:** pliki JSON w `data/` (kategorie, grupy, wskazania, substancje, leki, producenci, kraje, ustawienia). Do działania potrzebny jest serwer HTTP, `file://` nie wystarczy.
 - **Funkcje:** routing przez hash (`#/…`), wyszukiwarka, refundacja wg rozpoznania, filtr „tylko S”, lista producentów, filtr producentów (lista wielokrotnego wyboru), ustawienia (tagi rozpoznań), „Sprawdź bazę” (walidacja), tryb Edycji z eksportem JSON, motyw jasny/ciemny, wersja mobilna.
 - **Terminologia** (trzymać się jej w UI):
@@ -58,5 +58,5 @@ Baza jest prowadzona przez praktykującego lekarza pod jego sposób pracy. Wskaz
 1. **Wskazanie refundacyjne przede wszystkim.** Ustalanie wskazań to najbardziej żmudna część pracy, więc funkcje, które ją przyspieszają, mają najwyższy priorytet.
 2. **Odpowiedź w trakcie wizyty.** Najczęstsze pytanie (refundacja, S, nerki, zamiennik) ma mieć odpowiedź w kilka sekund, myszą lub klawiaturą, bez przeklikiwania się.
 3. **Precyzja zamiast skrótów.** Wyjątki (S*, poza ChPL, korekta dawki) są widoczne na pierwszy rzut oka, a ich szczegóły są pod ręką. Nie upraszczać kosztem poprawności.
-4. **Autor utrzymuje to sam.** Każda zmiana ma być zrozumiała w HTML, CSS, JS i jQuery oraz w plikach JSON. Bez zależności, których autor nie obsłuży.
+4. **Zmiany tłumaczone prosto.** Autor nie czyta kodu, więc każda zmiana ma być opisana przez rezultat, nie przez szczegóły implementacji.
 5. **Uczciwość co do źródła.** Farmakoskop pomaga, ale nie jest wyrocznią. Nie udaje danych urzędowych i jasno to komunikuje.
