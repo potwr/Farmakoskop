@@ -1015,7 +1015,7 @@
           "dawkowanie": "10 mg 1 × dz.",
           "nerki": {
             "korekta": "zalezy",
-            "opis": "- można rozpocząć przy eGFR >= 25\n- kontynuuj przy eGFR <30 przy dobrej tolerancji"
+            "opis": "- można rozpocząć przy eGFR ≥ 25\n- kontynuuj przy eGFR <30 przy dobrej tolerancji"
           },
           "leki": [
             {
@@ -1135,7 +1135,7 @@
           "dawkowanie": "10 mg 1 × dz. (do 25 mg)",
           "nerki": {
             "korekta": "zalezy",
-            "opis": "- możesz rozpocząć przy eGFR >= 20\n- możesz kontynuować przy eGFR <15 przy dobrej tolerancji"
+            "opis": "- możesz rozpocząć przy eGFR ≥ 20\n- możesz kontynuować przy eGFR <15 przy dobrej tolerancji"
           },
           "leki": [
             {
