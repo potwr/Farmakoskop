@@ -20,7 +20,7 @@
         {
           "nr": 2,
           "etykieta": "Półpasiec ≥18 l. – grupy ryzyka",
-          "tekst": "Profilaktyka półpaśca i neuralgii półpaścowej u pacjentów  ≥ 18 l. o zwiększonym ryzyku zachorowania na półpasiec tj. z:\n- przewlekłą chorobą serca,\n- przewlekłą chorobą płuc,\n- cukrzycą,\n- przewlekłą niewydolnością nerek,\n- wrodzonym lub nabytym niedoborem odporności, zakażeniem wirusem HIV,\n- uogólnioną chorobą nowotworową,\n- chorobą Hodgkina, białaczką, szpiczakiem mnogim\n- jatrogenną immunosupresją,\n- przeszczepem narządu litego,\n- chorobami autoimmunologicznymi:\n     - reumatoidalnym zapaleniem stawów,\n     - łuszczycą, łuszczycowym zapaleniem stawów,\n     - nieswoistym zapaleniem jelit,\n     - zesztywniającym zapaleniem stawów kręgosłupa,\n     - stwardnieniem rozsianym,\n     - toczniem układowym.",
+          "tekst": "[ax >=1] Profilaktyka półpaśca i neuralgii półpaścowej u pacjentów  ≥ 18 l. o zwiększonym ryzyku zachorowania na półpasiec tj. z:\n  - przewlekłą chorobą serca,\n  - przewlekłą chorobą płuc,\n  - cukrzycą,\n  - przewlekłą niewydolnością nerek,\n  - wrodzonym lub nabytym niedoborem odporności, zakażeniem wirusem HIV,\n  - uogólnioną chorobą nowotworową,\n  - chorobą Hodgkina, białaczką, szpiczakiem mnogim\n  - jatrogenną immunosupresją,\n  - przeszczepem narządu litego,\n  [ax >=1] chorobami autoimmunologicznymi:\n    - reumatoidalnym zapaleniem stawów,\n    - łuszczycą, łuszczycowym zapaleniem stawów,\n    - nieswoistym zapaleniem jelit,\n    - zesztywniającym zapaleniem stawów kręgosłupa,\n    - stwardnieniem rozsianym,\n    - toczniem układowym.\n\n|którykolwiek zaznaczony|",
           "tagi": [
             "Szczepienia",
             "Półpasiec"
@@ -29,7 +29,7 @@
         {
           "nr": 3,
           "etykieta": "Pneumokoki ≥65 l. – grupy ryzyka",
-          "tekst": "Profilaktyka osób powyżej 65 r.ż. ze zwiększonym (umiarkowanym do wysokiego) ryzykiem choroby pneumokokowej tj. z:\n- przewlekłą chorobą serca,\n- przewlekłą chorobą wątroby,\n- przewlekłą chorobą płuc,\n- cukrzycą,\n- implantem ślimakowym,\n- wyciekiem płynu mózgowo-rdzeniowego,\n- wrodzoną lub nabytą asplenią, niedokrwistością sierpowatą i innymi hemoglobinopatiami,\n- przewlekłą niewydolnością nerek,\n- wrodzonym lub nabytym niedoborem odporności,\n- uogólnioną chorobą nowotworową, chorobą Hodgkina, białaczką, szpiczakiem mnogim\n- zakażeniem wirusem HIV,\n- jatrogenną immunosupresją,\n- przeszczepem narządu litego",
+          "tekst": "[ax >=1] Profilaktyka osób powyżej 65 r.ż. ze zwiększonym (umiarkowanym do wysokiego) ryzykiem choroby pneumokokowej tj. z:\n  - przewlekłą chorobą serca,\n  - przewlekłą chorobą wątroby,\n  - przewlekłą chorobą płuc,\n  - cukrzycą,\n  - implantem ślimakowym,\n  - wyciekiem płynu mózgowo-rdzeniowego,\n  - wrodzoną lub nabytą asplenią, niedokrwistością sierpowatą i innymi hemoglobinopatiami,\n  - przewlekłą niewydolnością nerek,\n  - wrodzonym lub nabytym niedoborem odporności,\n  - uogólnioną chorobą nowotworową, chorobą Hodgkina, białaczką, szpiczakiem mnogim\n  - zakażeniem wirusem HIV,\n  - jatrogenną immunosupresją,\n  - przeszczepem narządu litego\n\n|którykolwiek zaznaczony|",
           "tagi": [
             "Szczepienia",
             "Pneumokoki"

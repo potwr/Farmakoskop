@@ -658,8 +658,8 @@ Editor.wskForm = function (g, w, opts) {
     '<button type="button" class="btn btn-sm" data-md="li" title="Punkt listy">• Lista</button>' +
     '<button type="button" class="btn btn-sm" data-md="li2" title="Podpunkt">↳ Podpunkt</button></div>' +
     '<textarea name="tekst" id="wsk-tekst" style="min-height:170px">' + esc(w.tekst || '') + '</textarea>' +
-    '<div class="md-help">**pogrubienie** · *kursywa* · ==wyróżnienie== · ### nagłówek · „- ” punkt listy · „   - ” (wcięcie) podpunkt. Punkty listy stają się polami checklisty.</div>' +
-    '<span class="form-label" style="margin-top:8px">Podgląd</span><div class="md-preview" id="wsk-preview">' + R.md(w.tekst) + '</div></div>' +
+    '<div class="md-help">**pogrubienie** · *kursywa* · ==wyróżnienie== · ### nagłówek · „- ” punkt listy · „   - ” (wcięcie) podpunkt. Punkty listy stają się polami checklisty. Znaczniki logiki: [x] checkbox · [ax &gt;=N] automatyczny (N podpunktów; &gt;=1 którykolwiek, all wszystkie, =0 żaden) · (x) wybór jednokrotny · /opis/ informacja (kursywa) · |warunek| wyjaśnienie refundacji. Pełny podgląd z weryfikacją: tools/wskazania.html.</div>' +
+    '<span class="form-label" style="margin-top:8px">Podgląd</span><div class="md-preview" id="wsk-preview">' + R.wskMd(w.tekst) + '</div></div>' +
     '<div class="form-row"><span class="form-label">Tagi rozpoznań (do wyszukiwania „Refundacja wg rozpoznania”)</span><div class="checks">' +
     tags.map(function (t) { return '<label><input type="checkbox" name="tag" value="' + esc(t) + '"' + ((w.tagi || []).indexOf(t) >= 0 ? ' checked' : '') + '> ' + esc(t) + '</label>'; }).join('') +
     '</div><div style="margin-top:6px">' + input('nowyTag', '', 'inny tag (opcjonalnie)') + '</div></div>' +
@@ -745,7 +745,7 @@ $(document).on('keydown', '#wsk-tekst', function (ev) {
   var k = ev.key.toLowerCase();
   if (k === 'b' || k === 'i') { ev.preventDefault(); Editor.mdApply(this, k === 'b' ? 'bold' : 'italic'); }
 });
-$(document).on('input', '#wsk-tekst', function () { $('#wsk-preview').html(R.md(this.value)); });
+$(document).on('input', '#wsk-tekst', function () { $('#wsk-preview').html(R.wskMd(this.value)); });
 
 /* =========================================================
    GRUPA

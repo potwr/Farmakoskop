@@ -639,7 +639,7 @@ DB.buildSearch = function () {
       idx.push({ type: 'Grupa', label: g.nazwa, sub: k.nazwa, key: norm(g.nazwa + ' ' + g.skrot), href: '#/k/' + k.id + '/' + g.id, rank: 2 });
       (g.wskazania || []).forEach(function (w) {
         idx.push({ type: 'Wskazanie', label: w.etykieta, nr: w.nr, sub: g.skrot + ' · ' + k.skrot,
-          key: norm(w.etykieta + ' ' + w.tekst + ' ' + (w.tagi || []).map(DB.tagKey).join(' ')),
+          key: norm(w.etykieta + ' ' + K.plain(w.tekst) + ' ' + (w.tagi || []).map(DB.tagKey).join(' ')),
           href: '#/k/' + k.id + '/' + g.id + '?wsk=' + w.nr, rank: 4 });
       });
     });

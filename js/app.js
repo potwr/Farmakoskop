@@ -919,10 +919,19 @@ App.showTip = function (el) {
   var nested = !!$(el).closest('#tip').length;
   if (!nested) $('#tip2').prop('hidden', true);
   var $t = $(nested ? '#tip2' : '#tip').html(html).prop('hidden', false);
+  $t.css({ maxHeight: '', overflowY: '' });
   var r = el.getBoundingClientRect(), tw = $t.outerWidth(), th = $t.outerHeight();
   var left = Math.min(Math.max(8, r.left), window.innerWidth - tw - 8);
-  var top = r.bottom + 6;
-  if (top + th > window.innerHeight - 8) top = Math.max(8, r.top - th - 6);
+  // dymek nigdy nie zasłania elementu: pod nim, a gdy się nie mieści – nad nim; za wysoki dostaje przewijanie
+  var below = window.innerHeight - r.bottom - 14, above = r.top - 14, top;
+  if (th <= below) top = r.bottom + 6;
+  else if (th <= above) top = r.top - th - 6;
+  else {
+    var useBelow = below >= above, room = Math.max(120, useBelow ? below : above);
+    $t.css({ maxHeight: room, overflowY: 'auto' });
+    th = $t.outerHeight();
+    top = useBelow ? r.bottom + 6 : r.top - th - 6;
+  }
   $t.css({ left: left, top: top });
   if (nested) App.tip2El = el; else App.tipEl = el;
 };
@@ -1275,8 +1284,12 @@ $(function () {
   $(document).on('click', '[data-act="close-modal"]', function () {
     if ($(this).closest('#modal-sub').length) App.closeSubModal(); else App.closeModal();
   });
-  $(document).on('click', '[data-act="ck-reset"]', function () { $('#modal .checklist input').prop('checked', false).closest('li').removeClass('done'); });
-  $(document).on('change', '.checklist input', function () { $(this).closest('li').toggleClass('done', this.checked); });
+  $(document).on('click', '[data-act="ck-reset"]', function () { $('#modal .kr').each(function () { K.reset(this); }); });
+  $(document).on('change', '.kr input', function () { K.update($(this).closest('.kr')[0]); });
+  $(document).on('click', '.kr-copy', function () {
+    App.copyText(K.summary($(this).closest('.kr')[0], $(this).data('bi'))).then(function () { App.toast('Skopiowano kryteria do schowka'); },
+      function () { App.toast('Nie udało się skopiować'); });
+  });
 
   // kody ICD-10
   $(document).on('click', '[data-act="icd-copy"]', function () { App.copyIcd(String($(this).data('kod'))); });

@@ -53,7 +53,7 @@ R.chplNote = function (w) {
 R.wskTip = function (g, w) {
   if (!w) return '<b>Brak opisu wskazania w tej grupie</b>';
   return '<h4 class="wsk-head">' + R.wskNo(w.nr) + '<span>' + esc(w.etykieta) + '</span></h4>' +
-    R.md(w.tekst) +
+    R.wskMd(w.tekst) +
     ((w.tagi || []).length ? '<div class="tagchips">' + w.tagi.map(function (t) { return '<span class="tagchip">' + esc(t) + '</span>'; }).join('') + '</div>' : '') +
     '<div class="muted small" style="margin-top:6px">Kliknij, aby otworzyć szczegóły i checklistę kryteriów.</div>' +
     R.chplNote(w);
@@ -539,7 +539,7 @@ R.wskPanel = function (kat, g, hlNr) {
     h += '<div class="wsk-item' + (hlNr === w.nr ? ' on' : '') + '" data-nr="' + w.nr + '">' +
       '<div class="lbl" tabindex="0" role="button"><span class="nr">' + w.nr + '</span><span>' + esc(w.etykieta) + '</span>' +
       '<span class="cnt">' + cnt.length + ' lek. · S: ' + sCnt + '</span></div>' +
-      R.wskRozpoznania(w.tekst) +
+      R.wskRozpoznania(K.legacy(w.tekst)) +
       ((w.tagi || []).length ? '<div class="tagchips">' + w.tagi.map(function (t) { return '<a class="tagchip" href="#/refundacja?tagi=' + encodeURIComponent(t) + '">' + esc(t) + '</a>'; }).join('') + '</div>' : '') +
       '<div class="acts"><button class="btn btn-sm" data-act="wsk-open" data-nr="' + w.nr + '">Szczegóły i checklista</button>' +
       '<button class="btn btn-sm edit-only" data-act="edit-wsk" data-nr="' + w.nr + '">' + icn('edit') + 'Edytuj</button></div>' +
@@ -832,19 +832,9 @@ R.mdPlain = function (text) {
 };
 
 /* ---------- checklista kryteriów ---------- */
-R.checklist = function (text) {
-  var lines = String(text || '').split('\n').filter(function (l) { return l.trim(); });
-  return '<ul class="checklist">' + lines.map(function (line, i) {
-    var l = R.mdLine(line);
-    var lvl2 = l.type === 'li' ? l.lvl === 2 : /^\s{3,}/.test(line);
-    var t = l.text;
-    var plain = l.type === 'h' || (l.type === 'p' && /:$/.test(t.replace(/\*\*|==/g, '')));
-    if (plain) return '<li class="plain"><span>' + R.mdInline(t) + '</span></li>';
-    var m = t.match(/^(\d+\))\s+(.*)$/);   // „1)” zostaje poza treścią checkboxa
-    if (m) t = m[2];
-    return '<li class="' + (lvl2 ? 'lvl-2' : '') + '">' + (m ? '<span class="ck-no">' + m[1] + '</span>' : '') + '<input type="checkbox" id="ck' + i + '"><label for="ck' + i + '"><span>' + R.mdInline(t) + '</span></label></li>';
-  }).join('') + '</ul>';
-};
+R.checklist = function (text) { return K.render(text, { inline: R.mdInline }); };
+/** tekst wskazania jako zwykły markdown (bez pól checklisty): podpowiedzi, listy leków */
+R.wskMd = function (text) { return K.view(text, { inline: R.mdInline }); };
 
 /* ---------- szczegóły leku (szuflada) ---------- */
 /* dawkowanie substancji w szufladzie: te same odcinki co w pasku karty substancji, jeden pod drugim, z uwagą do dawkowania */
@@ -896,7 +886,7 @@ R.drugDetail = function (e) {
       h += '<div class="rf-block"><div class="head">' + R.levelBadge(r.poziom) + R.wskNo(n) + '<b>' + esc(w ? w.etykieta : '?') + '</b>' +
         (s ? '<span class="badge s-full">S</span>' : (si.typ !== 'none' ? '<span class="no-s">bez S</span>' : '')) +
         '<button class="btn btn-sm" style="margin-left:auto" data-act="wsk-open" data-kat="' + e.kat.id + '" data-g="' + e.g.id + '" data-nr="' + n + '">Checklista</button></div>' +
-        (w ? '<div class="txt">' + R.md(w.tekst) + '</div>' : '') + R.chplNote(w) + '</div>';
+        (w ? '<div class="txt">' + R.wskMd(w.tekst) + '</div>' : '') + R.chplNote(w) + '</div>';
     });
   });
   // zamienniki

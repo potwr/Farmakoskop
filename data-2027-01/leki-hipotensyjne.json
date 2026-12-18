@@ -3736,7 +3736,7 @@
         {
           "nr": 2,
           "etykieta": "Substytucja: przewlekły zespół wieńcowy lub HFrEF",
-          "tekst": "Leczenie substytucyjne przewlekłego zespołu wieńcowego (po przebytym zawale mięśnia sercowego lub rewaskularyzacji) lub przewlekłej niewydolności serca ze zmniejszoną czynnością skurczową lewej komory u dorosłych pacjentów odpowiednio kontrolowanych za pomocą ramiprylu i bisoprololu podawanych jednocześnie w tej samej dawce, jak w skojarzeniu, ale w postaci oddzielnych tabletek",
+          "tekst": "[ax >=1] Leczenie substytucyjne:\n  [x] przewlekłego zespołu wieńcowego (po przebytym zawale mięśnia sercowego lub rewaskularyzacji) lub\n  [x] przewlekłej niewydolności serca ze zmniejszoną czynnością skurczową lewej komory\n/u dorosłych pacjentów odpowiednio kontrolowanych za pomocą ramiprylu i bisoprololu podawanych jednocześnie w tej samej dawce, jak w skojarzeniu, ale w postaci oddzielnych tabletek/\n\n|którykolwiek zaznaczony|",
           "tagi": [
             "Choroba niedokrwienna serca",
             "Niewydolność serca"

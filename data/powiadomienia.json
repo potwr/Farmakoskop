@@ -1,6 +1,16 @@
 [
   {
     "typ": "Nowość",
+    "tytul": "Nowa wersja checklisty wskazań refundacyjnych",
+    "data": "2026-12-18T06:00:00+01:00",
+    "opis": "Usprawniono checklisty wskazań refundacyjnych. Dodano możliwość skopiowania spełnionych wskazań refundacyjnych do&nbsp;dokumentacji medycznej.",
+    "link": {
+      "href": "#/k/leki-przeciwcukrzycowe/glp-1-ra?wsk=1",
+      "tekst": "Zobacz przykład"
+    }
+  },
+  {
+    "typ": "Nowość",
     "tytul": "Wzór MDRD w kalkulatorze eGFR",
     "data": "2026-12-18T06:00:00+01:00",
     "opis": "Do&nbsp;kalkulatora eGFR dodano wzór MDRD.",

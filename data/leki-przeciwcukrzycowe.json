@@ -427,7 +427,7 @@
         {
           "nr": 2,
           "etykieta": "DM2 + metformina, HbA1c >7%",
-          "tekst": "W doustnej terapii, w skojarzeniu z metforminą: cukrzyca typu 2 u pacjentów u których zastosowanie metforminy w maksymalnie tolerowanej dawce w monoterapii nie pozwala osiągnąć dobrej kontroli glikemii, wartość HbA1c>7% (przez co najmniej 3 miesiące)",
+          "tekst": "/W doustnej terapii, w skojarzeniu z metforminą: cukrzyca typu 2 u pacjentów u których zastosowanie metforminy w maksymalnie tolerowanej dawce w monoterapii nie pozwala osiągnąć dobrej kontroli glikemii, wartość HbA1c>7% (przez co najmniej 3 miesiące)/\n\n[x] Cukrzyca typu 2\n[x] Metformina w maksymalnej tolerowanej dawce w monoterapii nie pozwala osiągnąć dobrej kontroli glikemii\n[x] HbA1c >7% przez ≥3 miesiące\n\n|ref. gdy wszystkie zaznaczone|",
           "tagi": [
             "Cukrzyca"
           ]
@@ -683,7 +683,7 @@
         {
           "nr": 1,
           "etykieta": "DM2, ≥2 leki, HbA1c ≥7,5%, BMI ≥30, b. duże ryzyko SN",
-          "tekst": "Cukrzyca typu 2 u pacjentów leczonych co najmniej dwoma lekami hipoglikemizującymi, z HbA1c ≥ 7,5%, z otyłością definiowaną jako BMI ≥30 kg/m2 oraz bardzo wysokim ryzykiem sercowo-naczyniowym rozumianym jako:\n1) potwierdzona choroba sercowo-naczyniowa, lub\n2) uszkodzenie innych narządów objawiające się poprzez:\n- białkomocz lub\n- przerost lewej komory lub\n- retinopatię, lub\n3) obecność 2 lub więcej głównych czynników ryzyka spośród wymienionych poniżej:\n- wiek ≥ 55 lat dla mężczyzn, ≥60 lat dla kobiet,\n- dyslipidemia,\n- nadciśnienie tętnicze,\n- palenie tytoniu",
+          "tekst": "Cukrzyca typu 2 u pacjentów leczonych:\n- co najmniej dwoma lekami hipoglikemizującymi,\n- z HbA1c ≥ 7,5%,\n- z otyłością definiowaną jako BMI ≥30 kg/m2 oraz\n- [ax >=1] bardzo wysokim ryzykiem sercowo-naczyniowym rozumianym jako:\n  [x] 1) potwierdzona choroba sercowo-naczyniowa, lub\n  [ax >=1] 2) uszkodzenie innych narządów objawiające się poprzez:\n    [x] białkomocz lub\n    [x] przerost lewej komory lub\n    [x] retinopatię, lub\n  [ax >=2] 3) obecność 2 lub więcej głównych czynników ryzyka spośród wymienionych poniżej:\n    [x] wiek ≥ 55 lat dla mężczyzn, ≥60 lat dla kobiet,\n    [x] dyslipidemia,\n    [x] nadciśnienie tętnicze,\n    [x] palenie tytoniu",
           "tagi": [
             "Cukrzyca",
             "Otyłość"
@@ -970,7 +970,7 @@
         {
           "nr": 1,
           "etykieta": "DM2, ≥1 lek, HbA1c ≥7%, b. duże ryzyko SN",
-          "tekst": "Cukrzyca typu 2, u pacjentów stosujących co najmniej jeden lek hipoglikemizujący, z HbA1c ≥7% oraz bardzo wysokim ryzykiem sercowo-naczyniowym rozumianym jako:\n1. potwierdzona choroba sercowo-naczyniowa, lub\n2. uszkodzenie innych narządów objawiające się poprzez:\n     białkomocz lub przerost lewej komory lub retinopatię, lub\n3. obecność 3 lub więcej głównych czynników ryzyka spośród wymienionych poniżej:\n- wiek ≥55 lat dla mężczyzn i ≥60 lat dla kobiet,\n- dyslipidemia,\n- nadciśnienie tętnicze,\n- palenie tytoniu,\n- otyłość",
+          "tekst": "Cukrzyca typu 2:\n- u pacjentów stosujących co najmniej jeden lek hipoglikemizujący,\n- z HbA1c ≥7% oraz\n- [ax >=1] bardzo wysokim ryzykiem sercowo-naczyniowym rozumianym jako:\n  [x] 1. potwierdzona choroba sercowo-naczyniowa, lub\n  [ax >=1] 2. uszkodzenie innych narządów objawiające się poprzez:\n    [x] białkomocz lub\n    [x] przerost lewej komory lub\n    [x] retinopatię, lub\n  [ax >=3] 3. obecność 3 lub więcej głównych czynników ryzyka spośród wymienionych poniżej:\n    [x] wiek ≥55 lat dla mężczyzn i ≥60 lat dla kobiet,\n    [x] dyslipidemia,\n    [x] nadciśnienie tętnicze,\n    [x] palenie tytoniu,\n    [x] otyłość",
           "tagi": [
             "Cukrzyca"
           ]
@@ -978,7 +978,7 @@
         {
           "nr": 2,
           "etykieta": "PChN eGFR <60 + albuminuria",
-          "tekst": "Przewlekła choroba nerek u dorosłych pacjentów z\n- eGFR <60 ml/min/1.73m2,\n- albuminurią lub białkomoczem oraz\n- leczonych terapią opartą na ACE-i/ARB nie krócej niż 4 tygodnie lub z przeciwskazaniami do tych terapii",
+          "tekst": "Przewlekła choroba nerek u dorosłych pacjentów z:\n- eGFR <60 ml/min/1.73m2,\n- albuminurią lub białkomoczem oraz\n- leczonych terapią opartą na ACE-i/ARB nie krócej niż 4 tygodnie lub z przeciwskazaniami do tych terapii",
           "tagi": [
             "Niewydolność nerek"
           ]
@@ -986,7 +986,7 @@
         {
           "nr": 3,
           "etykieta": "PChN eGFR 20–45 lub 45–90 + albuminuria",
-          "tekst": "Przewlekła choroba nerek u dorosłych pacjentów z:\n- eGFR w zakresie od ≥ 20 ml/min/1,73 m2 do < 45 ml/min/1,73 m2, stosujących leczenie oparte na ACEi/ARB co najmniej 4 tygodnie lub z przeciwwskazaniem do stosowania takiej terapii, lub\n- eGFR w zakresie od ≥ 45 ml/min/1,73 m2 do < 90 ml/min/1,73 m2 oraz albuminurią lub białkomoczem, stosujących leczenie oparte na ACEi/ARB co najmniej 4 tygodnie lub z przeciwwskazaniem do stosowania takiej terapii",
+          "tekst": "Przewlekła choroba nerek u dorosłych pacjentów z:\n(x) eGFR w zakresie od ≥ 20 ml/min/1,73 m2 do < 45 ml/min/1,73 m2,\n  [x] stosujących leczenie oparte na ACEi/ARB co najmniej 4 tygodnie lub z przeciwwskazaniem do stosowania takiej terapii, lub\n(x) eGFR w zakresie od ≥ 45 ml/min/1,73 m2 do < 90 ml/min/1,73 m2 oraz\n  [x] albuminurią lub białkomoczem,\n  [x] stosujących leczenie oparte na ACEi/ARB co najmniej 4 tygodnie lub z przeciwwskazaniem do stosowania takiej terapii",
           "tagi": [
             "Niewydolność nerek"
           ]
@@ -994,7 +994,7 @@
         {
           "nr": 4,
           "etykieta": "HF NYHA II–IV",
-          "tekst": "Przewlekła niewydolność serca u dorosłych pacjentów w pełnym zakresie LVEF oraz utrzymującymi się objawami choroby w klasie II-IV NYHA:\n- pomimo zastosowania terapii opartej na ACEi (lub ARB/ARNi) i lekach z grupy betaadrenolityków oraz jeśli wskazane antagonistach receptora mineralokortykoidów (z frakcją wyrzutową z LVEF ≤40%) lub\n- pomimo zastosowania terapii opartej na ACEi (lub ARB/ARNi) i lekach z grupy betaadrenolityków oraz jeśli wskazane diuretykach (z frakcją wyrzutową z LVEF>40%)",
+          "tekst": "/Przewlekła niewydolność serca u dorosłych pacjentów w pełnym zakresie LVEF oraz utrzymującymi się objawami choroby w klasie II-IV NYHA:\n- pomimo zastosowania terapii opartej na ACEi (lub ARB/ARNi) i lekach z grupy betaadrenolityków oraz jeśli wskazane antagonistach receptora mineralokortykoidów (z frakcją wyrzutową z LVEF ≤40%) lub\n- pomimo zastosowania terapii opartej na ACEi (lub ARB/ARNi) i lekach z grupy betaadrenolityków oraz jeśli wskazane diuretykach (z frakcją wyrzutową z LVEF>40%)/\n\n[x] NYHA II-IV\n[x] Przewlekła niewydolność serca\n  (x) LVEF ≤40% pomimo zastosowania terapii opartej na:\n    [x] ACEi (lub ARB/ARNi) i\n    [x] lekach z grupy betaadrenolityków\n    [x] oraz (jeśli wskazane) antagonistach receptora mineralokortykoidów\n  (x) LVEF >40% pomimo zastosowania terapii opartej na:\n    [x] ACEi (lub ARB/ARNi) i\n    [x] lekach z grupy betaadrenolityków\n    [x] oraz (jeśli wskazane) diuretykach\n\n|ref. gdy zaznaczone oba pola, wybrana jedna opcja LVEF i wszystkie jej podpunkty|",
           "tagi": [
             "Niewydolność serca"
           ]
@@ -1002,7 +1002,7 @@
         {
           "nr": 5,
           "etykieta": "DM2, ≥2 leki, HbA1c ≥7,5%, b. duże ryzyko SN",
-          "tekst": "Cukrzyca typu 2 u pacjentów leczonych co najmniej dwoma lekami hipoglikemizującymi, z HbA1c ≥ 7,5% oraz bardzo wysokim ryzykiem sercowo-naczyniowym rozumianym jako:\n1) potwierdzona choroba sercowo-naczyniowa, lub\n2) uszkodzenie innych narządów objawiające się poprzez: białkomocz lub przerost lewej komory lub retinopatię, lub\n3) obecność 3 lub więcej głównych czynników ryzyka spośród wymienionych poniżej:\n- wiek ≥ 55 lat dla mężczyzn, ≥60 lat dla kobiet,\n- dyslipidemia,\n- nadciśnienie tętnicze,\n- palenie tytoniu,\n- otyłość",
+          "tekst": "Cukrzyca typu 2:\n- u pacjentów stosujących co najmniej jeden lek hipoglikemizujący,\n- z HbA1c ≥7,5% oraz\n- [ax >=1] bardzo wysokim ryzykiem sercowo-naczyniowym rozumianym jako:\n  [x] 1. potwierdzona choroba sercowo-naczyniowa, lub\n  [ax >=1] 2. uszkodzenie innych narządów objawiające się poprzez:\n    [x] białkomocz lub\n    [x] przerost lewej komory lub\n    [x] retinopatię, lub\n  [ax >=3] 3. obecność 3 lub więcej głównych czynników ryzyka spośród wymienionych poniżej:\n    [x] wiek ≥55 lat dla mężczyzn i ≥60 lat dla kobiet,\n    [x] dyslipidemia,\n    [x] nadciśnienie tętnicze,\n    [x] palenie tytoniu,\n    [x] otyłość",
           "tagi": [
             "Cukrzyca"
           ]
@@ -1717,7 +1717,7 @@
         {
           "nr": 2,
           "etykieta": "DM2 + metformina, HbA1c >7%",
-          "tekst": "W doustnej terapii, w skojarzeniu z metforminą: cukrzyca typu 2 u pacjentów u których zastosowanie metforminy w maksymalnie tolerowanej dawce w monoterapii nie pozwala osiągnąć dobrej kontroli glikemii, wartość HbA1c>7% (przez co najmniej 3 miesiące)",
+          "tekst": "/W doustnej terapii, w skojarzeniu z metforminą: cukrzyca typu 2 u pacjentów u których zastosowanie metforminy w maksymalnie tolerowanej dawce w monoterapii nie pozwala osiągnąć dobrej kontroli glikemii, wartość HbA1c>7% (przez co najmniej 3 miesiące)/\n\n[x] Zastosowanie metforminy w maksymalnie tolerowanej dawce w monoterapii\n[x] HbA1c >7% przez ≥3 miesiące\n\n|ref. gdy oba zaznaczone|",
           "tagi": [
             "Cukrzyca"
           ]
@@ -1943,7 +1943,7 @@
         {
           "nr": 1,
           "etykieta": "DM2, ≥2 leki, HbA1c ≥7,5%, BMI ≥30, b. duże ryzyko SN",
-          "tekst": "Cukrzyca typu 2 u pacjentów leczonych co najmniej dwoma lekami hipoglikemizującymi, z HbA1c ≥ 7,5%, z otyłością definiowaną jako BMI ≥30 kg/m2 oraz bardzo wysokim ryzykiem sercowo-naczyniowym rozumianym jako:\n1) potwierdzona choroba sercowo-naczyniowa, lub\n2) uszkodzenie innych narządów objawiające się poprzez:\n- białkomocz lub\n- przerost lewej komory lub\n- retinopatię, lub\n3) obecność 2 lub więcej głównych czynników ryzyka spośród wymienionych poniżej:\n- wiek ≥ 55 lat dla mężczyzn, ≥60 lat dla kobiet,\n- dyslipidemia,\n- nadciśnienie tętnicze,\n- palenie tytoniu",
+          "tekst": "Cukrzyca typu 2 u pacjentów leczonych:\n- co najmniej dwoma lekami hipoglikemizującymi,\n- z HbA1c ≥ 7,5%,\n- z otyłością definiowaną jako BMI ≥30 kg/m2 oraz\n- [ax >=1] bardzo wysokim ryzykiem sercowo-naczyniowym rozumianym jako:\n  [x] 1) potwierdzona choroba sercowo-naczyniowa, lub\n  [ax >=1] 2) uszkodzenie innych narządów objawiające się poprzez:\n    [x] białkomocz lub\n    [x] przerost lewej komory lub\n    [x] retinopatię, lub\n  [ax >=2] 3) obecność 2 lub więcej głównych czynników ryzyka spośród wymienionych poniżej:\n    [x] wiek ≥ 55 lat dla mężczyzn, ≥60 lat dla kobiet,\n    [x] dyslipidemia,\n    [x] nadciśnienie tętnicze,\n    [x] palenie tytoniu",
           "tagi": [
             "Cukrzyca",
             "Otyłość"
