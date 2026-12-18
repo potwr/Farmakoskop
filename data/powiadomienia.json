@@ -1,6 +1,16 @@
 [
   {
     "typ": "Nowość",
+    "tytul": "SCORE2-Diabetes w kalkulatorze SCORE2",
+    "data": "2026-12-19T00:52:00+01:00",
+    "opis": "Do&nbsp;kalkulatora SCORE2 dodano SCORE2-Diabetes: 10-letnie ryzyko sercowo-naczyniowe u&nbsp;osób z&nbsp;cukrzycą typu&nbsp;2 w&nbsp;wieku 40–69 lat, dla populacji Polski (region wysokiego ryzyka), z&nbsp;symulacją interwencji, także HbA1c.",
+    "link": {
+      "href": "#/narzedzia?narzedzie=score2",
+      "tekst": "Otwórz kalkulator"
+    }
+  },
+  {
+    "typ": "Nowość",
     "tytul": "Kwestionariusze PHQ-9 i ACT oraz progi punktowe",
     "data": "2026-12-19T00:30:00+01:00",
     "opis": "Dodano kwestionariusze PHQ-9 (depresja) i&nbsp;ACT (astma) do&nbsp;wydruku dla pacjenta oraz ściągi z&nbsp;progami punktowymi do&nbsp;interpretacji wyniku.",
