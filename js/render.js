@@ -604,6 +604,7 @@ R.cheat = function (c, i, open) {
      { "typ": "lista", "elementy": [], "numerowana"? }
      { "typ": "tabela", "kolumny", "wiersze", … }  – jak tabela ściągi
      { "typ": "ramka", "tytul"?, "tekst", "kolor"?: "uwaga|info" }
+     { "typ": "linki", "tytul"?, "tekst"?, "linki": [{ "nazwa", "adres", "url", "qr"? (ścieżka do SVG) }] } – ramka info z odnośnikami i kodami QR
      { "typ": "dzienniczek", "dni", "okladka"?, "nowaStrona"? } – strona książeczki (A4 poziomo, dwie połówki) z tabelami pomiarów ciśnienia; "okladka": tytuł nad prawą połówką (o 2 wiersze mniej)
    Na wydruku tylko tytuł i treść (bez źródła i stopki). */
 R.matBlock = function (b) {
@@ -618,6 +619,12 @@ R.matBlock = function (b) {
     case 'ramka':
       return '<div class="mat-box' + (b.kolor === 'info' ? ' mat-box-info' : ' mat-box-uwaga') + '">' +
         (b.tytul ? '<div class="mat-box-t">' + t(b.tytul) + '</div>' : '') + '<div>' + t(b.tekst) + '</div></div>';
+    case 'linki':   // ramka informacyjna z odnośnikami i kodami QR (do druku)
+      return '<div class="mat-box mat-box-info mat-links">' + (b.tytul ? '<div class="mat-box-t">' + t(b.tytul) + '</div>' : '') +
+        (b.tekst ? '<div>' + t(b.tekst) + '</div>' : '') + '<div class="mat-links-row">' + (b.linki || []).map(function (l) {
+          return '<div class="mat-link">' + (l.qr ? '<img class="mat-qr" src="' + esc(l.qr) + '" alt="Kod QR: ' + esc(l.adres || l.nazwa) + '">' : '') +
+            '<div><div class="mat-link-n">' + t(l.nazwa) + '</div><div class="mat-link-u">' + esc(l.adres || l.url) + '</div></div></div>';
+        }).join('') + '</div></div>';
     case 'dzienniczek': return R.matDiary(b);
     default: return '';
   }
@@ -742,6 +749,11 @@ R.cheatTable = function (c) {
         var txt = v && typeof v === 'object' ? v.tekst : v, info = v && typeof v === 'object' ? v.info : '';
         var cls = v && typeof v === 'object' && v.kolor ? 'c-' + v.kolor : R.cheatClass(txt);
         var inner = R.mdInline(txt).replace(/\n/g, '<br>') + (info ? ' <span class="info-dot">ⓘ</span>' : '');
+        // { "lista": ["…", …], "uwaga"?: "…" } – komórka z listą punktowaną (wcięcie przy zawijaniu), pod nią mniejsza uwaga
+        if (v && typeof v === 'object' && v.lista) inner = '<ul class="cell-list">' + v.lista.map(function (x) { return '<li>' + R.mdInline(x) + '</li>'; }).join('') + '</ul>' +
+          (v.uwaga ? '<div class="cheat-note">' + R.mdInline(v.uwaga) + '</div>' : '');
+        // { "tekst": "…", "ikona": "img/….svg" } – piktogram pod tekstem komórki (np. nagłówek wiersza)
+        if (v && typeof v === 'object' && v.ikona) inner = inner + '<img class="cell-ico" src="' + esc(v.ikona) + '" alt="">';
         // { "dopisek": "…" } – mniejsza linijka pod wyróżnionym tekstem głównym
         var note = v && typeof v === 'object' ? v.dopisek : '';
         if (note) inner = '<div class="cheat-main">' + inner + '</div><div class="cheat-note">' + R.mdInline(note) + '</div>';

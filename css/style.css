@@ -1716,7 +1716,8 @@ textarea:focus, textarea:focus-visible, select:focus-visible,
 .kd-it-s { margin-top: 2px; text-wrap: pretty; }
 .kd-it-nz { margin-top: 2px; color: var(--muted); font-size: max(12px, .85em); text-wrap: pretty; }
 .kd-preg { display: inline-block; padding: 0 8px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--border); color: var(--muted); font-size: max(12px, .8em); font-weight: 600; white-space: nowrap; }
-.kd-sup { margin-left: 2px; font-size: .72em; font-weight: 700; color: var(--muted); }
+.kd-sup { margin-left: 2px; padding: 0 2px; font-size: .72em; font-weight: 700; color: var(--muted); cursor: help; border-radius: 3px; }
+.kd-sup:hover { color: var(--accent); background: var(--accent-soft); }
 .kd-fn { margin-top: 6px; font-size: max(13px, .92em); }
 .kd-fn summary { cursor: pointer; color: var(--accent); width: fit-content; }
 .kd-fn summary:hover { text-decoration: underline; }
@@ -1798,6 +1799,13 @@ textarea:focus, textarea:focus-visible, select:focus-visible,
 .mat-box-uwaga { background: var(--k-tak-bg); border-color: var(--k-tak); }
 .mat-box-info { background: var(--k-zal-bg); border-color: var(--k-zal); }
 .mat-box-t { font-weight: 700; margin-bottom: 2px; }
+.cell-list { margin: 0; padding-left: 1.05em; text-align: left; }
+.cell-list li { margin: 0; padding: 0; }
+.mat-links-row { display: flex; flex-wrap: wrap; gap: 8px 28px; margin-top: 6px; }
+.mat-link { display: flex; align-items: center; gap: 10px; }
+.mat-qr { width: 64px; height: 64px; flex: none; background: #fff; padding: 3px; border: 1px solid #bbb; }
+.mat-link-n { font-weight: 600; }
+.mat-link-u { font-size: .95em; }
 
 /* ---------- zmiana leczenia przeciwdepresyjnego (js/zamiana-depresja.js) ---------- */
 .zd { padding-top: 6px; max-width: 760px; }
@@ -1885,6 +1893,28 @@ textarea:focus, textarea:focus-visible, select:focus-visible,
   #print-root .table-wrap { overflow: visible; }
   #print-root .md-link { color: inherit; text-decoration: none; }
   #print-root .info-dot { display: none; }
+  /* tabela diety (NCEŻ): czarno-biała (znaczki ✓/✕ zamiast kolorów), zaokrąglona, dzieli się między strony z powtórzonym nagłówkiem */
+  #print-root .mat-table:has(.dieta) { break-inside: auto; }
+  #print-root .table-wrap:has(.dieta) { border: 1pt solid #444; border-radius: 9pt; overflow: hidden; }
+  #print-root .tbl.dieta { border-collapse: collapse; }
+  #print-root .tbl.dieta th, #print-root .tbl.dieta td { padding: 2.2pt 5pt; font-size: 8.6pt; line-height: 1.22; vertical-align: top; text-align: left; background: none; border: 0; border-top: .5pt solid #999; }
+  #print-root .tbl.dieta thead th { font-size: 10pt; background: #e8e8e8; border-top: 0; border-bottom: 1pt solid #444; padding: 3.5pt 5pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  #print-root .tbl.dieta tbody tr:first-child th, #print-root .tbl.dieta tbody tr:first-child td { border-top: 0; }
+  #print-root .tbl.dieta td + td, #print-root .tbl.dieta th + th, #print-root .tbl.dieta th + td { border-left: .5pt solid #999; }
+  #print-root .tbl.dieta td:nth-child(2), #print-root .tbl.dieta thead th:nth-child(2) { border-left: .5pt solid #999; }
+  #print-root .tbl.dieta td:nth-child(3) { border-left: 1pt solid #444; }
+  #print-root .tbl.dieta thead th:nth-child(3) { border-left: 1pt solid #444; }
+  #print-root .dieta .cheat-note { margin-top: 2pt; font-style: italic; }
+  #print-root .dieta .cell-ico { display: block; width: 18pt; height: 18pt; margin-top: 2pt; }
+  #print-root .dieta .cell-list { padding-left: 0; list-style: none; }
+  #print-root .dieta .cell-list li { position: relative; padding-left: 1.05em; }
+  #print-root .dieta .cell-list li::before { position: absolute; left: 0; font-weight: 700; }
+  #print-root .dieta td.c-zielony .cell-list li::before { content: "\2713"; }
+  #print-root .dieta td.c-czerwony .cell-list li::before { content: "\2715"; font-size: .9em; }
+  #print-root .mat-links-row { flex-wrap: nowrap; gap: 4pt 20pt; margin-top: 3pt; }
+  #print-root .mat-link { flex: 1 1 0; min-width: 0; }
+  #print-root .mat-qr { width: 17mm; height: 17mm; }
+  #print-root .mat-box.mat-links { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
 
 /* widok tylko do czytania: tekst wskazania z wcięciami (dymki, lista refundacji, podgląd) */

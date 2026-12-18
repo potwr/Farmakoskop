@@ -2023,6 +2023,446 @@
       ]
     }
   ],
+  "materialy": [
+    {
+      "id": "dieta-cukrzyca-typu-2",
+      "pliki": [
+        {
+          "plik": "materialy/dieta-cukrzyca-typu-2.pdf"
+        }
+      ],
+      "tytul": "Dieta w cukrzycy typu 2",
+      "tresc": [
+        {
+          "typ": "linki",
+          "tytul": "Zalecenia opracowało Narodowe Centrum Edukacji Żywieniowej",
+          "tekst": "Więcej informacji o zdrowym żywieniu oraz bezpłatną poradę dietetyka znajdziesz w internecie.",
+          "linki": [
+            {
+              "nazwa": "Narodowe Centrum Edukacji Żywieniowej",
+              "adres": "ncez.pzh.gov.pl",
+              "url": "https://ncez.pzh.gov.pl/",
+              "qr": "img/qr-ncez.svg"
+            },
+            {
+              "nazwa": "Centrum Dietetyczne Online – porozmawiaj z dietetykiem",
+              "adres": "cdo.pzh.gov.pl",
+              "url": "https://cdo.pzh.gov.pl/",
+              "qr": "img/qr-cdo.svg"
+            }
+          ]
+        },
+        {
+          "typ": "akapit",
+          "tekst": "Pamiętaj, że istotny jest całokształt Twojej diety, kompozycja poszczególnych posiłków i jakość wybranych produktów. Poniższa tabela zawiera przykładowe produkty, które powinny być podstawą Twojej diety, oraz te, które powinieneś ograniczyć do minimum."
+        },
+        {
+          "typ": "tabela",
+          "klasa": "dieta",
+          "kolumny": [
+            "Grupa produktów",
+            "✓ Zalecane",
+            "✕ Niezalecane"
+          ],
+          "szerokosci": [
+            "15%",
+            "42.5%",
+            "42.5%"
+          ],
+          "wiersze": [
+            [
+              {
+                "tekst": "Owoce",
+                "ikona": "img/dieta/owoce.svg"
+              },
+              {
+                "lista": [
+                  "wszystkie świeże i mrożone",
+                  "owoce suszone w umiarkowanych ilościach"
+                ],
+                "kolor": "zielony"
+              },
+              {
+                "lista": [
+                  "owoce kandyzowane, owoce w syropach"
+                ],
+                "kolor": "czerwony"
+              }
+            ],
+            [
+              {
+                "tekst": "Warzywa",
+                "ikona": "img/dieta/warzywa.svg"
+              },
+              {
+                "lista": [
+                  "wszystkie świeże i mrożone"
+                ],
+                "kolor": "zielony"
+              },
+              {
+                "lista": [
+                  "warzywa z dodatkiem tłustych sosów, zasmażek"
+                ],
+                "kolor": "czerwony"
+              }
+            ],
+            [
+              {
+                "tekst": "Produkty zbożowe",
+                "ikona": "img/dieta/zbozowe.svg"
+              },
+              {
+                "lista": [
+                  "mąki z pełnego przemiału",
+                  "pieczywo pełnoziarniste i graham",
+                  "płatki zbożowe naturalne: owsiane, jęczmienne, orkiszowe, żytnie",
+                  "otręby pszenne, żytnie, owsiane",
+                  "kasze: gryczana, jęczmienna pęczak, bulgur, komosa ryżowa",
+                  "ryż: brązowy, dziki, czerwony",
+                  "makaron pełnoziarnisty: pszenny, żytni, gryczany, orkiszowy"
+                ],
+                "kolor": "zielony"
+              },
+              {
+                "lista": [
+                  "mąka oczyszczona",
+                  "pieczywo cukiernicze, jasne pieczywo (tostowe, kajzerki, chleb zwykły, bułki maślane)",
+                  "płatki śniadaniowe z dodatkiem cukru (kukurydziane, czekoladowe, muesli, crunchy)",
+                  "drobne kasze: kuskus, manna, kukurydziana",
+                  "biały ryż",
+                  "jasne makarony: pszenne, ryżowe"
+                ],
+                "kolor": "czerwony"
+              }
+            ],
+            [
+              {
+                "tekst": "Ziemniaki",
+                "ikona": "img/dieta/ziemniaki.svg"
+              },
+              {
+                "lista": [
+                  "gotowane",
+                  "pieczone"
+                ],
+                "kolor": "zielony"
+              },
+              {
+                "lista": [
+                  "z dodatkiem tłustych sosów, zasmażki, śmietany, masła, np. puree",
+                  "smażone",
+                  "frytki, chipsy",
+                  "placki ziemniaczane smażone na tłuszczu"
+                ],
+                "kolor": "czerwony"
+              }
+            ],
+            [
+              {
+                "tekst": "Mleko i produkty mleczne",
+                "ikona": "img/dieta/mleko.svg"
+              },
+              {
+                "lista": [
+                  "mleko o obniżonej zawartości tłuszczu (do 2%)",
+                  "produkty mleczne: naturalne (bez dodatku cukru), fermentowane, o zawartości do 3% tłuszczu (np. jogurty, kefiry, maślanka, skyr, serki ziarniste, zsiadłe mleko)",
+                  "chude i półtłuste sery twarogowe",
+                  "mozzarella light",
+                  "serki kanapkowe (w umiarkowanych ilościach)"
+                ],
+                "kolor": "zielony"
+              },
+              {
+                "lista": [
+                  "pełnotłuste mleko",
+                  "mleko skondensowane",
+                  "śmietana, śmietanka do kawy",
+                  "jogurty owocowe z dodatkiem cukru, desery mleczne",
+                  "sery: pełnotłuste białe i żółte, topione, typu feta, pleśniowe typu brie, camembert, roquefort, pełnotłusta mozzarella, mascarpone"
+                ],
+                "kolor": "czerwony"
+              }
+            ],
+            [
+              {
+                "tekst": "Mięso i przetwory mięsne",
+                "ikona": "img/dieta/mieso.svg"
+              },
+              {
+                "lista": [
+                  "chude mięsa bez skóry: cielęcina, kurczak, indyk, królik",
+                  "w umiarkowanych ilościach chuda wołowina i wieprzowina (np. schab, polędwica)",
+                  "chude wędliny, najlepiej domowe: polędwica, szynka gotowana, wędliny drobiowe, pieczony schab, pieczona pierś indyka/kurczaka"
+                ],
+                "kolor": "zielony"
+              },
+              {
+                "lista": [
+                  "tłuste mięsa: wieprzowina, wołowina, baranina, gęś, kaczka",
+                  "tłuste wędliny (np. baleron, salami, salceson, boczek, mielonki)",
+                  "konserwy mięsne, wędliny podrobowe, pasztety, parówki, kabanosy, kiełbasy"
+                ],
+                "kolor": "czerwony"
+              }
+            ],
+            [
+              {
+                "tekst": "Ryby i przetwory rybne",
+                "ikona": "img/dieta/ryby.svg"
+              },
+              {
+                "lista": [
+                  "chude lub tłuste ryby morskie i słodkowodne (np. dorsz, sola, morszczuk, miruna, sandacz, leszcz, szczupak, okoń, makrela, łosoś, halibut, karp)",
+                  "w umiarkowanych ilościach: śledzie i inne ryby w olejach roślinnych, ryby wędzone"
+                ],
+                "kolor": "zielony"
+              },
+              {
+                "lista": [
+                  "konserwy rybne"
+                ],
+                "kolor": "czerwony"
+              }
+            ],
+            [
+              {
+                "tekst": "Jaja",
+                "ikona": "img/dieta/jaja.svg"
+              },
+              {
+                "lista": [
+                  "gotowane na miękko, na twardo, w koszulce, jajecznica i omlet smażone bez tłuszczu lub na niewielkiej ilości"
+                ],
+                "kolor": "zielony"
+              },
+              {
+                "lista": [
+                  "jaja smażone na dużej ilości tłuszczu (np. na maśle, boczku, smalcu, słoninie)",
+                  "jajka z majonezem"
+                ],
+                "kolor": "czerwony"
+              }
+            ],
+            [
+              {
+                "tekst": "Tłuszcze",
+                "ikona": "img/dieta/tluszcze.svg"
+              },
+              {
+                "lista": [
+                  "oliwa z oliwek, olej rzepakowy, lniany",
+                  "mieszanki masła z olejami roślinnymi niezawierające oleju palmowego w składzie",
+                  "margaryny miękkie"
+                ],
+                "kolor": "zielony"
+              },
+              {
+                "lista": [
+                  "masło i masło klarowane",
+                  "smalec, słonina, łój",
+                  "margaryny twarde (w kostce)",
+                  "oleje tropikalne: palmowy, kokosowy",
+                  "majonez"
+                ],
+                "kolor": "czerwony"
+              }
+            ],
+            [
+              {
+                "tekst": "Nasiona roślin strączkowych i ich przetwory",
+                "ikona": "img/dieta/straczkowe.svg"
+              },
+              {
+                "lista": [
+                  "wszystkie, np. soja, ciecierzyca, groch, soczewica, fasola, bób",
+                  "pasty z nasion roślin strączkowych",
+                  "mąka sojowa, napoje sojowe bez dodatku cukru, przetwory sojowe: tofu, tempeh",
+                  "makarony z nasion roślin strączkowych (np. z fasoli, grochu)"
+                ],
+                "kolor": "zielony"
+              },
+              {
+                "lista": [
+                  "niskiej jakości gotowe przetwory strączkowe (np. parówki sojowe, kotlety sojowe w panierce, pasztety sojowe, burgery wegetariańskie)"
+                ],
+                "kolor": "czerwony"
+              }
+            ],
+            [
+              {
+                "tekst": "Orzechy, pestki, nasiona",
+                "ikona": "img/dieta/orzechy.svg"
+              },
+              {
+                "lista": [
+                  "orzechy (np. włoskie, laskowe) oraz migdały",
+                  "pestki i nasiona (np. dyni, słonecznika)"
+                ],
+                "kolor": "zielony"
+              },
+              {
+                "lista": [
+                  "orzechy i pestki: solone, w czekoladzie, w karmelu, miodzie, posypkach, panierkach i chipsach"
+                ],
+                "kolor": "czerwony"
+              }
+            ],
+            [
+              {
+                "tekst": "Cukier i słodycze, słone przekąski",
+                "ikona": "img/dieta/slodycze.svg"
+              },
+              {
+                "lista": [
+                  "gorzka czekolada min. 70% kakao",
+                  "jogurt naturalny ze świeżymi owocami",
+                  "słodziki naturalne (np. ksylitol, stewia, erytrytol)",
+                  "przeciery owocowe, musy, sorbety, dżemy bez dodatku cukru w ograniczonych ilościach jako element posiłku",
+                  "kisiele i galaretki bez dodatku cukru",
+                  "domowe wypieki bez dodatku cukru"
+                ],
+                "kolor": "zielony"
+              },
+              {
+                "lista": [
+                  "cukier (np. biały, trzcinowy, brązowy, kokosowy)",
+                  "miód, syrop klonowy, daktylowy, z agawy",
+                  "słodycze o dużej zawartości cukru i tłuszczu (np. ciasta, ciastka, batony, czekolada mleczna i biała, chałwa, pączki, faworki, cukierki)",
+                  "dżemy wysokosłodzone",
+                  "słone przekąski (np. chipsy, słone paluszki, prażynki, krakersy, nachosy, chrupki)"
+                ],
+                "kolor": "czerwony"
+              }
+            ],
+            [
+              {
+                "tekst": "Napoje",
+                "ikona": "img/dieta/napoje.svg"
+              },
+              {
+                "lista": [
+                  "woda",
+                  "napoje bez dodatku cukru (np. kawa, kawa zbożowa, herbaty, napary ziołowe i owocowe, kompoty, kakao)",
+                  "soki warzywne i owocowe w ograniczonych ilościach jako element posiłku",
+                  "domowa, niesłodzona lemoniada"
+                ],
+                "kolor": "zielony"
+              },
+              {
+                "lista": [
+                  "napoje alkoholowe",
+                  "słodkie napoje gazowane i niegazowane",
+                  "napoje energetyzujące",
+                  "nektary, syropy owocowe wysokosłodzone",
+                  "czekolada do picia"
+                ],
+                "kolor": "czerwony"
+              }
+            ],
+            [
+              {
+                "tekst": "Przyprawy i sosy",
+                "ikona": "img/dieta/przyprawy.svg"
+              },
+              {
+                "lista": [
+                  "zioła świeże i suszone jednoskładnikowe (np. bazylia, oregano, zioła prowansalskie, kurkuma, cynamon, imbir)",
+                  "mieszanki przypraw bez dodatku soli",
+                  "domowe sosy sałatkowe na bazie niewielkiej ilości oleju lub jogurtu, ziół, cytryny"
+                ],
+                "kolor": "zielony"
+              },
+              {
+                "lista": [
+                  "sól (np. kuchenna, himalajska, morska) w nadmiarze",
+                  "mieszanki przypraw zawierające dużą ilość soli",
+                  "kostki rosołowe",
+                  "płynne przyprawy wzmacniające smak",
+                  "gotowe sosy"
+                ],
+                "kolor": "czerwony"
+              }
+            ],
+            [
+              {
+                "tekst": "Zupy",
+                "ikona": "img/dieta/zupy.svg"
+              },
+              {
+                "lista": [
+                  "na wywarach warzywnych lub chudych mięsnych",
+                  "zabielane mlekiem do 2% tłuszczu lub jogurtem"
+                ],
+                "kolor": "zielony"
+              },
+              {
+                "lista": [
+                  "na tłustych wywarach mięsnych",
+                  "z zasmażką, zabielane śmietaną",
+                  "typu instant"
+                ],
+                "kolor": "czerwony"
+              }
+            ],
+            [
+              {
+                "tekst": "Gotowe dania",
+                "ikona": "img/dieta/dania.svg"
+              },
+              {
+                "lista": [
+                  "mix mrożonych warzyw i owoców",
+                  "mieszanki kasz i nasion roślin strączkowych",
+                  "owsianki typu instant",
+                  "zupy kremy",
+                  "gotowe dania na patelnię z warzywami",
+                  "pasty i przeciery warzywne bez dodatku soli"
+                ],
+                "kolor": "zielony",
+                "uwaga": "Czytaj etykiety, porównuj skład i zwracaj uwagę na zawartość cukru dodanego, soli i tłuszczów."
+              },
+              {
+                "lista": [
+                  "typu fast food (np. zapiekanki, hot-dogi, hamburgery, kebab)",
+                  "mrożone pizze, zapiekanki",
+                  "wyroby garmażeryjne w panierkach, tłustych sosach, z mąk oczyszczonych",
+                  "dania instant (np. sosy, zupy)"
+                ],
+                "kolor": "czerwony"
+              }
+            ],
+            [
+              {
+                "tekst": "Obróbka technologiczna potraw",
+                "ikona": "img/dieta/obrobka.svg"
+              },
+              {
+                "lista": [
+                  "gotowanie w wodzie, na parze (produkty zbożowe, warzywa gotowane al dente)",
+                  "grillowanie (grill elektryczny, patelnie grillowe)",
+                  "pieczenie w folii, pergaminie, rękawie, naczyniu żaroodpornym",
+                  "smażenie bez dodatku tłuszczu",
+                  "duszenie bez obsmażania"
+                ],
+                "kolor": "zielony",
+                "uwaga": "Okazjonalnie możesz użyć niewielkiej ilości zalecanego tłuszczu roślinnego, np. oliwy z oliwek lub oleju rzepakowego."
+              },
+              {
+                "lista": [
+                  "smażenie na głębokim tłuszczu",
+                  "duszenie z wcześniejszym obsmażeniem",
+                  "pieczenie w dużej ilości tłuszczu",
+                  "panierowanie"
+                ],
+                "kolor": "czerwony"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ],
   "sciagi": [
     {
       "tytul": "Cele terapeutyczne HbA1c",
