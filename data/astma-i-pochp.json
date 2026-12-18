@@ -2239,6 +2239,187 @@
         }
       ],
       "zrodlo": "Interna Szczeklika; GINA 2026, grudzień 2026 r."
+    },
+    {
+      "tytul": "ACT – interpretacja wyniku",
+      "podtytul": "Test Kontroli Astmy (ACT™), zakres 5–25 pkt",
+      "kolumny": [
+        "Suma punktów",
+        "Kontrola astmy w ciągu ostatnich 4 tygodni"
+      ],
+      "kolumnyNaglowkowe": 1,
+      "wiersze": [
+        [
+          "25",
+          {
+            "tekst": "W pełni kontrolowana",
+            "kolor": "zielony"
+          }
+        ],
+        [
+          "20–24",
+          {
+            "tekst": "Dobrze kontrolowana, ale nie w pełni",
+            "kolor": "zolty"
+          }
+        ],
+        [
+          "<20",
+          {
+            "tekst": "Niewłaściwie kontrolowana",
+            "kolor": "czerwony"
+          }
+        ]
+      ],
+      "zrodlo": "Test Kontroli Astmy (ACT™), wersja polska, QualityMetric Incorporated, ©2002; materiał www.mojaastma.pl (PL/RESP/0005/13), grudzień 2026 r.",
+      "szukaj": [
+        "astma",
+        "astmy",
+        "kontrola astmy",
+        "act"
+      ]
+    }
+  ],
+  "materialy": [
+    {
+      "id": "act-astma",
+      "pliki": [
+        {
+          "plik": "materialy/act-astma.pdf"
+        }
+      ],
+      "tytul": "Test Kontroli Astmy (ACT™)",
+      "tresc": [
+        {
+          "typ": "akapit",
+          "tekst": "Test pomaga ocenić stopień kontroli astmy (dla osób w wieku 12 lat i starszych). Proszę zaznaczyć jedną odpowiedź w każdym z pięciu pytań, wpisać liczbę punktów w kratce po prawej stronie i zsumować wyniki. Uzyskany wynik proszę omówić z lekarzem."
+        },
+        {
+          "typ": "tabela",
+          "klasa": "act",
+          "kolumnyNaglowkowe": 0,
+          "kolumny": [
+            "1 pkt",
+            "2 pkt",
+            "3 pkt",
+            "4 pkt",
+            "5 pkt",
+            "Wynik"
+          ],
+          "szerokosci": [
+            "17%",
+            "17%",
+            "17%",
+            "17%",
+            "17%",
+            "15%"
+          ],
+          "wiersze": [
+            [
+              {
+                "tekst": "**1.** Jak często w ciągu ostatnich 4 tygodni astma powstrzymywała cię od wykonywania zwykłych czynności w pracy, w szkole/na uczelni lub w domu?",
+                "kolumny": 5
+              },
+              {
+                "tekst": "",
+                "wiersze": 2
+              }
+            ],
+            [
+              "Zawsze",
+              "Bardzo często",
+              "Czasami",
+              "Rzadko",
+              "Wcale"
+            ],
+            [
+              {
+                "tekst": "**2.** Jak często w ciągu ostatnich 4 tygodni miałeś duszności?",
+                "kolumny": 5
+              },
+              {
+                "tekst": "",
+                "wiersze": 2
+              }
+            ],
+            [
+              "Częściej niż raz dziennie",
+              "Raz dziennie",
+              "3 do 6 razy w tygodniu",
+              "Raz lub dwa w tygodniu",
+              "Wcale"
+            ],
+            [
+              {
+                "tekst": "**3.** Jak często w ciągu ostatnich 4 tygodni objawy astmy (świszczący oddech, kaszel, ucisk w klatce piersiowej, duszność) budziły Cię w nocy lub rano przed planowaną pobudką?",
+                "kolumny": 5
+              },
+              {
+                "tekst": "",
+                "wiersze": 2
+              }
+            ],
+            [
+              "4 noce w tygodniu lub częściej",
+              "2 do 3 nocy w tygodniu",
+              "Raz w tygodniu",
+              "Raz lub dwa razy",
+              "Wcale"
+            ],
+            [
+              {
+                "tekst": "**4.** Jak często w ciągu ostatnich 4 tygodni stosowałeś doraźnie szybko działający lek wziewny?",
+                "kolumny": 5
+              },
+              {
+                "tekst": "",
+                "wiersze": 2
+              }
+            ],
+            [
+              "3 razy dziennie lub częściej",
+              "1 lub 2 razy dziennie",
+              "2 lub 3 razy w tygodniu",
+              "Raz w tygodniu lub rzadziej",
+              "Wcale"
+            ],
+            [
+              {
+                "tekst": "**5.** Jak oceniasz u siebie stopień kontroli astmy w ciągu ostatnich 4 tygodni?",
+                "kolumny": 5
+              },
+              {
+                "tekst": "",
+                "wiersze": 2
+              }
+            ],
+            [
+              "W ogóle nie kontrolowana",
+              "Słabo kontrolowana",
+              "Umiarkowanie kontrolowana",
+              "Dobrze kontrolowana",
+              "W pełni kontrolowana"
+            ],
+            [
+              {
+                "tekst": "Suma punktów",
+                "kolumny": 5
+              },
+              ""
+            ]
+          ]
+        },
+        {
+          "typ": "akapit",
+          "tekst": "*Poland / Polish. ©2002, by QualityMetric Incorporated. Asthma Control Test™ is a trademark of QualityMetric Incorporated.*"
+        }
+      ],
+      "szukaj": [
+        "astma",
+        "astmy",
+        "kontrola astmy",
+        "act"
+      ]
     }
   ]
 }

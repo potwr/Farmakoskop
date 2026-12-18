@@ -622,8 +622,9 @@ DB.buildSearch = function () {
     });
     ((DB.kat[k.id] || {}).materialy || []).forEach(function (m, i) {
       if (!m.tytul) return;
-      idx.push({ type: 'Materiał', label: m.tytul, sub: k.nazwa, key: norm(m.tytul + ' material dla pacjenta wydruk'),
-        href: '#/k/' + k.id + '?tab=materialy&material=' + matKey(m, i), rank: 2 });
+      // "szukaj": jak w ściągach – hasła, po których materiał ma być znajdowany i stać na górze wyników
+      idx.push({ type: 'Materiał', label: m.tytul, sub: k.nazwa, key: norm([m.tytul, 'material dla pacjenta wydruk'].concat(m.szukaj || []).join(' ')),
+        hasla: (m.szukaj || []).map(norm), href: '#/k/' + k.id + '?tab=materialy&material=' + matKey(m, i), rank: 2 });
     });
     // narzędzie z odnośnikiem (ta sama karta w kilku kategoriach) – jeden wpis, przy kategorii-właścicielu
     ((DB.kat[k.id] || {}).narzedzia || []).forEach(function (t) {

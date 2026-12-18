@@ -1,6 +1,16 @@
 [
   {
     "typ": "Nowość",
+    "tytul": "Kwestionariusze PHQ-9 i ACT oraz progi punktowe",
+    "data": "2026-12-19T00:30:00+01:00",
+    "opis": "Dodano kwestionariusze PHQ-9 (depresja) i&nbsp;ACT (astma) do&nbsp;wydruku dla pacjenta oraz ściągi z&nbsp;progami punktowymi do&nbsp;interpretacji wyniku.",
+    "link": {
+      "href": "#/k/leki-przeciwdepresyjne?tab=materialy",
+      "tekst": "Zobacz materiał"
+    }
+  },
+  {
+    "typ": "Nowość",
     "tytul": "Nowe materiały dla pacjentów: dieta",
     "data": "2026-12-18T11:34:00+01:00",
     "opis": "Dodano materiały do&nbsp;wydruku z&nbsp;tabelą produktów zalecanych i&nbsp;niezalecanych (na&nbsp;podstawie zaleceń Narodowego Centrum Edukacji Żywieniowej): dieta w&nbsp;hiperlipidemii, niedokrwistości, cukrzycy typu&nbsp;2 i&nbsp;otyłości.",

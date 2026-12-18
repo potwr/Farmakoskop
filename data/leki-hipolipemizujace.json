@@ -2034,9 +2034,9 @@
   "narzedzia": [
     {
       "id": "score2",
-      "tytul": "SCORE2 / SCORE2-OP",
-      "opis": "10-letnie ryzyko sercowo-naczyniowe i jego zmiana po interwencjach",
-      "zrodlo": "Skala SCORE2/SCORE2-OP (karty ESC 2021 dla regionu wysokiego ryzyka), grudzień 2026 r."
+      "tytul": "SCORE2 / SCORE2-OP / SCORE2-Diabetes",
+      "opis": "10-letnie ryzyko sercowo-naczyniowe (także w cukrzycy typu 2) i jego zmiana po interwencjach",
+      "zrodlo": "Skala SCORE2/SCORE2-OP (karty ESC 2021 dla regionu wysokiego ryzyka) i SCORE2-Diabetes (Pennells i wsp., Eur Heart J 2023; wytyczne ESC 2023 dotyczące cukrzycy), grudzień 2026 r."
     }
   ]
 }

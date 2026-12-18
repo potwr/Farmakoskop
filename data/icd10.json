@@ -111,6 +111,26 @@
           "szukaj": "gardło migdałki"
         },
         {
+          "kod": "J10",
+          "nazwa": "Grypa, wirus zidentyfikowany",
+          "szukaj": "influenza"
+        },
+        {
+          "kod": "J10.1",
+          "nazwa": "Grypa z innymi objawami ze strony układu oddechowego, wirus zidentyfikowany",
+          "szukaj": "influenza"
+        },
+        {
+          "kod": "J11",
+          "nazwa": "Grypa, wirus niezidentyfikowany",
+          "szukaj": "influenza"
+        },
+        {
+          "kod": "J11.1",
+          "nazwa": "Grypa z innymi objawami ze strony układu oddechowego, wirus niezidentyfikowany",
+          "szukaj": "influenza"
+        },
+        {
           "kod": "J20.9",
           "nazwa": "Ostre zapalenie oskrzeli, nieokreślone"
         },
@@ -130,6 +150,21 @@
         {
           "kod": "R05",
           "nazwa": "Kaszel"
+        },
+        {
+          "kod": "U07.1",
+          "nazwa": "COVID-19, wirus zidentyfikowany",
+          "szukaj": "koronawirus sars-cov-2"
+        },
+        {
+          "kod": "U07.2",
+          "nazwa": "COVID-19, wirus niezidentyfikowany",
+          "szukaj": "koronawirus sars-cov-2 rozpoznanie kliniczne"
+        },
+        {
+          "kod": "U09.9",
+          "nazwa": "Stan po COVID-19, nieokreślony",
+          "szukaj": "long covid pocovidowy"
         }
       ]
     },
@@ -479,7 +514,7 @@
         {
           "kod": "Z25.1",
           "nazwa": "Szczepienie przeciwko grypie",
-          "szukaj": "influenza"
+          "szukaj": "grypa influenza"
         },
         {
           "kod": "Z25.8",
