@@ -2675,7 +2675,11 @@
             {
               "nazwa": "Aldan Combo",
               "producent": "polfarmex",
-              "dawki": [],
+              "dawki": [
+                "5+5 mg",
+                "10+5 mg",
+                "10+10 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "R",
@@ -2698,7 +2702,12 @@
             {
               "nazwa": "Amlessa",
               "producent": "krka",
-              "dawki": [],
+              "dawki": [
+                "4+5 mg",
+                "4+10 mg",
+                "8+5 mg",
+                "8+10 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "R",
@@ -2721,7 +2730,12 @@
             {
               "nazwa": "Co-Prestarium",
               "producent": "servier",
-              "dawki": [],
+              "dawki": [
+                "5+5 mg",
+                "5+10 mg",
+                "10+5 mg",
+                "10+10 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "R",
@@ -2744,7 +2758,12 @@
             {
               "nazwa": "Prestozek Combi",
               "producent": "adamed",
-              "dawki": [],
+              "dawki": [
+                "4+5 mg",
+                "4+10 mg",
+                "8+5 mg",
+                "8+10 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "R",
@@ -2777,7 +2796,12 @@
             {
               "nazwa": "Egiramlon",
               "producent": "proterapia",
-              "dawki": [],
+              "dawki": [
+                "5+5 mg",
+                "5+10 mg",
+                "10+5 mg",
+                "10+10 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "30%",
@@ -2800,7 +2824,12 @@
             {
               "nazwa": "Ramizek Combi",
               "producent": "adamed",
-              "dawki": [],
+              "dawki": [
+                "5+5 mg",
+                "5+10 mg",
+                "10+5 mg",
+                "10+10 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "30%",
@@ -2823,7 +2852,12 @@
             {
               "nazwa": "Rimal",
               "producent": "polpharma",
-              "dawki": [],
+              "dawki": [
+                "5+5 mg",
+                "5+10 mg",
+                "10+5 mg",
+                "10+10 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "30%",
@@ -2883,7 +2917,12 @@
             {
               "nazwa": "Candezek Combi",
               "producent": "adamed",
-              "dawki": [],
+              "dawki": [
+                "8+5 mg",
+                "8+10 mg",
+                "16+5 mg",
+                "16+10 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "30%",
@@ -2906,7 +2945,11 @@
             {
               "nazwa": "Caramlo",
               "producent": "zentiva",
-              "dawki": [],
+              "dawki": [
+                "8+5 mg",
+                "16+5 mg",
+                "16+10 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "30%",
@@ -2939,7 +2982,12 @@
             {
               "nazwa": "Alortia",
               "producent": "krka",
-              "dawki": [],
+              "dawki": [
+                "50+5 mg",
+                "50+10 mg",
+                "100+5 mg",
+                "100+10 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "30%",
@@ -2972,7 +3020,12 @@
             {
               "nazwa": "Telam",
               "producent": "polpharma",
-              "dawki": [],
+              "dawki": [
+                "40+5 mg",
+                "40+10 mg",
+                "80+5 mg",
+                "80+10 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "30%",
@@ -2996,7 +3049,12 @@
             {
               "nazwa": "Teldipin",
               "producent": "krka",
-              "dawki": [],
+              "dawki": [
+                "40+5 mg",
+                "40+10 mg",
+                "80+5 mg",
+                "80+10 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "30%",
@@ -3029,7 +3087,11 @@
             {
               "nazwa": "Avasart Plus",
               "producent": "polfarmex",
-              "dawki": [],
+              "dawki": [
+                "80+5 mg",
+                "160+5 mg",
+                "160+10 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "30%",
@@ -3052,7 +3114,11 @@
             {
               "nazwa": "Dipperam",
               "producent": "sandoz",
-              "dawki": [],
+              "dawki": [
+                "80+5 mg",
+                "160+5 mg",
+                "160+10 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "30%",
@@ -3112,7 +3178,11 @@
             {
               "nazwa": "Co-Prenessa",
               "producent": "krka",
-              "dawki": [],
+              "dawki": [
+                "2+0,625 mg",
+                "4+1,25 mg",
+                "8+2,5 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "R",
@@ -3135,7 +3205,11 @@
             {
               "nazwa": "Indix Combi",
               "producent": "teva",
-              "dawki": [],
+              "dawki": [
+                "2,5+0,625 mg",
+                "5+1,25 mg",
+                "10+2,5 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "R",
@@ -3159,7 +3233,9 @@
             {
               "nazwa": "Noliprel",
               "producent": "servier",
-              "dawki": [],
+              "dawki": [
+                "2,5+0,625 mg"
+              ],
               "refundacja": [],
               "senior": false,
               "cena": 48,
@@ -3171,7 +3247,9 @@
             {
               "nazwa": "Noliprel Forte",
               "producent": "servier",
-              "dawki": [],
+              "dawki": [
+                "5+1,25 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "R",
@@ -3191,7 +3269,9 @@
             {
               "nazwa": "Tertensif Kombi",
               "producent": "servier",
-              "dawki": [],
+              "dawki": [
+                "5+1,25 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "R",
@@ -3221,7 +3301,10 @@
             {
               "nazwa": "Ampril",
               "producent": "krka",
-              "dawki": [],
+              "dawki": [
+                "2,5+12,5 mg",
+                "5+25 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "R",
@@ -3244,7 +3327,10 @@
             {
               "nazwa": "Tritace 2,5/5 comb",
               "producent": "sanofi",
-              "dawki": [],
+              "dawki": [
+                "2,5+12,5 mg",
+                "5+25 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "R",
@@ -3304,7 +3390,12 @@
             {
               "nazwa": "Candepres HCT",
               "producent": "sandoz",
-              "dawki": [],
+              "dawki": [
+                "8+12,5 mg",
+                "16+12,5 mg",
+                "32+12,5 mg",
+                "32+25 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "30%",
@@ -3327,7 +3418,12 @@
             {
               "nazwa": "Carzap HCT",
               "producent": "zentiva",
-              "dawki": [],
+              "dawki": [
+                "8+12,5 mg",
+                "16+12,5 mg",
+                "32+12,5 mg",
+                "32+25 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "30%",
@@ -3350,7 +3446,12 @@
             {
               "nazwa": "Karbicombi",
               "producent": "krka",
-              "dawki": [],
+              "dawki": [
+                "8+12,5 mg",
+                "16+12,5 mg",
+                "32+12,5 mg",
+                "32+25 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "30%",
@@ -3383,7 +3484,11 @@
             {
               "nazwa": "Lorista",
               "producent": "krka",
-              "dawki": [],
+              "dawki": [
+                "50+12,5 mg",
+                "100+12,5 mg",
+                "100+25 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "30%",
@@ -3461,7 +3566,11 @@
             {
               "nazwa": "Polsart Plus",
               "producent": "polpharma",
-              "dawki": [],
+              "dawki": [
+                "40+12,5 mg",
+                "80+12,5 mg",
+                "80+25 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "30%",
@@ -3485,7 +3594,11 @@
             {
               "nazwa": "Telmix Plus",
               "producent": "biofarm",
-              "dawki": [],
+              "dawki": [
+                "40+12,5 mg",
+                "80+12,5 mg",
+                "80+25 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "30%",
@@ -3509,7 +3622,11 @@
             {
               "nazwa": "Telmizek HCT",
               "producent": "adamed",
-              "dawki": [],
+              "dawki": [
+                "40+12,5 mg",
+                "80+12,5 mg",
+                "80+25 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "30%",
@@ -3533,7 +3650,11 @@
             {
               "nazwa": "Tezeo HCT",
               "producent": "zentiva",
-              "dawki": [],
+              "dawki": [
+                "40+12,5 mg",
+                "80+12,5 mg",
+                "80+25 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "30%",
@@ -3566,7 +3687,13 @@
             {
               "nazwa": "Co-Dipper",
               "producent": "sandoz",
-              "dawki": [],
+              "dawki": [
+                "80+12,5 mg",
+                "160+12,5 mg",
+                "160+25 mg",
+                "320+12,5 mg",
+                "320+25 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "30%",
@@ -3589,7 +3716,13 @@
             {
               "nazwa": "Co-Valsacor",
               "producent": "krka",
-              "dawki": [],
+              "dawki": [
+                "80+12,5 mg",
+                "160+12,5 mg",
+                "160+25 mg",
+                "320+12,5 mg",
+                "320+25 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "30%",
@@ -3612,7 +3745,9 @@
             {
               "nazwa": "Tensart HCT",
               "producent": "egis",
-              "dawki": [],
+              "dawki": [
+                "160+12,5 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "30%",
@@ -3632,7 +3767,11 @@
             {
               "nazwa": "Vanatex HCT",
               "producent": "polpharma",
-              "dawki": [],
+              "dawki": [
+                "80+12,5 mg",
+                "160+12,5 mg",
+                "160+25 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "30%",
@@ -3665,7 +3804,9 @@
             {
               "nazwa": "Ylpio",
               "producent": "pro-med-cs",
-              "dawki": [],
+              "dawki": [
+                "80+2,5 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "30%",
@@ -3695,7 +3836,10 @@
             {
               "nazwa": "Vabinxo",
               "producent": "krka",
-              "dawki": [],
+              "dawki": [
+                "80+1,5 mg",
+                "160+1,5 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "30%",
@@ -3755,7 +3899,9 @@
             {
               "nazwa": "Bympero",
               "producent": "krka",
-              "dawki": [],
+              "dawki": [
+                "5+5 mg"
+              ],
               "refundacja": [],
               "senior": false,
               "cena": {
@@ -3771,7 +3917,12 @@
             {
               "nazwa": "Prestilol",
               "producent": "servier",
-              "dawki": [],
+              "dawki": [
+                "5+5 mg",
+                "5+10 mg",
+                "10+5 mg",
+                "10+10 mg"
+              ],
               "refundacja": [],
               "senior": false,
               "cena": {
@@ -3797,7 +3948,11 @@
             {
               "nazwa": "ACEBIS",
               "producent": "bausch",
-              "dawki": [],
+              "dawki": [
+                "2,5+5 mg",
+                "5+5 mg",
+                "5+10 mg"
+              ],
               "refundacja": [],
               "senior": false,
               "cena": {
@@ -3813,7 +3968,10 @@
             {
               "nazwa": "Ladinorm",
               "producent": "egis",
-              "dawki": [],
+              "dawki": [
+                "5+5 mg",
+                "5+10 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "30%",
@@ -3836,7 +3994,13 @@
             {
               "nazwa": "Piramil Biso",
               "producent": "sandoz",
-              "dawki": [],
+              "dawki": [
+                "1,25+2,5 mg",
+                "2,5+2,5 mg",
+                "2,5+5 mg",
+                "5+5 mg",
+                "5+10 mg"
+              ],
               "refundacja": [],
               "senior": false,
               "cena": {
@@ -3852,7 +4016,14 @@
             {
               "nazwa": "Ramizek Plus",
               "producent": "adamed",
-              "dawki": [],
+              "dawki": [
+                "1,25+2,5 mg",
+                "2,5+2,5 mg",
+                "2,5+5 mg",
+                "5+5 mg",
+                "5+10 mg",
+                "10+10 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "30%",
@@ -3896,7 +4067,10 @@
             {
               "nazwa": "Nebilet HCT",
               "producent": "menarini",
-              "dawki": [],
+              "dawki": [
+                "5+12,5 mg",
+                "5+25 mg"
+              ],
               "refundacja": [],
               "senior": false,
               "cena": 36,
@@ -3927,7 +4101,12 @@
             {
               "nazwa": "Concoram",
               "producent": "merck",
-              "dawki": [],
+              "dawki": [
+                "5+5 mg",
+                "5+10 mg",
+                "10+5 mg",
+                "10+10 mg"
+              ],
               "refundacja": [],
               "senior": false,
               "cena": {
@@ -3943,7 +4122,12 @@
             {
               "nazwa": "Sobycombi",
               "producent": "krka",
-              "dawki": [],
+              "dawki": [
+                "5+5 mg",
+                "5+10 mg",
+                "10+5 mg",
+                "10+10 mg"
+              ],
               "refundacja": [],
               "senior": false,
               "cena": {
@@ -3996,7 +4180,12 @@
             {
               "nazwa": "Co-Amlessa",
               "producent": "krka",
-              "dawki": [],
+              "dawki": [
+                "4+1,25+5 mg",
+                "4+1,25+10 mg",
+                "8+2,5+5 mg",
+                "8+2,5+10 mg"
+              ],
               "refundacja": [],
               "senior": false,
               "cena": {
@@ -4011,7 +4200,12 @@
             {
               "nazwa": "POLTRIQ",
               "producent": "polpharma",
-              "dawki": [],
+              "dawki": [
+                "5+1,25+5 mg",
+                "5+1,25+10 mg",
+                "10+2,5+5 mg",
+                "10+2,5+10 mg"
+              ],
               "refundacja": [],
               "senior": false,
               "cena": {
@@ -4026,7 +4220,12 @@
             {
               "nazwa": "Triplixam",
               "producent": "servier",
-              "dawki": [],
+              "dawki": [
+                "5+1,25+5 mg",
+                "5+1,25+10 mg",
+                "10+2,5+5 mg",
+                "10+2,5+10 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "30%",
@@ -4048,7 +4247,12 @@
             {
               "nazwa": "IPAM",
               "producent": "teva",
-              "dawki": [],
+              "dawki": [
+                "5+1,25+5 mg",
+                "5+1,25+10 mg",
+                "10+2,5+5 mg",
+                "10+2,5+10 mg"
+              ],
               "refundacja": [],
               "senior": false,
               "cena": {
@@ -4074,7 +4278,11 @@
             {
               "nazwa": "Sumilar HCT",
               "producent": "sandoz",
-              "dawki": [],
+              "dawki": [
+                "5+12,5+5 mg",
+                "10+25+5 mg",
+                "10+25+10 mg"
+              ],
               "refundacja": [],
               "senior": false,
               "cena": {
@@ -4101,7 +4309,12 @@
             {
               "nazwa": "Tolutris",
               "producent": "krka",
-              "dawki": [],
+              "dawki": [
+                "40+12,5+5 mg",
+                "80+12,5+5 mg",
+                "80+12,5+10 mg",
+                "80+25+10 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "30%",
@@ -4136,7 +4349,11 @@
             {
               "nazwa": "Dipperam HCT",
               "producent": "sandoz",
-              "dawki": [],
+              "dawki": [
+                "160+12,5+5 mg",
+                "160+12,5+10 mg",
+                "160+25+10 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "30%",
@@ -4160,7 +4377,12 @@
             {
               "nazwa": "Valtricom",
               "producent": "krka",
-              "dawki": [],
+              "dawki": [
+                "160+12,5+5 mg",
+                "160+12,5+10 mg",
+                "160+25+10 mg",
+                "320+25+10 mg"
+              ],
               "refundacja": [
                 {
                   "poziom": "30%",
