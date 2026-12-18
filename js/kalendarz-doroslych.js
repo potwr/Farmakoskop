@@ -84,7 +84,14 @@
   /* spójnik/przyimek jednoliterowy nie może zostać na końcu wiersza */
   function nb(s) { return s.replace(/(^|[\s>(])([aiouwzAIOUWZ]) /g, '$1$2&nbsp;'); }
   function esc(s) { return R.esc ? R.esc(s) : String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  function sup(n) { return n ? '<sup class="kd-sup">' + n + '</sup>' : ''; }
+  /* numer przypisu z dymkiem: tytuł + treść przypisu (dymek obsługuje App.showTip przez data-tip) */
+  function sup(n) {
+    if (!n) return '';
+    var f = FN[n];
+    var tip = '<div class="cheat-tip"><div class="md-h">' + esc(f.t) + '</div>' +
+      (f.text ? '<p>' + nb(esc(f.text)) + '</p>' : '<ul>' + f.items.map(function (i) { return '<li>' + nb(esc(i)) + '</li>'; }).join('') + '</ul>') + '</div>';
+    return '<sup class="kd-sup" data-tip="' + esc(tip) + '">' + n + '</sup>';
+  }
 
   function ageOf(years) { return years < 19 ? -1 : years <= 26 ? 0 : years <= 49 ? 1 : years <= 59 ? 2 : years <= 64 ? 3 : 4; }
 
