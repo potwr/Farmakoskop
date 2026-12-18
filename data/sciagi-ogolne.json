@@ -149,9 +149,9 @@
   "narzedzia": [
     {
       "id": "egfr",
-      "tytul": "Kalkulator eGFR (CKD-EPI, Cockcroft-Gault)",
+      "tytul": "Kalkulator eGFR (CKD-EPI, MDRD, Cockroft-Gault)",
       "opis": "Szacowanie przesączania kłębuszkowego i kategoria G",
-      "zrodlo": "Inker i wsp., CKD-EPI 2021 (N Engl J Med); Cockcroft i Gault, 1976 (Nephron); klasyfikacja G wg KDIGO 2024, grudzień 2026 r."
+      "zrodlo": "Inker i wsp., CKD-EPI 2021 (N Engl J Med); Cockroft i Gault, 1976 (Nephron); klasyfikacja G wg KDIGO 2024, grudzień 2026 r."
     }
   ]
 }

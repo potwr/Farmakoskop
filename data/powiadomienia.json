@@ -1,5 +1,15 @@
 [
   {
+    "typ": "Nowość",
+    "tytul": "Wzór MDRD w kalkulatorze eGFR",
+    "data": "2026-12-18T06:00:00+01:00",
+    "opis": "Do&nbsp;kalkulatora eGFR dodano wzór MDRD.",
+    "link": {
+      "href": "#/narzedzia?narzedzie=egfr",
+      "tekst": "Otwórz kalkulator"
+    }
+  },
+  {
     "typ": "Aktualizacja danych",
     "tytul": "Baza zaktualizowana do listy refundacyjnej od 1 stycznia 2027 r.",
     "data": "2027-01-01T00:00:00+01:00",

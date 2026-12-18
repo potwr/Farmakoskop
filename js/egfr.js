@@ -1,5 +1,5 @@
 /* =========================================================
-   egfr.js – Kalkulator eGFR (CKD-EPI 2021, Cockcroft-Gault) – narzędzie w sekcji „Inne”
+   egfr.js – Kalkulator eGFR (CKD-EPI 2021, MDRD, Cockroft-Gault) – narzędzie w sekcji „Inne”
    Dane: wpis w data/sciagi-ogolne.json ("narzedzia"); wzory liczone w przeglądarce.
    Układ i pola formularza współdzielą klasy .sc2-* ze SCORE2; wynik ma własne klasy .eg-*.
    ========================================================= */
@@ -7,7 +7,7 @@
 (function () {
   /* dane pacjenta trzymamy tylko w pamięci strony: po odświeżeniu nie wracają, a „Wyczyść formularz” czyści je od razu */
   var STATE = {}, TOUCH = {};
-  var DEF = { sex: '', age: '', cr: '', wt: '' };
+  var DEF = { sex: '', race: 'N', age: '', cr: '', wt: '' };
 
   /* kategorie G wg KDIGO (eGFR w ml/min/1,73 m²) */
   var CATS = [
@@ -32,8 +32,12 @@
     var k = sex === 'K' ? 0.7 : 0.9, a = sex === 'K' ? -0.241 : -0.302, r = cr / k;
     return 142 * Math.pow(Math.min(r, 1), a) * Math.pow(Math.max(r, 1), -1.200) * Math.pow(0.9938, age) * (sex === 'K' ? 1.012 : 1);
   }
-  /* Cockcroft-Gault, masa w kg, kreatynina w mg/dl, wynik w ml/min (bez normalizacji do 1,73 m²) */
-  function cockcroftGault(sex, age, cr, wt) {
+  /* MDRD (4-zmienne, 175), kreatynina w mg/dl, wynik w ml/min/1,73 m² */
+  function mdrd(sex, age, cr, black) {
+    return 175 * Math.pow(cr, -1.154) * Math.pow(age, -0.203) * (sex === 'K' ? 0.742 : 1) * (black ? 1.212 : 1);
+  }
+  /* Cockroft-Gault, masa w kg, kreatynina w mg/dl, wynik w ml/min (bez normalizacji do 1,73 m²) */
+  function cockroftGault(sex, age, cr, wt) {
     return (140 - age) * wt / (72 * cr) * (sex === 'K' ? 0.85 : 1);
   }
 
@@ -52,6 +56,7 @@
     if (age === null) out.missing.push('wiek');
     if (cr === null) out.missing.push('kreatynina');
     out.age = age; out.cr = cr; out.wt = wt;
+    out.black = st.race === 'T';
     out.ok = !!st.sex && age !== null && cr !== null;
     return out;
   }
@@ -76,12 +81,13 @@
       $res.html('<div class="sc2-empty">' + nb('Do odczytu brakuje: ' + p.missing.join(', ') + '.') + '</div>');
       return;
     }
-    var h = row('CKD-EPI 2021', ckdEpi(p.sex, p.age, p.cr), 'ml/min/1,73 m²');
+    var h = row('CKD-EPI 2021', ckdEpi(p.sex, p.age, p.cr), 'ml/min/1,73 m²') +
+      row('MDRD', mdrd(p.sex, p.age, p.cr, p.black), 'ml/min/1,73 m²');
     if (p.wt !== null) {
-      h += row('Cockcroft-Gault', cockcroftGault(p.sex, p.age, p.cr, p.wt), 'ml/min') +
-        '<div class="sc2-note">' + nb('Wzór Cockcrofta-Gaulta daje klirens w ml/min, bez normalizacji do 1,73 m²; liczony z aktualnej masy ciała. Kategorię G przypisano wg tych samych progów.') + '</div>';
+      h += row('Cockroft-Gault', cockroftGault(p.sex, p.age, p.cr, p.wt), 'ml/min') +
+        '<div class="sc2-note">' + nb('Wzór Cockrofta-Gaulta daje klirens w ml/min, bez normalizacji do 1,73 m²; liczony z aktualnej masy ciała. Kategorię G przypisano wg tych samych progów.') + '</div>';
     } else if (st.wt === '') {
-      h += '<div class="eg-hint">' + nb('Podaj masę ciała, aby obliczyć eGFR ze wzoru Cockcrofta-Gaulta.') + '</div>';
+      h += '<div class="eg-hint">' + nb('Podaj masę ciała, aby obliczyć eGFR ze wzoru Cockrofta-Gaulta.') + '</div>';
     }
     $res.html(h);
   }
@@ -104,9 +110,10 @@
     return '<div class="eg" data-tool="egfr"><div class="sc2-grid"><div class="sc2-col">' +
       '<section class="sc2-form" aria-label="Dane pacjenta"><div class="sc2-head"><h3 class="sc2-h">Dane pacjenta</h3><button type="button" class="btn btn-sm eg-clear">Wyczyść formularz</button></div>' +
         field('Płeć', seg('sex', [['K', 'Kobieta'], ['M', 'Mężczyzna']]), 'sex', true) +
+        field('Rasa czarna<br><small>(MDRD)</small>', seg('race', [['N', 'Nie'], ['T', 'Tak']]), 'race', true) +
         field('Wiek', numIn('age', 'lat', '18–120', ' maxlength="3"'), 'age') +
         field('Stężenie kreatyniny', numIn('cr', 'mg/dl', 'np. 1,0', ' maxlength="5"'), 'cr') +
-        field('Masa ciała <small>(do wzoru Cockcrofta-Gaulta)</small>', numIn('wt', 'kg', 'opcjonalnie', ' maxlength="5"'), 'wt') +
+        field('Masa ciała<br><small>(Cockroft-Gault)</small>', numIn('wt', 'kg', 'opcjonalnie', ' maxlength="5"'), 'wt') +
       '</section></div>' +
       '<div class="sc2-col"><section class="sc2-res" aria-label="Wynik"><div class="eg-result" aria-live="polite"></div></section></div></div>' +
       '<p class="sc2-foot">' + nb('Wzory dla osób dorosłych. Wynik jest oszacowaniem i nie zastępuje oceny klinicznej.') + '</p></div>';
@@ -119,11 +126,13 @@
     function restore() {
       var st = readState();
       $root.find('[name="sex"]').prop('checked', false).filter('[value="' + st.sex + '"]').prop('checked', true);
+      $root.find('[name="race"]').prop('checked', false).filter('[value="' + st.race + '"]').prop('checked', true);
       ['age', 'cr', 'wt'].forEach(function (n) { $root.find('[name="' + n + '"]').val(st[n]); });
     }
     function save() {
       var st = {};
       st.sex = $root.find('[name="sex"]:checked').val() || '';
+      st.race = $root.find('[name="race"]:checked').val() || 'N';
       ['age', 'cr', 'wt'].forEach(function (n) { st[n] = $.trim($root.find('[name="' + n + '"]').val()); });
       STATE = st;
     }
@@ -147,5 +156,5 @@
     restore(); update($root);
   }
 
-  R.tools.egfr = { render: render, bind: bind, ckdEpi: ckdEpi, cockcroftGault: cockcroftGault, catOf: catOf };
+  R.tools.egfr = { render: render, bind: bind, ckdEpi: ckdEpi, mdrd: mdrd, cockroftGault: cockroftGault, catOf: catOf };
 })();
