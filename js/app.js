@@ -733,13 +733,17 @@ App.homeHints = function (on) {
   clearInterval(App._hintT);
   var $in = $('#home-search');
   if (!on || !$in.length || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  var base = $in.attr('placeholder'), ex = ['amlodypina', 'I50', 'AF', 'Co-Prestarium', 'nerki ramipryl'], i = -1;
+  var base = $in.attr('placeholder'), last = -1,
+    ex = ['amlodypina', 'I50', 'PChN', 'Co-Prestarium', 'metformina', 'N39', 'Adamed', 'eGFR', 'SCORE2', 'Eliquis', 'cukrzyca', 'kaszel', 'prednizolon', 'atorwastatyna'];
+  // losowo, bez powtórzenia z rzędu; opis domyślny też w puli (3 z 17 miejsc)
   App._hintT = setInterval(function () {
     var el = document.getElementById('home-search');
     if (!el || el.value || document.hidden) return;
-    i = (i + 1) % (ex.length + 1);
-    el.placeholder = i === ex.length ? base : 'np. ' + ex[i];
-  }, 3500);
+    var i;
+    do { i = Math.floor(Math.random() * (ex.length + 3)); } while (i === last);
+    last = i;
+    el.placeholder = i >= ex.length ? base : 'np. ' + ex[i];
+  }, 2500);
 };
 App.copyIcd = function (kod, el) {
   App.copyText(kod).then(function () { App.copied(el); App.toast('Skopiowano kod ' + kod); },
