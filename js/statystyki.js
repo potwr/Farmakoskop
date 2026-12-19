@@ -9,7 +9,7 @@
 window.Statystyki = (function () {
   // kod konta: https://KOD.goatcounter.com; pusty = statystyki wyłączone
   var KOD = 'farmakoskop';
-  var WIDOKI = ['k', 'refundacja', 'polaczenia', 'icd', 'sciagi', 'narzedzia', 'materialy',
+  var WIDOKI = ['k', 'refundacja', 'polaczenia', 'wyroby', 'icd', 'sciagi', 'narzedzia', 'materialy',
     'regulamin', 'prywatnosc', 'konflikt-interesow', 'producenci', 'producent'];
   // tylko te parametry trafiają do statystyk (np. q, s, lek, kod – nie)
   var PARAMETRY = ['tab', 'narzedzie', 'sciaga', 'material'];

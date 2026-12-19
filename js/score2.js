@@ -399,9 +399,9 @@
     });
     $root.on('click', '.sc2-clear', function () { STATE = {}; TOUCH = {}; restore(); update($root); $root.find('[name="age"]').trigger('focus'); });
     $root.on('click', '.sc2-val', function () {
-      var txt = $root.data('copy') || '';
+      var txt = $root.data('copy') || '', btn = this;
       if (!txt) return;
-      App.copyText(txt).then(function () { App.toast('Skopiowano wynik'); }, function () { App.toast('Nie udało się skopiować – zaznacz tekst ręcznie'); });
+      App.copyText(txt).then(function () { App.copied(btn); App.toast('Skopiowano wynik'); }, function () { App.toast('Nie udało się skopiować – zaznacz tekst ręcznie'); });
     });
     if (D) { restore(); update($root); return; }
     $root.find('.sc2-result').html('<div class="sc2-empty">Wczytywanie tabeli…</div>');

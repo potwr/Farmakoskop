@@ -8,6 +8,7 @@ var DB = {
   producenci: [],     // data/producenci.json
   ustawienia: {},     // data/ustawienia.json
   icd: { grupy: [] }, // data/icd10.json – ściąga kodów ICD-10
+  wyroby: { grupy: [], wyroby: [] }, // data/wyroby-medyczne.json – wykaz wyrobów medycznych na zlecenie
   ogolne: { sciagi: [], narzedzia: [] }, // data/sciagi-ogolne.json – ściągi i narzędzia niezwiązane z kategorią leków
   kat: {},            // id kategorii -> zawartość pliku kategorii
   original: {},       // plik -> tekst JSON z dysku (do wykrywania zmian)
@@ -69,7 +70,8 @@ var PLURALS = {
   narzedzie: ['narzędzie', 'narzędzia', 'narzędzi'],
   kategoria: ['kategoria', 'kategorie', 'kategorii'],
   sekcja: ['sekcja', 'sekcje', 'sekcji'],
-  skladnik: ['składnik', 'składniki', 'składników']
+  skladnik: ['składnik', 'składniki', 'składników'],
+  pozycja: ['pozycja', 'pozycje', 'pozycji']
 };
 function plural(n, word) {
   var f = PLURALS[word] || [word, word, word];
@@ -164,6 +166,11 @@ DB.loadFiles = function () {
     DB.fetchText('icd10.json').then(function (d) { DB.icd = d; icdReq.resolve(); },
       function (err) { console.warn('Ściąga ICD-10 niewczytana', err); icdReq.resolve(); });
     reqs.push(icdReq.promise());
+    // wykaz wyrobów medycznych – też opcjonalny
+    var wyReq = $.Deferred();
+    DB.fetchText('wyroby-medyczne.json').then(function (d) { DB.wyroby = d; wyReq.resolve(); },
+      function (err) { console.warn('Wykaz wyrobów medycznych niewczytany', err); wyReq.resolve(); });
+    reqs.push(wyReq.promise());
     // ściągi ogólne (bez kategorii) – też opcjonalne
     var ogReq = $.Deferred();
     DB.fetchText('sciagi-ogolne.json').then(function (d) { DB.ogolne = d; ogReq.resolve(); },
@@ -652,7 +659,93 @@ DB.buildSearch = function () {
         href: '#/icd?kod=' + encodeURIComponent(c.kod) + '&nazwa=' + encodeURIComponent(c.nazwa), icd: c.kod, rank: 3 });
     });
   });
+  // wyroby medyczne: po nazwie i kodzie (z kropkami i bez)
+  var wg = {};
+  ((DB.wyroby || {}).grupy || []).forEach(function (g) { wg[g.id] = g; });
+  ((DB.wyroby || {}).wyroby || []).forEach(function (w) {
+    idx.push({ type: 'Wyrób medyczny', label: w.kod + ' · ' + w.nazwa, sub: 'Wyroby medyczne · grupa ' + w.grupa,
+      key: norm(w.kod + ' ' + w.kod.replace(/\./g, '') + ' ' + w.nazwa + ' wyrob medyczny zlecenie'),
+      href: '#/wyroby?kod=' + encodeURIComponent(w.kod), rank: 3 });
+  });
   DB.searchIndex = idx;
+  VOCAB = null;
+};
+var VOCAB = null;
+/* słownik słów z nazw (leki, substancje, grupy, producenci…) do podpowiedzi przy literówce */
+function vocab() {
+  if (VOCAB) return VOCAB;
+  var seen = {};
+  VOCAB = [];
+  DB.searchIndex.forEach(function (it) {
+    if (it.type === 'Wskazanie') return;
+    String(it.label).toLowerCase().split(/[\s·,;:()\/+]+/).forEach(function (o) {
+      var n = norm(o);
+      if (n.length < 4 || seen[n]) return;
+      seen[n] = 1;
+      var p = phon(n);
+      VOCAB.push({ n: n, o: o, p: p, k: skel(p) });
+    });
+  });
+  return VOCAB;
+}
+/* uproszczona fonetyka polsko-angielska nazw leków: rywaroksaban = rivaroxaban = ryvaroxaban */
+function phon(w) {
+  return w.replace(/cz/g, '#').replace(/sz/g, '$').replace(/ch/g, 'h').replace(/ph/g, 'f').replace(/th/g, 't').replace(/ck/g, 'k')
+    .replace(/x/g, 'ks').replace(/q/g, 'k').replace(/w/g, 'v').replace(/y/g, 'i').replace(/j/g, 'i').replace(/c/g, 'k').replace(/z/g, 's')
+    .replace(/ó/g, 'u').replace(/(.)\1+/g, '$1');
+}
+/* szkielet spółgłoskowy: pierwsza litera + spółgłoski (łapie pomylone samogłoski i przestawki) */
+function skel(p) {
+  return p.charAt(0) + p.slice(1).replace(/[aeiou]/g, '');
+}
+/* odległość edycyjna z zamianą sąsiednich liter (rywyarobaksan → rywaroksaban) */
+function lev(a, b) {
+  var d = [], i, j, c;
+  for (i = 0; i <= a.length; i++) { d[i] = [i]; }
+  for (j = 1; j <= b.length; j++) d[0][j] = j;
+  for (i = 1; i <= a.length; i++) {
+    for (j = 1; j <= b.length; j++) {
+      c = a.charAt(i - 1) === b.charAt(j - 1) ? 0 : 1;
+      d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + c);
+      if (i > 1 && j > 1 && a.charAt(i - 1) === b.charAt(j - 2) && a.charAt(i - 2) === b.charAt(j - 1)) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
+    }
+  }
+  return d[a.length][b.length];
+}
+/* zapytanie bez wyników: słowa, których nie ma w indeksie, zamieniamy na najbliższe słowo z bazy (zapis i wymowa) */
+DB.fuzzySearch = function (q, limit) {
+  var terms = norm(q).split(/\s+/).filter(Boolean), shown = [], changed = false;
+  if (!terms.length) return null;
+  var fixed = terms.map(function (t) {
+    if (t.length < 5 || DB.searchIndex.some(function (it) { return it.key.indexOf(t) >= 0; })) { shown.push(t); return t; }
+    var tp = phon(t), tk = skel(tp), max = Math.max(1, Math.floor(t.length * .3)), best = null, bd = 99;
+    vocab().forEach(function (w) {
+      var d = 99, kd, n = t.length;
+      // cały wyraz: pisownia, wymowa, szkielet spółgłoskowy
+      if (Math.abs(w.n.length - n) <= max + 3) {
+        d = Math.min(lev(t, w.n), lev(tp, w.p) + (tp === w.p ? 0 : .5));
+        if (tk.length >= 4 && w.k.length >= 4 && tk.charAt(0) === w.k.charAt(0)) {
+          kd = lev(tk, w.k);
+          if (kd <= Math.floor(Math.min(tk.length, w.k.length) / 3)) d = Math.min(d, kd + 1);
+        }
+      }
+      // początek wyrazu (wpisane do połowy): te same trzy miary, ale względem początku słowa z bazy
+      if (w.n.length > n) {
+        d = Math.min(d, lev(t, w.n.slice(0, n)) + .25);
+        if (w.p.length > tp.length) d = Math.min(d, lev(tp, w.p.slice(0, tp.length)) + .75);
+        if (tk.length >= 4 && w.k.length > tk.length && tk.charAt(0) === w.k.charAt(0)) {
+          kd = lev(tk, w.k.slice(0, tk.length));
+          if (kd <= Math.floor(tk.length / 3)) d = Math.min(d, kd + 1.25);
+        }
+      }
+      if (d < bd || (d === bd && best && w.n.length < best.n.length)) { bd = d; best = w; }
+    });
+    if (best && bd <= max) { changed = true; shown.push(best.o); return best.n; }
+    shown.push(t); return t;
+  });
+  if (!changed) return null;
+  var res = DB.search(fixed.join(' '), limit);
+  return res.length ? { text: shown.join(' '), res: res } : null;
 };
 DB.search = function (q, limit) {
   var terms = norm(q).split(/\s+/).filter(Boolean);

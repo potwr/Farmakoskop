@@ -24,6 +24,8 @@ var ICONS = {
   doc: '<path d="M7 3.5h7l4 4V20a.5.5 0 0 1-.5.5h-10.5a.5.5 0 0 1-.5-.5V4a.5.5 0 0 1 .5-.5z"/><path d="M13.5 3.5V8h4.5"/><path d="M9.5 12.5h5M9.5 16h5"/>',
   tool: '<rect x="5" y="3.5" width="14" height="17" rx="2"/><rect x="8" y="6.5" width="8" height="3.5" rx=".8"/><path d="M8.5 13.5h.01M12 13.5h.01M15.5 13.5h.01M8.5 17h.01M12 17h.01M15.5 17h.01"/>',
   patient: '<path d="M7 3.5h10a1 1 0 0 1 1 1V20a.5.5 0 0 1-.5.5h-11A.5.5 0 0 1 6 20V4.5a1 1 0 0 1 1-1z"/><circle cx="12" cy="9.5" r="2.5"/><path d="M8.5 16.5c.6-1.9 2-2.8 3.5-2.8s2.9.9 3.5 2.8"/>',
+  info: '<circle cx="12" cy="12" r="8.5"/><path d="M12 11v5"/><path d="M12 7.6v.1"/>',
+  device: '<circle cx="10" cy="16" r="4.5"/><path d="M7 3.5v9h7.5l3 5H21"/><path d="M7 7h3"/>',
   print: '<path d="M7 8.5V3.5h10v5"/><rect x="3.5" y="8.5" width="17" height="8" rx="1.5"/><path d="M7 14h10v6.5H7z"/><path d="M16.5 11.5h.01"/>'
 };
 function icn(name) {

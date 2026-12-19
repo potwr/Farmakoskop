@@ -712,9 +712,9 @@
       if (el) el.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
     });
     $root.on('click', '.pz-cp', function () {
-      var t = $(this).attr('data-copy') || '';
+      var t = $(this).attr('data-copy') || '', btn = this;
       if (!t) return;
-      App.copyText(t).then(function () { App.toast('Skopiowano wynik'); }, function () { App.toast('Nie udało się skopiować – zaznacz tekst ręcznie'); });
+      App.copyText(t).then(function () { App.copied(btn); App.toast('Skopiowano wynik'); }, function () { App.toast('Nie udało się skopiować – zaznacz tekst ręcznie'); });
     });
     $root.on('click', '.pz-clear', function () {
       STATE = {}; SEL = []; restore($root, $.extend({}, DEF)); compute($root, read($root)); $root.find('[name="lat"]').trigger('focus');
@@ -795,9 +795,9 @@
       SEL = []; $root.find('.pz-add').removeClass('on').attr('aria-pressed', 'false').text('+'); renderRec($root);
     });
     $root.on('click', '.pz-rec-copy', function () {
-      var t = $root.find('.pz-rec').data('text') || '';
+      var t = $root.find('.pz-rec').data('text') || '', btn = this;
       if (!t) return;
-      App.copyText(t).then(function () { App.toast('Skopiowano zalecenia'); }, function () { App.toast('Nie udało się skopiować – zaznacz tekst ręcznie'); });
+      App.copyText(t).then(function () { App.copied(btn); App.toast('Skopiowano zalecenia'); }, function () { App.toast('Nie udało się skopiować – zaznacz tekst ręcznie'); });
     });
   }
 

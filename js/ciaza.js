@@ -159,9 +159,9 @@
       $root.find('[name="td"]').trigger('focus');
     });
     $root.on('click', '.gw-val', function () {
-      var txt = $(this).attr('data-copy') || '';
+      var txt = $(this).attr('data-copy') || '', btn = this;
       if (!txt) return;
-      App.copyText(txt).then(function () { App.toast('Skopiowano wynik'); }, function () { App.toast('Nie udało się skopiować – zaznacz tekst ręcznie'); });
+      App.copyText(txt).then(function () { App.copied(btn); App.toast('Skopiowano wynik'); }, function () { App.toast('Nie udało się skopiować – zaznacz tekst ręcznie'); });
     });
     restore(); update($root);
   }

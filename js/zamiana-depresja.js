@@ -361,7 +361,8 @@
       $root.find('[name="cur"]').val(''); defTgt($root); update($root);
     });
     $root.on('click', '.zd-copy', function () {
-      App.copyText(asText($root)).then(function () { App.toast('Skopiowano schemat'); }, function () { App.toast('Nie udało się skopiować – zaznacz tekst ręcznie'); });
+      var btn = this;
+      App.copyText(asText($root)).then(function () { App.copied(btn); App.toast('Skopiowano schemat'); }, function () { App.toast('Nie udało się skopiować – zaznacz tekst ręcznie'); });
     });
     update($root);
   }

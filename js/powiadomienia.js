@@ -70,7 +70,7 @@ var Powiadomienia = (function () {
 
   function renderPanel() {
     var body;
-    if (failed) body = '<p class="notif-empty">Nie udało się wczytać powiadomień.</p>';
+    if (failed) body = '<p class="notif-empty">Nie udało się wczytać powiadomień. Spróbuj ponownie później.</p>';
     else if (!loaded) body = '<p class="notif-empty">Wczytywanie…</p>';
     else if (!items.length) body = '<p class="notif-empty">Brak powiadomień.</p>';
     else body = '<ul class="notif-list">' + items.map(renderItem).join('') + '</ul>';

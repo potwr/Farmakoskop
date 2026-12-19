@@ -52,7 +52,14 @@ App.version = '1.0';
 App.OBWIESZCZENIE_DOMYSLNE = { od: '01/10/2026', href: 'https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-16-wrzesnia-2026-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-pazdziernika-2026-r' };
 App.footerHtml = function () {
   var o = $.extend({}, App.OBWIESZCZENIE_DOMYSLNE, (DB.ustawienia || {}).obwieszczenie);
-  return App.footer.replace('{{OD}}', esc(o.od)).replace('{{HREF}}', esc(o.href));
+  var f = App.footer.replace('{{OD}}', esc(o.od)).replace('{{HREF}}', esc(o.href));
+  // wykaz wyrobów medycznych ma własną podstawę prawną (nie lista refundacyjna leków)
+  if (App.route && App.route.name === 'wyroby') {
+    f = f.replace(/(<h2 id="foot-h2">Podstawa danych<\/h2><p>)[\s\S]*?(<\/p><\/section>)/,
+      '$1Wykaz wyrobów medycznych wydawanych na&nbsp;zlecenie na&nbsp;podstawie tekstu jednolitego rozporządzenia Ministra Zdrowia z&nbsp;29&nbsp;maja 2017&nbsp;r. (obwieszczenie z&nbsp;16&nbsp;czerwca 2025&nbsp;r., Dz.&nbsp;U. poz.&nbsp;1038).<br>' +
+      '<a href="' + Wyroby.source + '" target="_blank" rel="noopener">Obwieszczenie Ministra Zdrowia&nbsp;↗</a>$2');
+  }
+  return f;
 };
 /* pasek podglądu bazy zapowiedzianej (?baza=…) – widoczny tylko przed datą wejścia listy w życie */
 App.podgladHtml = function () {
@@ -90,6 +97,7 @@ App.render = function (keepScroll) {
     else if (r.name === 'k' && r.params.length === 1) html = App.viewCategory(r.params[0], r.query);
     else if (r.name === 'refundacja') html = App.viewByTag(r.query);
     else if (r.name === 'polaczenia') html = App.viewCombos(r.query);
+    else if (r.name === 'wyroby') html = Wyroby.view(r.query);
     else if (r.name === 'icd') html = App.viewIcd(r.query);
     else if (r.name === 'sciagi') html = App.viewCheats(r.query);
     else if (r.name === 'narzedzia') html = App.viewTools(r.query);
@@ -102,7 +110,7 @@ App.render = function (keepScroll) {
     else html = App.viewHome();
   } catch (err) {
     console.error(err);
-    html = '<div class="empty">Błąd widoku: ' + esc(err.message) + '</div>';
+    html = '<div class="empty">Nie udało się wyświetlić tej strony. Odśwież ją lub wróć na <a href="#/">stronę startową</a>. Szczegóły: ' + esc(err.message) + '</div>';
   }
   $('body').toggleClass('route-home', r.name === 'home');
   $('#view').html('<div class="view-body">' + App.podgladHtml() + html + '</div>' + App.footerHtml());
@@ -115,6 +123,7 @@ App.render = function (keepScroll) {
   });
   Statystyki.hit();
   if (r.name === 'refundacja') App.tagPickerLayout();
+  if (r.name === 'wyroby') Wyroby.layout();
   if (keepScroll) window.scrollTo(0, y);
   if (r.name === 'k') App.wskPanelScroll(keepScroll ? wskY : 0);
   if (keepScroll) { /* bez przewijania strony */ }
@@ -125,6 +134,8 @@ App.render = function (keepScroll) {
       $row[0].scrollIntoView({ block: 'center' });
       $row.addClass('flash');
     }
+  } else if (r.name === 'wyroby' && r.query.kod) {
+    Wyroby.focus(r.query.kod);
   } else if ((r.name === 'k' && r.query.tab === 'sciagi' || r.name === 'sciagi') && r.query.sciaga) {
     var $sc = $('#sciaga-' + $.escapeSelector(r.query.sciaga));
     if ($sc.length) {
@@ -150,6 +161,7 @@ App.render = function (keepScroll) {
     }
   } else window.scrollTo(0, 0);
   if (r.name === 'home' && !keepScroll && !window.matchMedia('(pointer: coarse)').matches) $('#home-search').trigger('focus');
+  App.homeHints(r.name === 'home');
   $('body').removeClass('nav-open');
 };
 // przywraca scroll panelu wskazań i dopilnowuje, by zaznaczone wskazanie było w całości widoczne
@@ -184,7 +196,7 @@ App.renderSidebar = function () {
       icn(ico) + '<span>' + label + '</span>' + '</a>';
   }
   function sub(label) { return '<span class="nav-sub-txt">' + label + '</span>'; }
-  var onRef = r.name === 'refundacja', onComb = r.name === 'polaczenia';
+  var onRef = r.name === 'refundacja', onComb = r.name === 'polaczenia', onWyr = r.name === 'wyroby';
   var nTools = App.toolSections().reduce(function (n, s) { return n + s.list.length; }, 0);
   var nCheats = DB.kategorie.reduce(function (n, k) { return n + ((DB.kat[k.id] || {}).sciagi || []).length; }, (DB.ogolne.sciagi || []).length);
   var nMats = DB.kategorie.reduce(function (n, k) { return n + ((DB.kat[k.id] || {}).materialy || []).length; }, (DB.ogolne.materialy || []).length);
@@ -195,7 +207,10 @@ App.renderSidebar = function () {
     '<a class="nav-lead' + (onRef ? ' active' : '') + '" href="#/refundacja"' + (onRef ? ' aria-current="page"' : '') + '>' +
       '<span class="nav-lead-ico">' + icn('refund') + '</span><span class="nav-lead-txt">Refundacja<small>wg rozpoznania</small></span>' + icn('chevron') + '</a>' +
     '<a class="nav-lead' + (onComb ? ' active' : '') + '" href="#/polaczenia"' + (onComb ? ' aria-current="page"' : '') + '>' +
-      '<span class="nav-lead-ico">' + icn('combo') + '</span><span class="nav-lead-txt">Leki złożone<small>wg składników</small></span>' + icn('chevron') + '</a>' +    '<div class="nav-section">Leki</div>';
+      '<span class="nav-lead-ico">' + icn('combo') + '</span><span class="nav-lead-txt">Leki złożone<small>wg składników</small></span>' + icn('chevron') + '</a>' +
+    (DB.wyroby.wyroby.length ? '<a class="nav-lead' + (onWyr ? ' active' : '') + '" href="#/wyroby"' + (onWyr ? ' aria-current="page"' : '') + '>' +
+      '<span class="nav-lead-ico">' + icn('device') + '</span><span class="nav-lead-txt">Wyroby medyczne<small>refundowane przez NFZ</small></span>' + icn('chevron') + '</a>' : '') +
+    '<div class="nav-section">Leki</div>';
   var nByKat = {};
   DB.leki.forEach(function (e) { nByKat[e.kat.id] = (nByKat[e.kat.id] || 0) + 1; });
   // „w przygotowaniu” = bez leków, ściąg, narzędzi i materiałów (kategoria tylko ze ściągami/narzędziami, np. Przeziębienie, jest w menu normalnie)
@@ -271,10 +286,10 @@ App.viewHome = function () {
     '<svg class="home-logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">' +
       '<circle cx="10" cy="10" r="7.25" stroke-width="2"/>' +
       '<path d="M15.4 15.4 21 21" stroke-width="2.75" stroke-linecap="round"/>' +
-      '<g transform="rotate(-45 10 10)">' +
+      '<g transform="rotate(-45 10 10)"><g class="logo-pill">' +
         '<path d="M10 8.25H7.75a1.75 1.75 0 0 0 0 3.5H10Z" fill="currentColor" stroke="none"/>' +
         '<rect x="6" y="8.25" width="8" height="3.5" rx="1.75" stroke-width="1.5"/>' +
-      '</g></svg>' +
+      '</g></g></svg>' +
     '<h1 class="home-title">Farmakoskop</h1>';
   // 1. duże pole wyszukiwania na środku
   h += '<div class="home-search"><label for="home-search" class="sr-only">Szukaj w bazie</label>' +
@@ -391,7 +406,7 @@ App.viewGroup = function (katId, gid, sid, q) {
   if (tab === 'matryca') main = R.matrix(k, g, f);
   else {
     main = DB.substOrder(g).map(function (s) { return R.substCard(k, g, s, f, hlNr); }).join('');
-    if (!main.trim()) main = '<div class="empty">Brak leków spełniających filtry.</div>';
+    if (!main.trim()) main = '<div class="empty">Żaden lek nie spełnia wybranych filtrów. Poluzuj filtry (np. „tylko S” lub producentów).</div>';
   }
   return h + '<div class="group-layout" data-kat="' + k.id + '" data-g="' + g.id + '"><div>' + main + '</div>' + R.wskPanel(k, g, hlNr) + '</div>' +
     '<div style="margin-top:16px">' + R.tierLegend() + '</div>';
@@ -701,9 +716,34 @@ App.copyText = function (txt) {
   } else if (legacy()) d.resolve(); else d.reject();
   return d.promise();
 };
-App.copyIcd = function (kod) {
-  App.copyText(kod).then(function () { App.toast('Skopiowano kod ' + kod); },
-    function () { App.toast('Nie udało się skopiować – zaznacz kod ręcznie'); });
+/* ptaszek zamiast ikony kopiowania na klikniętym przycisku; po chwili wraca ikona */
+App.copied = function (el) {
+  var $b = $(el), $s = $b.find('svg').first();
+  if (!$s.length) return;
+  clearTimeout($b.data('cpT'));
+  if ($b.data('cpOrig') === undefined) $b.data('cpOrig', $s.html());
+  $s.html('<path class="cp-tick" d="M5 12.5l4.5 4.5L19 7"/>');
+  $b.addClass('is-copied');
+  $b.data('cpT', setTimeout(function () {
+    $s.html($b.data('cpOrig')); $b.removeData('cpOrig').removeClass('is-copied');
+  }, 1500));
+};
+/* strona startowa: pusty placeholder co kilka sekund podaje przykład zapytania (bez ruchu przy „ogranicz ruch”) */
+App.homeHints = function (on) {
+  clearInterval(App._hintT);
+  var $in = $('#home-search');
+  if (!on || !$in.length || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var base = $in.attr('placeholder'), ex = ['amlodypina', 'I50', 'AF', 'Co-Prestarium', 'nerki ramipryl'], i = -1;
+  App._hintT = setInterval(function () {
+    var el = document.getElementById('home-search');
+    if (!el || el.value || document.hidden) return;
+    i = (i + 1) % (ex.length + 1);
+    el.placeholder = i === ex.length ? base : 'np. ' + ex[i];
+  }, 3500);
+};
+App.copyIcd = function (kod, el) {
+  App.copyText(kod).then(function () { App.copied(el); App.toast('Skopiowano kod ' + kod); },
+    function () { App.toast('Nie udało się skopiować – zaznacz tekst ręcznie'); });
 };
 
 /* spis wszystkich ściąg, pogrupowany wg kategorii; ściągi rozwijane na miejscu.
@@ -945,10 +985,14 @@ App.renderSearch = function ($in) {
   var q = $in.val();
   var $r = App.resultsOf($in);
   if (!q.trim()) { $r.prop('hidden', true); return; }
-  var res = DB.search(q, 40);
+  var res = DB.search(q, 40), note = '';
+  if (!res.length) {
+    var fz = DB.fuzzySearch(q, 40);
+    if (fz) { res = fz.res; note = '<div class="sr-note">Brak wyników dla „' + esc(q) + '”. Pokazuję wyniki dla „<b>' + esc(fz.text) + '</b>”.</div>'; }
+  }
   App.searchRes = res;
   App.searchSel = 0;
-  $r.html(res.length ? res.map(function (it, i) {
+  $r.html(res.length ? note + res.map(function (it, i) {
     return '<div class="sr-item' + (i === 0 ? ' active' : '') + '" data-i="' + i + '"><span class="sr-type">' + esc(it.type) + '</span>' +
       '<span class="sr-main"><span class="sr-label">' + (it.nr ? R.wskNo(it.nr) + ' ' : '') + esc(it.label) + '</span>' + (it.sub ? '<span class="sr-sub">' + (it.kraj ? DB.flag(it.kraj) : '') + esc(it.sub) + '</span>' : '') + '</span>' +
       R.searchBadges(it) + '</div>';
@@ -979,6 +1023,7 @@ App.updateDirty = function () {
 
 /* ---------- zdarzenia ---------- */
 $(function () {
+  Wyroby.bind();
   // motyw
   var theme = load(THEME_KEY, null);
   if (theme) document.documentElement.setAttribute('data-theme', theme);
@@ -991,9 +1036,20 @@ $(function () {
     var cur = document.documentElement.getAttribute('data-theme') ||
       (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
     var next = cur === 'dark' ? 'light' : 'dark';
-    document.documentElement.setAttribute('data-theme', next);
-    store(THEME_KEY, next);
-    barColor(next);
+    var apply = function () {
+      document.documentElement.setAttribute('data-theme', next);
+      store(THEME_KEY, next);
+      barColor(next);
+    };
+    // nowy motyw rozchodzi się kołem od przycisku (View Transitions); bez obsługi lub przy „ogranicz ruch” przełącza od razu
+    if (!document.startViewTransition || window.matchMedia('(prefers-reduced-motion: reduce)').matches) { apply(); return; }
+    var b = this.getBoundingClientRect(), x = b.left + b.width / 2, y = b.top + b.height / 2;
+    var r = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+    var vt = document.startViewTransition(apply);
+    vt.ready.then(function () {
+      document.documentElement.animate({ clipPath: ['circle(0px at ' + x + 'px ' + y + 'px)', 'circle(' + r + 'px at ' + x + 'px ' + y + 'px)'] },
+        { duration: 500, easing: 'ease-in-out', pseudoElement: '::view-transition-new(root)' });
+    });
   });
   $('#btn-menu').on('click', function () { $('body').toggleClass('nav-open'); });
   $(document).on('click', function (ev) {
@@ -1015,8 +1071,8 @@ $(function () {
     var detail = err && err.file ? '<b>data/' + esc(err.file) + '</b>: ' + esc(err.msg) : esc(err && (err.message || err.statusText) || String(err));
     if (err && err.stack) console.error(err);
     $('#view').html('<div class="card card-pad"><h2>Nie udało się wczytać bazy</h2><p>' +
-      (fileProto ? 'Przeglądarka blokuje wczytywanie plików JSON, gdy strona jest otwarta bezpośrednio z dysku (file://). Uruchom lokalny serwer, np. w terminalu w katalogu projektu: <code>python3 -m http.server 8000</code> i otwórz <code>http://localhost:8000</code> (albo użyj „Go Live” w VS Code).'
-        : 'Szczegóły: ' + detail) + '</p></div>');
+      (fileProto ? 'Przeglądarka blokuje wczytywanie plików JSON, gdy strona jest otwarta bezpośrednio z dysku (file://). Uruchom lokalny serwer, np. w terminalu w katalogu projektu: <code>python3 -m http.server 8000</code> i otwórz <code>http://localhost:8000</code>.'
+        : 'Sprawdź połączenie z internetem i odśwież stronę. Szczegóły: ' + detail) + '</p></div>');
   });
 
   $(window).on('hashchange', function () { App.closeDrawer(); App.closeModal(); App.render(); });
@@ -1035,7 +1091,7 @@ $(function () {
     $('body').toggleClass('editing', App.editing);
     App.updateDirty();
     App.render(true);
-    App.toast(App.editing ? 'Tryb edycji włączony – pojawiły się przyciski edycji i +' : 'Tryb edycji wyłączony');
+    App.toast(App.editing ? 'Tryb edycji włączony – przyciski edycji i „+” są widoczne' : 'Tryb edycji wyłączony');
   });
   $('#btn-export').on('click', function () { Editor.exportDialog(); });
 
@@ -1288,11 +1344,11 @@ $(function () {
   $(document).on('change', '.kr input', function () { K.update($(this).closest('.kr')[0]); });
   $(document).on('click', '.kr-copy', function () {
     App.copyText(K.summary($(this).closest('.kr')[0], $(this).data('bi'))).then(function () { App.toast('Skopiowano kryteria do schowka'); },
-      function () { App.toast('Nie udało się skopiować'); });
+      function () { App.toast('Nie udało się skopiować – zaznacz tekst ręcznie'); });
   });
 
   // kody ICD-10
-  $(document).on('click', '[data-act="icd-copy"]', function () { App.copyIcd(String($(this).data('kod'))); });
+  $(document).on('click', '[data-act="icd-copy"]', function () { App.copyIcd(String($(this).data('kod')), this); });
   $(document).on('input', '#icd-filter', function () {
     var terms = norm(this.value).split(/\s+/).filter(Boolean);
     $('.icd-row').each(function () {
