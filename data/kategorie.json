@@ -21,18 +21,18 @@
     "domyslnyTag": "Cukrzyca"
   },
   {
-    "id": "otylosc",
-    "nazwa": "Otyłość",
-    "skrot": "Otyłość",
-    "plik": "otylosc.json",
-    "domyslnyTag": "Otyłość"
-  },
-  {
     "id": "leki-hipolipemizujace",
     "nazwa": "Normolipemizujące",
     "skrot": "Lipidy",
     "plik": "leki-hipolipemizujace.json",
     "domyslnyTag": "Dyslipidemia"
+  },
+  {
+    "id": "otylosc",
+    "nazwa": "Otyłość",
+    "skrot": "Otyłość",
+    "plik": "otylosc.json",
+    "domyslnyTag": "Otyłość"
   },
   {
     "id": "leki-przeciwkrzepliwe",
@@ -49,13 +49,6 @@
     "domyslnyTag": "Depresja"
   },
   {
-    "id": "antybiotyki",
-    "nazwa": "Antybiotyki",
-    "skrot": "Antybiotyki",
-    "plik": "antybiotyki.json",
-    "domyslnyTag": "Zakażenia"
-  },
-  {
     "id": "nlpz",
     "nazwa": "Przeciwbólowe",
     "skrot": "Przeciwbólowe",
@@ -67,6 +60,27 @@
     "nazwa": "Miorelaksanty i koanalgetyki",
     "skrot": "Miorelaksanty",
     "plik": "miorelaksanty.json",
+    "domyslnyTag": null
+  },
+  {
+    "id": "antybiotyki",
+    "nazwa": "Antybiotyki",
+    "skrot": "Antybiotyki",
+    "plik": "antybiotyki.json",
+    "domyslnyTag": "Zakażenia"
+  },
+  {
+    "id": "przeciwgrzybicze-i-przeciwwirusowe",
+    "nazwa": "Inne przeciwdrobnoustrojowe",
+    "skrot": "Grzyby/wirusy",
+    "plik": "przeciwgrzybicze-i-przeciwwirusowe.json",
+    "domyslnyTag": null
+  },
+  {
+    "id": "przeziebienie",
+    "nazwa": "Przeziębienie",
+    "skrot": "Przeziębienie",
+    "plik": "przeziebienie.json",
     "domyslnyTag": null
   },
   {
@@ -91,18 +105,11 @@
     "domyslnyTag": "Alergia"
   },
   {
-    "id": "przeziebienie",
-    "nazwa": "Przeziębienie",
-    "skrot": "Przeziębienie",
-    "plik": "przeziebienie.json",
-    "domyslnyTag": null
-  },
-  {
-    "id": "przeciwgrzybicze-i-przeciwwirusowe",
-    "nazwa": "Przeciwgrzybicze i przeciwwirusowe",
-    "skrot": "Grzyby/wirusy",
-    "plik": "przeciwgrzybicze-i-przeciwwirusowe.json",
-    "domyslnyTag": null
+    "id": "dermatologiczne-miejscowe",
+    "nazwa": "Sterydy",
+    "skrot": "Sterydy",
+    "plik": "dermatologiczne-miejscowe.json",
+    "domyslnyTag": "Choroby skóry"
   },
   {
     "id": "zelazo-b12-kwas-foliowy",
@@ -110,12 +117,5 @@
     "skrot": "Niedobory",
     "plik": "zelazo-b12-kwas-foliowy.json",
     "domyslnyTag": "Niedokrwistość"
-  },
-  {
-    "id": "dermatologiczne-miejscowe",
-    "nazwa": "Sterydy",
-    "skrot": "Sterydy",
-    "plik": "dermatologiczne-miejscowe.json",
-    "domyslnyTag": "Choroby skóry"
   }
 ]
