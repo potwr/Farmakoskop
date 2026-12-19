@@ -1636,7 +1636,7 @@
           "klasa": "phq",
           "kolumnyNaglowkowe": 1,
           "kolumny": [
-            "Jak często w ciągu ostatnich 2 tygodni dokuczały Panu/Pani następujące problemy?\n(Proszę zaznaczyć odpowiedź znakiem „✔”)",
+            "Jak często w ciągu ostatnich 2 tygodni dokuczały Panu/Pani następujące problemy?\n(Proszę zaznaczyć odpowiedź znakiem „X”)",
             "Wcale nie dokuczały",
             "Kilka dni",
             "Więcej niż połowę dni",
@@ -1652,66 +1652,66 @@
           "wiersze": [
             [
               "**1.** Niewielkie zainteresowanie lub odczuwanie niewielkiej przyjemności z wykonywania różnych czynności",
-              "0",
-              "1",
-              "2",
-              "3"
+              "==0==",
+              "==1==",
+              "==2==",
+              "==3=="
             ],
             [
               "**2.** Uczucie smutku, przygnębienia lub beznadziejności",
-              "0",
-              "1",
-              "2",
-              "3"
+              "==0==",
+              "==1==",
+              "==2==",
+              "==3=="
             ],
             [
               "**3.** Kłopoty z zaśnięciem lub przerywany sen, albo zbyt długi sen",
-              "0",
-              "1",
-              "2",
-              "3"
+              "==0==",
+              "==1==",
+              "==2==",
+              "==3=="
             ],
             [
               "**4.** Uczucie zmęczenia lub brak energii",
-              "0",
-              "1",
-              "2",
-              "3"
+              "==0==",
+              "==1==",
+              "==2==",
+              "==3=="
             ],
             [
               "**5.** Brak apetytu lub przejadanie się",
-              "0",
-              "1",
-              "2",
-              "3"
+              "==0==",
+              "==1==",
+              "==2==",
+              "==3=="
             ],
             [
               "**6.** Poczucie niezadowolenia z siebie — lub uczucie, że jest się do niczego, albo że zawiódł/zawiodła Pan/Pani siebie lub rodzinę",
-              "0",
-              "1",
-              "2",
-              "3"
+              "==0==",
+              "==1==",
+              "==2==",
+              "==3=="
             ],
             [
               "**7.** Problemy ze skupieniem się na przykład przy czytaniu gazety lub oglądaniu telewizji",
-              "0",
-              "1",
-              "2",
-              "3"
+              "==0==",
+              "==1==",
+              "==2==",
+              "==3=="
             ],
             [
               "**8.** Poruszanie się lub mówienie tak wolno, że inni mogliby to zauważyć? Albo wręcz przeciwnie — niemożność usiedzenia w miejscu lub podenerwowanie powodujące ruchliwość znacznie większą niż zwykle",
-              "0",
-              "1",
-              "2",
-              "3"
+              "==0==",
+              "==1==",
+              "==2==",
+              "==3=="
             ],
             [
               "**9.** Myśli, że lepiej byłoby umrzeć, albo chęć zrobienia sobie jakiejś krzywdy",
-              "0",
-              "1",
-              "2",
-              "3"
+              "==0==",
+              "==1==",
+              "==2==",
+              "==3=="
             ],
             [
               "Suma punktów w kolumnie\n(wypełnia lekarz)",

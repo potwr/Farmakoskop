@@ -1925,40 +1925,44 @@ textarea:focus, textarea:focus-visible, select:focus-visible,
   #print-root .dieta .cell-list li::before { position: absolute; left: 0; font-weight: 700; }
   #print-root .dieta td.c-zielony .cell-list li::before { content: "\2713"; }
   #print-root .dieta td.c-czerwony .cell-list li::before { content: "\2715"; font-size: .9em; }
-  /* kwestionariusz PHQ-9: czarno-biały, duże odstępy i wiersze o stałej wysokości na jednej stronie A4 */
-  #print-root .tbl.phq, #print-root .tbl.phq-fn { border-collapse: collapse; table-layout: fixed; width: 100%; }
-  #print-root .tbl.phq th, #print-root .tbl.phq td, #print-root .tbl.phq-fn th, #print-root .tbl.phq-fn td { background: none; border: 0; border-top: .5pt solid #444; padding: 0 6pt; font-size: 11pt; line-height: 1.3; }
-  #print-root .tbl.phq tbody th, #print-root .tbl.phq tbody td { height: 13.5mm; vertical-align: middle; }
-  #print-root .tbl.phq tbody td { font-size: 14pt; }
-  #print-root .tbl.phq thead th, #print-root .tbl.phq-fn thead th { background: none; border-top: 0; border-bottom: 1pt solid #000; font-size: 10.5pt; padding: 4pt 5pt; vertical-align: bottom; }
+  /* kwestionariusze PHQ-9 i ACT: wspólna ramka jak w tabeli diety (zaokrąglona, szary nagłówek), kółka do zaznaczania odpowiedzi */
+  #print-root .table-wrap:has(.phq), #print-root .table-wrap:has(.phq-fn), #print-root .table-wrap:has(.act) { border: 1pt solid #444; border-radius: 9pt; overflow: hidden; }
+  #print-root .tbl.phq, #print-root .tbl.phq-fn, #print-root .tbl.act { border-collapse: collapse; table-layout: fixed; width: 100%; }
+  #print-root .tbl.phq th, #print-root .tbl.phq td, #print-root .tbl.phq-fn th, #print-root .tbl.phq-fn td, #print-root .tbl.act th, #print-root .tbl.act td {
+    background: none; border: 0; border-top: .5pt solid #999; padding: 0 6pt; font-size: 11pt; line-height: 1.3; text-align: center; vertical-align: middle; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  #print-root .tbl.phq thead th, #print-root .tbl.phq-fn thead th, #print-root .tbl.act thead th { background: #e8e8e8; border-top: 0; border-bottom: 1pt solid #444; font-size: 10pt; padding: 5pt 3pt; vertical-align: bottom; }
   #print-root .tbl.phq thead th:first-child { text-align: left; font-size: 11.5pt; }
+  #print-root .tbl.phq mark, #print-root .tbl.act mark { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; width: 9mm; height: 9mm; padding: 0; border: 1pt solid #444; border-radius: 50%; background: none; color: inherit; font-size: 14pt; line-height: 1; text-align: center; font-weight: 400; font-variant-numeric: tabular-nums; }
+  #print-root .tbl.act mark { width: 8mm; height: 8mm; }
+  /* „1” ma środek optyczny na prawo od środka znaku – przesunięcie w lewo o ok. 0,25 mm */
+  #print-root .tbl.phq tbody td:nth-child(3) mark { padding-right: 1.5pt; }
+  /* PHQ-9: wiersze pytań z delikatnym paskiem dla łatwiejszego prowadzenia wzroku */
+  #print-root .tbl.phq tbody th, #print-root .tbl.phq tbody td { height: 14.5mm; font-weight: 400; }
+  #print-root .tbl.phq tbody th { text-align: left; }
+  #print-root .tbl.phq tbody tr:nth-child(even):not(:nth-last-child(-n+2)) th, #print-root .tbl.phq tbody tr:nth-child(even):not(:nth-last-child(-n+2)) td { background: #f3f3f3; }
   /* pola sum: ramki bezpośrednio pod kolumnami odpowiedzi */
-  #print-root .tbl.phq tbody tr:nth-last-child(-n+2) th { font-weight: 700; font-size: 10pt; text-align: right; }
-  #print-root .tbl.phq tbody tr:nth-last-child(-n+2) td { height: 11mm; border: 1pt solid #000; }
-  #print-root .tbl.phq tbody tr:nth-last-child(2) th, #print-root .tbl.phq tbody tr:nth-last-child(2) td { border-top: 1pt solid #000; }
+  #print-root .tbl.phq tbody tr:nth-last-child(-n+2) th { font-weight: 700; font-size: 10pt; text-align: right; background: #e8e8e8; }
+  #print-root .tbl.phq tbody tr:nth-last-child(-n+2) td { height: 11mm; border: 1pt solid #444; font-size: 14pt; }
+  #print-root .tbl.phq tbody tr:nth-last-child(2) th, #print-root .tbl.phq tbody tr:nth-last-child(2) td { border-top: 1pt solid #444; }
   #print-root .tbl.phq tbody tr:nth-last-child(1) td { height: 13mm; }
-  #print-root .tbl.phq tbody tr:nth-last-child(1) th { border-top: 0; }
-  #print-root .tbl.phq tbody tr:nth-last-child(2) th { border-top: 1pt solid #000; }
+  #print-root .tbl.phq tbody tr:nth-last-child(1) th { border-top: .5pt solid #999; }
+  #print-root .tbl.phq tbody tr:nth-last-child(2) td:last-child, #print-root .tbl.phq tbody tr:nth-last-child(1) td:last-child { border-right: 0; }
+  #print-root .tbl.phq tbody tr:nth-last-child(-n+2) td:nth-child(2) { border-left: 1pt solid #444; }
+  /* pytanie o utrudnienia */
   #print-root .tbl.phq-fn tbody td { height: 12mm; font-size: 18pt; border-top: 0; }
-  #print-root .table-wrap:has(.phq), #print-root .table-wrap:has(.phq-fn) { border: 0; border-top: 1pt solid #000; border-bottom: 1pt solid #000; }
-  #print-root .mat-table:has(.phq) { break-inside: avoid; }
+  #print-root .mat-table:has(.phq), #print-root .mat-table:has(.phq-fn), #print-root .mat-table:has(.act) { break-inside: avoid; }
   #print-root .mat-table:has(.phq-fn) { margin-top: 4pt; }
-  /* kwestionariusz ACT: pytanie nad rzędem odpowiedzi 1–5 pkt, kratka „Wynik” po prawej */
-  #print-root .tbl.act { border-collapse: collapse; table-layout: fixed; width: 100%; }
-  #print-root .tbl.act th, #print-root .tbl.act td { background: none; border: 0; padding: 0 5pt; font-size: 10.5pt; line-height: 1.3; text-align: center; vertical-align: middle; }
-  #print-root .tbl.act thead th { border-bottom: 1pt solid #000; font-size: 11pt; padding: 5pt; vertical-align: bottom; }
-  /* wiersz pytania */
-  #print-root .tbl.act tbody tr:nth-child(odd):not(:last-child) td:first-child { text-align: left; font-size: 11pt; padding: 7pt 5pt 4pt; border-top: 1pt solid #000; vertical-align: bottom; }
-  /* wiersz odpowiedzi */
-  #print-root .tbl.act tbody tr:nth-child(even) td { height: 15mm; padding-bottom: 3pt; }
+  /* ACT: pytanie na szarym pasku, pod nim odpowiedzi z kółkami; kratka „Wynik” scalona na oba wiersze */
+  #print-root .tbl.act tbody tr:nth-child(odd):not(:last-child) td:first-child { text-align: left; font-size: 11pt; padding: 7pt 6pt 5pt; border-top: 1pt solid #444; vertical-align: bottom; background: #f3f3f3; }
+  #print-root .tbl.act tbody tr:nth-child(odd):not(:last-child):first-child td:first-child { border-top: 0; }
+  #print-root .tbl.act tbody tr:nth-child(even) td { height: 20mm; padding: 4pt 5pt; font-size: 10.5pt; vertical-align: top; }
+  #print-root .tbl.act tbody tr:nth-child(even) td mark { display: block; margin: 0 auto 4pt; }
+  #print-root .tbl.act tbody tr:nth-child(even) td { border-top: 0; }
   #print-root .tbl.act tbody tr:nth-child(even) td + td { border-left: .5pt solid #999; }
-  /* kratka wyniku: scalona na dwa wiersze */
-  #print-root .tbl.act tbody td[rowspan], #print-root .tbl.act tbody tr:last-child td:last-child { border: 1pt solid #000; }
-  #print-root .tbl.act tbody tr:last-child td:first-child { text-align: right; font-weight: 700; font-size: 12pt; height: 14mm; border-top: 1pt solid #000; }
+  #print-root .tbl.act tbody td[rowspan], #print-root .tbl.act tbody tr:last-child td:last-child { border: 0; border-left: 1pt solid #444; border-top: 1pt solid #444; background: #fff; }
+  #print-root .tbl.act tbody tr:first-child td[rowspan] { border-top: 0; }
+  #print-root .tbl.act tbody tr:last-child td:first-child { text-align: right; font-weight: 700; font-size: 12pt; height: 14mm; border-top: 1pt solid #444; background: #e8e8e8; }
   #print-root .tbl.act tbody tr:last-child td:last-child { height: 14mm; }
-  #print-root .table-wrap:has(.act) { border: 0; border-top: 1pt solid #000; border-bottom: 1pt solid #000; }
-  #print-root .mat-table:has(.act) { break-inside: avoid; }
-  #print-root .tbl.act tr { break-inside: auto; }
   #print-root .mat-links-row { flex-wrap: nowrap; gap: 4pt 20pt; margin-top: 3pt; }
   #print-root .mat-link { flex: 1 1 0; min-width: 0; }
   #print-root .mat-qr { width: 17mm; height: 17mm; }

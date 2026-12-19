@@ -2326,11 +2326,11 @@
               }
             ],
             [
-              "Zawsze",
-              "Bardzo często",
-              "Czasami",
-              "Rzadko",
-              "Wcale"
+              "==​==Zawsze",
+              "==​==Bardzo często",
+              "==​==Czasami",
+              "==​==Rzadko",
+              "==​==Wcale"
             ],
             [
               {
@@ -2343,11 +2343,11 @@
               }
             ],
             [
-              "Częściej niż raz dziennie",
-              "Raz dziennie",
-              "3 do 6 razy w tygodniu",
-              "Raz lub dwa w tygodniu",
-              "Wcale"
+              "==​==Częściej niż raz dziennie",
+              "==​==Raz dziennie",
+              "==​==3 do 6 razy w tygodniu",
+              "==​==Raz lub dwa w tygodniu",
+              "==​==Wcale"
             ],
             [
               {
@@ -2360,11 +2360,11 @@
               }
             ],
             [
-              "4 noce w tygodniu lub częściej",
-              "2 do 3 nocy w tygodniu",
-              "Raz w tygodniu",
-              "Raz lub dwa razy",
-              "Wcale"
+              "==​==4 noce w tygodniu lub częściej",
+              "==​==2 do 3 nocy w tygodniu",
+              "==​==Raz w tygodniu",
+              "==​==Raz lub dwa razy",
+              "==​==Wcale"
             ],
             [
               {
@@ -2377,11 +2377,11 @@
               }
             ],
             [
-              "3 razy dziennie lub częściej",
-              "1 lub 2 razy dziennie",
-              "2 lub 3 razy w tygodniu",
-              "Raz w tygodniu lub rzadziej",
-              "Wcale"
+              "==​==3 razy dziennie lub częściej",
+              "==​==1 lub 2 razy dziennie",
+              "==​==2 lub 3 razy w tygodniu",
+              "==​==Raz w tygodniu lub rzadziej",
+              "==​==Wcale"
             ],
             [
               {
@@ -2394,11 +2394,11 @@
               }
             ],
             [
-              "W ogóle nie kontrolowana",
-              "Słabo kontrolowana",
-              "Umiarkowanie kontrolowana",
-              "Dobrze kontrolowana",
-              "W pełni kontrolowana"
+              "==​==W ogóle nie kontrolowana",
+              "==​==Słabo kontrolowana",
+              "==​==Umiarkowanie kontrolowana",
+              "==​==Dobrze kontrolowana",
+              "==​==W pełni kontrolowana"
             ],
             [
               {
