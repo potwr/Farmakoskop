@@ -56,6 +56,7 @@
     "etykieta": "1 stycznia 2027 r.",
     "pliki": [
       "antybiotyki.json",
+      "dermatologiczne-miejscowe.json",
       "leki-hipotensyjne.json",
       "leki-przeciwcukrzycowe.json",
       "leki-przeciwdepresyjne.json",

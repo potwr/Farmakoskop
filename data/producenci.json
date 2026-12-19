@@ -513,5 +513,10 @@
     "id": "roche",
     "nazwa": "Roche",
     "kraj": "CH"
+  },
+  {
+    "id": "belupo",
+    "nazwa": "Belupo",
+    "kraj": "HR"
   }
 ]

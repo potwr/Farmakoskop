@@ -8,15 +8,351 @@
       "nazwa": "Glikokortykosteroidy miejscowe",
       "skrot": "Miejscowe",
       "typ": "mono",
-      "wskazania": [],
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Choroby skóry"
+          ]
+        }
+      ],
       "substancje": [
+        {
+          "id": "klobetazol",
+          "nazwa": "Klobetazol",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Clobederm",
+              "producent": "bausch",
+              "dawki": [
+                "krem 0,5 mg/g",
+                "maść 0,5 mg/g"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 25,
+                "max": 27
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10080/characteristic",
+                "tekst": "Clobederm w postaci maści jest wskazany w krótkotrwałym miejscowym leczeniu ostrych i ciężkich, nie zakażonych, suchych stanów zapalnych skóry, reagujących na leczenie glikokortykosteroidami i przebiegających z uporczywym swędzeniem lub z nadmiernym rogowaceniem, gdy zawiodło leczenie słabszymi glikokortykosteroidami.\nMaść Clobederm wskazany jest w łojotokowym zapaleniu skóry, wyprysku kontaktowym, atopowym zapaleniu skóry, łuszczycy zadawnionej, liszaju rumieniowatym, rumieniu wielopostaciowym, toczniu rumieniowym dyskoidalnym, liszaju płaskim o nasilonym świądzie, wyprysku zliszajowaciałym.",
+                "tytul": "Ciężkie nieinfekcyjne dermatozy zapalne (AZS, wyprysk, łuszczyca, liszaj płaski, DLE)"
+              }
+            },
+            {
+              "nazwa": "Clobetaxon",
+              "producent": "hasco",
+              "dawki": [
+                "maść 0,5 mg/g"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 21,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/37089/characteristic",
+                "tekst": "Produkt leczniczy Clobetaxon w postaci maści zawiera klobetazolu propionian, kortykosteroid do stosowania miejscowego o bardzo silnym działaniu.\nClobetaxon, maść jest wskazany do stosowania u dorosłych, młodzieży i dzieci po ukończeniu 1. roku życia, w leczeniu objawów reagujących na leczenie kortykosteroidami chorób skóry, takich jak:\n- łuszczyca (z wyłączeniem zmian uogólnionych),\n- liszaj płaski,\n- toczeń rumieniowaty (DLE),\n- nawracający wyprysk,\n- trudne w leczeniu choroby skóry, w których dotychczasowe leczenie słabszymi kortykosteroidami okazało się nieskuteczne.",
+                "tytul": "Łuszczyca, liszaj płaski, DLE, nawracający wyprysk, oporne dermatozy"
+              }
+            },
+            {
+              "nazwa": "Dermovate",
+              "producent": "gsk",
+              "dawki": [
+                "krem 0,5 mg/g",
+                "maść 0,5 mg/g",
+                "roztwór 0,5 mg/ml"
+              ],
+              "uwagi": "Refundacja dotyczy tylko roztworu 50 ml.",
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 22,
+                "max": 27
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/25474/characteristic",
+                "tekst": "Klobetazolu propionian jest kortykosteroidem o bardzo silnym działaniu, przeznaczonym do stosowania miejscowego. Dermovate w postaci kremu wskazany jest u dorosłych i młodzieży w wieku od 12 lat do leczenia objawów stanu zapalnego i świądu w przebiegu chorób skóry reagujących na leczenie kortykosteroidami, takich jak:\n- łuszczyca (z wyłączeniem zmian uogólnionych),\n- liszaj płaski,\n- toczeń rumieniowaty krążkowy,\n- nawracający wyprysk,\n- trudne w leczeniu choroby skóry, których dotychczasowe leczenie słabszymi kortykosteroidami okazało się nieskuteczne.",
+                "tytul": "Łuszczyca, liszaj płaski, DLE, nawracający wyprysk, oporne dermatozy"
+              }
+            },
+            {
+              "nazwa": "Infilea",
+              "producent": "egis",
+              "dawki": [
+                "krem 0,5 mg/g",
+                "szampon 0,5 mg/g"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 20,
+                "max": 78
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45272/characteristic",
+                "tekst": "Propionian klobetazolu jest bardzo silnym miejscowym kortykosteroidem, przeznaczonym do stosowania u osób dorosłych, w tym u osób w podeszłym wieku, w celu łagodzenia zapalenia i świądu w przebiegu chorób skóry reagujących na leczenie kortykosteroidami, takich jak:\n- łuszczyca (z wyjątkiem rozległej łuszczycy plackowatej);\n- pemfigoid pęcherzowy.",
+                "tytul": "Łuszczyca (bez rozległej plackowatej), pemfigoid pęcherzowy"
+              }
+            },
+            {
+              "nazwa": "Novate",
+              "producent": "bausch",
+              "dawki": [
+                "krem 0,5 mg/g",
+                "maść 0,5 mg/g"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 30,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10746/characteristic",
+                "tekst": "Produkt leczniczy NOVATE w postaci kremu jest wskazany w krótkotrwałym leczeniu najbardziej opornych dermatoz, takich jak: łuszczyca (z wyjątkiem rozległej postaci wysiękowej), liszaj płaski, liszaj rumieniowaty przewlekły oraz innych dermatoz, których leczenie kortykosteroidami o słabszym działaniu okazało się nieskuteczne. Produkt leczniczy zawiera substancję czynną należącą do kortykosteroidów o bardzo silnym działaniu.",
+                "tytul": "Oporne dermatozy: łuszczyca, liszaj płaski, liszaj rumieniowaty przewlekły"
+              }
+            }
+          ]
+        },
+        {
+          "id": "betametazon",
+          "nazwa": "Betametazon",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Beloderm",
+              "producent": "belupo",
+              "dawki": [
+                "krem 0,5 mg/g",
+                "maść 0,5 mg/g"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 24,
+                "max": 34
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/13523/characteristic",
+                "tekst": "Leczenie miejscowe zapalnych i przebiegających ze świądem chorób skóry, reagujących na leczenie kortykosteroidami.",
+                "tytul": "Zapalne i świądowe dermatozy reagujące na GKS"
+              }
+            },
+            {
+              "nazwa": "Diprolene",
+              "producent": "organon",
+              "dawki": [
+                "maść 0,5 mg/g"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 28,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/1942/characteristic",
+                "tekst": "Produkt leczniczy Diprolene w postaci maści jest wskazany w leczeniu ostrych i ciężkich zmian zapalnych skóry pochodzenia alergicznego opornych na leczenie innymi kortykosteroidami, ciężkich zmian łuszczycowych oraz innych chorób reagujących na leczenie kortykosteroidami.",
+                "tytul": "Ostre i ciężkie zmiany zapalne skóry (alergiczne, łuszczycowe)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "mometazon",
+          "nazwa": "Mometazon",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Edelan",
+              "producent": "polpharma",
+              "dawki": [
+                "krem 1 mg/g",
+                "maść 1 mg/g"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 18,
+                "max": 33
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/2/characteristic",
+                "tekst": "Produkt leczniczy Edelan w postaci kremu jest wskazany do stosowania miejscowego w łagodzeniu objawów zapalnych i świądu, w reagujących na leczenie kortykosteroidami dermatozach, takich jak łuszczyca i atopowe zapalenie skóry.",
+                "tytul": "Dermatozy reagujące na GKS (łuszczyca, AZS)"
+              }
+            },
+            {
+              "nazwa": "Elitasone",
+              "producent": "aflofarm",
+              "dawki": [
+                "maść 1 mg/g"
+              ],
+              "uwagi": "Refundacja dotyczy tylko opakowania 50 g.",
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 17,
+                "max": 36
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/30444/characteristic",
+                "tekst": "Produkt leczniczy jest wskazany do stosowania na skórę w łagodzeniu objawów zapalnych i świądu, w reagujących na leczenie kortykosteroidami dermatozach, takich jak np. łuszczyca, atopowe zapalenie skóry czy kontaktowe zapalenie skóry.\nProdukt leczniczy jest wskazany do stosowania u dorosłych i dzieci w wieku od 2 lat.",
+                "tytul": "Dermatozy reagujące na GKS (łuszczyca, AZS, kontaktowe zapalenie skóry)"
+              }
+            },
+            {
+              "nazwa": "Elocom",
+              "producent": "organon",
+              "dawki": [
+                "krem 1 mg/g",
+                "maść 1 mg/g",
+                "płyn 1 mg/g"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 22,
+                "max": 48
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/1775/characteristic",
+                "tekst": "Produkt leczniczy Elocom w postaci kremu jest wskazany w łagodzeniu objawów zapalnych i świądu, w reagujących na leczenie kortykosteroidami dermatozach, takich jak łuszczyca i atopowe zapalenie skóry.",
+                "tytul": "Dermatozy reagujące na GKS (łuszczyca, AZS)"
+              }
+            },
+            {
+              "nazwa": "Elosone",
+              "producent": "bausch",
+              "dawki": [
+                "krem 1 mg/g",
+                "maść 1 mg/g",
+                "roztwór 1 mg/g"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 26,
+                "max": 47
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10913/characteristic",
+                "tekst": "Produkt leczniczy Elosone w postaci kremu, zawierający kortykosteroid o silnym działaniu, jest wskazany w łagodzeniu świądu i objawów zapalnych dermatoz reagujących na leczenie kortykosteroidami, takich jak łuszczyca i atopowe zapalenie skóry.",
+                "tytul": "Dermatozy reagujące na GKS (łuszczyca, AZS)"
+              }
+            },
+            {
+              "nazwa": "Momecutan",
+              "producent": "sun-farm",
+              "dawki": [
+                "krem 1 mg/g",
+                "maść 1 mg/g",
+                "roztwór 1 mg/g"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 17,
+                "max": 33
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/31564/characteristic",
+                "tekst": "Momecutan jest wskazany w leczeniu wszelkich stanów zapalnych i świądu skóry, reagujących na leczenie miejscowe glikokortykosteroidami, takich jak łuszczyca, atopowe zapalenie skóry oraz kontaktowe zapalenie skóry z podrażnienia lub alergiczne.",
+                "tytul": "Zapalenia skóry i świąd reagujące na GKS (łuszczyca, AZS, kontaktowe zapalenie skóry)"
+              }
+            },
+            {
+              "nazwa": "Mometaxon",
+              "producent": "hasco",
+              "dawki": [
+                "maść 1 mg/g"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 28,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/34699/characteristic",
+                "tekst": "Mometaxon jest wskazany w leczeniu wszelkich stanów zapalnych i świądu skóry, reagujących na leczenie miejscowe glikokortykosteroidami, takich jak łuszczyca, atopowe zapalenie skóry oraz kontaktowe zapalenie skóry z podrażnienia lub alergiczne.",
+                "tytul": "Zapalenia skóry i świąd reagujące na GKS (łuszczyca, AZS, kontaktowe zapalenie skóry)"
+              }
+            }
+          ]
+        },
         {
           "id": "hydrokortyzon",
           "nazwa": "Hydrokortyzon",
           "nerki": {
             "korekta": null
           },
-          "leki": []
+          "leki": [
+            {
+              "nazwa": "Laticort",
+              "producent": "bausch",
+              "dawki": [
+                "krem 1 mg/g",
+                "maść 1 mg/g",
+                "płyn 1 mg/ml"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 24,
+                "max": 26
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/3682/characteristic",
+                "tekst": "Podostre i przewlekłe, nie zakażone, sączące stany zapalne skóry różnego pochodzenia, zwłaszcza o podłożu alergicznym, o średnim lub ciężkim nasileniu, które reagują na leczenie glikokortykosteroidami i przebiegają z uporczywym swędzeniem lub nadmiernym rogowaceniem.\nLaticort 0,1% wskazany jest w:\n- łojotokowym zapaleniu skóry;\n- atopowym zapaleniu skóry;\n- liszaju pokrzywkowym;\n- wyprysku kontaktowym alergicznym;\n- rumieniu wielopostaciowym;\n- toczniu rumieniowatym;\n- łuszczycy zadawnionej;\n- liszaju płaskim.\nZwykle Laticort 0,1% w postaci kremu stosuje się w pierwszej fazie leczenia, przed zastosowaniem produktu leczniczego Laticort 0,1% w postaci maści, który jest stosowany na łuszczące i suche zmiany na skórze.",
+                "tytul": "Podostre i przewlekłe sączące zapalenia skóry (ŁZS, AZS, wyprysk kontaktowy, łuszczyca)"
+              }
+            },
+            {
+              "nazwa": "Locoid",
+              "producent": "cheplapharm",
+              "dawki": [
+                "krem 1 mg/g",
+                "krem Lipocream 1 mg/g",
+                "emulsja Crelo 1 mg/g",
+                "roztwór 1 mg/ml"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 27,
+                "max": 31
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/3947/characteristic",
+                "tekst": "Locoid jest wskazany w leczeniu stanów zapalnych skóry (nie wywołanych przez drobnoustroje) takich jak egzema i łuszczyca, oraz w leczeniu podtrzymującym dermatoz wcześniej leczonych silniejszymi kortykosteroidami.\nLocoid jest wskazany do stosowania u dorosłych, dzieci i niemowląt w wieku powyżej 3. miesiąca życia.",
+                "tytul": "Zapalenia skóry (wyprysk, łuszczyca); leczenie podtrzymujące po silniejszych GKS"
+              }
+            }
+          ]
         }
       ]
     },
@@ -29,5 +365,73 @@
       "substancje": []
     }
   ],
-  "sciagi": []
+  "sciagi": [
+    {
+      "tytul": "Podział glikokortykosteroidów stosowanych miejscowo ze względu na siłę działania przeciwzapalnego",
+      "kolumny": [
+        "Nazwa",
+        "Stężenie (%)",
+        "Postać"
+      ],
+      "wiersze": [
+        {
+          "sekcja": "I – bardzo silne"
+        },
+        [
+          "[propionian klobetazolu](#/k/dermatologiczne-miejscowe/gks-miejscowe/klobetazol)",
+          "0,05",
+          "maść, krem, płyn, szampon leczniczy, aerozolᵃ, piankaᵃ"
+        ],
+        {
+          "sekcja": "II – silne"
+        },
+        [
+          "[dipropionian betametazonu](#/k/dermatologiczne-miejscowe/gks-miejscowe/betametazon)",
+          "0,05",
+          "maść"
+        ],
+        {
+          "sekcja": "III – silne i o pośredniej sile działania"
+        },
+        [
+          "[furoinian mometazonu](#/k/dermatologiczne-miejscowe/gks-miejscowe/mometazon)",
+          "0,1",
+          "maść"
+        ],
+        [
+          "[dipropionian betametazonu](#/k/dermatologiczne-miejscowe/gks-miejscowe/betametazon)",
+          "0,05",
+          "krem"
+        ],
+        {
+          "sekcja": "IV – o pośredniej sile działania"
+        },
+        [
+          "[furoinian mometazonu](#/k/dermatologiczne-miejscowe/gks-miejscowe/mometazon)",
+          "0,1",
+          "krem"
+        ],
+        {
+          "sekcja": "V – o pośredniej sile działania i słabe"
+        },
+        [
+          "[maślan hydrokortyzonu](#/k/dermatologiczne-miejscowe/gks-miejscowe/hydrokortyzon)",
+          "0,1",
+          "maść, krem, płyn, emulsja"
+        ]
+      ],
+      "uwagi": "ᵃ postać leku niedostępna w Polsce",
+      "zrodlo": "Interna Szczeklika, grudzień 2026 r.",
+      "szukaj": [
+        "glikokortykosteroidy",
+        "sterydy miejscowe",
+        "siła działania",
+        "klobetazol",
+        "betametazon",
+        "mometazon",
+        "hydrokortyzon",
+        "GKS"
+      ]
+    }
+  ]
 }

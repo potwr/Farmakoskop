@@ -776,6 +776,8 @@ table.tbl { border-collapse: collapse; width: 100%; font-size: max(12px, .9em); 
 .cheat .cheat-main { font-weight: 650; font-size: 1.06em; line-height: 1.3; }
 .cheat .cheat-note { font-size: .78em; color: var(--muted); margin-top: 2px; line-height: 1.3; }
 .cheat th .cheat-note { font-weight: 400; }
+/* śródtytuły „sekcja” w zwykłych ściągach: neutralne ciemniejsze tło i pogrubienie (niebieski zarezerwowany dla linków) */
+.cheat:not(.cheat-center) .cheat-section th { text-align: left; font-weight: 700; color: var(--text); background: color-mix(in srgb, var(--text) 9%, var(--surface)); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
 /* źródło pod ściągą: zawsze ostatnie, oddzielone kreską */
 /* ściąga „klasa”: "cheat-center" – komórki wyśrodkowane, ==zalecane== kolorem akcentu, śródtytuły „sekcja” */
 .cheat-center td { text-align: center; vertical-align: middle; }
