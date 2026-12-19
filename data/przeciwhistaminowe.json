@@ -760,7 +760,53 @@
           "nerki": {
             "korekta": null
           },
-          "leki": []
+          "leki": [
+            {
+              "nazwa": "Acatar Allergy",
+              "producent": "us-pharmacia",
+              "dawki": [
+                "aerozol do nosa 1 mg/ml"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 29,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/36878/characteristic",
+                "tekst": "Leczenie objawowe sezonowego i całorocznego (niesezonowego) alergicznego zapalenia błony śluzowej nosa.\nDla dzieci w wieku powyżej 6 lat, młodzieży i dorosłych.",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa"
+              }
+            },
+            {
+              "nazwa": "Azelamed",
+              "producent": "sun-farm",
+              "dawki": [
+                "aerozol do nosa 1 mg/ml"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 30,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/36004/characteristic",
+                "tekst": "Leczenie objawowe sezonowego alergicznego zapalenia błony śluzowej nosa (katar sienny) u dorosłych, młodzieży i dzieci w wieku powyżej 6 lat.",
+                "tytul": "Sezonowe alergiczne zapalenie błony śluzowej nosa"
+              }
+            },
+            {
+              "nazwa": "Azel-Drop Free",
+              "producent": "bausch",
+              "dawki": [
+                "krople do oczu 0,5 mg/ml"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 41,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/49344/characteristic",
+                "tekst": "Leczenie i profilaktyka objawów alergicznego, sezonowego zapalenia spojówek u dorosłych i dzieci w wieku 4 lat i powyżej. Leczenie objawowe niesezonowego (całorocznego), alergicznego zapalenia spojówek u dorosłych i dzieci w wieku 12 lat i powyżej.",
+                "tytul": "Alergiczne zapalenie spojówek"
+              }
+            }
+          ]
         },
         {
           "id": "olopatadyna",
@@ -768,7 +814,68 @@
           "nerki": {
             "korekta": null
           },
-          "leki": []
+          "leki": [
+            {
+              "nazwa": "Oftahist",
+              "producent": "adamed",
+              "dawki": [
+                "krople do oczu 1 mg/ml"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 27,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/30747/characteristic",
+                "tekst": "Leczenie objawów ocznych u pacjentów z rozpoznanym sezonowym alergicznym zapaleniem spojówek.\nProdukt leczniczy Oftahist może być stosowany tylko u dorosłych.",
+                "tytul": "Sezonowe alergiczne zapalenie spojówek"
+              }
+            },
+            {
+              "nazwa": "Olodon Free",
+              "producent": "polpharma",
+              "dawki": [
+                "krople do oczu 1 mg/ml"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 43,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/37644/characteristic",
+                "tekst": "Leczenie ocznych objawów przedmiotowych i podmiotowych sezonowego alergicznego zapalenia spojówek.",
+                "tytul": "Sezonowe alergiczne zapalenie spojówek"
+              }
+            },
+            {
+              "nazwa": "Opatanol",
+              "producent": "novartis",
+              "dawki": [
+                "krople do oczu 1 mg/ml"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 69,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/opatanol-epar-product-information_pl.pdf",
+                "tekst": "Leczenie ocznych objawów przedmiotowych i podmiotowych sezonowego alergicznego zapalenia spojówek.",
+                "tytul": "Sezonowe alergiczne zapalenie spojówek"
+              }
+            },
+            {
+              "nazwa": "Starazolin Alergia",
+              "producent": "polpharma",
+              "dawki": [
+                "krople do oczu 1 mg/ml"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 36,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/37924/characteristic",
+                "tekst": "Leczenie objawów ocznych u pacjentów z rozpoznanym sezonowym alergicznym zapaleniem spojówek.\nProdukt może być stosowany tylko u osób dorosłych.",
+                "tytul": "Sezonowe alergiczne zapalenie spojówek"
+              }
+            }
+          ]
         },
         {
           "id": "ketotifen",
@@ -1005,6 +1112,199 @@
               "cena": {
                 "min": 15,
                 "max": 34
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "donosowe-h1-gks",
+      "nazwa": "Donosowe H1-bloker + glikokortykosteroid",
+      "skrot": "H1 + GKS",
+      "typ": "zlozone",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Alergia"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "azelastyna-flutykazon",
+          "nazwa": "Azelastyna + Flutykazon",
+          "sklad": [
+            "azelastyna",
+            "flutykazon"
+          ],
+          "leki": [
+            {
+              "nazwa": "Allerduo",
+              "producent": "stada",
+              "dawki": [
+                "aerozol do nosa 137+50 µg/dawkę"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": 29,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/46061/characteristic",
+                "tekst": "Łagodzenie objawów sezonowego i całorocznego alergicznego zapalenia błony śluzowej nosa o nasileniu umiarkowanym do ciężkiego, jeśli monoterapia donosowymi lekami przeciwhistaminowymi lub glikokortykosteroidami nie jest wystarczająca.",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa (umiarkowane do ciężkiego)"
+              }
+            },
+            {
+              "nazwa": "Azaneson",
+              "producent": "aflofarm",
+              "dawki": [
+                "aerozol do nosa 137+50 µg/dawkę"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 87,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/48127/characteristic",
+                "tekst": "Łagodzenie objawów sezonowego i całorocznego alergicznego zapalenia błony śluzowej nosa o nasileniu umiarkowanym do ciężkiego, jeśli stosowanie innych, podawanych donosowo produktów leczniczych, zawierających tylko lek przeciwhistaminowy lub glikokortykosteroid, uważa się za niewystarczające.",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa (umiarkowane do ciężkiego)"
+              }
+            },
+            {
+              "nazwa": "Azelin",
+              "producent": "polfarmex",
+              "dawki": [
+                "aerozol do nosa 137+50 µg/dawkę"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": 29,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47135/characteristic",
+                "tekst": "Łagodzenie objawów sezonowego i całorocznego alergicznego zapalenia błony śluzowej nosa o nasileniu umiarkowanym do ciężkiego, jeśli stosowanie innych podawanych donosowo produktów zawierających tylko lek przeciwhistaminowy lub glikokortykosteroid uważa się za niewystarczające.",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa (umiarkowane do ciężkiego)"
+              }
+            },
+            {
+              "nazwa": "Dymista",
+              "producent": "viatris",
+              "dawki": [
+                "aerozol do nosa 137+50 µg/dawkę"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 75,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/30253/characteristic",
+                "tekst": "Łagodzenie objawów sezonowego i całorocznego alergicznego zapalenia błony śluzowej nosa o nasileniu umiarkowanym do ciężkiego, jeśli stosowanie innych podawanych donosowo produktów zawierających tylko lek przeciwhistaminowy lub glikokortykosteroid uważa się za niewystarczające.",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa (umiarkowane do ciężkiego)"
+              }
+            },
+            {
+              "nazwa": "Fanipos Plus",
+              "producent": "teva",
+              "dawki": [
+                "aerozol do nosa 137+50 µg/dawkę"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": 28,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45821/characteristic",
+                "tekst": "Łagodzenie objawów sezonowego i całorocznego alergicznego zapalenia błony śluzowej nosa o nasileniu umiarkowanym do ciężkiego, jeśli stosowanie innych, podawanych donosowo produktów leczniczych, zawierających tylko lek przeciwhistaminowy lub glikokortykosteroid, uważa się za niewystarczające.",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa (umiarkowane do ciężkiego)"
+              }
+            },
+            {
+              "nazwa": "Flazena",
+              "producent": "zentiva",
+              "dawki": [
+                "aerozol do nosa 137+50 µg/dawkę"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": 29,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/48219/characteristic",
+                "tekst": "Łagodzenie objawów sezonowego i całorocznego alergicznego zapalenia błony śluzowej nosa o nasileniu umiarkowanym do ciężkiego, jeśli stosowanie innych podawanych donosowo produktów zawierających tylko lek przeciwhistaminowy lub glikokortykosteroid uważa się za niewystarczające.",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa (umiarkowane do ciężkiego)"
+              }
+            },
+            {
+              "nazwa": "Flutixon Nasal",
+              "producent": "adamed",
+              "dawki": [
+                "aerozol do nosa 137+50 µg/dawkę"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "50%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": 38,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/48229/characteristic",
+                "tekst": "Łagodzenie objawów sezonowego i całorocznego alergicznego zapalenia błony śluzowej nosa o nasileniu umiarkowanym do ciężkiego, jeśli stosowanie innych podawanych donosowo produktów zawierających tylko lek przeciwhistaminowy lub glikokortykosteroid uważa się za niewystarczające.",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa (umiarkowane do ciężkiego)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "olopatadyna-mometazon",
+          "nazwa": "Olopatadyna + Mometazon",
+          "sklad": [
+            "olopatadyna",
+            "mometazon"
+          ],
+          "leki": [
+            {
+              "nazwa": "Ryaltris",
+              "producent": "glenmark",
+              "dawki": [
+                "aerozol do nosa 600+25 µg/dawkę"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 86,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43139/characteristic",
+                "tekst": "Produkt leczniczy Ryaltris wskazany jest u dorosłych i młodzieży w wieku 12 lat i starszych w leczeniu umiarkowanych lub ciężkich objawów alergicznego zapalenia błony śluzowej nosa.",
+                "tytul": "Alergiczne zapalenie błony śluzowej nosa (umiarkowane lub ciężkie)"
               }
             }
           ]

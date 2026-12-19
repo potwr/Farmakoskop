@@ -100,6 +100,16 @@
   function inObjaw(def, r) { return def.zRekordow.objaw.indexOf(r.objaw) >= 0; }
   function sortRows(a, b) { return a.od - b.od || (a.do === b.do ? 0 : a.do < b.do ? -1 : 1); }
 
+  /* dymek preparatu w ściądze: dawkowanie z "dawkowanieKaszlu" (te same dane co lista Zalecenia) */
+  function dosTip(r) {
+    var e = (data().dawkowanieKaszlu || {})[r.nazwa + (r.opis ? ' ' + r.opis : '') + '|' + r.postac];
+    if (!e) return '';
+    var t = ['### ' + e.nazwa];
+    e.pasma.forEach(function (b) { t.push('- ' + b.t); });
+    if (e.czas) t.push('', 'Czas stosowania: ' + e.czas);
+    if (e.uw && e.uw.length) t.push('', e.uw.join('; '));
+    return t.join('\n');
+  }
   function cellText(rs) {
     var lines = [], groups = {}, notes = [];
     rs.forEach(function (r) {
@@ -107,7 +117,8 @@
         if (!groups[r.grupa]) { groups[r.grupa] = { g: r.grupa, names: [] }; lines.push(groups[r.grupa]); }
         groups[r.grupa].names.push(line(r, false));
       } else {
-        lines.push(line(r, true));
+        var tip = dosTip(r);   // dawkowanie z ChPL w dymku po najechaniu na preparat ({{tekst|dymek}})
+        lines.push(tip ? '{{' + line(r, true) + '|' + tip + '}}' : line(r, true));
         if (r.skladnik) lines.push('*' + r.skladnik + '*');
       }
       if (r.uwaga && notes.indexOf(r.uwaga) < 0) notes.push(r.uwaga);
@@ -279,11 +290,11 @@
     return p.join(', ');
   }
   /* jedna pozycja = jedna linia: **nazwa** opis (ograniczenia; uwaga). Wiek pomijamy – wynik jest już przefiltrowany po wieku. */
-  function item(r, kgGiven) {
+  function item(r, kgGiven, orig) {
     var x = limits(r).map(function (t) { return !kgGiven && /kg/.test(t) ? '<mark>' + esc(t) + '</mark>' : esc(t); });
     if (r.uwaga) x.push(esc(r.uwaga));
     var sub = [r.grupa, r.skladnik, r.dodatek].filter(Boolean).map(esc).join(' · ');
-    return '<li class="pz-item"><b>' + esc(r.nazwa) + '</b>' + (r.opis ? esc(' ' + r.opis).replace(/^\s+/, ' ') : '') +
+    return '<li class="pz-item">' + addBtn(orig || r) + '<b>' + esc(r.nazwa) + '</b>' + (r.opis ? esc(' ' + r.opis).replace(/^\s+/, ' ') : '') +
       (sub ? ' <i>' + sub + '</i>' : '') + (x.length ? ' <span class="pz-x">' + x.join(' · ') + '</span>' : '') + '</li>';
   }
 
@@ -349,18 +360,43 @@
     var mlHi = floor1(mgHi / col.mgMl), mlLo = Math.min(ceil1(mgLo / col.mgMl), mlHi);
     var ml = mlLo === mlHi ? fnum(mlHi) : fnum(mlLo) + '–' + fnum(mlHi);
     var mg = mlLo === mlHi ? Math.round(mlHi * col.mgMl) : Math.round(mlLo * col.mgMl) + '–' + Math.round(mlHi * col.mgMl);
-    return { main: ml + ' ml' + co, sub: '(≈ ' + mg + ' mg' + co + ')', maks: doba !== null ? 'maks. ' + fnum(Math.floor(doba)) + ' mg na dobę' : '', copy: true };
+    return { main: ml + ' ml' + co, sub: '(≈ ' + mg + ' mg' + co + ')', maks: doba !== null ? 'maks. ' + fnum(Math.floor(doba)) + ' mg na dobę' : '', copy: true,
+      range: { lo: mlLo, hi: mlHi, co: co, mgMl: col.mgMl } };
+  }
+
+  /* wybór dawki płynnej z wyliczonego przedziału (w panelu Zalecenia): co 0,5 ml w przedziale + zaokrąglenie w dół do pełnych ml
+     i do wielokrotności 5 ml liczone od górnej granicy; nigdy powyżej dawki maksymalnej */
+  function fevOpts(rg) {
+    var e = 1e-9, lo = rg.lo, hi = rg.hi, steps = [], st;
+    if (hi > lo + e) for (st = Math.ceil(lo * 2 - e) / 2; st <= hi + e; st += 0.5) steps.push(Math.round(st * 10) / 10);
+    var ok = function (v) { return v > 0 && v <= hi + e && (hi - lo <= e || v >= lo - e) && Math.abs(v - hi) > e; };
+    var fi = Math.floor(hi + e), f5 = Math.floor(hi / 5 + e) * 5, all = steps.slice();
+    fi = ok(fi) ? fi : null; f5 = ok(f5) ? f5 : null;
+    [fi, f5].forEach(function (v) { if (v !== null && all.indexOf(v) < 0) all.push(v); });
+    all.sort(function (a, b) { return a - b; });
+    return { all: all };
+  }
+  function applyFev(d, v) {
+    if (!d || !d.range || v === undefined || fevOpts(d.range).all.indexOf(v) < 0) return d;
+    d.main = fnum(v) + ' ml' + d.range.co; d.sub = '(≈ ' + Math.round(v * d.range.mgMl) + ' mg' + d.range.co + ')'; d.chosen = v;
+    return d;
   }
   /* przycisk „kliknij, aby skopiować” (DESIGN.md: The Click-To-Copy Result Rule) */
   function copyBtn(cls, txt, label, inner) {
     return '<button type="button" class="pz-cp ' + cls + '" data-copy="' + esc(txt) + '" title="Kliknij, aby skopiować" aria-label="' + esc(label + ': ' + txt) + '. Kliknij, aby skopiować">' +
       inner + '<span class="pz-cp-ico" aria-hidden="true">' + icn('copy') + '</span></button>';
   }
+  /* wyświetlanie dawki: twarda spacja między liczbą a jednostką; „co N h” w osobnej linii (kopiowany tekst zostaje ze zwykłymi spacjami) */
+  function nbU(t) { return t.replace(/(\d|½)[ \u00a0](?=(ml|mg|h|tabl|kaps|szt|past|sasz)\b)/g, '$1\u00a0'); }
+  function mainHtml(t) {
+    var m = String(t).match(/^(.*?)\s+(co\s.+)$/);
+    return m ? nbU(esc(m[1])) + '<span class="pz-dose-co">' + nbU(esc(m[2])) + '</span>' : nbU(esc(t));
+  }
   /* dawka: kopiowana jest linia główna + maks. (gotowa do sygnatury); reguła mg/kg bez masy ciała nie jest kopiowana */
   function doseHtml(d, label) {
-    var inner = '<span class="pz-dose-main">' + esc(d.main) + '</span>' +
-      (d.sub ? '<span class="pz-dose-sub">' + esc(d.sub) + '</span>' : '') +
-      (d.maks ? '<span class="pz-dose-max">' + esc(d.maks) + '</span>' : '');
+    var inner = '<span class="pz-dose-main">' + mainHtml(d.main) + '</span>' +
+      (d.sub ? '<span class="pz-dose-sub">' + nbU(esc(d.sub)) + '</span>' : '') +
+      (d.maks ? '<span class="pz-dose-max">' + nbU(esc(d.maks)) + '</span>' : '');
     var note = d.note ? '<div class="pz-dose-max"><mark>' + esc(d.note) + '</mark></div>' : '';
     if (!d.copy) return '<div class="pz-dosev">' + inner + '</div>' + note;
     return copyBtn('pz-dosev', d.main + (d.maks ? ', ' + d.maks : ''), label, inner) + note;
@@ -399,10 +435,170 @@
         return '<td' + cls(x) + '><ul class="pz-list">' + x.recs.map(function (r) {
           // uwaga „< N mies. …” nieistotna dla starszego dziecka
           var u = r.uwaga && r.uwaga.match(/^<\s(\d+)\smies\./), uw = u && p.wiek >= +u[1] ? null : r.uwaga;
-          return item($.extend({}, r, { grupa: null, uwaga: uw }), p.kg !== null);
+          return item($.extend({}, r, { grupa: null, uwaga: uw }), p.kg !== null, r);
         }).join('') + '</ul></td>';
       }).join('') + '</tr><tr class="pz-dt-dose">' + lbl('Wyliczona dawka') +
       cols.map(function (x) { return '<td' + cls(x) + '>' + doseHtml(x.d, subst + ' ' + x.c.postac.toLowerCase() + ' ' + x.c.moc) + '</td>'; }).join('') + '</tr></tbody></table></div></div>';
+  }
+
+
+  /* =========================================================
+     zalecenia: wybór preparatów → dawka z wieku/masy → numerowana lista do skopiowania
+     Dane kaszlu: "dawkowanieKaszlu" { "Nazwa opis|postać": { nazwa, czas?, odstepMin?, pasma: [{ wiekOd?, wiekDo? (lata, Do wyłącznie), masaOd?, masaDo? (kg, Do wyłącznie),
+       ml | krople | tabl: [min, max], razy: [min, max], maksDoba?, maksDobaMl?, odstep? (tekst gotowy), mgKg/mgMl (Tussi Drill) }] } }
+     Gorączka i katar: dawka z istniejących reguł ("dawki", "dawkowanieObjawu").
+     ========================================================= */
+  var LSTYLE = 'num';
+  try { var ls0 = localStorage.getItem('fk-pz-lstyle'); if (ls0 === 'num' || ls0 === 'dash' || ls0 === 'dot') LSTYLE = ls0; } catch (e) {}   // styl listy zaleceń: num (1. ), dash (– ), dot (. ) – bez numeracji, do doklejenia do własnej listy
+  var LST = { num: ['1.', 'numerowana'], dash: ['–', 'myślniki'], dot: ['.', 'kropki'] };
+  function mark(n) { return LSTYLE === 'num' ? (n + 1) + '. ' : LSTYLE === 'dash' ? '– ' : '. '; }
+  var SEL = [];   // [{ id, d, r }] – d: wybrana dawka jednorazowa, r: wybrana liczba dawek na dobę
+  function recId(r) { return [r.objaw, r.nazwa, r.opis || '', r.postac, r.wiek].join('|'); }
+  function recById(id) { return recs().filter(function (r) { return recId(r) === id; })[0] || null; }
+  function dosEntry(r) { return (data().dawkowanieKaszlu || {})[r.nazwa + (r.opis ? ' ' + r.opis : '') + '|' + r.postac] || null; }
+  function feverCol(r) {
+    var rule = ((data().dawki || {})[r.objaw] || {})[r.substancja];
+    if (!rule) return null;
+    var c = rule.kolumny.filter(function (k) { return k.klucz === keyOf(r); })[0];
+    return c ? { rule: rule, col: c } : null;
+  }
+  function canAdd(r) {
+    if (r.objaw === 'kaszel-suchy' || r.objaw === 'kaszel-mokry') return !!dosEntry(r);
+    if (r.objaw === 'goraczka') return !!feverCol(r);
+    return !!(data().dawkowanieObjawu || {})[r.objaw];
+  }
+  function addBtn(r) {
+    if (!canAdd(r)) return '';
+    var id = recId(r), on = SEL.some(function (x) { return x.id === id; });
+    return '<button type="button" class="pz-add' + (on ? ' on' : '') + '" data-id="' + esc(id) + '" aria-pressed="' + on + '" title="' + (on ? 'Usuń z zaleceń' : 'Dodaj do zaleceń') +
+      '" aria-label="' + (on ? 'Usuń z zaleceń: ' : 'Dodaj do zaleceń: ') + esc(r.nazwa) + '">' + (on ? '✓' : '+') + '</button>';
+  }
+  function plKr(n) { var m = n % 100, k = n % 10; return n === 1 ? 'kropla' : k >= 2 && k <= 4 && (m < 12 || m > 14) ? 'krople' : 'kropli'; }
+  var JEDN = { tabletki: 'tabl.', kapsulki: 'kaps.', saszetki: 'sasz.', pastylki: 'past.' };
+  function fmtDose(v, unit, postac) {
+    if (unit === 'ml') return String(Math.round(v * 100) / 100).replace('.', ',') + ' ml';
+    if (unit === 'krople') return v + ' ' + plKr(v);
+    return (v === 0.5 ? '½' : fnum(v)) + ' ' + (JEDN[postac] || 'szt.');
+  }
+  function dosOpts(lo, hi) {
+    var o = [lo];
+    if (hi !== lo) { var mid = (lo + hi) / 2; if (hi - lo > 2.5 && mid % 1 === 0) o.push(mid); o.push(hi); }
+    return o;
+  }
+  function pick(vals, cur) { return vals.indexOf(cur) >= 0 ? cur : vals[0]; }
+
+  /* pasmo dla wieku (miesiące) i masy; { b } | { why } */
+  function pickBand(e, p) {
+    var hits = e.pasma.filter(function (b) {
+      var od = b.wiekOd != null ? Math.round(b.wiekOd * 12) : 0, dd = b.wiekDo != null ? Math.round(b.wiekDo * 12) : Infinity;
+      return p.wiek >= od && p.wiek < dd;
+    });
+    if (!hits.length) return { why: 'brak dawkowania z ChPL dla tego wieku' };
+    var hasMass = function (b) { return b.masaOd != null || b.masaDo != null; };
+    if (p.kg === null) {
+      if (hits.some(hasMass)) return { why: 'podaj masę ciała' };
+    } else {
+      hits = hits.filter(function (b) { return (b.masaOd == null || p.kg >= b.masaOd) && (b.masaDo == null || p.kg < b.masaDo); });
+      if (!hits.length) return { why: 'brak dawkowania z ChPL dla tej masy ciała' };
+    }
+    return { b: hits[0] };
+  }
+
+  /* linia zalecenia: { name, text, why?, opts: [{ k, vals, cur, fmt }] } */
+  function lineFor(r, p, sel) {
+    var out = { name: (r.nazwa + (r.opis ? ' ' + r.opis : '')).replace(/[\s\u00a0]+/g, ' '), opts: [], text: '', why: '' };
+    var e, d, rz, t;
+    if (r.objaw === 'kaszel-suchy' || r.objaw === 'kaszel-mokry') {
+      e = dosEntry(r); out.name = e.nazwa;
+      var pb = pickBand(e, p);
+      if (!pb.b) { out.why = pb.why; return out; }
+      var b = pb.b, unit = b.krople ? 'krople' : b.tabl ? 'tabl' : 'ml', dose, tail = '';
+      if (b.mgKg) {
+        if (p.kg === null) { out.why = 'podaj masę ciała'; return out; }
+        dose = fmtDose(floor1(b.mgKg[0] * p.kg / b.mgMl), 'ml');
+        tail = ', nie częściej niż co ' + b.odstepMin + ' h' + (b.maksMgKgDoba ? ', maks. ' + fnum(b.maksMgKgDoba * p.kg) + ' mg na dobę' : '');
+        rz = b.razy; t = rz[0] === 1 ? 'do ' + rz[1] + ' × dz.' : rz[1] + ' × dz.';
+        out.text = out.name + ' – ' + dose + ', ' + t + tail + (e.czas ? ', ' + e.czas : '');
+        return out;
+      }
+      var rg = b[unit === 'tabl' ? 'tabl' : unit];
+      if (b.odstep) {
+        out.text = out.name + ' – ' + b.odstep + (b.maksDoba ? ', maks. ' + b.maksDoba + ' na dobę' : '') + (e.czas ? ', ' + e.czas : '');
+        return out;
+      }
+      var dv = dosOpts(rg[0], rg[1]), cm = sel.dx != null, cust = typeof sel.dx === 'number', dcur = cust ? sel.dx : pick(dv, sel.d);
+      if (dv.length > 1) out.opts.push({ k: 'd', vals: dv, cur: cm ? undefined : dcur, fmt: function (v) { return fmtDose(v, unit, r.postac); },
+        cx: 'dx', cv: cm ? sel.dx : null, unit: unit === 'ml' ? 'ml' : unit === 'krople' ? 'kr.' : (JEDN[r.postac] || 'szt.') });
+      rz = b.razy || [1, 1];
+      if (rz[0] === rz[1]) t = rz[0] + ' × dz.';
+      else if (rz[0] === 1) t = 'do ' + rz[1] + ' × dz.';
+      else {
+        var rv = []; for (var i = rz[0]; i <= rz[1]; i++) rv.push(i);
+        var rcur = pick(rv, sel.r); t = rcur + ' × dz.';
+        out.opts.push({ k: 'r', vals: rv, cur: rcur, fmt: function (v) { return v + ' × dz.'; } });
+      }
+      var om = b.odstepMin || e.odstepMin;
+      tail = (b.maksDobaMl ? ', maks. ' + fnum(b.maksDobaMl) + ' ml na dobę' : '') + (b.maksDoba ? ', maks. ' + b.maksDoba + ' na dobę' : '') + (om ? ', odstęp ≥ ' + om + ' h' : '');
+      out.text = out.name + ' – ' + fmtDose(dcur, unit, r.postac) + (b.miarka && !cust && dcur === rg[0] ? ' (' + b.miarka + ')' : '') + ' ' + t + tail + (e.czas ? ', ' + e.czas : '');
+      return out;
+    }
+    if (r.objaw === 'goraczka') {
+      var fc = feverCol(r);
+      d = fc && doseFor(fc.rule, fc.col, p.wiek, p.kg);
+      if (d && d.range) {
+        var fo = fevOpts(d.range);
+        if (fo.all.indexOf(sel.f) < 0) delete sel.f;
+        d = applyFev(d, sel.f);
+        var fcm = sel.fx != null, fcust = typeof sel.fx === 'number';
+        if (fcust) { d.main = fnum(sel.fx) + ' ml' + d.range.co; d.sub = '(≈ ' + Math.round(sel.fx * d.range.mgMl) + ' mg' + d.range.co + ')'; }
+        if (fo.all.length) out.opts.push({ k: 'f', vals: fo.all, cur: fcm ? undefined : sel.f, fmt: function (v) { return fnum(v) + ' ml'; },
+          cx: 'fx', cv: fcm ? sel.fx : null, unit: 'ml' });
+      }
+      out.name += ' (' + fc.col.postac.toLowerCase() + ' ' + fc.col.moc + ')';
+      if (!d) { out.why = 'brak zalecenia dawki dla tego wieku/masy'; return out; }
+      if (!d.copy) { out.why = 'podaj masę ciała'; return out; }
+      out.text = out.name + ' – ' + d.main + (d.maks ? ', ' + d.maks : '');
+      return out;
+    }
+    out.text = out.name + ' – ' + (data().dawkowanieObjawu || {})[r.objaw];
+    return out;
+  }
+
+  function renderRec($root) {
+    var $box = $root.find('.pz-rec');
+    if (!$box.length) return;
+    if (!SEL.length) { $box.removeClass('is-on').html('<div class="pz-rec-h"><b>Zalecenia</b><span class="pz-hint">kliknij „+” przy preparacie, aby dodać go do listy</span></div>'); return; }
+    var p = parse(read($root)), lines = [], h = '';
+    SEL.forEach(function (x, i) {
+      var r = recById(x.id);
+      if (!r) return;
+      var l = lineFor(r, p, x); l.i = i; lines.push(l);
+      l.opts.forEach(function (o) { if (o.k !== 'f' && o.cur !== undefined) x[o.k] = o.cur; });
+    });
+    var ok = lines.filter(function (l) { return l.text; });
+    $box.addClass('is-on');
+    h += '<div class="pz-rec-h"><b>Zalecenia</b><span class="pz-rec-act"><span class="pz-rec-st" role="group" aria-label="Styl listy">' +
+      Object.keys(LST).map(function (k) { return '<button type="button" class="pz-tog pz-rec-s' + (k === LSTYLE ? ' on' : '') + '" data-s="' + k + '" aria-pressed="' + (k === LSTYLE) + '" title="Styl listy: ' + LST[k][1] + '">' + LST[k][0] + ' ' + LST[k][1] + '</button>'; }).join('') + '</span>' +
+      '<button type="button" class="btn btn-sm btn-accent pz-rec-copy"' + (ok.length ? '' : ' disabled') + '>' + icn('copy') + 'Kopiuj listę</button>' +
+      '<button type="button" class="btn btn-sm pz-rec-clear">Wyczyść listę</button></span></div><ol class="pz-rec-list pz-st-' + LSTYLE + '">';
+    lines.forEach(function (l) {
+      h += '<li class="pz-rec-li" data-i="' + l.i + '">';
+      if (l.text) h += copyBtn('pz-rec-txt', l.text, 'Zalecenie', '<span>' + esc(l.text) + '</span>');
+      else h += '<div class="pz-rec-txt"><b>' + esc(l.name) + '</b> <mark>' + esc(l.why) + '</mark></div>';
+      if (l.opts.length) {
+        h += '<div class="pz-rec-opts">' + l.opts.map(function (o) {
+          return '<span class="pz-rec-grp">' + o.vals.map(function (v) {
+            return '<button type="button" class="pz-tog pz-rec-o' + (v === o.cur ? ' on' : '') + '" data-i="' + l.i + '" data-k="' + o.k + '" data-v="' + v + '" aria-pressed="' + (v === o.cur) + '">' + esc(o.fmt(v)) + '</button>';
+          }).join('') + (o.cx ? (o.cv != null ?
+            '<label class="pz-tog pz-rec-o pz-rec-cu on"><input type="text" inputmode="decimal" autocomplete="off" placeholder="…" value="' + esc(String(o.cv).replace('.', ',')) + '" data-i="' + l.i + '" data-cx="' + o.cx + '" aria-label="Własna dawka, ' + o.unit + '"><span>' + o.unit + '</span></label>' :
+            '<button type="button" class="pz-tog pz-rec-o pz-rec-cb" data-i="' + l.i + '" data-cx="' + o.cx + '" data-cur="' + (o.cur != null ? o.cur : o.vals[0]) + '" title="Wpisz własną dawkę">inna…</button>') : '') + '</span>';
+        }).join('') + '</div>';
+      }
+      if (lines.length > 1) h += '<button type="button" class="pz-rec-mv" data-i="' + l.i + '" title="Przeciągnij, aby zmienić kolejność (lub ↑ ↓ na uchwycie)" aria-label="Zmień kolejność: ' + esc(l.name) + '. Strzałki w górę i w dół przesuwają pozycję">⋮⋮</button>';
+      h += '<button type="button" class="pz-rec-rm" data-i="' + l.i + '" title="Usuń z zaleceń" aria-label="Usuń z zaleceń: ' + esc(l.name) + '">' + icn('close') + '</button></li>';
+    });
+    h += '</ol>';
+    $box.html(h).data('text', ok.map(function (l, n) { return mark(n) + l.text; }).join('\n'));
   }
 
   function compute($root, st) {
@@ -416,7 +612,7 @@
     if (!sel.length) { $res.html('<div class="pz-empty">Zaznacz co najmniej jeden objaw.</div>'); return; }
 
     var anyMass = false, hiddenKg = 0;
-    var h = '<div class="pz-sum"><span><b>' + esc(fmtWiek(p.wiek)) + '</b>' + (p.kg ? ' · ' + esc(kg(p.kg)) + ' kg' : '') + '</span></div>';
+    var h = '<div class="pz-sum"><span class="pz-sum-who"><b>' + esc(fmtWiek(p.wiek)) + '</b>' + (p.kg ? ' · ' + esc(kg(p.kg)) + ' kg' : '') + '</span><!--nav--></div>', nav = [];
 
     // ostrzeżenia ze ściąg dla wybranych objawów (bez powtórzeń)
     var ost = [];
@@ -456,7 +652,8 @@
         if (!nOk) ok = [];   // żadna kolumna nie ma zalecenia → komunikat „brak preparatów”
       }
       var shown = dz ? nOk : ok.length;
-      h += '<section class="pz-sec"><h3 class="pz-h">' + esc(ob.nazwa) + ' <small>' + pl(shown) + '</small></h3>';
+      nav.push('<button type="button" class="pz-jump" data-go="pz-s-' + ob.id + '">' + esc(ob.btn) + ' <small>' + shown + '</small></button>');
+      h += '<section class="pz-sec" id="pz-s-' + ob.id + '"><h3 class="pz-h">' + esc(ob.nazwa) + ' <small>' + pl(shown) + '</small></h3>';
       if (dz && ok.length) {
         h += (p.kg !== null ? '<p class="pz-dt-note">Objętości zaokrąglone do 0,1&nbsp;ml w&nbsp;granicach dawki.</p>' : '') + tables.join('') + '</section>';
         return;
@@ -492,7 +689,10 @@
     });
     if (hiddenKg) h += '<p class="pz-hid">Pominięto ' + pl(hiddenKg) + ' niedopasowanych do masy ciała.</p>';
     if (anyMass) h += '<p class="pz-hid">Bez masy ciała nie sprawdzono progów masy (zaznaczone na żółto).</p>';
+    h += '<section class="pz-rec" aria-label="Zalecenia"></section>';
+    h = h.replace('<!--nav-->', nav.length > 1 ? '<nav class="pz-nav" aria-label="Przejdź do objawu">' + nav.join('') + '</nav>' : '');
     $res.html(h);
+    renderRec($root);
   }
 
   function bind($card) {
@@ -501,10 +701,15 @@
     restore($root, $.extend({}, DEF, STATE));
     compute($root, read($root));
     function upd() { STATE = read($root); compute($root, STATE); }
-    $root.on('input change', 'input', upd);
+    $root.on('input change', 'input', function () { if (!$(this).closest('.pz-rec').length) upd(); });   // pola panelu Zalecenia nie przeliczają formularza
+    $root.on('focus click', '.pz-rec-cu input', function () { this.select(); });
     $root.on('click', '.pz-pos', function () {
       var on = !$(this).hasClass('on');
       $(this).toggleClass('on', on).attr('aria-pressed', on); upd();
+    });
+    $root.on('click', '.pz-jump', function () {   // router na hashu: przewijamy skryptem, nie kotwicą
+      var el = document.getElementById($(this).attr('data-go'));
+      if (el) el.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
     });
     $root.on('click', '.pz-cp', function () {
       var t = $(this).attr('data-copy') || '';
@@ -512,7 +717,87 @@
       App.copyText(t).then(function () { App.toast('Skopiowano wynik'); }, function () { App.toast('Nie udało się skopiować – zaznacz tekst ręcznie'); });
     });
     $root.on('click', '.pz-clear', function () {
-      STATE = {}; restore($root, $.extend({}, DEF)); compute($root, read($root)); $root.find('[name="lat"]').trigger('focus');
+      STATE = {}; SEL = []; restore($root, $.extend({}, DEF)); compute($root, read($root)); $root.find('[name="lat"]').trigger('focus');
+    });
+    $root.on('click', '.pz-add', function () {
+      var id = $(this).attr('data-id'), at = -1;
+      SEL.forEach(function (x, i) { if (x.id === id) at = i; });
+      if (at >= 0) SEL.splice(at, 1); else SEL.push({ id: id });
+      var on = at < 0, r = recById(id);
+      $root.find('.pz-add').filter(function () { return $(this).attr('data-id') === id; }).toggleClass('on', on).attr('aria-pressed', on)
+        .attr('title', on ? 'Usuń z zaleceń' : 'Dodaj do zaleceń').text(on ? '✓' : '+');
+      renderRec($root);
+    });
+    $root.on('click', '.pz-rec-s', function () { LSTYLE = $(this).attr('data-s'); try { localStorage.setItem('fk-pz-lstyle', LSTYLE); } catch (e) {} renderRec($root); });
+    /* kolejność zaleceń: przeciąganie uchwytu (mysz i dotyk) albo strzałki ↑ ↓ na uchwycie */
+    function reorder($li, to) {
+      var from = +$li.attr('data-i'); to = Math.max(0, Math.min(SEL.length - 1, to));
+      if (from === to) return;
+      SEL.splice(to, 0, SEL.splice(from, 1)[0]);
+    }
+    $root.on('keydown', '.pz-rec-mv', function (e) {
+      var d = e.key === 'ArrowUp' ? -1 : e.key === 'ArrowDown' ? 1 : 0;
+      if (!d) return;
+      e.preventDefault();
+      var i = +$(this).attr('data-i'), j = i + d;
+      if (j < 0 || j >= SEL.length) return;
+      reorder($(this).closest('.pz-rec-li'), j); renderRec($root);
+      $root.find('.pz-rec-mv[data-i="' + j + '"]').trigger('focus');
+    });
+    $root.on('pointerdown', '.pz-rec-mv', function (e) {
+      if (e.button) return;
+      e.preventDefault();
+      var $li = $(this).closest('.pz-rec-li'), $ol = $li.parent(), $d = $(document);
+      $li.addClass('is-drag');
+      function move(ev) {
+        var y = ev.clientY, el = $li[0], sib = null;
+        $ol.children('.pz-rec-li').not(el).each(function () {
+          var r = this.getBoundingClientRect();
+          if (y < r.top + r.height / 2 && !sib) sib = this;
+        });
+        if (sib) { if (el.nextSibling !== sib) $ol[0].insertBefore(el, sib); } else if ($ol[0].lastChild !== el) $ol[0].appendChild(el);
+      }
+      function up() {
+        $d.off('pointermove', move).off('pointerup pointercancel', up);   // nasłuch na document: przesunięcie węzła w DOM kasuje przechwycenie wskaźnika
+        var order = $ol.children('.pz-rec-li').map(function () { return +$(this).attr('data-i'); }).get();
+        SEL = order.map(function (i) { return SEL[i]; });
+        renderRec($root);
+      }
+      $d.on('pointermove', move).on('pointerup pointercancel', up);
+    });
+    $root.on('click', '.pz-rec-cb', function () {   // „inna…”: własna dawka w tej samej jednostce
+      var x = SEL[+$(this).attr('data-i')];
+      if (!x) return;
+      x[$(this).attr('data-cx')] = '';   // tryb własnej dawki, pole puste i aktywne
+      renderRec($root);
+      $root.find('.pz-rec-cu input[data-i="' + $(this).attr('data-i') + '"]').trigger('focus');
+    });
+    $root.on('change', '.pz-rec-cu input', function () {
+      var x = SEL[+$(this).attr('data-i')], v = num($(this).val()), cx = $(this).attr('data-cx');
+      if (!x) return;
+      if (v !== null && v > 0) x[cx] = Math.round(v * 100) / 100; else delete x[cx];   // puste lub błędne → wraca „inna…”
+      renderRec($root);
+    });
+    $root.on('click', '.pz-rec-o:not(.pz-rec-cb):not(.pz-rec-cu)', function () {
+      var x = SEL[+$(this).attr('data-i')];
+      if (!x) return;
+      var k = $(this).attr('data-k'), v = parseFloat($(this).attr('data-v'));
+      delete x[k + 'x'];
+      if (k === 'f' && x.f === v) delete x.f; else x[k] = v;   // dawka płynna: ponowny klik wraca do przedziału
+      renderRec($root);
+    });
+    $root.on('click', '.pz-rec-rm', function () {
+      var x = SEL.splice(+$(this).attr('data-i'), 1)[0];
+      if (x) $root.find('.pz-add').filter(function () { return $(this).attr('data-id') === x.id; }).removeClass('on').attr('aria-pressed', 'false').text('+');
+      renderRec($root);
+    });
+    $root.on('click', '.pz-rec-clear', function () {
+      SEL = []; $root.find('.pz-add').removeClass('on').attr('aria-pressed', 'false').text('+'); renderRec($root);
+    });
+    $root.on('click', '.pz-rec-copy', function () {
+      var t = $root.find('.pz-rec').data('text') || '';
+      if (!t) return;
+      App.copyText(t).then(function () { App.toast('Skopiowano zalecenia'); }, function () { App.toast('Nie udało się skopiować – zaznacz tekst ręcznie'); });
     });
   }
 

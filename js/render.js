@@ -747,7 +747,7 @@ R.cheatTable = function (c) {
       return '<tr>' + r.map(function (v, i) {
         // komórka: tekst albo { "tekst": "…", "dopisek": "…", "info": "dymek po najechaniu", "kolor": "niebieski|zolty|pomaranczowy|rozowy|czerwony|zielony", "wiersze": 2 }
         var txt = v && typeof v === 'object' ? v.tekst : v, info = v && typeof v === 'object' ? v.info : '';
-        var cls = v && typeof v === 'object' && v.kolor ? 'c-' + v.kolor : R.cheatClass(txt);
+        var cls = v && typeof v === 'object' && v.kolor ? 'c-' + v.kolor : R.cheatClass(String(txt).replace(/\{\{([^|]*)\|[\s\S]*?\}\}/g, '$1'));   // dymki {{tekst|dymek}} nie wpływają na kolor komórki
         var inner = R.mdInline(txt).replace(/\n/g, '<br>') + (info ? ' <span class="info-dot">ⓘ</span>' : '');
         // { "lista": ["…", …], "uwaga"?: "…" } – komórka z listą punktowaną (wcięcie przy zawijaniu), pod nią mniejsza uwaga
         if (v && typeof v === 'object' && v.lista) inner = '<ul class="cell-list">' + v.lista.map(function (x) { return '<li>' + R.mdInline(x) + '</li>'; }).join('') + '</ul>' +

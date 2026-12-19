@@ -515,6 +515,16 @@
     "kraj": "CH"
   },
   {
+    "id": "glenmark",
+    "nazwa": "Glenmark",
+    "kraj": "IN"
+  },
+  {
+    "id": "us-pharmacia",
+    "nazwa": "US Pharmacia",
+    "kraj": "PL"
+  },
+  {
     "id": "belupo",
     "nazwa": "Belupo",
     "kraj": "HR"
