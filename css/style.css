@@ -551,6 +551,7 @@ a.chip:hover, .chip.click:hover { border-color: var(--accent); text-decoration: 
 .flag-none { background: var(--surface-2); }
 :root[data-theme="dark"] .flag { outline-color: rgba(255,255,255,.18); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .flag { outline-color: rgba(255,255,255,.18); } }
+.c-short { display: none; }
 .prod .plink { font-size: max(12px, .85em); color: var(--muted); }
 .prod .plink:hover { color: var(--accent); }
 .ctry-c { font-weight: 600; white-space: nowrap; }
@@ -658,6 +659,7 @@ a.chip:hover, .chip.click:hover { border-color: var(--accent); text-decoration: 
 /* link do ChPL; dymek z pkt 4.1 */
 /* kolumna ChPL: ikona dokumentu wyśrodkowana, kolor akcentu dopiero przy najechaniu */
 .chpl-cell { display: flex; justify-content: center; }
+.chpl-link.chpl-inl { display: none; }
 .chpl-link { display: inline-flex; padding: 4px; border-radius: 6px; color: var(--muted); cursor: pointer; }
 .chpl-link .icn { width: 16px; height: 16px; }
 a.chpl-link:hover { color: var(--accent); background: var(--accent-soft); }
@@ -1168,13 +1170,30 @@ body.route-home .view-body { display: flex; flex-direction: column; }
   .filters label:has(select) select { flex: 1; }
   html, body { overflow-x: hidden; }
   .drug-head { display: none; }
-  .drug { grid-template-columns: 1fr auto auto; gap: 4px 8px; padding: 10px 12px 10px 10px; }
-  .drug .chpl-cell { grid-column: 2; grid-row: 1; margin: -4px 0; }
-  .drug .prod { grid-column: 1 / 3; }
-  .drug .doses, .drug .schedule { grid-column: 1 / -1; }
-  .drug .refunds { grid-column: 1 / -1; }
-  .drug .s-cell { grid-column: 3; grid-row: 1; justify-self: end; }
-  .drug .price { grid-column: 3; grid-row: 2; }
+  /* wiersz leku w trzech kolumnach: I nazwa + ChPL, pod nią kraj i producent; II dawki; III refundacja + S, pod nią cena */
+  .drug { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr) auto auto; gap: 6px 10px; padding: 10px 12px 10px 10px; align-items: start; }
+  .drug .drug-name { grid-column: 1; grid-row: 1; }
+  .drug .drug-name .dn { display: inline; }
+  .drug .chpl-cell { display: none; }
+  .drug .chpl-link.chpl-inl { display: inline-flex; vertical-align: middle; margin: -4px 0 -4px 2px; }
+  .drug .prod { grid-column: 1; grid-row: 2; }
+  .drug .doses, .drug .schedule { grid-column: 2; grid-row: 1 / 3; align-items: flex-start; }
+  .drug .dose { white-space: normal; }
+  .drug .refunds { grid-column: 3; grid-row: 1; justify-content: flex-end; }
+  .drug > .s-cell, .drug.vacc > .s-cell { grid-column: 4; grid-row: 1; margin-right: 0; justify-self: end; }
+  .drug .price { grid-column: 3 / -1; grid-row: 2; justify-self: end; }
+  .drug .vacc-extra { grid-column: 1 / -1; grid-row: 3; }
+  .drug.vacc { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr) auto auto; }
+  .drug.vacc .refunds { grid-column: 3 / -1; }
+  .drug.vacc > .s-cell { grid-column: 3 / -1; grid-row: 2; justify-self: end; }
+  .drug.vacc .price { grid-column: 3 / -1; grid-row: 3; }
+  .drug.vacc .vacc-extra { grid-row: 4; }
+  .drug .sched { white-space: normal; }
+  .c-full { display: none; }
+  .c-short { display: inline; }
+  .drug .prod .ctry { white-space: normal; }
+  .subst-head { gap: 4px 10px; }
+  .subst-head .right { margin-left: 0; flex-basis: 100%; }
   .form-grid { grid-template-columns: 1fr; }
   .dl { grid-template-columns: 1fr; gap: 2px; }
   .dl dt { margin-top: 6px; }

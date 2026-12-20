@@ -160,7 +160,9 @@ R.prod = function (pid, compact) {
   if (!p) return '<div class="prod"><span class="muted">' + esc(pid || '—') + '</span><span class="ctry">nieznany producent</span></div>';
   var c = DB.country(p.kraj);
   var name = '<span class="pname">' + esc(p.nazwa) + '</span>';
-  var ctry = DB.flag(p.kraj) + esc(c.nazwa);
+  // na wąskim ekranie długie nazwy krajów skracamy (USA, UK); pełna nazwa zostaje na szerokim
+  var SHORT = { US: 'USA', GB: 'UK' };
+  var ctry = DB.flag(p.kraj) + (SHORT[p.kraj] ? '<span class="c-full">' + esc(c.nazwa) + '</span><span class="c-short" aria-hidden="true">' + SHORT[p.kraj] + '</span>' : esc(c.nazwa));
   if (compact) return '<span class="ctry-c">' + ctry + R.ueTag(p.kraj) + '</span> <span class="muted">·</span> ' + name;
   // kraj na pierwszym planie, producent pod spodem
   return '<div class="prod"><span class="ctry">' + ctry + R.ueTag(p.kraj) + '</span>' +
@@ -331,7 +333,7 @@ R.drugRow = function (e, o) {
     (l.wariant ? ' <span class="var">' + R.words(l.wariant) + '</span>' : '') +
     (l.otc || l.sd || l.rpw ? ' ' + R.otcBadge(l) : '') +
     (l.uwagi ? ' <span class="info-dot"' + tipAttr('<div class="pre">' + esc(l.uwagi) + '</div>') + '>ⓘ</span>' : '') +
-    (o.showSubst ? '<div class="var">' + esc(e.s.nazwa) + '</div>' : '') + '</div></div>' +
+    (o.showSubst ? '<div class="var">' + esc(e.s.nazwa) + '</div>' : '') + '</div>' + R.chplLink(e).replace('class="chpl-link', 'class="chpl-link chpl-inl') + '</div>' +
     '<div class="chpl-cell">' + R.chplLink(e) + '</div>' +
     R.prod(l.producent) +
     (e.g.typ === 'szczepionki' ? R.schedule(l) : R.doses(l)) +
