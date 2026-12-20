@@ -144,6 +144,50 @@
         ]
       },
       "zrodlo": "PTMR, grudzień 2026 r."
+    },
+    {
+      "tytul": "Zaświadczenia bezpłatne w POZ",
+      "podtytul": "Zaświadczenia lekarskie finansowane przez NFZ – wystawia je każdy lekarz z pełnym prawem wykonywania zawodu, nie tylko lekarz POZ",
+      "kolumny": [
+        "Zaświadczenie bezpłatne"
+      ],
+      "wiersze": [
+        [
+          "związane z kontynuowaniem leczenia lub rehabilitacją"
+        ],
+        [
+          "związane z niezdolnością do pracy (wystawienie ZUS ZLA)"
+        ],
+        [
+          "do szkolnych zajęć sportowych dzieci i młodzieży (w ramach bilansu szkolnego)"
+        ],
+        [
+          "do uprawiania sportu przez dzieci i młodzież"
+        ],
+        [
+          "do możliwości nauki w publicznych szkołach muzycznych i artystycznych"
+        ],
+        [
+          "do celów pomocy społecznej"
+        ],
+        [
+          "związane z orzekaniem o niepełnosprawności"
+        ],
+        [
+          "do celów adopcyjnych i pieczy zastępczej"
+        ],
+        [
+          "do uzyskania świadczenia uzupełniającego dla osób niezdolnych do samodzielnej egzystencji (tzw. 500+ dla seniora)"
+        ],
+        [
+          "związane z założeniem Niebieskiej Karty"
+        ],
+        [
+          "do uzyskania dodatku z tytułu urodzenia dziecka lub jednorazowej zapomogi z tytułu urodzenia dziecka"
+        ]
+      ],
+      "kolumnyNaglowkowe": 0,
+      "zrodlo": "Nawigator Pacjenta, PTMR (ptmr.info.pl), grudzień 2026 r."
     }
   ],
   "narzedzia": [
