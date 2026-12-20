@@ -799,10 +799,12 @@ App.viewMaterials = function (q) {
 
 /* druk z danych materiału – tylko do przygotowania PDF-ów (tools/materialy-pdf.mjs): treść w #print-root,
    reszta strony ukryta (@media print, body.printing); na czas druku jasny motyw */
-App.printMaterial = function (m) {
+App.printMaterial = function (m) { App.printNode(R.matDoc(m)); };
+/* druk dowolnego bloku HTML (materiał, schemat z narzędzia) przez #print-root */
+App.printNode = function (node) {
   var root = document.documentElement, prevTheme = root.getAttribute('data-theme');
   $('#print-root').remove();
-  $('<div id="print-root"></div>').append(R.matDoc(m)).appendTo('body');
+  $('<div id="print-root"></div>').append(node).appendTo('body');
   // materiał poziomy w Safari (WebKit nie ustawia orientacji z CSS): kartka zostaje pionowa, a treść jest obracana o 90°
   var $doc = $('#print-root > .mat-land');
   if ($doc.length && /^Apple/.test(navigator.vendor || '')) $('#print-root').addClass('rot');

@@ -101,6 +101,7 @@ R.seniorTip = function (e) {
 };
 R.otcBadge = function (l) {
   if (l.sd) return '<span class="badge otc-badge"' + tipAttr('<b>SD</b> – suplement diety') + '>SD</span>';
+  if (l.rpw) return '<span class="badge otc-badge"' + tipAttr('<b>Rpw.</b> – lek wydawany na receptę z oznaczeniem „Rpw.” (substancja psychotropowa lub środek odurzający)') + '>Rpw.</span>';
   return l.otc ? '<span class="badge otc-badge"' + tipAttr('<b>OTC</b> – lek bez recepty') + '>OTC</span>' : '';
 };
 R.senior = function (e) {
@@ -328,7 +329,7 @@ R.drugRow = function (e, o) {
   return '<div class="' + cls + '" data-uid="' + esc(e.uid) + '">' +
     '<div class="drug-name"><div class="dn" tabindex="0" role="button">' + R.words(l.nazwa) +
     (l.wariant ? ' <span class="var">' + R.words(l.wariant) + '</span>' : '') +
-    (l.otc || l.sd ? ' ' + R.otcBadge(l) : '') +
+    (l.otc || l.sd || l.rpw ? ' ' + R.otcBadge(l) : '') +
     (l.uwagi ? ' <span class="info-dot"' + tipAttr('<div class="pre">' + esc(l.uwagi) + '</div>') + '>ⓘ</span>' : '') +
     (o.showSubst ? '<div class="var">' + esc(e.s.nazwa) + '</div>' : '') + '</div></div>' +
     '<div class="chpl-cell">' + R.chplLink(e) + '</div>' +
@@ -878,6 +879,7 @@ R.drugDetail = function (e) {
     '<dt>Producent</dt><dd>' + (p ? '<a href="#/producent/' + p.id + '" data-act="close-drawer">' + esc(p.nazwa) + '</a> · ' + DB.flag(p.kraj) + esc(c.nazwa) : esc(l.producent)) +
     (p ? R.ueTag(p.kraj) : '') + '</dd>';
   if (l.sd) h += '<dt>Rodzaj produktu</dt><dd>' + R.otcBadge(l) + ' <span class="small muted">suplement diety</span></dd>';
+  else if (l.rpw) h += '<dt>Wydawanie</dt><dd>' + R.otcBadge(l) + ' <span class="small muted">na receptę „Rpw.”</span></dd>';
   else if (l.otc) h += '<dt>Wydawanie</dt><dd>' + R.otcBadge(l) + ' <span class="small muted">bez recepty</span></dd>';
   if (e.g.typ === 'szczepionki') h += '<dt>Schemat szczepienia</dt><dd>' + R.schedule(l) + '</dd>';
   else if ((l.dawki || []).length) h += '<dt>Dawki / postacie</dt><dd>' + R.doses(l) + '</dd>';

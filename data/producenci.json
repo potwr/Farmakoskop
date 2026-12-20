@@ -40,6 +40,11 @@
     "kraj": "DE"
   },
   {
+    "id": "as-grindeks",
+    "nazwa": "AS Grindeks",
+    "kraj": "LV"
+  },
+  {
     "id": "astrazeneca",
     "nazwa": "AstraZeneca",
     "kraj": "GB"

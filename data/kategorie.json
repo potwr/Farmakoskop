@@ -49,6 +49,13 @@
     "domyslnyTag": "Depresja"
   },
   {
+    "id": "nasenne-i-uspokajajace",
+    "nazwa": "Nasenne i uspokajające",
+    "skrot": "Nasenne",
+    "plik": "nasenne-i-uspokajajace.json",
+    "domyslnyTag": null
+  },
+  {
     "id": "nlpz",
     "nazwa": "Przeciwbólowe",
     "skrot": "Przeciwbólowe",

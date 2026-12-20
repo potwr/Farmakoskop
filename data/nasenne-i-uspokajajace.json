@@ -1,0 +1,208 @@
+{
+  "id": "nasenne-i-uspokajajace",
+  "nazwa": "Nasenne i uspokajające",
+  "skrot": "Nasenne",
+  "sciagi": [],
+  "grupy": [
+    {
+      "id": "zetki",
+      "nazwa": "„Zetki”",
+      "skrot": "„Zetki”",
+      "typ": "mono",
+      "wskazania": [],
+      "substancje": [
+        {
+          "id": "zolpidem",
+          "nazwa": "Zolpidem",
+          "dawkowanie": "10 mg 1 × dz.\nprzed snem",
+          "nerki": {
+            "korekta": null
+          },
+          "dawkowanieUwaga": "U osób w podeszłym wieku, w złym stanie ogólnym lub z niewydolnością wątroby zalecana dawka wynosi 5 mg/d",
+          "leki": [
+            {
+              "nazwa": "ApoZolpin",
+              "producent": "aurovitas",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 13,
+                "max": 21
+              },
+              "rpw": true
+            },
+            {
+              "nazwa": "Nasen",
+              "producent": "polfarmex",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 20,
+                "max": 26
+              },
+              "rpw": true
+            },
+            {
+              "nazwa": "Onirex",
+              "producent": "orion",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 15,
+              "rpw": true
+            },
+            {
+              "nazwa": "Polsen",
+              "producent": "adamed",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 14,
+                "max": 21
+              },
+              "rpw": true
+            },
+            {
+              "nazwa": "Stilnox",
+              "producent": "sanofi",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 24,
+              "rpw": true
+            },
+            {
+              "nazwa": "Zolpic",
+              "producent": "polpharma",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 24,
+              "rpw": true
+            },
+            {
+              "nazwa": "Zolsana",
+              "producent": "krka",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 18,
+              "rpw": true
+            }
+          ]
+        },
+        {
+          "id": "zopiklon",
+          "nazwa": "Zopiklon",
+          "dawkowanie": "7,5 mg 1 × dz.\nprzed snem",
+          "nerki": {
+            "korekta": "tak",
+            "opis": "PChN: 1/2 dawki"
+          },
+          "leki": [
+            {
+              "nazwa": "Dobroson",
+              "producent": "stada",
+              "dawki": [
+                "7,5 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 25,
+                "max": 30
+              },
+              "rpw": true
+            },
+            {
+              "nazwa": "Imovane",
+              "producent": "sanofi",
+              "dawki": [
+                "7,5 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 18,
+              "rpw": true
+            },
+            {
+              "nazwa": "Senzop",
+              "producent": "bausch",
+              "dawki": [
+                "7,5 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 33,
+              "rpw": true
+            },
+            {
+              "nazwa": "Sonlax",
+              "producent": "as-grindeks",
+              "dawki": [
+                "7,5 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 13,
+              "rpw": true
+            }
+          ]
+        },
+        {
+          "id": "eszopiklon",
+          "nazwa": "Eszopiklon",
+          "dawkowanie": "1 – 3 mg 1 × dz.",
+          "nerki": {
+            "korekta": "tak",
+            "opis": "Ciężkie zaburzenie czynności nerek: dawka maks. 2 mg"
+          },
+          "dawkowanieUwaga": "Zaczynać od 1 mg; można zwiększyć do 2 mg, następnie do 3 mg (dawka maks.)\nU osób w podeszłym wieku: 1 mg",
+          "leki": [
+            {
+              "nazwa": "Esogno",
+              "producent": "g-l-pharma",
+              "dawki": [
+                "1 mg",
+                "2 mg",
+                "3 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 29,
+                "max": 49
+              },
+              "rpw": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "narzedzia": [
+    {
+      "id": "depreskrypcja",
+      "tytul": "Depreskrypcja leków nasennych",
+      "opis": "Schemat stopniowej redukcji dawki leku nasennego (standardowy −25% lub wolny −10% co 14 dni): tabela do edycji, kopiowania i wydruku",
+      "zrodlo": "Algorytm odstawiania (depreskrypcji) leków nasennych u osób w wieku od 55 r.ż., konsultacja merytoryczna prof. Adam Wichniak, depreskrypcja.pl, grudzień 2026 r."
+    }
+  ]
+}
