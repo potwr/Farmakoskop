@@ -801,5 +801,6 @@
     });
   }
 
-  R.tools[TOOL] = { render: render, bind: bind };
+  // dane dziecka i lista zaleceń nie są zapamiętywane: czyści je każda zmiana adresu – stare dane przy nowym pacjencie groziłyby pomyłką
+  R.tools[TOOL] = { render: render, bind: bind, reset: function () { STATE = {}; SEL = []; } };
 })();

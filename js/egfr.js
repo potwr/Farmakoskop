@@ -156,5 +156,5 @@
     restore(); update($root);
   }
 
-  R.tools.egfr = { render: render, bind: bind, ckdEpi: ckdEpi, mdrd: mdrd, cockroftGault: cockroftGault, catOf: catOf };
+  R.tools.egfr = { reset: function () { STATE = {}; TOUCH = {}; }, render: render, bind: bind, ckdEpi: ckdEpi, mdrd: mdrd, cockroftGault: cockroftGault, catOf: catOf };
 })();

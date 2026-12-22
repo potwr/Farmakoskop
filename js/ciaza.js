@@ -166,5 +166,5 @@
     restore(); update($root);
   }
 
-  R.tools['wiek-ciazowy'] = { render: render, bind: bind };
+  R.tools['wiek-ciazowy'] = { render: render, bind: bind, reset: function () { STATE = {}; TOUCH = {}; REF_SET = false; } };
 })();

@@ -1081,7 +1081,11 @@ $(function () {
         : 'Sprawdź połączenie z internetem i odśwież stronę. Szczegóły: ' + detail) + '</p></div>');
   });
 
-  $(window).on('hashchange', function () { App.closeDrawer(); App.closeModal(); App.render(); });
+  $(window).on('hashchange', function () {
+    App.closeDrawer(); App.closeModal();
+    $.each(R.tools, function (id, tool) { if (tool.reset) tool.reset(); });   // kalkulatory z danymi pacjenta startują puste
+    App.render();
+  });
   $(document).on('db:changed', function () {
     App.updateDirty();
     App.render(true);

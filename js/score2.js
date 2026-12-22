@@ -8,7 +8,7 @@
    ========================================================= */
 /* global $, DB, R, App */
 (function () {
-  /* dane pacjenta trzymamy tylko w pamięci strony: po odświeżeniu nie wracają, a „Wyczyść formularz” czyści je od razu */
+  /* dane pacjenta nie są zapamiętywane: czyści je każda zmiana adresu (reset), odświeżenie i „Wyczyść formularz” – stare dane przy nowym pacjencie groziłyby pomyłką */
   var STATE = {}, TOUCH = {};
   var D = null;            // data/score2.json
   var loading = null;      // obietnica wczytywania
@@ -410,5 +410,5 @@
       function () { $root.find('.sc2-result').html('<div class="sc2-empty">Nie udało się wczytać danych SCORE2.</div>'); loading = null; });
   }
 
-  R.tools.score2 = { render: render, bind: bind, lookup: lookup, scenario: scenario, data: function () { return D; } };
+  R.tools.score2 = { reset: function () { STATE = {}; TOUCH = {}; }, render: render, bind: bind, lookup: lookup, scenario: scenario, data: function () { return D; } };
 })();

@@ -18,7 +18,8 @@
   var SRC = 'Algorytm odstawiania (depreskrypcji) leków nasennych u osób w wieku od 55 r.ż.; konsultacja merytoryczna prof. Adam Wichniak; depreskrypcja.pl';
   var uid = 0;
 
-  var STATE = { lek: '', mg: '', dq: 4, quarters: false, schema: 'std', start: '', edits: {} };
+  var STATE = fresh();
+  function fresh() { return { lek: '', mg: '', dq: 4, quarters: false, schema: 'std', start: '', edits: {} }; }
   var PLAN = [];        // okresy z obliczeń: [{ index, days: [7 ćwiartek], sum }]
 
   function nb(s) { return s.replace(/(^|[\s>(])([aiouwzAIOUWZ]) /g, '$1$2&nbsp;'); }
@@ -345,5 +346,5 @@
     $root.on('click', '.dp-print', function () { App.printNode(printDoc()); });
   }
 
-  R.tools['depreskrypcja'] = { render: render, bind: bind };
+  R.tools['depreskrypcja'] = { render: render, bind: bind, reset: function () { STATE = fresh(); } };
 })();
