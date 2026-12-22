@@ -1247,42 +1247,6 @@
       ]
     },
     {
-      "id": "ansamycyny",
-      "nazwa": "Ansamycyny",
-      "skrot": "Ansamycyny",
-      "typ": "mono",
-      "wskazania": [],
-      "substancje": [
-        {
-          "id": "ryfaksymina",
-          "nazwa": "Ryfaksymina",
-          "nerki": {
-            "korekta": null
-          },
-          "leki": [
-            {
-              "nazwa": "Xifaxan",
-              "producent": "alfasigma",
-              "dawki": [
-                "tabl. 200 mg, 400 mg"
-              ],
-              "refundacja": [],
-              "senior": false,
-              "cena": {
-                "min": 76,
-                "max": 100
-              },
-              "chpl": {
-                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/13652/characteristic",
-                "tekst": "Leczenie chorób przewodu pokarmowego, takich jak:\nU dorosłych i dzieci powyżej 12 lat:\n- zakażenia jelitowe, bakteriami wrażliwymi na ryfaksyminę z wyjątkiem biegunek przebiegających z gorączką i (lub) krwią w kale i także gdy liczba nieuformowanych stolców jest równa lub przekracza 8 na dobę,\n- biegunka podróżnych, z wyjątkiem biegunek przebiegających z gorączką i (lub) krwią w kale i także gdy liczba nieuformowanych stolców jest równa lub przekracza 8 na dobę;\nU dorosłych:\n- encefalopatia wątrobowa,\n- objawowa, niepowikłana choroba uchyłkowa jelita grubego u pacjentów dorosłych stosujących dietę bogatoresztkową.",
-                "tytul": "przewód pokarmowy; encefalopatia wątrobowa"
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "kotrimoksazol",
       "nazwa": "Kotrimoksazol",
       "skrot": "Kotrimoksazol",
@@ -1431,68 +1395,6 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/1082/characteristic",
                 "tekst": "Produkt leczniczy Biseptol można zastosować po rozważeniu stosunku korzyści do ryzyka w porównaniu z innymi dostępnymi produktami leczniczymi, sprawdzeniu danych epidemiologicznych i oporności bakterii. Wskazania lecznicze są ograniczone do zakażeń wywołanych przez drobnoustroje wrażliwe na kotrimoksazol (patrz punkt 5.1).\nProdukt leczniczy Biseptol jest przeznaczony do stosowania u dorosłych, młodzieży, dzieci i niemowląt w wieku powyżej 6 tygodni.\n- Zakażenia dróg oddechowych - nagłe zaostrzenie przewlekłego zapalenia oskrzeli, jeśli są powody przemawiające za zastosowaniem sulfametoksazolu i trimetoprimu zamiast jednoskładnikowego antybiotyku.\n- Zapalenie zatok, ostre zapalenie ucha środkowego - wyłącznie po badaniu bakteriologicznym.\n- Ostre i przewlekłe zakażenia układu moczowego i gruczołu krokowego.\n- Zakażenia przenoszone drogą płciową: wrzód miękki.\n- Zakażenia przewodu pokarmowego: dur brzuszny i paradury, czerwonka bakteryjna, cholera (jako leczenie wspomagające obok uzupełniania płynów i elektrolitów), biegunka podróżnych wywołana przez enterotoksyczne szczepy E. coli.\n- Inne zakażenia bakteryjne (leczenie możliwie w połączeniu z innymi antybiotykami), na przykład nokardioza.\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego stosowania leków przeciwbakteryjnych.",
                 "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; gruczoł krokowy; przewód pokarmowy"
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "nitroimidazole",
-      "nazwa": "Nitroimidazole",
-      "skrot": "Nitroimidazole",
-      "typ": "mono",
-      "wskazania": [],
-      "substancje": [
-        {
-          "id": "metronidazol",
-          "nazwa": "Metronidazol",
-          "nerki": {
-            "korekta": null
-          },
-          "leki": [
-            {
-              "nazwa": "Metronidazol Polpharma",
-              "producent": "polpharma",
-              "dawki": [
-                "tabl. 250 mg, 500 mg",
-                "tabl. dopochwowe 500 mg"
-              ],
-              "refundacja": [],
-              "senior": false,
-              "cena": 91,
-              "chpl": {
-                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/4351/characteristic",
-                "tekst": "Metronidazol jest wskazany do stosowania u dorosłych i dzieci w przedstawionych niżej wskazaniach.\n- Leczenie zakażeń bakteriami beztlenowymi z rodzaju Bacteroides, Fusobacterium, Clostridium, Eubacterium, ziarniaki beztlenowe i Gardnerella vaginalis, a także pierwotniakami Trichomonas, Entamoeba histolytica, Giardia lamblia i Balantidium.\n- Zapobieganie zakażeniom pooperacyjnym wywołanym bakteriami beztlenowymi, szczególnie gatunkami z rodzaju Bacteroides i Streptococcus.\n- Leczniczo w zakażeniach wywołanych bakteriami beztlenowymi (posocznica, bakteriemia, zapalenie otrzewnej, ropień mózgu, zapalenie płuc, zapalenie szpiku, gorączka połogowa, ropień w obrębie miednicy mniejszej, zapalenie przymacicza, zakażenia ran po zabiegach chirurgicznych).\n- Rzęsistkowica układu moczowo-płciowego zarówno u kobiet, jak i u mężczyzn.\n- Bakteryjne zapalenie pochwy.\n- Pełzakowica (ameboza).\n- Giardiaza (lamblioza).\n- Ostre wrzodziejące zapalenie dziąseł.\n- Ostre zakażenia okołozębowe.\n- Owrzodzenia kończyn dolnych i odleżyny (zakażenia bakteriami beztlenowymi).\n- W skojarzeniu z innymi zalecanymi produktami leczniczymi w leczeniu wrzodu trawiennego z jednoczesnym zakażeniem Helicobacter pylori.\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego stosowania leków przeciwbakteryjnych.",
-                "tytul": "drogi oddechowe; ZUM; H. pylori; jama brzuszna; zęby / przyzębie; pochwa"
-              }
-            },
-            {
-              "nazwa": "Metronidazol Ziaja",
-              "producent": "ziaja",
-              "dawki": [
-                "żel 10 mg/g 15 g"
-              ],
-              "refundacja": [],
-              "senior": false,
-              "cena": 16,
-              "chpl": {
-                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44848/characteristic",
-                "tekst": "- Trądzik różowaty,\n- Wyprysk łojotokowy,\n- Mieszane zakażenia bakteryjne skóry twarzy,\n- Zapalenie skóry wokół ust (dermatitis perioralis),\n- Trądzik różowaty posteroidowy."
-              }
-            },
-            {
-              "nazwa": "Vilantrin",
-              "producent": "farmina",
-              "dawki": [
-                "glob. 500 mg"
-              ],
-              "refundacja": [],
-              "senior": false,
-              "cena": 51,
-              "chpl": {
-                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42361/characteristic",
-                "tekst": "Leczenie:\n- rzęsistkowicy wywołanej przez Trichomonas vaginalis;\n- bakteryjnego zapalenia pochwy wywołanego przez Gardnerella vaginalis, Bacteroides spp., Mycoplasma hominis."
               }
             }
           ]
@@ -1859,6 +1761,149 @@
       ]
     },
     {
+      "id": "inne",
+      "nazwa": "Inne",
+      "skrot": "Inne",
+      "typ": "mono",
+      "wskazania": [],
+      "substancje": [
+        {
+          "id": "fosfomycyna",
+          "nazwa": "Fosfomycyna",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Fosfomycyna Aflofarm",
+              "producent": "aflofarm",
+              "dawki": [
+                "sasz. 3 g"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 26,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/41322/characteristic",
+                "tekst": "Produkt leczniczy Fosfomycyna Aflofarm jest wskazany:\n- w leczeniu ostrego, niepowikłanego zapalenia pęcherza moczowego u kobiet i dziewcząt;\n- w ramach okołooperacyjnej antybiotykoterapii profilaktycznej w przypadku biopsji przezodbytniczej gruczołu krokowego u dorosłych mężczyzn.",
+                "tytul": "ZUM; profilaktyka przy biopsji prostaty"
+              }
+            },
+            {
+              "nazwa": "Monural",
+              "producent": "zambon",
+              "dawki": [
+                "sasz. 3 g"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 26,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/4453/characteristic",
+                "tekst": "Monural jest wskazany:\n- w leczeniu ostrego, niepowikłanego zapalenia pęcherza moczowego u kobiet i dziewcząt;\n- w ramach okołooperacyjnej antybiotykoterapii profilaktycznej w przypadku biopsji przezodbytniczej gruczołu krokowego u dorosłych mężczyzn.",
+                "tytul": "ZUM; profilaktyka przy biopsji prostaty"
+              }
+            },
+            {
+              "nazwa": "Symural",
+              "producent": "farmak",
+              "dawki": [
+                "sasz. 3 g"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 20,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/30007/characteristic",
+                "tekst": "Symural jest wskazany:\n- w leczeniu ostrego, niepowikłanego zapalenia pęcherza moczowego u kobiet i dziewcząt.",
+                "tytul": "ZUM"
+              }
+            }
+          ]
+        },
+        {
+          "id": "metronidazol",
+          "nazwa": "Metronidazol",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Metronidazol Polpharma",
+              "producent": "polpharma",
+              "dawki": [
+                "tabl. 250 mg, 500 mg",
+                "tabl. dopochwowe 500 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 91,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/4351/characteristic",
+                "tekst": "Metronidazol jest wskazany do stosowania u dorosłych i dzieci w przedstawionych niżej wskazaniach.\n- Leczenie zakażeń bakteriami beztlenowymi z rodzaju Bacteroides, Fusobacterium, Clostridium, Eubacterium, ziarniaki beztlenowe i Gardnerella vaginalis, a także pierwotniakami Trichomonas, Entamoeba histolytica, Giardia lamblia i Balantidium.\n- Zapobieganie zakażeniom pooperacyjnym wywołanym bakteriami beztlenowymi, szczególnie gatunkami z rodzaju Bacteroides i Streptococcus.\n- Leczniczo w zakażeniach wywołanych bakteriami beztlenowymi (posocznica, bakteriemia, zapalenie otrzewnej, ropień mózgu, zapalenie płuc, zapalenie szpiku, gorączka połogowa, ropień w obrębie miednicy mniejszej, zapalenie przymacicza, zakażenia ran po zabiegach chirurgicznych).\n- Rzęsistkowica układu moczowo-płciowego zarówno u kobiet, jak i u mężczyzn.\n- Bakteryjne zapalenie pochwy.\n- Pełzakowica (ameboza).\n- Giardiaza (lamblioza).\n- Ostre wrzodziejące zapalenie dziąseł.\n- Ostre zakażenia okołozębowe.\n- Owrzodzenia kończyn dolnych i odleżyny (zakażenia bakteriami beztlenowymi).\n- W skojarzeniu z innymi zalecanymi produktami leczniczymi w leczeniu wrzodu trawiennego z jednoczesnym zakażeniem Helicobacter pylori.\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego stosowania leków przeciwbakteryjnych.",
+                "tytul": "drogi oddechowe; ZUM; H. pylori; jama brzuszna; zęby / przyzębie; pochwa"
+              }
+            },
+            {
+              "nazwa": "Metronidazol Ziaja",
+              "producent": "ziaja",
+              "dawki": [
+                "żel 10 mg/g 15 g"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 16,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44848/characteristic",
+                "tekst": "- Trądzik różowaty,\n- Wyprysk łojotokowy,\n- Mieszane zakażenia bakteryjne skóry twarzy,\n- Zapalenie skóry wokół ust (dermatitis perioralis),\n- Trądzik różowaty posteroidowy."
+              }
+            },
+            {
+              "nazwa": "Vilantrin",
+              "producent": "farmina",
+              "dawki": [
+                "glob. 500 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 51,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42361/characteristic",
+                "tekst": "Leczenie:\n- rzęsistkowicy wywołanej przez Trichomonas vaginalis;\n- bakteryjnego zapalenia pochwy wywołanego przez Gardnerella vaginalis, Bacteroides spp., Mycoplasma hominis."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ryfaksymina",
+          "nazwa": "Ryfaksymina",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Xifaxan",
+              "producent": "alfasigma",
+              "dawki": [
+                "tabl. 200 mg, 400 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 76,
+                "max": 100
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/13652/characteristic",
+                "tekst": "Leczenie chorób przewodu pokarmowego, takich jak:\nU dorosłych i dzieci powyżej 12 lat:\n- zakażenia jelitowe, bakteriami wrażliwymi na ryfaksyminę z wyjątkiem biegunek przebiegających z gorączką i (lub) krwią w kale i także gdy liczba nieuformowanych stolców jest równa lub przekracza 8 na dobę,\n- biegunka podróżnych, z wyjątkiem biegunek przebiegających z gorączką i (lub) krwią w kale i także gdy liczba nieuformowanych stolców jest równa lub przekracza 8 na dobę;\nU dorosłych:\n- encefalopatia wątrobowa,\n- objawowa, niepowikłana choroba uchyłkowa jelita grubego u pacjentów dorosłych stosujących dietę bogatoresztkową.",
+                "tytul": "przewód pokarmowy; encefalopatia wątrobowa"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "miejscowe",
       "nazwa": "Miejscowe przeciwgronkowcowe i przeciwpaciorkowcowe",
       "skrot": "Miejscowe",
@@ -2055,7 +2100,11 @@
   "materialy": [
     {
       "id": "posiew-moczu",
-      "pliki": [{"plik": "materialy/posiew-moczu.pdf"}],
+      "pliki": [
+        {
+          "plik": "materialy/posiew-moczu.pdf"
+        }
+      ],
       "tytul": "Zasady pobierania moczu na posiew",
       "podtytul": "przygotowanie, pobranie, transport",
       "tresc": [
