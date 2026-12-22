@@ -1,6 +1,16 @@
 [
   {
     "typ": "Nowość",
+    "tytul": "Leki przeciwpasożytnicze",
+    "data": "2026-12-23T00:08:00+01:00",
+    "opis": "W&nbsp;kategorii „Inne przeciwdrobnoustrojowe” dodano grupę leków przeciwpasożytniczych: albendazol, iwermektyna, mebendazol, permetryna i&nbsp;pyrantel.",
+    "link": {
+      "href": "#/k/przeciwgrzybicze-i-przeciwwirusowe/przeciwpasozytnicze",
+      "tekst": "Zobacz leki"
+    }
+  },
+  {
+    "typ": "Nowość",
     "tytul": "Wyroby medyczne",
     "data": "2026-12-19T20:45:00+01:00",
     "opis": "Nowa strona z&nbsp;wykazem wyrobów medycznych objętych refundacją, na&nbsp;podstawie obwieszczenia Ministra Zdrowia.",
