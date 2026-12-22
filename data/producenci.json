@@ -538,5 +538,25 @@
     "id": "belupo",
     "nazwa": "Belupo",
     "kraj": "HR"
+  },
+  {
+    "id": "substipharm",
+    "nazwa": "Substipharm",
+    "kraj": "FR"
+  },
+  {
+    "id": "galderma",
+    "nazwa": "Galderma",
+    "kraj": "CH"
+  },
+  {
+    "id": "infectopharm",
+    "nazwa": "Infectopharm",
+    "kraj": "DE"
+  },
+  {
+    "id": "lmp",
+    "nazwa": "LMP",
+    "kraj": "LV"
   }
 ]

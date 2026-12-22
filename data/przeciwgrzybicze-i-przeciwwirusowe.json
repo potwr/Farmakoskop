@@ -718,6 +718,225 @@
       ]
     },
     {
+      "id": "przeciwpasozytnicze",
+      "nazwa": "Leki przeciwpasożytnicze",
+      "skrot": "Przeciwpasożytnicze",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Zakażenia pasożytnicze"
+          ]
+        }
+      ],
+      "substancje": [
+        {
+          "id": "albendazol",
+          "nazwa": "Albendazol",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Zentel",
+              "producent": "gsk",
+              "dawki": [
+                "400 mg",
+                "zaw. 400 mg/20 ml"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 36,
+                "max": 40
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/24657/characteristic",
+                "tekst": "Zentel jest wskazany do leczenia następujących chorób, wywołanych przez robaki wrażliwe na albendazol:\n- owsica (zarażenie owsikiem ludzkim - Enterobius vermicularis);\n- ankylostomatoza (zarażenie tęgoryjcem dwunastniczym - Ancylostoma duodenale);\n- nekatorioza (zarażenie tęgoryjcem amerykańskim - Necator americanus);\n- strongyloidoza (zarażenie węgorkiem jelitowym - Strongyloides stercoralis);\n- glistnica (zarażenie glistą ludzką - Ascaris lumbricoides);\n- trichuroza (zarażenie włosogłówką ludzką - Trichuris trichiura);\n- tasiemczyca (zarażenie tasiemcem z rodzaju Taenia).",
+                "tytul": "Owsica, glistnica, tęgoryjce, węgorczyca, włosogłówka, tasiemczyca"
+              }
+            }
+          ]
+        },
+        {
+          "id": "iwermektyna",
+          "nazwa": "Iwermektyna",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Posela",
+              "producent": "substipharm",
+              "dawki": [
+                "3 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 134,
+                "max": 198
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43240/characteristic",
+                "tekst": "- Leczenie strongyloidozy jelitowej (anguillulosis).\n- Leczenie w przypadku podejrzenia lub rozpoznania mikrofilaremii u pacjentów z filariozą limfatyczną wywołaną przez Wuchereria bancrofti.\n- Leczenie świerzbu skórnego u ludzi. Leczenie jest uzasadnione, gdy rozpoznanie świerzbu zostało ustalone klinicznie i (lub) na podstawie badania parazytologicznego. Bez formalnej diagnozy leczenie świądu nie jest uzasadnione.",
+                "tytul": "Węgorczyca jelitowa, mikrofilaremia, świerzb"
+              }
+            },
+            {
+              "nazwa": "Soolantra",
+              "producent": "galderma",
+              "dawki": [
+                "krem 10 mg/g"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 84,
+                "max": 131
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/34188/characteristic",
+                "tekst": "Produkt Soolantra jest wskazany w miejscowym leczeniu zmian zapalnych w trądziku różowatym (grudkowo-krostkowym) u pacjentów dorosłych.",
+                "tytul": "Trądzik różowaty (grudkowo-krostkowy)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "mebendazol",
+          "nazwa": "Mebendazol",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Vermox",
+              "producent": "gedeon-richter",
+              "dawki": [
+                "100 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "dzieci": true,
+              "cena": 12,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/7028/characteristic",
+                "tekst": "Produkt leczniczy Vermox jest wskazany do stosowania w leczeniu infestacji pojedynczych lub mieszanych przewodu pokarmowego pasożytami z gatunków:\n- Enterobius vermicularis (owsik ludzki);\n- Ascaris lumbricoides (glista ludzka);\n- Trichuris trichiura (włosogłówka);\n- Ancylostoma duodenale (tęgoryjec dwunastniczy);\n- Necator americanus (tęgoryjec amerykański).",
+                "tytul": "Owsica, glistnica, włosogłówka, tęgoryjce"
+              }
+            }
+          ]
+        },
+        {
+          "id": "permetryna",
+          "nazwa": "Permetryna",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Infectoscab 5%",
+              "producent": "infectopharm",
+              "dawki": [
+                "krem 50 mg/g"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 113,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/17558/characteristic",
+                "tekst": "Produkt leczniczy Infectoscab 5 % krem jest wskazany do stosowania w leczeniu świerzbu (wywołanego przez Sarcoptes scabiei) u dorosłych i dzieci w wieku >2 miesięcy.",
+                "tytul": "Świerzb (od 2. miesiąca życia)"
+              }
+            },
+            {
+              "nazwa": "Permetryna Scabinol",
+              "producent": "lmp",
+              "dawki": [
+                "żel 40 mg/g"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 93,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/39945/characteristic",
+                "tekst": "Żel jest wskazany do leczenia zakażeń świerzbowcem u dorosłych, młodzieży i dzieci w wieku powyżej 2 miesięcy.",
+                "tytul": "Świerzb (od 2. miesiąca życia)"
+              }
+            },
+            {
+              "nazwa": "Permetryna Scabinol Forte",
+              "producent": "lmp",
+              "dawki": [
+                "żel 50 mg/g"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 112,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47328/characteristic",
+                "tekst": "Żel jest wskazany do leczenia zakażeń świerzbowcem u dorosłych, młodzieży i dzieci w wieku powyżej 2 miesięcy.",
+                "tytul": "Świerzb (od 2. miesiąca życia)"
+              }
+            },
+            {
+              "nazwa": "Sora Forte",
+              "producent": "aflofarm",
+              "dawki": [
+                "szampon 10 mg/ml"
+              ],
+              "otc": true,
+              "refundacja": [],
+              "senior": false,
+              "cena": 22,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/20688/characteristic",
+                "tekst": "Wszawica głowowa u osób dorosłych oraz u dzieci w wieku powyżej 3 lat.\nSora forte, szampon leczniczy stosuje się leczniczo we wszawicy głowowej w celu usunięcia pasożytów, a także profilaktycznie u osób pozostających w bezpośrednim kontakcie z osobami, u których stwierdzono występowanie wszawicy głowowej.",
+                "tytul": "Wszawica głowowa (od 3 lat)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "pyrantel",
+          "nazwa": "Pyrantel",
+          "nerki": {
+            "korekta": null
+          },
+          "leki": [
+            {
+              "nazwa": "Owix",
+              "producent": "polpharma",
+              "dawki": [
+                "250 mg",
+                "zaw. 250 mg/5 ml"
+              ],
+              "otc": true,
+              "refundacja": [],
+              "senior": false,
+              "cena": 21,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/5703/characteristic",
+                "tekst": "Tabletki: owsica u dzieci w wieku od 6 lat i dorosłych, wywołana przez Enterobius vermicularis.\nZawiesina doustna: owsica u dzieci od 2 lat i dorosłych, wywołana przez Enterobius vermicularis.",
+                "tytul": "Owsica (tabl. od 6 lat, zawiesina od 2 lat)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "prep",
       "nazwa": "Nukleozydowe i nukleotydowe inhibitory odwrotnej transkryptazy (NRTI)",
       "skrot": "PrEP",
