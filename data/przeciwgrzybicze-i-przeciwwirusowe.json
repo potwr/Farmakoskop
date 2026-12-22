@@ -632,6 +632,33 @@
           ]
         },
         {
+          "id": "baloksawir",
+          "nazwa": "Baloksawir",
+          "dawkowanie": "40 lub 80 mg jednorazowo (wg masy ciała)",
+          "dawkowanieUwaga": "**Leczenie niepowikłanej grypy i profilaktyka poekspozycyjna – pojedyncza dawka, jak najszybciej, do 48 h od objawów lub kontaktu z chorym**\n- **≥20 do <80 kg:** 40 mg\n- **≥80 kg:** 80 mg\n- **<20 kg:** granulat do sporządzania zawiesiny (wg ChPL)\n\nNie przyjmować z kationami wielowartościowymi (leki przeczyszczające i zobojętniające, żelazo, cynk, selen, wapń, magnez).",
+          "nerki": {
+            "korekta": "nie"
+          },
+          "leki": [
+            {
+              "nazwa": "Xofluza",
+              "producent": "roche",
+              "dawki": [
+                "40 mg",
+                "80 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 245,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/xofluza-epar-product-information_pl.pdf",
+                "tekst": "Leczenie grypy:\nProdukt leczniczy Xofluza jest wskazany do stosowania w leczeniu niepowikłanej grypy u pacjentów w wieku 3 tygodni i starszych.\nProfilaktyka poekspozycyjna grypy:\nProdukt leczniczy Xofluza jest wskazany do stosowania w profilaktyce poekspozycyjnej grypy u osób w wieku 3 tygodni i starszych.\nProdukt leczniczy Xofluza powinien być stosowany zgodnie z oficjalnymi zaleceniami.",
+                "tytul": "Leczenie grypy i profilaktyka poekspozycyjna"
+              }
+            }
+          ]
+        },
+        {
           "id": "acyklowir",
           "nazwa": "Acyklowir",
           "dawkowanie": "wg wskazania",

@@ -1,6 +1,16 @@
 [
   {
     "typ": "Nowość",
+    "tytul": "Baloksawir",
+    "data": "2026-12-23T00:53:00+01:00",
+    "opis": "W&nbsp;grupie leków przeciwwirusowych dodano baloksawir (Xofluza) – lek przeciw grypie w&nbsp;pojedynczej dawce.",
+    "link": {
+      "href": "#/k/przeciwgrzybicze-i-przeciwwirusowe/przeciwwirusowe",
+      "tekst": "Zobacz leki"
+    }
+  },
+  {
+    "typ": "Nowość",
     "tytul": "Leki przeciwpasożytnicze",
     "data": "2026-12-23T00:08:00+01:00",
     "opis": "W&nbsp;kategorii „Inne przeciwdrobnoustrojowe” dodano grupę leków przeciwpasożytniczych: albendazol, iwermektyna, mebendazol, permetryna i&nbsp;pyrantel.",
