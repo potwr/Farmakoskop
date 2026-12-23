@@ -2284,3 +2284,22 @@ textarea:focus, textarea:focus-visible, select:focus-visible,
   .wm-row.filters { gap: 2px 16px; }
 }
 @media (prefers-reduced-motion: reduce) { .wm-segb, .wm-item summary .icn { transition: none; } }
+
+/* Skala Centora/McIsaaca: klikalne wiersze kryteriów */
+.ct .sc2-grid { grid-template-columns: minmax(290px, 420px) minmax(0, 1fr); }
+.ct .sc2-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 8px; }
+.ct .sc2-head .sc2-h { margin: 0; }
+.ct-crit, .ct-age { display: flex; flex-direction: column; gap: 6px; }
+.ct-age-h { margin-top: 16px; }
+.ct-row { display: flex; align-items: center; gap: 10px; padding: 8px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); cursor: pointer; }
+.ct-row:hover { border-color: var(--accent); }
+.ct-row:has(input:checked) { background: var(--accent-soft); border-color: var(--accent); }
+.ct-row:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: 1px; }
+.ct-row input { flex: none; margin: 0; accent-color: var(--accent); }
+.ct-txt { flex: 1; min-width: 0; text-wrap: pretty; }
+.ct-pts { color: var(--muted); font-weight: 600; font-variant-numeric: tabular-nums; }
+.ct-h { margin: 16px 0 6px; font-weight: 600; }
+.ct-adv { margin: 0; text-wrap: pretty; }
+ul.ct-adv { padding-left: 1.2em; display: grid; gap: 6px; }
+@media (pointer: coarse), (max-width: 760px) { .ct-row { min-height: 44px; } .ct-clear { min-height: 44px; } }
+@media (max-width: 760px) { .ct .sc2-grid { grid-template-columns: minmax(0, 1fr); } }

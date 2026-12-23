@@ -1,6 +1,16 @@
 [
   {
     "typ": "Nowość",
+    "tytul": "Skala Centora w&nbsp;modyfikacji McIsaaca",
+    "data": "2026-12-23T12:03:00+01:00",
+    "opis": "W&nbsp;kategorii „Antybiotyki” dodano kalkulator: po zaznaczeniu objawów i&nbsp;wieku liczy punkty i&nbsp;pokazuje zalecane postępowanie.",
+    "link": {
+      "href": "#/k/antybiotyki?tab=narzedzia&narzedzie=centor",
+      "tekst": "Otwórz kalkulator"
+    }
+  },
+  {
+    "typ": "Nowość",
     "tytul": "Dostępność leków w aptekach",
     "data": "2026-12-23T07:52:00+01:00",
     "opis": "Na listach leków i&nbsp;szczepionek pojawiły się słupki dostępności w&nbsp;aptekach – po najechaniu widać opis i&nbsp;datę aktualizacji. W&nbsp;bazie leków można też sortować wg dostępności.",
