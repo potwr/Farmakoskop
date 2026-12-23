@@ -23,7 +23,7 @@
           "id": "klobetazol",
           "nazwa": "Klobetazol",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -137,7 +137,7 @@
           "id": "betametazon",
           "nazwa": "Betametazon",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -180,7 +180,7 @@
           "id": "mometazon",
           "nazwa": "Mometazon",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -316,7 +316,7 @@
           "id": "deksametazon",
           "nazwa": "Deksametazon",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -343,7 +343,7 @@
           "id": "hydrokortyzon",
           "nazwa": "Hydrokortyzon",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -478,7 +478,7 @@
           "id": "deksametazon",
           "nazwa": "Deksametazon",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -550,7 +550,7 @@
           "id": "metyloprednizolon",
           "nazwa": "Metyloprednizolon",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -638,7 +638,7 @@
           "id": "triamcynolon",
           "nazwa": "Triamcynolon",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -662,7 +662,7 @@
           "id": "prednizolon",
           "nazwa": "Prednizolon",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -724,7 +724,7 @@
           "id": "prednizon",
           "nazwa": "Prednizon",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -858,7 +858,7 @@
           "id": "hydrokortyzon",
           "nazwa": "Hydrokortyzon",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {

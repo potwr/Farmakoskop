@@ -383,7 +383,8 @@
           "nazwa": "Pioglitazon",
           "dawkowanie": "15-45 mg/d",
           "nerki": {
-            "korekta": "nie"
+            "korekta": "ostroznie",
+            "opis": "CrCl >4: bez zmiany dawki\nDializa: nie stosować"
           },
           "leki": [
             {
@@ -1447,7 +1448,8 @@
           "nazwa": "Akarboza",
           "dawkowanie": "stopniowo\ndo 100 mg 3 × dz.",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "CrCl <25: przeciwwskazana"
           },
           "leki": [
             {
@@ -1508,7 +1510,8 @@
           "id": "glargine",
           "nazwa": "Glargine",
           "nerki": {
-            "korekta": null
+            "korekta": "ostroznie",
+            "opis": "Zapotrzebowanie na insulinę może być mniejsze – częściej kontrolować glikemię"
           },
           "leki": [
             {
@@ -1601,7 +1604,8 @@
           "id": "detemir",
           "nazwa": "Detemir",
           "nerki": {
-            "korekta": null
+            "korekta": "ostroznie",
+            "opis": "Zapotrzebowanie na insulinę może być mniejsze – częściej kontrolować glikemię"
           },
           "leki": [
             {
@@ -1631,7 +1635,8 @@
           "id": "degludec",
           "nazwa": "Degludec",
           "nerki": {
-            "korekta": null
+            "korekta": "ostroznie",
+            "opis": "Zapotrzebowanie na insulinę może być mniejsze – częściej kontrolować glikemię"
           },
           "leki": [
             {
@@ -1683,6 +1688,10 @@
             "metformina",
             "dapagliflozyna"
           ],
+          "nerki": {
+            "korekta": "tak",
+            "opis": "GFR 45–59: metformina maks. 2000 mg/d\nGFR 30–44: metformina maks. 1000 mg/d\nGFR <30: metformina przeciwwskazana\nGFR <25: nie rozpoczynać dapagliflozyny"
+          },
           "leki": [
             {
               "nazwa": "Diaflix Combo",
@@ -1758,6 +1767,10 @@
             "metformina",
             "sitagliptyna"
           ],
+          "nerki": {
+            "korekta": "tak",
+            "opis": "GFR 60–89: metformina maks. 2000 mg/d\nGFR 45–59: metformina maks. 2000 mg/d, sitagliptyna maks. 100 mg\nGFR 30–44: metformina maks. 1000 mg/d, sitagliptyna maks. 50 mg\nGFR <30: metformina przeciwwskazana, sitagliptyna maks. 25 mg"
+          },
           "leki": [
             {
               "nazwa": "Depepsit Met",
@@ -1909,6 +1922,10 @@
             "metformina",
             "wildagliptyna"
           ],
+          "nerki": {
+            "korekta": "tak",
+            "opis": "GFR 45–59: metformina maks. 2000 mg/d, wildagliptyna maks. 50 mg/d\nGFR 30–44: metformina maks. 1000 mg/d, wildagliptyna maks. 50 mg/d\nGFR <30: metformina przeciwwskazana"
+          },
           "leki": [
             {
               "nazwa": "Anvildis Duo",
@@ -1992,6 +2009,10 @@
             "glargine",
             "liksysenatyd"
           ],
+          "nerki": {
+            "korekta": "ostroznie",
+            "opis": "Ciężka i schyłkowa niewydolność: niezalecany\nZapotrzebowanie na insulinę może być mniejsze"
+          },
           "leki": [
             {
               "nazwa": "Suliqua",

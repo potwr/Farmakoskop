@@ -16,7 +16,7 @@
           "nazwa": "Zolpidem",
           "dawkowanie": "10 mg 1 × dz.\nprzed snem",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "dawkowanieUwaga": "U osób w podeszłym wieku, w złym stanie ogólnym lub z niewydolnością wątroby zalecana dawka wynosi 5 mg/d",
           "leki": [

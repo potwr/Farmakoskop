@@ -15,7 +15,8 @@
           "nazwa": "Paracetamol",
           "dawkowanie": "Maks. 4000 mg/d",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "CrCl <10: odstęp między dawkami min. 8 h"
           },
           "leki": [
             {
@@ -43,7 +44,8 @@
           "nazwa": "Metamizol",
           "dawkowanie": "Maks. 4000 mg/d",
           "nerki": {
-            "korekta": null
+            "korekta": "ostroznie",
+            "opis": "Unikać wielokrotnych dużych dawek; krótkie stosowanie bez redukcji"
           },
           "leki": [
             {
@@ -1332,7 +1334,8 @@
           "id": "nimesulid",
           "nazwa": "Nimesulid",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "CrCl 30–80: bez zmiany\nCrCl <30: przeciwwskazany"
           },
           "leki": [
             {
@@ -1403,7 +1406,8 @@
           "id": "dihydrokodeina",
           "nazwa": "Dihydrokodeina",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "Niewydolność nerek: zmniejszyć dawkę"
           },
           "leki": [
             {
@@ -1444,7 +1448,8 @@
           "id": "kodeina",
           "nazwa": "Kodeina",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "Połączenia z paracetamolem:\nCrCl 10–50: odstęp min. 6 h\nCrCl <10: odstęp min. 8 h"
           },
           "leki": []
         },
@@ -2825,7 +2830,8 @@
             "nalokson"
           ],
           "nerki": {
-            "korekta": null
+            "korekta": "ostroznie",
+            "opis": "Większe stężenia leku – ostrożnie"
           },
           "leki": [
             {

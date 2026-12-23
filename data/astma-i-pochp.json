@@ -41,7 +41,7 @@
           "id": "budezonid",
           "nazwa": "Budezonid",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -368,7 +368,7 @@
           "id": "beklometazon",
           "nazwa": "Beklometazon",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": []
         },
@@ -376,7 +376,7 @@
           "id": "flutykazon",
           "nazwa": "Flutykazon",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -478,7 +478,7 @@
           "id": "salbutamol",
           "nazwa": "Salbutamol",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -606,7 +606,7 @@
           "id": "fenoterol",
           "nazwa": "Fenoterol",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -660,7 +660,7 @@
           "id": "formoterol",
           "nazwa": "Formoterol",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -796,7 +796,7 @@
           "id": "salmeterol",
           "nazwa": "Salmeterol",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -908,7 +908,7 @@
           "id": "ipratropium",
           "nazwa": "Ipratropium",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -990,7 +990,8 @@
           "id": "tiotropium",
           "nazwa": "Tiotropium",
           "nerki": {
-            "korekta": null
+            "korekta": "ostroznie",
+            "opis": "CrCl ≤50: stosować, gdy korzyść przewyższa ryzyko"
           },
           "leki": [
             {
@@ -1085,7 +1086,8 @@
           "id": "glikopironium",
           "nazwa": "Glikopironium",
           "nerki": {
-            "korekta": null
+            "korekta": "ostroznie",
+            "opis": "CrCl <30 lub dializa: tylko gdy korzyść przewyższa ryzyko"
           },
           "leki": []
         }
@@ -1113,7 +1115,7 @@
           "nazwa": "Montelukast",
           "dawkowanie": "10 mg p.o. 1 × dz. (wieczorem)",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -1312,7 +1314,7 @@
             "formoterol"
           ],
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -1495,7 +1497,7 @@
             "salmeterol"
           ],
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -1796,7 +1798,7 @@
             "formoterol"
           ],
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -1928,7 +1930,8 @@
           "id": "indakaterol-glikopironium",
           "nazwa": "Indakaterol + glikopironium",
           "nerki": {
-            "korekta": null
+            "korekta": "ostroznie",
+            "opis": "CrCl <30 lub dializa: tylko gdy korzyść przewyższa ryzyko"
           },
           "leki": [
             {
@@ -2014,7 +2017,7 @@
             "fenoterol"
           ],
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -2162,7 +2165,8 @@
             "glikopironium"
           ],
           "nerki": {
-            "korekta": null
+            "korekta": "ostroznie",
+            "opis": "CrCl <30 lub dializa: tylko gdy korzyść przewyższa ryzyko"
           },
           "leki": [
             {
@@ -2204,7 +2208,8 @@
           "id": "budezonid-formoterol-glikopironium",
           "nazwa": "Budezonid + formoterol + glikopironium",
           "nerki": {
-            "korekta": null
+            "korekta": "ostroznie",
+            "opis": "CrCl <30 lub dializa: tylko gdy korzyść przewyższa ryzyko"
           },
           "leki": [
             {
@@ -2235,7 +2240,7 @@
           "id": "flutykazon-umeklidynium-wilanterol",
           "nazwa": "Flutykazon + umeklidynium + wilanterol",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {

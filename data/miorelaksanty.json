@@ -21,7 +21,8 @@
           "id": "tyzanidyna",
           "nazwa": "Tyzanidyna",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "CrCl <25: start 2 mg 1×/d, zwiększać maks. o 2 mg"
           },
           "leki": [
             {
@@ -91,7 +92,8 @@
           "id": "prydynol",
           "nazwa": "Prydynol",
           "nerki": {
-            "korekta": null
+            "korekta": "ostroznie",
+            "opis": "Ciężka niewydolność: ostrożnie"
           },
           "leki": [
             {
@@ -130,7 +132,8 @@
           "id": "metokarbamol",
           "nazwa": "Metokarbamol",
           "nerki": {
-            "korekta": null
+            "korekta": "ostroznie",
+            "opis": "Działanie wydłużone – ostrożnie"
           },
           "leki": [
             {
@@ -154,7 +157,8 @@
           "id": "tiokolchikozyd",
           "nazwa": "Tiokolchikozyd",
           "nerki": {
-            "korekta": null
+            "korekta": "nie",
+            "opis": "Brak zaleceń w ChPL"
           },
           "leki": [
             {
@@ -214,7 +218,8 @@
           "id": "pregabalina",
           "nazwa": "Pregabalina",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "CrCl ≥60: 150–600 mg/d\nCrCl 30–60: 75–300 mg/d\nCrCl 15–30: 25–150 mg/d\nCrCl <15: 25–75 mg/d\nHemodializa: dawka uzupełniająca 25–100 mg po zabiegu"
           },
           "leki": [
             {
@@ -394,7 +399,8 @@
           "id": "gabapentyna",
           "nazwa": "Gabapentyna",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "CrCl ≥80: 900–3600 mg/d\nCrCl 50–79: 600–1800 mg/d\nCrCl 30–49: 300–900 mg/d\nCrCl 15–29: 150–600 mg/d\nCrCl <15: 150–300 mg/d"
           },
           "leki": [
             {
@@ -537,7 +543,8 @@
           "id": "lidokaina",
           "nazwa": "Lidokaina",
           "nerki": {
-            "korekta": null
+            "korekta": "ostroznie",
+            "opis": "Plaster: ciężka niewydolność – ostrożnie"
           },
           "leki": [
             {
@@ -564,7 +571,7 @@
           "id": "kapsaicyna",
           "nazwa": "Kapsaicyna",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {

@@ -31,7 +31,8 @@
           "nazwa": "Esomeprazol",
           "dawkowanie": "20 – 40 mg/d",
           "nerki": {
-            "korekta": null
+            "korekta": "nie",
+            "opis": "Ciężka niewydolność: ostrożnie"
           },
           "leki": [
             {
@@ -131,7 +132,7 @@
           "nazwa": "Dekslanzoprazol",
           "dawkowanie": "30 – 60 mg/d",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -160,7 +161,7 @@
           "nazwa": "Omeprazol",
           "dawkowanie": "20 – 40 mg/d",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -360,7 +361,7 @@
           "nazwa": "Pantoprazol",
           "dawkowanie": "20 – 40 mg/d",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -633,7 +634,8 @@
           "nazwa": "Itopryd",
           "dawkowanie": "50 mg 3 × dz.",
           "nerki": {
-            "korekta": null
+            "korekta": "ostroznie",
+            "opis": "Obserwować; w razie działań niepożądanych zmniejszyć dawkę lub odstawić"
           },
           "leki": [
             {
@@ -718,7 +720,7 @@
           "nazwa": "Ondansetron",
           "dawkowanie": "4 – 8 mg 2 × dz.",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -874,7 +876,8 @@
           "nazwa": "Metoklopramid",
           "dawkowanie": "10 mg 3 × dz.",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "CrCl 15–60: dawka dobowa −50%\nCrCl ≤15: dawka dobowa −75%"
           },
           "leki": [
             {

@@ -54,7 +54,8 @@
           "nazwa": "Penicylina V",
           "dawkowanie": "Paciorkowcowe zapalenie migdałków\n1,0 – 1,5 mln j.m. co 12 h | 10 dni",
           "nerki": {
-            "korekta": null
+            "korekta": "nie",
+            "opis": "Zwykle bez zmiany dawki"
           },
           "leki": [
             {
@@ -123,7 +124,8 @@
           "id": "amoksycylina",
           "nazwa": "Amoksycylina",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "CrCl 10–30: maks. 500 mg 2×/d\nCrCl <10: maks. 500 mg/d\nHemodializa: 15 mg/kg 1×/d oraz dodatkowe dawki przed i po dializie"
           },
           "leki": [
             {
@@ -253,7 +255,8 @@
             "kwas-klawulanowy"
           ],
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "CrCl 10–30: 500 + 125 mg 2×/d\nCrCl <10: 500 + 125 mg 1×/d\nHemodializa: 500 + 125 mg co 24 h oraz dodatkowa dawka w trakcie i na koniec dializy"
           },
           "leki": [
             {
@@ -475,7 +478,8 @@
           "id": "kloksacylina",
           "nazwa": "Kloksacylina",
           "nerki": {
-            "korekta": null
+            "korekta": "ostroznie",
+            "opis": "Może być konieczne zmniejszenie dawki lub wydłużenie odstępu"
           },
           "leki": [
             {
@@ -507,7 +511,7 @@
           "nazwa": "Piwmecylinam",
           "dawkowanie": "ZUM: 3x1 tabl. przez 3 dni",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -549,7 +553,8 @@
           "nazwa": "Cefadroksyl (I)",
           "dawkowanie": "500 mg co 12 h",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "Dawka początkowa 1 g, potem 500 mg:\nCrCl 25–50: co 12 h\nCrCl 10–25: co 24 h\nCrCl <10: co 36 h"
           },
           "leki": [
             {
@@ -584,7 +589,7 @@
           "nazwa": "Cefaklor (II)",
           "dawkowanie": "0,25 – 0,5 g co 8 h",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -646,7 +651,8 @@
           "nazwa": "Cefuroksymu aksetyl (II)",
           "dawkowanie": "0,5 g co 12 h",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "CrCl 10–29: typowa dawka co 24 h\nCrCl <10: typowa dawka co 48 h\nHemodializa: kolejna dawka po zakończeniu dializy"
           },
           "leki": [
             {
@@ -743,7 +749,8 @@
           "nazwa": "Cefiksym",
           "dawkowanie": "400 mg co 12 h",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "CrCl <20 i dializa: maks. 200 mg 1×/d"
           },
           "leki": [
             {
@@ -802,7 +809,8 @@
           "id": "azytromycyna",
           "nazwa": "Azytromycyna",
           "nerki": {
-            "korekta": null
+            "korekta": "nie",
+            "opis": "CrCl <10: ostrożnie"
           },
           "leki": [
             {
@@ -897,7 +905,8 @@
           "id": "erytromycyna",
           "nazwa": "Erytromycyna",
           "nerki": {
-            "korekta": null
+            "korekta": "ostroznie",
+            "opis": "CrCl <10: rozważyć zmniejszenie dawki (wg piśmiennictwa; ChPL bez zaleceń)"
           },
           "leki": [
             {
@@ -950,7 +959,8 @@
           "id": "klarytromycyna",
           "nazwa": "Klarytromycyna",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "CrCl <30: dawka o połowę (250 mg 1–2×/d), maks. 14 dni"
           },
           "leki": [
             {
@@ -1114,7 +1124,8 @@
           "id": "klindamycyna",
           "nazwa": "Klindamycyna",
           "nerki": {
-            "korekta": null
+            "korekta": "ostroznie",
+            "opis": "Łagodne i umiarkowane: bez zmiany dawki\nCiężka niewydolność lub bezmocz: monitorować stężenie; możliwa redukcja dawki lub odstęp 8–12 h"
           },
           "leki": [
             {
@@ -1238,7 +1249,8 @@
           "id": "gentamycyna",
           "nazwa": "Gentamycyna",
           "nerki": {
-            "korekta": null
+            "korekta": "nie",
+            "opis": "Stosowanie miejscowe"
           },
           "leki": [
             {
@@ -1265,7 +1277,8 @@
           "id": "netylmycyna",
           "nazwa": "Netylmycyna",
           "nerki": {
-            "korekta": null
+            "korekta": "nie",
+            "opis": "Stosowanie miejscowe"
           },
           "leki": [
             {
@@ -1291,7 +1304,8 @@
           "id": "tobramycyna",
           "nazwa": "Tobramycyna",
           "nerki": {
-            "korekta": null
+            "korekta": "nie",
+            "opis": "Stosowanie miejscowe"
           },
           "leki": [
             {
@@ -1356,7 +1370,8 @@
           "id": "trimetoprim",
           "nazwa": "Trimetoprim",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "CrCl 15–30: ½ dawki (w ostrym zakażeniu pierwsze 3 dni dawka zwykła)\nCrCl <15: nie stosować"
           },
           "leki": [
             {
@@ -1391,7 +1406,8 @@
             "sulfametoksazol"
           ],
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "CrCl 15–30: ½ dawki\nCrCl <15: nie stosować"
           },
           "leki": [
             {
@@ -1496,7 +1512,8 @@
           "nazwa": "Furazydyna",
           "dawkowanie": "I doba: 0,1 g co 6 h;\npotem co 8 h (5 dni)",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "Przeciwwskazana w niewydolności nerek"
           },
           "leki": [
             {
@@ -1666,7 +1683,8 @@
           "id": "ciprofloksacyna",
           "nazwa": "Ciprofloksacyna",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "Doustnie:\nCrCl 30–60: 250–500 mg co 12 h\nCrCl <30: 250–500 mg co 24 h\nDializa: 250–500 mg co 24 h (po dializie)"
           },
           "leki": [
             {
@@ -1766,7 +1784,8 @@
           "id": "lewofloksacyna",
           "nazwa": "Lewofloksacyna",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "Pierwsza dawka bez zmian, następne (dla schematów 250 mg/24 h | 500 mg/24 h | 500 mg/12 h):\nCrCl 20–50: 125/24 h | 250/24 h | 250/12 h\nCrCl 10–19: 125/48 h | 125/24 h | 125/12 h\nCrCl <10 i dializa: 125/48 h | 125/24 h | 125/24 h"
           },
           "leki": [
             {
@@ -1865,7 +1884,8 @@
           "id": "fosfomycyna",
           "nazwa": "Fosfomycyna",
           "nerki": {
-            "korekta": null
+            "korekta": "ostroznie",
+            "opis": "CrCl <10: stosowanie niezalecane"
           },
           "leki": [
             {
@@ -1927,7 +1947,8 @@
           "id": "metronidazol",
           "nazwa": "Metronidazol",
           "nerki": {
-            "korekta": null
+            "korekta": "nie",
+            "opis": "Po hemodializie podać dawkę ponownie"
           },
           "leki": [
             {
@@ -1984,7 +2005,8 @@
           "id": "ryfaksymina",
           "nazwa": "Ryfaksymina",
           "nerki": {
-            "korekta": null
+            "korekta": "ostroznie",
+            "opis": "Zmiana dawkowania niezalecana, zachować ostrożność"
           },
           "leki": [
             {
@@ -2024,7 +2046,8 @@
           "id": "mupirocyna",
           "nazwa": "Mupirocyna",
           "nerki": {
-            "korekta": null
+            "korekta": "nie",
+            "opis": "Stosowanie miejscowe"
           },
           "leki": [
             {
@@ -2087,7 +2110,8 @@
           "id": "kwas-fusydowy",
           "nazwa": "Kwas fusydowy",
           "nerki": {
-            "korekta": null
+            "korekta": "nie",
+            "opis": "Stosowanie miejscowe"
           },
           "leki": [
             {
@@ -2149,7 +2173,8 @@
             "hydrokortyzon"
           ],
           "nerki": {
-            "korekta": null
+            "korekta": "nie",
+            "opis": "Stosowanie miejscowe"
           },
           "leki": [
             {

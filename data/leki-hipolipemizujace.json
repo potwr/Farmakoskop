@@ -483,7 +483,8 @@
           "nazwa": "Lowastatyna",
           "dawkowanie": "20 – 80 mg 1 × dz.",
           "nerki": {
-            "korekta": "nie"
+            "korekta": "tak",
+            "opis": "Niewydolność nerek: dawka początkowa maks. 10 mg/d, podtrzymująca maks. 20 mg/d"
           },
           "leki": [
             {
@@ -945,7 +946,7 @@
             "ezetymib"
           ],
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -1039,7 +1040,8 @@
             "ezetymib"
           ],
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "CrCl <60: rozuwastatyna pocz. 5 mg; moce 30 i 40 mg przeciwwskazane\nCrCl <30: przeciwwskazany"
           },
           "leki": [
             {
@@ -1179,7 +1181,7 @@
             "amlodypina"
           ],
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -1209,7 +1211,8 @@
             "peryndopryl"
           ],
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "CrCl <60: preparat nieodpowiedni – dawkować składniki osobno"
           },
           "leki": [
             {
@@ -1238,7 +1241,8 @@
             "walsartan"
           ],
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "CrCl <30: przeciwwskazany"
           },
           "leki": [
             {
@@ -1272,7 +1276,8 @@
             "indapamid"
           ],
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "CrCl 30–60: przeciwwskazane dawki 10/8/2,5 mg i 20/8/2,5 mg\nCrCl <30: przeciwwskazany"
           },
           "leki": [
             {

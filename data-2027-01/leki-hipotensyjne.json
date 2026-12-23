@@ -1231,7 +1231,8 @@
           "nazwa": "Lerkanidypina",
           "dawkowanie": "10 – 20 mg 1 × dz.",
           "nerki": {
-            "korekta": "nie"
+            "korekta": "tak",
+            "opis": "Łagodna i umiarkowana: ostrożnie przy zwiększaniu do 20 mg\nCrCl <30 i dializa: nie stosować"
           },
           "leki": [
             {
@@ -2035,7 +2036,8 @@
           "nazwa": "Bisoprolol",
           "dawkowanie": "2,5 – 10 mg 1 × dz. (maks. 20 mg/d)",
           "nerki": {
-            "korekta": null
+            "korekta": "ostroznie",
+            "opis": "Zwiększać dawkę ze szczególną ostrożnością"
           },
           "leki": [
             {
@@ -2292,7 +2294,7 @@
           "nazwa": "Metoprolol SR",
           "dawkowanie": "50–100 mg 1 × dz. (do 200 mg 1 × dz.)",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -2364,7 +2366,8 @@
           "nazwa": "Nebiwolol",
           "dawkowanie": "5 mg 1 × dz.",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "Dawka początkowa 2,5 mg/d, w razie potrzeby 5 mg\nCiężka niewydolność: brak doświadczeń"
           },
           "leki": [
             {
@@ -2551,7 +2554,8 @@
           "nazwa": "Karwedilol",
           "dawkowanie": "6,25–25 mg 1–2 × dz.",
           "nerki": {
-            "korekta": null
+            "korekta": "ostroznie",
+            "opis": "Kontrolować czynność nerek przy zwiększaniu dawki"
           },
           "leki": [
             {
@@ -2671,6 +2675,10 @@
             "peryndopryl",
             "amlodypina"
           ],
+          "nerki": {
+            "korekta": "tak",
+            "opis": "CrCl <60: nie stosować – dawkować składniki osobno"
+          },
           "leki": [
             {
               "nazwa": "Aldan Combo",
@@ -2792,6 +2800,10 @@
             "ramipryl",
             "amlodypina"
           ],
+          "nerki": {
+            "korekta": "tak",
+            "opis": "CrCl ≥60: maks. 10 mg ramiprylu\nCrCl <60 i dializa: tylko po ustaleniu dawki podtrzymującej ramiprylu 5 mg"
+          },
           "leki": [
             {
               "nazwa": "Egiramlon",
@@ -2913,6 +2925,10 @@
             "kandesartan",
             "amlodypina"
           ],
+          "nerki": {
+            "korekta": "ostroznie",
+            "opis": "Ciężka niewydolność i dializa: ograniczone dane\nMonitorować potas i kreatyninę"
+          },
           "leki": [
             {
               "nazwa": "Candezek Combi",
@@ -2978,6 +2994,9 @@
             "losartan",
             "amlodypina"
           ],
+          "nerki": {
+            "korekta": "nie"
+          },
           "leki": [
             {
               "nazwa": "Alortia",
@@ -3016,6 +3035,10 @@
             "telmisartan",
             "amlodypina"
           ],
+          "nerki": {
+            "korekta": "ostroznie",
+            "opis": "Ciężka niewydolność i dializa: ostrożnie"
+          },
           "leki": [
             {
               "nazwa": "Telam",
@@ -3083,6 +3106,10 @@
             "walsartan",
             "amlodypina"
           ],
+          "nerki": {
+            "korekta": "nie",
+            "opis": "Umiarkowana: kontrolować potas i kreatyninę; ciężka: brak danych"
+          },
           "leki": [
             {
               "nazwa": "Avasart Plus",
@@ -3174,6 +3201,10 @@
             "peryndopryl",
             "indapamid"
           ],
+          "nerki": {
+            "korekta": "tak",
+            "opis": "CrCl <60: przeciwwskazany"
+          },
           "leki": [
             {
               "nazwa": "Co-Prenessa",
@@ -3297,6 +3328,10 @@
             "ramipryl",
             "hydrochlorotiazyd"
           ],
+          "nerki": {
+            "korekta": "tak",
+            "opis": "CrCl 30–60: tylko najmniejsza dawka, maks. 5 mg + 25 mg\nCrCl <30: przeciwwskazany"
+          },
           "leki": [
             {
               "nazwa": "Ampril",
@@ -3386,6 +3421,10 @@
             "kandesartan",
             "hydrochlorotiazyd"
           ],
+          "nerki": {
+            "korekta": "tak",
+            "opis": "CrCl 30–80: stopniowo dostosowywać dawkę\nCrCl <30: przeciwwskazany"
+          },
           "leki": [
             {
               "nazwa": "Candepres HCT",
@@ -3480,6 +3519,10 @@
             "losartan",
             "hydrochlorotiazyd"
           ],
+          "nerki": {
+            "korekta": "tak",
+            "opis": "CrCl <30: przeciwwskazany\nDializa: niezalecany"
+          },
           "leki": [
             {
               "nazwa": "Lorista",
@@ -3562,6 +3605,10 @@
             "telmisartan",
             "hydrochlorotiazyd"
           ],
+          "nerki": {
+            "korekta": "tak",
+            "opis": "CrCl <30: przeciwwskazany"
+          },
           "leki": [
             {
               "nazwa": "Polsart Plus",
@@ -3683,6 +3730,10 @@
             "walsartan",
             "hydrochlorotiazyd"
           ],
+          "nerki": {
+            "korekta": "tak",
+            "opis": "CrCl <30: przeciwwskazany"
+          },
           "leki": [
             {
               "nazwa": "Co-Dipper",
@@ -3800,6 +3851,10 @@
             "telmisartan",
             "indapamid"
           ],
+          "nerki": {
+            "korekta": "tak",
+            "opis": "CrCl <30 i dializa: przeciwwskazany"
+          },
           "leki": [
             {
               "nazwa": "Ylpio",
@@ -3832,6 +3887,10 @@
             "walsartan",
             "indapamid"
           ],
+          "nerki": {
+            "korekta": "tak",
+            "opis": "CrCl <30: przeciwwskazany"
+          },
           "leki": [
             {
               "nazwa": "Vabinxo",
@@ -3895,6 +3954,10 @@
             "bisoprolol",
             "peryndopryl"
           ],
+          "nerki": {
+            "korekta": "tak",
+            "opis": "Tabletka 5 mg + 5 mg:\nCrCl 30–60: ½ tabletki/d\nCrCl <30: dawkować składniki osobno"
+          },
           "leki": [
             {
               "nazwa": "Bympero",
@@ -3944,6 +4007,10 @@
             "bisoprolol",
             "ramipryl"
           ],
+          "nerki": {
+            "korekta": "tak",
+            "opis": "CrCl 30–60: maks. 5 mg ramiprylu/d\nCrCl <30: dawkować składniki osobno"
+          },
           "leki": [
             {
               "nazwa": "ACEBIS",
@@ -4063,6 +4130,10 @@
             "nebiwolol",
             "hydrochlorotiazyd"
           ],
+          "nerki": {
+            "korekta": "tak",
+            "opis": "CrCl <30: przeciwwskazany"
+          },
           "leki": [
             {
               "nazwa": "Nebilet HCT",
@@ -4097,6 +4168,10 @@
             "bisoprolol",
             "amlodypina"
           ],
+          "nerki": {
+            "korekta": "tak",
+            "opis": "CrCl <20: maks. 10 mg bisoprololu/d"
+          },
           "leki": [
             {
               "nazwa": "Concoram",
@@ -4176,6 +4251,10 @@
             "indapamid",
             "amlodypina"
           ],
+          "nerki": {
+            "korekta": "tak",
+            "opis": "CrCl <60: przeciwwskazane wyższe moce (z 8 mg peryndoprylu)\nCrCl <30: przeciwwskazany"
+          },
           "leki": [
             {
               "nazwa": "Co-Amlessa",
@@ -4274,6 +4353,10 @@
             "hydrochlorotiazyd",
             "amlodypina"
           ],
+          "nerki": {
+            "korekta": "tak",
+            "opis": "CrCl ≥60: maks. 10 mg + 10 mg + 25 mg\nCrCl 30–60: maks. 5 mg + 10 mg + 25 mg\nCrCl <30: przeciwwskazany"
+          },
           "leki": [
             {
               "nazwa": "Sumilar HCT",
@@ -4305,6 +4388,10 @@
             "hydrochlorotiazyd",
             "amlodypina"
           ],
+          "nerki": {
+            "korekta": "tak",
+            "opis": "CrCl <30: przeciwwskazany"
+          },
           "leki": [
             {
               "nazwa": "Tolutris",
@@ -4345,6 +4432,10 @@
             "hydrochlorotiazyd",
             "amlodypina"
           ],
+          "nerki": {
+            "korekta": "tak",
+            "opis": "CrCl <30: przeciwwskazany"
+          },
           "leki": [
             {
               "nazwa": "Dipperam HCT",

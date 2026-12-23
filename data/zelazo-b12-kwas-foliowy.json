@@ -14,7 +14,7 @@
           "id": "glukonian-zelaza",
           "nazwa": "Żelazo (glukonian żelaza(II))",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -39,7 +39,7 @@
           "id": "siarczan-zelaza-glicyna",
           "nazwa": "Żelazo (kompleks siarczanu żelaza(II) i glicyny)",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -63,7 +63,7 @@
           "id": "siarczan-zelaza",
           "nazwa": "Żelazo (siarczan żelaza(II))",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -130,7 +130,7 @@
             "zelazo"
           ],
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -167,7 +167,7 @@
             "zelazo"
           ],
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -205,7 +205,7 @@
             "tiamina"
           ],
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -266,7 +266,8 @@
           "id": "kobalamina",
           "nazwa": "Kobalamina",
           "nerki": {
-            "korekta": null
+            "korekta": "ostroznie",
+            "opis": "Ciężka niewydolność: pod nadzorem, kontrolować stężenie B12"
           },
           "leki": [
             {
@@ -446,7 +447,7 @@
           "id": "kwas-foliowy",
           "nazwa": "Kwas foliowy",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -599,7 +600,8 @@
           "id": "chlorek-potasu",
           "nazwa": "Chlorek potasu",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "Skąpomocz, bezmocz, mocznica: przeciwwskazany"
           },
           "leki": [
             {
@@ -692,7 +694,8 @@
           "id": "cholekalcyferol",
           "nazwa": "Cholekalcyferol",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "Ciężkie zaburzenia czynności nerek: nie stosować"
           },
           "leki": [
             {

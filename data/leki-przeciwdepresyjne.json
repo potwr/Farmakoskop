@@ -26,7 +26,8 @@
           "nazwa": "Fluoksetyna",
           "dawkowanie": "20 – 60 mg 1 × dz.",
           "nerki": {
-            "korekta": null
+            "korekta": "ostroznie",
+            "opis": "Wydalana przez nerki – ostrożnie"
           },
           "leki": [
             {
@@ -151,7 +152,7 @@
           "nazwa": "Sertralina",
           "dawkowanie": "50 – 200 mg 1 × dz.",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -390,7 +391,8 @@
           "nazwa": "Citalopram",
           "dawkowanie": "20 – 40 mg 1 × dz.",
           "nerki": {
-            "korekta": null
+            "korekta": "ostroznie",
+            "opis": "CrCl <30: niezalecany (brak danych)"
           },
           "leki": [
             {
@@ -462,7 +464,8 @@
           "nazwa": "Escitalopram",
           "dawkowanie": "10 – 20 mg 1 × dz.",
           "nerki": {
-            "korekta": null
+            "korekta": "ostroznie",
+            "opis": "CrCl <30: ostrożnie"
           },
           "leki": [
             {
@@ -668,7 +671,8 @@
           "nazwa": "Duloksetyna",
           "dawkowanie": "Zaburzenia depresyjne:\n60 – 120 mg  1 × dz.\nZaburzenia lękowe uogólnione:\n30 – 60 mg  1 × dz.\nBól neuropatyczny:\n60 – 120 mg  1 × dz.",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "CrCl <30: przeciwwskazana"
           },
           "leki": [
             {
@@ -807,7 +811,8 @@
           "nazwa": "Wenlafaksyna",
           "dawkowanie": "Zaburzenia depresyjne:\n75 – 375 mg  1 × dz.\n\nZaburzenia lękowe uogólnione:\n75 – 225 mg  1 × dz.",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "GFR 30–70: bez zmiany, ostrożnie\nGFR <30 i dializa: dawka −50%"
           },
           "leki": [
             {
@@ -1052,7 +1057,8 @@
           "nazwa": "Reboksetyna",
           "dawkowanie": "4 mg  2 × dz.",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "Dawka początkowa 2 mg 2×/d"
           },
           "leki": [
             {
@@ -1098,7 +1104,8 @@
           "nazwa": "Trazodon",
           "dawkowanie": "75 – 150 mg  1 × dz.\nprzed snem",
           "nerki": {
-            "korekta": null
+            "korekta": "ostroznie",
+            "opis": "Zwykle bez zmiany; ciężka niewydolność: ostrożnie"
           },
           "leki": [
             {
@@ -1194,7 +1201,8 @@
           "nazwa": "Bupropion",
           "dawkowanie": "150 – 300 mg  1 × dz.",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "Niewydolność nerek: 150 mg 1×/d"
           },
           "leki": [
             {
@@ -1323,7 +1331,8 @@
           "nazwa": "Mirtazapina",
           "dawkowanie": "15 – 45 mg  1 × dz.",
           "nerki": {
-            "korekta": null
+            "korekta": "ostroznie",
+            "opis": "CrCl <40: klirens leku zmniejszony"
           },
           "leki": [
             {
@@ -1387,7 +1396,8 @@
           "nazwa": "Mianseryna",
           "dawkowanie": "30 – 90 mg  1 × dz.",
           "nerki": {
-            "korekta": null
+            "korekta": "ostroznie",
+            "opis": "Ostrożnie, zwłaszcza przy innych lekach"
           },
           "leki": [
             {
@@ -1484,7 +1494,8 @@
           "nazwa": "Amitryptylina",
           "dawkowanie": "Zaburzenia depresyjne:\n50 – 100 mg  1 × dz.\nna noc\nZesp. jelita drażliwego:\n10 – 30 mg  1 × dz. na noc",
           "nerki": {
-            "korekta": null
+            "korekta": "nie",
+            "opis": "Zwykłe dawki"
           },
           "leki": [
             {
@@ -1531,7 +1542,7 @@
           "nazwa": "Wortioksetyna",
           "dawkowanie": "10 – 20 mg  1 × dz.",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {

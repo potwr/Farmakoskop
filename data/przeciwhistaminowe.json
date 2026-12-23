@@ -43,7 +43,7 @@
           "nazwa": "Bilastyna",
           "dawkowanie": "20 mg 1 × dz.",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -143,7 +143,8 @@
           "nazwa": "Cetyryzyna",
           "dawkowanie": "10 mg 1 × dz.",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "CrCl 50–79: 10 mg/d\nCrCl 30–49: 5 mg/d\nCrCl <30: 5 mg co 2 dni\nCrCl <10: przeciwwskazana"
           },
           "leki": [
             {
@@ -247,7 +248,8 @@
           "nazwa": "Desloratydyna",
           "dawkowanie": "5 mg 1 × dz.",
           "nerki": {
-            "korekta": null
+            "korekta": "ostroznie",
+            "opis": "Ciężka niewydolność: ostrożnie"
           },
           "leki": [
             {
@@ -333,7 +335,7 @@
           "nazwa": "Feksofenadyna",
           "dawkowanie": "Alergia: 120 mg 1 × dz.\nPrzewlekła pokrzywka samoistna: 180 mg 1 × dz.",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -362,7 +364,8 @@
           "nazwa": "Lewocetyryzyna",
           "dawkowanie": "5 mg 1 × dz.",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "eGFR 30–59: 5 mg co 2 dni\neGFR 15–29: 5 mg co 3 dni\neGFR <15: przeciwwskazana"
           },
           "leki": [
             {
@@ -479,7 +482,7 @@
           "nazwa": "Loratydyna",
           "dawkowanie": "10 mg 1 × dz.",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -542,7 +545,8 @@
           "nazwa": "Rupatadyna",
           "dawkowanie": "10 mg 1 × dz.",
           "nerki": {
-            "korekta": null
+            "korekta": "ostroznie",
+            "opis": "Niezalecana (brak doświadczeń)"
           },
           "leki": [
             {
@@ -602,7 +606,8 @@
           "nazwa": "Hydroksyzyna",
           "dawkowanie": "Lęk: 50 mg/d w 2-3 dawkach podz.\nŚwiąd: 25 mg przed snem do 25 mg 3-4 × dz.",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "GFR 30–59: 50% dawki\nGFR <30: 25% dawki\nDializa: 25% dawki 3×/tydz."
           },
           "leki": [
             {
@@ -687,7 +692,8 @@
           "nazwa": "Klemastyna",
           "dawkowanie": "1 mg 2 × d; dawka maks. 6 mg/d",
           "nerki": {
-            "korekta": null
+            "korekta": "nie",
+            "opis": "Brak zaleceń w ChPL"
           },
           "leki": [
             {
@@ -758,7 +764,8 @@
           "id": "azelastyna",
           "nazwa": "Azelastyna",
           "nerki": {
-            "korekta": null
+            "korekta": "nie",
+            "opis": "Brak zaleceń w ChPL"
           },
           "leki": [
             {
@@ -812,7 +819,7 @@
           "id": "olopatadyna",
           "nazwa": "Olopatadyna",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -881,7 +888,8 @@
           "id": "ketotifen",
           "nazwa": "Ketotifen",
           "nerki": {
-            "korekta": null
+            "korekta": "nie",
+            "opis": "Brak zaleceń w ChPL"
           },
           "leki": [
             {
@@ -923,7 +931,7 @@
           "id": "beklometazon",
           "nazwa": "Beklometazon",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": []
         },
@@ -931,7 +939,7 @@
           "id": "budezonid",
           "nazwa": "Budezonid",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -960,7 +968,7 @@
           "id": "flutykazon",
           "nazwa": "Flutykazon",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -1016,7 +1024,7 @@
           "id": "mometazon",
           "nazwa": "Mometazon",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -1141,6 +1149,9 @@
             "azelastyna",
             "flutykazon"
           ],
+          "nerki": {
+            "korekta": "nie"
+          },
           "leki": [
             {
               "nazwa": "Allerduo",
@@ -1291,6 +1302,9 @@
             "olopatadyna",
             "mometazon"
           ],
+          "nerki": {
+            "korekta": "nie"
+          },
           "leki": [
             {
               "nazwa": "Ryaltris",

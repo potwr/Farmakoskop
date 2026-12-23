@@ -1428,7 +1428,8 @@
           "nazwa": "Acenokumarol",
           "dawkowanie": "wg INR",
           "nerki": {
-            "korekta": null
+            "korekta": "ostroznie",
+            "opis": "Ciężka niewydolność nerek: przeciwwskazany"
           },
           "leki": [
             {
@@ -1461,7 +1462,8 @@
           "nazwa": "Warfaryna",
           "dawkowanie": "wg INR",
           "nerki": {
-            "korekta": null
+            "korekta": "ostroznie",
+            "opis": "Zapotrzebowanie może być mniejsze lub większe – kontrolować INR"
           },
           "leki": [
             {

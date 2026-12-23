@@ -32,7 +32,8 @@
           "id": "amorolfina",
           "nazwa": "Amorolfina",
           "nerki": {
-            "korekta": null
+            "korekta": "nie",
+            "opis": "Stosowanie miejscowe"
           },
           "leki": [
             {
@@ -112,7 +113,8 @@
           "id": "flukonazol",
           "nazwa": "Flukonazol",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "Dawka jednorazowa: bez zmiany\nCrCl ≤50: po dawce początkowej 50% dawki\nHemodializa: 100% dawki po każdej dializie"
           },
           "leki": [
             {
@@ -226,7 +228,8 @@
           "id": "itrakonazol",
           "nazwa": "Itrakonazol",
           "nerki": {
-            "korekta": null
+            "korekta": "ostroznie",
+            "opis": "Ograniczone dane – rozważyć modyfikację dawki"
           },
           "leki": [
             {
@@ -313,7 +316,8 @@
           "id": "ketokonazol",
           "nazwa": "Ketokonazol",
           "nerki": {
-            "korekta": null
+            "korekta": "nie",
+            "opis": "Stosowanie miejscowe"
           },
           "leki": [
             {
@@ -377,7 +381,8 @@
           "id": "terbinafina",
           "nazwa": "Terbinafina",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "CrCl <50: ½ dawki"
           },
           "leki": [
             {
@@ -530,7 +535,8 @@
           "dawkowanie": "75 mg 2 × dz. (5 dni)",
           "dawkowanieUwaga": "**Leczenie przyczynowe grypy (5 dni)**\n- **≥13 lat i >40 kg:** 75 mg 2 × dz.\n- **1–12 lat** wg masy ciała:\n  - 10–15 kg: 30 mg 2 × dz.\n  - >15–23 kg: 45 mg 2 × dz.\n  - >23–40 kg: 60 mg 2 × dz.\n  - >40 kg: 75 mg 2 × dz.\n- **Niemowlęta 0–12 mies.:** 3 mg/kg m.c. 2 × dz.\n\n**Profilaktyka poekspozycyjna grypy (10 dni)**\n- **≥13 lat i >40 kg:** 75 mg 1 × dz.\n- **1–12 lat** wg masy ciała:\n  - 10–15 kg: 30 mg 1 × dz.\n  - >15–23 kg: 45 mg 1 × dz.\n  - >23–40 kg: 60 mg 1 × dz.\n  - >40 kg: 75 mg 1 × dz.\n- **Niemowlęta 0–12 mies.:** 3 mg/kg m.c. 1 × dz.",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "Leczenie:\nCrCl 30–60: 30 mg 2×/d\nCrCl 10–30: 30 mg 1×/d\nCrCl ≤10: niezalecany\nHemodializa: 30 mg po każdej dializie"
           },
           "leki": [
             {
@@ -664,7 +670,8 @@
           "dawkowanie": "wg wskazania",
           "dawkowanieUwaga": "**1. Opryszczka narządów płciowych**\n- **Zakażenie pierwotne:** 400 mg co 8 h lub 200 mg co 4–5 h (5 × dz.) przez 7–10 dni\n- **Zakażenia nawrotowe:** 400 lub 800 mg co 8 h lub 800 mg co 12 h przez 5 dni\n\n**2. Opryszczka wargowa**\n- **Zakażenie pierwotne** (w razie dużej dynamiki i nasilenia zmian lub u osób z obniżeniem odporności o dowolnym pochodzeniu): 200–400 mg co 4–5 h (5 × dz.) przez 5 dni\n- **Zakażenia nawrotowe** (okresowe leczenie nawrotów **o nasilonym przebiegu**): 200–400 mg co 4–5 h (5 × dz.) przez 3–5 dni\n\n**3. Półpasiec**\n- 800 mg 5 × dz. przez 7–10 dni\n\n**4. Ospa wietrzna >12 r.ż.**\n- 800 mg 5 × dz. przez 7 dni",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "Opryszczka, CrCl <10: 200 mg co 12 h\nPółpasiec, CrCl 10–25: 800 mg co 8 h\nPółpasiec, CrCl <10: 800 mg co 12 h"
           },
           "leki": [
             {
@@ -764,7 +771,7 @@
           "id": "albendazol",
           "nazwa": "Albendazol",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -792,7 +799,8 @@
           "id": "iwermektyna",
           "nazwa": "Iwermektyna",
           "nerki": {
-            "korekta": null
+            "korekta": "nie",
+            "opis": "Brak zaleceń w ChPL"
           },
           "leki": [
             {
@@ -837,7 +845,7 @@
           "id": "mebendazol",
           "nazwa": "Mebendazol",
           "nerki": {
-            "korekta": null
+            "korekta": "nie"
           },
           "leki": [
             {
@@ -869,7 +877,8 @@
           "id": "permetryna",
           "nazwa": "Permetryna",
           "nerki": {
-            "korekta": null
+            "korekta": "nie",
+            "opis": "Stosowanie miejscowe"
           },
           "leki": [
             {
@@ -939,7 +948,8 @@
           "id": "pyrantel",
           "nazwa": "Pyrantel",
           "nerki": {
-            "korekta": null
+            "korekta": "nie",
+            "opis": "Brak zaleceń w ChPL"
           },
           "leki": [
             {
@@ -974,7 +984,8 @@
           "id": "emtrycytabina",
           "nazwa": "Emtrycytabina [FTC]",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "CrCl 15–29: 200 mg co 72 h\nCrCl <15 i hemodializa: 200 mg co 96 h"
           },
           "leki": []
         },
@@ -982,7 +993,8 @@
           "id": "tenofowir-dizoproksyl",
           "nazwa": "Tenofowir (dizoproksyl tenofowiru) [TDF]",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "CrCl 30–49: 245 mg co 48 h\nCrCl <30: 245 mg co 72–96 h\nHemodializa: 245 mg co 7 dni po dializie\nPrzy CrCl <50 preferowany granulat w zmniejszonej dawce"
           },
           "leki": []
         },
@@ -990,7 +1002,8 @@
           "id": "tenofowir-alafenamid",
           "nazwa": "Tenofowir (alafenamid tenofowiru) [TAF]",
           "nerki": {
-            "korekta": null
+            "korekta": "nie",
+            "opis": "CrCl ≥15 i hemodializa: bez zmiany dawki (po dializie)\nCrCl <15 bez dializy: brak zaleceń"
           },
           "leki": []
         }
@@ -1012,7 +1025,8 @@
           ],
           "dawkowanie": "PrEP: [schematy dawkowania – ściąga](#/k/przeciwgrzybicze-i-przeciwwirusowe?tab=sciagi&sciaga=0)",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "CrCl 30–49: leczenie HIV co 48 h; PrEP niezalecana\nCrCl <60: PrEP niezalecana\nCrCl <30 i dializa: nie stosować"
           },
           "leki": [
             {
@@ -1056,7 +1070,8 @@
           ],
           "dawkowanie": "PrEP: [schematy dawkowania – ściąga](#/k/przeciwgrzybicze-i-przeciwwirusowe?tab=sciagi&sciaga=0)",
           "nerki": {
-            "korekta": null
+            "korekta": "tak",
+            "opis": "CrCl ≥30: bez zmiany dawki\nCrCl 15–30: unikać\nCrCl <15: tylko u hemodializowanych, gdy korzyść przewyższa ryzyko"
           },
           "leki": []
         }
