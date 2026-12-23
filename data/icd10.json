@@ -92,6 +92,12 @@
       "nazwa": "Układ oddechowy",
       "kody": [
         {
+          "kod": "B97.4",
+          "nazwa": "Syncytialny wirus oddechowy (RSV) jako przyczyna chorób sklasyfikowanych gdzie indziej",
+          "notatka": "Kod dodatkowy; najpierw kod choroby",
+          "szukaj": "RSV syncytialny wirus oddechowy"
+        },
+        {
           "kod": "J00",
           "nazwa": "Przeziębienie"
         },
@@ -131,8 +137,23 @@
           "szukaj": "influenza"
         },
         {
+          "kod": "J12.1",
+          "nazwa": "Zapalenie płuc wywołane przez RSV",
+          "szukaj": "RSV syncytialny wirus oddechowy"
+        },
+        {
+          "kod": "J20.5",
+          "nazwa": "Ostre zapalenie oskrzeli wywołane przez RSV",
+          "szukaj": "RSV syncytialny wirus oddechowy"
+        },
+        {
           "kod": "J20.9",
           "nazwa": "Ostre zapalenie oskrzeli, nieokreślone"
+        },
+        {
+          "kod": "J21.0",
+          "nazwa": "Ostre zapalenie oskrzelików wywołane przez RSV",
+          "szukaj": "RSV syncytialny wirus oddechowy bronchiolitis"
         },
         {
           "kod": "J30.4",
