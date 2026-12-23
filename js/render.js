@@ -161,7 +161,7 @@ R.prod = function (pid, compact) {
   var c = DB.country(p.kraj);
   var name = '<span class="pname">' + esc(p.nazwa) + '</span>';
   // na wąskim ekranie długie nazwy krajów skracamy (USA, UK); pełna nazwa zostaje na szerokim
-  var SHORT = { US: 'USA', GB: 'UK' };
+  var SHORT = { US: 'USA', GB: 'UK', KR: 'Korea Pd.' };
   var ctry = DB.flag(p.kraj) + (SHORT[p.kraj] ? '<span class="c-full">' + esc(c.nazwa) + '</span><span class="c-short" aria-hidden="true">' + SHORT[p.kraj] + '</span>' : esc(c.nazwa));
   if (compact) return '<span class="ctry-c">' + ctry + R.ueTag(p.kraj) + '</span> <span class="muted">·</span> ' + name;
   // kraj na pierwszym planie, producent pod spodem
@@ -234,7 +234,7 @@ R.isVaccList = function (entries) {
   return entries.length > 0 && entries.every(function (e) { return e.g.typ === 'szczepionki'; });
 };
 R.drugHead = function (vacc) {
-  return '<div class="drug-head' + (vacc ? ' vacc' : '') + '"><span>Lek</span><span class="c">ChPL</span><span>Kraj · producent</span><span>' + (vacc ? 'Schemat' : 'Dawki') + '</span><span>Refundacja</span><span' + (vacc ? ' title="Bezpłatnie: S – 65+, DZ – dzieci, C – w ciąży">Ref' : '>65+') + '</span><span class="r">Cena</span>' +
+  return '<div class="drug-head' + (vacc ? ' vacc' : '') + '"><span>Lek</span><span class="c">ChPL</span><span>' + (vacc ? 'Producent' : 'Kraj · producent') + '</span>' + (vacc ? '<span>Dla kogo</span>' : '') + '<span>' + (vacc ? 'Schemat' : 'Dawki') + '</span><span>Refundacja</span><span' + (vacc ? ' title="Bezpłatnie: S – 65+, DZ – dzieci, C – w ciąży">Bezpł.' : '>65+') + '</span><span class="r">Cena</span>' +
     '<span class="avail-head" title="Dostępność w aptekach">' + R.availIcon(3) + '</span></div>';
 };
 /* dostępność w aptekach: 3 słupki jak zasięg, lek.dostepnosc = { poziom: 0–3, data: "RRRR-MM-DD" } */
@@ -334,13 +334,12 @@ R.drugRow = function (e, o) {
   var l = e.l;
   var cls = 'drug' + R.plCls(l);
   if (o.hlNr) cls += DB.levelFor(l, o.hlNr) ? ' hl' : ' dim';
+  var vaccine = e.g.typ === 'szczepionki', extra = '';
   if (o.vacc) cls += ' vacc';
-  var extra = '';
-  if (e.g.typ === 'szczepionki') {
+  else if (vaccine) {   // lista mieszana (wyszukiwarka, producent): brak kolumn szczepionkowych, dane w dopisku pod wierszem
     var parts = [];
     if (l.rodzaj) parts.push('Rodzaj: <b>' + esc(l.rodzaj) + '</b>');
     if (l.wskazaniaKliniczne) parts.push('Dla kogo: ' + esc(l.wskazaniaKliniczne).replace(/\n/g, '; '));
-    if (l.cenaPoRefundacji) parts.push('Po refundacji: <b>' + esc(DB.priceText(l.cenaPoRefundacji)) + '</b>');
     extra = '<div class="vacc-extra">' + parts.join('<span>·</span>') + '</div>';
   }
   return '<div class="' + cls + '" data-uid="' + esc(e.uid) + '">' +
@@ -348,16 +347,27 @@ R.drugRow = function (e, o) {
     (l.wariant ? ' <span class="var">' + R.words(l.wariant) + '</span>' : '') +
     (l.otc || l.sd || l.rpw ? ' ' + R.otcBadge(l) : '') +
     (l.uwagi ? ' <span class="info-dot"' + tipAttr('<div class="pre">' + esc(l.uwagi) + '</div>') + '>ⓘ</span>' : '') +
-    (o.showSubst ? '<div class="var">' + esc(e.s.nazwa) + '</div>' : '') + '</div>' + R.chplLink(e).replace('class="chpl-link', 'class="chpl-link chpl-inl') + '</div>' +
+    (o.showSubst ? '<div class="var">' + esc(e.s.nazwa) + '</div>' : '') +
+    '</div>' + R.chplLink(e).replace('class="chpl-link', 'class="chpl-link chpl-inl') +
+    (o.vacc && l.rodzaj ? '<div class="vtype' + (l.rodzaj === 'żywa' ? ' live' : '') + '">' + esc(l.rodzaj) + '</div>' : '') + '</div>' +
     '<div class="chpl-cell">' + R.chplLink(e) + '</div>' +
     R.prod(l.producent) +
-    (e.g.typ === 'szczepionki' ? R.schedule(l) : R.doses(l)) +
+    (o.vacc ? R.forWhom(l) : '') +
+    (vaccine ? R.schedule(l) : R.doses(l)) +
     '<div class="refunds">' + R.refunds(e, o.hlNr) + '</div>' +
     '<div class="s-cell">' + R.senior(e) + '</div>' +
     R.priceCell(l.cena) +
     R.availCell(l) +
     extra +
     '</div>';
+};
+
+/* kolumny tylko dla szczepionek: grupa docelowa */
+R.forWhom = function (l) {
+  if (!l.wskazaniaKliniczne) return '<div class="whom"><span class="muted small">—</span></div>';
+  return '<div class="whom">' + l.wskazaniaKliniczne.split('\n').map(function (line) {
+    return '<span>' + esc(line.trim()) + '</span>';
+  }).join('') + '</div>';
 };
 
 /* słowa jako niepodzielne klocki: przy braku miejsca cały wyraz idzie do nowej linii;
@@ -904,8 +914,7 @@ R.drugDetail = function (e) {
   if (e.s.nerki) h += '<dt>Nerki</dt><dd>' + R.kidney(e.s) + (e.s.nerki.opis ? '<div class="small pre" style="white-space:pre-line;margin-top:4px">' + esc(e.s.nerki.opis) + '</div>' : '') + '</dd>';
   if (l.rodzaj) h += '<dt>Rodzaj</dt><dd>' + esc(l.rodzaj) + '</dd>';
   if (l.wskazaniaKliniczne) h += '<dt>Dla kogo</dt><dd class="pre" style="white-space:pre-line">' + esc(l.wskazaniaKliniczne) + '</dd>';
-  h += '<dt>Cena</dt><dd>' + (esc(DB.priceText(l.cena)) || '<span class="muted">—</span>') +
-    (l.cenaPoRefundacji ? ' · po refundacji <b>' + esc(DB.priceText(l.cenaPoRefundacji)) + '</b>' : '') + '</dd>';
+  h += '<dt>Cena</dt><dd>' + (esc(DB.priceText(l.cena)) || '<span class="muted">—</span>') + '</dd>';
   h += '<dt>65+ (S)</dt><dd>' + (si.typ === 'none' ? '<span class="muted">nie przysługuje</span>' : R.senior(e) + ' <span class="small muted">' + (si.typ === 'full' ? 'we wszystkich wskazaniach refundacyjnych' : 'tylko w części wskazań') + '</span>') + '</dd>';
   if (l.uwagi) h += '<dt>Uwagi</dt><dd style="white-space:pre-line">' + esc(l.uwagi) + '</dd>';
   var ch = R.chplInfo(e);
