@@ -1,6 +1,16 @@
 [
   {
     "typ": "Nowość",
+    "tytul": "Dostępność leków w aptekach",
+    "data": "2026-12-23T07:52:00+01:00",
+    "opis": "Na listach leków i&nbsp;szczepionek pojawiły się słupki dostępności w&nbsp;aptekach – po najechaniu widać opis i&nbsp;datę aktualizacji. W&nbsp;bazie leków można też sortować wg dostępności.",
+    "link": {
+      "href": "#/k/leki-hipolipemizujace",
+      "tekst": "Zobacz na statynach"
+    }
+  },
+  {
+    "typ": "Nowość",
     "tytul": "Ściąga: niedokrwistości mikrocytarne",
     "data": "2026-12-23T02:04:00+01:00",
     "opis": "W&nbsp;kategorii „Suplementy” dodano ściągę różnicującą niedokrwistości mikrocytarne: z&nbsp;niedoboru żelaza, chorób przewlekłych, talasemie i&nbsp;syderoblastyczne.",
