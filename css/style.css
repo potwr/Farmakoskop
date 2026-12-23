@@ -529,7 +529,7 @@ a.chip:hover, .chip.click:hover { border-color: var(--accent); text-decoration: 
 
 .drug-list { border-top: 1px solid var(--border); }
 .drug {
-  display: grid; grid-template-columns: minmax(100px, 1.35fr) 36px minmax(140px, 1.15fr) minmax(115px, 1.25fr) minmax(140px, .8fr) 28px 62px;
+  display: grid; grid-template-columns: minmax(100px, 1.35fr) 36px minmax(140px, 1.15fr) minmax(115px, 1.25fr) minmax(140px, .8fr) 28px 62px 15px;
   gap: 4px 12px; align-items: center; padding: 8px 16px 8px 13px; border-left: 4px solid transparent;
   border-bottom: 1px solid var(--border); cursor: pointer; position: relative;
 }
@@ -583,11 +583,18 @@ a.chip:hover, .chip.click:hover { border-color: var(--accent); text-decoration: 
 .drug > .s-cell { justify-self: end; margin-right: -6px; }
 .drug-head:not(.vacc) > span:nth-child(6) { justify-self: end; margin-right: -6px; }
 .drug-head {
-  display: grid; grid-template-columns: minmax(100px, 1.35fr) 36px minmax(140px, 1.15fr) minmax(115px, 1.25fr) minmax(140px, .8fr) 28px 62px;
+  display: grid; grid-template-columns: minmax(100px, 1.35fr) 36px minmax(140px, 1.15fr) minmax(115px, 1.25fr) minmax(140px, .8fr) 28px 62px 15px;
   gap: 12px; padding: 6px 16px 6px 17px; font-size: max(12px, .72em); text-transform: uppercase; letter-spacing: .05em; color: var(--muted);
   border-top: 1px solid var(--border);
 }
 .drug-head .r { text-align: right; }
+/* dostępność w aptekach: ostatnia, wąska kolumna; lista bez danych nie pokazuje ikony ani kresek */
+.avail { justify-self: center; white-space: nowrap; }
+.avail-tip { cursor: help; display: inline-flex; }
+.avail-ico { width: 13px; height: 13px; flex: none; fill: color-mix(in srgb, currentColor 22%, transparent); }
+.avail-ico .on { fill: currentColor; }
+.avail-head { justify-self: center; }
+.drug-list:not(:has(.avail-tip)) :is(.avail, .avail-head) { visibility: hidden; }
 .drug-head .c { text-align: center; }
 .vacc-extra { grid-column: 1 / -1; font-size: max(12px, .82em); color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 14px; }
 .row-edit { position: absolute; right: 6px; top: 6px; }
@@ -640,7 +647,7 @@ a.chip:hover, .chip.click:hover { border-color: var(--accent); text-decoration: 
 /* okno obok systemu gabinetowego: węższe minima kolumn, żeby „Cena” nie wychodziła poza kartę */
 @media (min-width: 861px) and (max-width: 1320px) {
   .drug .prod .ctry { white-space: normal; }
-  .drug, .drug-head { grid-template-columns: minmax(90px, 1.35fr) 28px minmax(115px, 1.15fr) minmax(84px, 1.25fr) minmax(96px, .8fr) 28px 56px; column-gap: 8px; }
+  .drug, .drug-head { grid-template-columns: minmax(90px, 1.35fr) 28px minmax(115px, 1.15fr) minmax(84px, 1.25fr) minmax(96px, .8fr) 28px 56px 15px; column-gap: 8px; }
   .drug.vacc, .drug-head.vacc { grid-template-columns: minmax(90px, 1.35fr) 28px minmax(100px, 1.15fr) minmax(84px, 1.25fr) minmax(80px, .8fr) 62px 52px; }
 }
 @media (min-width: 861px) and (max-width: 1100px) {
@@ -1182,6 +1189,8 @@ body.route-home .view-body { display: flex; flex-direction: column; }
   .drug .refunds { grid-column: 3; grid-row: 1; justify-content: flex-end; }
   .drug > .s-cell, .drug.vacc > .s-cell { grid-column: 4; grid-row: 1; margin-right: 0; justify-self: end; }
   .drug .price { grid-column: 3 / -1; grid-row: 2; justify-self: end; }
+  .drug:not(.vacc) .price { grid-column: 3; }
+  .drug .avail { grid-column: 4; grid-row: 2; justify-self: center; align-self: start; }
   .drug .vacc-extra { grid-column: 1 / -1; grid-row: 3; }
   .drug.vacc { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr) auto auto; }
   .drug.vacc .refunds { grid-column: 3 / -1; }

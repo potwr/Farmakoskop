@@ -84,6 +84,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/4998/characteristic",
                 "tekst": "Produkt leczniczy Ospen wskazany jest:\n- w leczeniu następujących zakażeń o przebiegu lekkim do umiarkowanego, wywołanych przez drobnoustroje wrażliwe na penicylinę:\n- zakażenia uszu, nosa i gardła, w tym zakażenia paciorkowcowe (płonica, zapalenie gardła, zapalenie gardła i migdałków podniebiennych, ropne zapalenie błony śluzowej nosa i gardła, zapalenie zatok, ostre zapalenie ucha środkowego, angina Vincenta);\n- zakażenia dróg oddechowych: bakteryjne zapalenie oskrzeli, bakteryjne zapalenie płuc, odoskrzelowe zapalenie płuc (jako kontynuacja leczenia produktami leczniczymi podawanymi parenteralnie);\n- zakażenia skóry i tkanek miękkich: róża, różyca, ropne zapalenie skóry (np. liszajec, czyraczność), ropnie, ropowica;\n- w zapobieganiu gorączce reumatycznej.\nW leczeniu ciężkiego zapalenia płuc, ropniaka opłucnej, posocznicy, zapalenia osierdzia, zapalenia wsierdzia, zapalenia opon mózgowo-rdzeniowych, zapalenia stawów i zapalenia szpiku, penicylinę należy podawać parenteralnie w ostrej fazie zakażenia.\n2 HR/H/xxxx/WS/036",
                 "tytul": "drogi oddechowe; ucho / zatoki / gardło; skóra i tkanki miękkie; kości i stawy; zapalenie wsierdzia"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -148,6 +152,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/530/characteristic",
                 "tekst": "Amotaks wskazany jest do leczenia następujących zakażeń u dzieci i dorosłych (patrz punkty 4.2, 4.4 i 5.1):\n- ostre bakteryjne zapalenie zatok\n- ostre zapalenie ucha środkowego\n- ostre paciorkowcowe zapalenie migdałków i zapalenie gardła\n- zaostrzenie przewlekłego zapalenia oskrzeli\n- pozaszpitalne zapalenie płuc\n- ostre zapalenie pęcherza moczowego\n- bezobjawowy bakteriomocz w okresie ciąży\n- ostre odmiedniczkowe zapalenie nerek\n- dur brzuszny i dur rzekomy\n- ropień okołozębowy z szerzącym się zapaleniem tkanki łącznej\n- zakażenia związane z protezowaniem stawów\n- eradykacja Helicobacter pylori\n- choroba z Lyme Amotaks jest również wskazany w zapobieganiu zapaleniu wsierdzia.\nNależy uwzględnić oficjalne wytyczne dotyczące właściwego stosowania leków przeciwbakteryjnych.",
                 "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; kości i stawy; H. pylori; borelioza; zęby / przyzębie; zapalenie wsierdzia"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -174,6 +182,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12152/characteristic",
                 "tekst": "Amotaks Dis wskazany jest do leczenia następujących zakażeń u dzieci i dorosłych (patrz punkty 4.2, 4.4 i 5.1):\n- ostre bakteryjne zapalenie zatok\n- ostre zapalenie ucha środkowego\n- ostre paciorkowcowe zapalenie migdałków i zapalenie gardła\n- zaostrzenie przewlekłego zapalenia oskrzeli\n- pozaszpitalne zapalenie płuc\n- ostre zapalenie pęcherza moczowego\n- bezobjawowy bakteriomocz w okresie ciąży\n- ostre odmiedniczkowe zapalenie nerek\n- dur brzuszny i dur rzekomy\n- ropień okołozębowy z szerzącym się zapaleniem tkanki łącznej\n- zakażenia związane z protezowaniem stawów\n- eradykacja Helicobacter pylori\n- choroba z Lyme PL_dodanieHDPE_18.03.2025 v1 Amotaks Dis jest również wskazany w zapobieganiu zapaleniu wsierdzia.\nNależy uwzględnić oficjalne wytyczne dotyczące właściwego stosowania leków przeciwbakteryjnych.",
                 "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; kości i stawy; H. pylori; borelioza; zęby / przyzębie; zapalenie wsierdzia"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -192,6 +204,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/2079/characteristic",
                 "tekst": "Duomox wskazany jest do leczenia następujących zakażeń u dzieci i dorosłych (patrz punkty 4.2, 4.4 i 5.1):\n- Ostre bakteryjne zapalenie zatok - Ostre zapalenie ucha środkowego - Ostre paciorkowcowe zapalenie migdałków i zapalenie gardła - Zaostrzenie przewlekłego zapalenia oskrzeli - Pozaszpitalne zapalenie płuc - Ostre zapalenie pęcherza moczowego - Bezobjawowy bakteriomocz w okresie ciąży - Ostre odmiedniczkowe zapalenie nerek - Dur brzuszny i dur rzekomy - Ropień okołozębowy z szerzącym się zapaleniem tkanki łącznej - Zakażenia związane z protezowaniem stawów - Eradykacja Helicobacter pylori - Choroba z Lyme Duomox jest również wskazany w zapobieganiu zapaleniu wsierdzia.\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego stosowania leków przeciwbakteryjnych.",
                 "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; kości i stawy; H. pylori; borelioza; zęby / przyzębie; zapalenie wsierdzia"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -221,6 +237,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/4997/characteristic",
                 "tekst": "Leczenie następujących zakażeń u dzieci i dorosłych (patrz punkty 4.2, 4.4 i 5.1):\n- ostre bakteryjne zapalenie zatok - ostre zapalenie ucha środkowego - ostre paciorkowcowe zapalenie migdałków i zapalenie gardła - zaostrzenie przewlekłego zapalenia oskrzeli - pozaszpitalne zapalenie płuc - ostre zapalenie pęcherza moczowego - bezobjawowy bakteriomocz w okresie ciąży - ostre odmiedniczkowe zapalenie nerek - dur brzuszny i dur rzekomy - ropień okołozębowy z szerzącym się zapaleniem tkanki łącznej - zakażenia związane z protezowaniem stawów 2 PSUSA/00000187/202203 - eradykacja Helicobacter pylori - choroba z Lyme.\nAmoksycylina jest również wskazana w zapobieganiu zapaleniu wsierdzia.\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego stosowania leków przeciwbakteryjnych.",
                 "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; kości i stawy; H. pylori; borelioza; zęby / przyzębie; zapalenie wsierdzia"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -261,6 +281,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/522/characteristic",
                 "tekst": "Amoksiklav jest wskazany w leczeniu następujących zakażeń bakteryjnych u dorosłych i u dzieci (patrz punkty 4.2, 4.4 i 5.1):\n- ostre bakteryjne zapalenie zatok (właściwie rozpoznane);\n- ostre zapalenie ucha środkowego;\n- zaostrzenie przewlekłego zapalenia oskrzeli (właściwie rozpoznane);\n- pozaszpitalne zapalenie płuc;\n- zapalenie pęcherza moczowego;\n- odmiedniczkowe zapalenie nerek;\n- zakażenia skóry i tkanek miękkich, zwłaszcza zapalenie tkanki łącznej, zakażenia po ukąszeniach zwierząt, ciężki ropień okołozębowy z szerzącym się zapaleniem tkanki łącznej;\n- zakażenia kości i stawów, zwłaszcza zapalenie kości i szpiku.\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego stosowania leków przeciwbakteryjnych.",
                 "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; skóra i tkanki miękkie; kości i stawy; zęby / przyzębie"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -287,6 +311,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42198/characteristic",
                 "tekst": "Amoksiklav ES jest wskazany w leczeniu następujących zakażeń wywołanych lub uznanych za prawdopodobnie wywołane przez Streptococcus pneumoniae opornego na penicylinę, u dzieci w wieku co najmniej 3 miesięcy i masie ciała mniejszej niż 40 kg (patrz punkty 4.2, 4.4 i 5.1):\n- ostre zapalenie ucha środkowego - pozaszpitalne zapalenie płuc Należy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego stosowania leków przeciwbakteryjnych.",
                 "tytul": "drogi oddechowe; ucho / zatoki / gardło"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -435,6 +463,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8812/characteristic",
                 "tekst": "Taromentin wskazany jest do leczenia następujących zakażeń bakteryjnych u dzieci i dorosłych (patrz punkty 4.2, 4.4 i 5.1):\n- ostre bakteryjne zapalenie zatok (właściwie rozpoznane);\n- ostre zapalenie ucha środkowego;\n- zaostrzenie przewlekłego zapalenia oskrzeli (właściwie rozpoznane);\n- pozaszpitalne zapalenie płuc;\n- zapalenie pęcherza moczowego;\n- odmiedniczkowe zapalenie nerek;\n- zakażenia skóry i tkanek miękkich, szczególnie zapalenie tkanki łącznej, ukąszenia przez zwierzęta, ciężki ropień okołozębowy z szerzącym się zapaleniem tkanki łącznej;\n- zakażenia kości i stawów, szczególnie zapalenie kości i szpiku.\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego stosowania leków przeciwbakteryjnych.",
                 "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; skóra i tkanki miękkie; kości i stawy; zęby / przyzębie"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -539,6 +571,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/2091/characteristic",
                 "tekst": "Cefadroksyl jest wskazany w leczeniu następujących zakażeń, jeśli są wywołane przez wrażliwe szczepy bakteryjne:\n- górnych i dolnych dróg oddechowych, a w szczególności zapalenia gardła i migdałków podniebiennych spowodowanego przez paciorkowce beta-hemolizujące z grupy A,\n- układu moczowego, wywołanych przez E. coli, P. mirabilis i Klebsiella spp.,\n- skóry i tkanek miękkich powodowanych przez gronkowce i (lub) paciorkowce,\n- zapalenia szpiku,\n- bakteryjnego zapalenia stawów.\n(Wykazano, że w zapobieganiu gorączce reumatycznej skuteczne jest podawanie penicyliny drogą domięśniową. Duracef na ogół skutecznie usuwa paciorkowce z jamy ustnej i gardła. Jednak nie ma danych na temat skuteczności produktu leczniczego Duracef w zapobieganiu nawrotom gorączki reumatycznej).",
                 "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; skóra i tkanki miękkie; kości i stawy"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -636,6 +672,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/1056/characteristic",
                 "tekst": "Bioracef jest wskazany w leczeniu wymienionych poniżej zakażeń u dorosłych i dzieci w wieku powyżej 5 lat (patrz punkty 4.4 i 5.1):\n- Ostre paciorkowcowe zapalenie gardła i migdałków.\n- Bakteryjne zapalenie zatok przynosowych.\n- Ostre zapalenie ucha środkowego.\n- Zaostrzenie przewlekłego zapalenia oskrzeli.\n- Zapalenie pęcherza moczowego.\n- Odmiedniczkowe zapalenie nerek.\n- Niepowikłane zakażenia skóry i tkanek miękkich.\n- Leczenie wczesnej postaci choroby z Lyme (boreliozy).\nNależy wziąć pod uwagę oficjalne zalecenia dotyczące właściwego stosowania leków przeciwbakteryjnych.",
                 "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; skóra i tkanki miękkie; borelioza"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -690,6 +730,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/7439/characteristic",
                 "tekst": "Zinnat jest wskazany w leczeniu wymienionych poniżej zakażeń u dorosłych i dzieci w wieku od 3 miesięcy (patrz punkt 4.4 oraz 5.1).\n- Ostre paciorkowcowe zapalenie gardła i migdałków.\n- Bakteryjne zapalenie zatok przynosowych.\n- Ostre zapalenie ucha środkowego.\n- Zaostrzenie przewlekłej obturacyjnej choroby płuc. .\n- Zapalenie pęcherza moczowego.\n- Odmiedniczkowe zapalenie nerek.\n2 IE/H/XXXX/WS/157+IE/H/0716/003-005/IB/039\n- Niepowikłane zakażenia skóry i tkanek miękkich.\n- Leczenie wczesnej postaci choroby z Lyme (boreliozy).\nNależy wziąć pod uwagę oficjalne zalecenia dotyczące właściwego stosowania leków przeciwbakteryjnych.",
                 "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; skóra i tkanki miękkie; borelioza"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -719,6 +763,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/29746/characteristic",
                 "tekst": "Produkt leczniczy Cetix jest wskazany w leczeniu następujących zakażeń wywołanych przez wrażliwe drobnoustroje (patrz punkt 4.4 i punkt 5.1.):\n- Zaostrzenie przewlekłego zapalenia oskrzeli;\n- pozaszpitalne zapalenie płuc;\n- zapalenie dolnych dróg moczowych;\n- odmiedniczkowe zapalenie nerek;\noraz w leczeniu:\n- zapalenia ucha środkowego;\n- zapalenia zatok;\n- zapalenia gardła.\nNależy przestrzegać oficjalnych zaleceń dotyczących właściwego stosowania przeciwbakteryjnych produktów leczniczych.",
                 "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -1084,6 +1132,10 @@
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10671/characteristic",
                 "tekst": "Produkt leczniczy Clindacne przeznaczony jest do miejscowego leczenia łagodnych i umiarkowanie nasilonych postaci trądziku pospolitego."
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1098,6 +1150,10 @@
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/36689/characteristic",
                 "tekst": "Leczenie miejscowe trądziku pospolitego."
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1197,6 +1253,10 @@
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/2640/characteristic",
                 "tekst": "- Bakteryjne ostre i przewlekłe zapalenia spojówek, krawędzi powiek, woreczka łzowego.\n- Zapalenia i owrzodzenia rogówki spowodowane przez bakterie wrażliwe na gentamycynę (patrz punkt 5.1).\n- Profilaktycznie przed i po zabiegach chirurgicznych na gałce ocznej."
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -1315,6 +1375,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/9787/characteristic",
                 "tekst": "- Leczenie ostrych niepowikłanych zakażeń dróg moczowych, wywołanych przez wrażliwe szczepy bakterii (Escherichia coli, Proteus mirabilis, Klebsiella pneumoniae i koagulazo-ujemne Staphylococcus spp., w tym Staphylococcus saprophyticus).\n- Zapobieganie nawracającym zakażeniom dróg moczowych.\n- Leczenie zakażeń dróg oddechowych, wywołanych przez szczepy wrażliwe na trimetoprim.\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego stosowania produktów przeciwbakteryjnych.",
                 "tytul": "drogi oddechowe; ZUM"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -1621,6 +1685,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/27992/characteristic",
                 "tekst": "Produkt Cetraxal wskazany jest przy leczeniu ostrego zapalenia ucha zewnętrznego u dorosłych i dzieci powyżej 1 roku u których błona bębenkowa jest nieuszkodzona, wywołanego przez mikroorganizmy wrażliwe na działanie cyprofloksacyny (patrz punkt 4.4 oraz 5.1).\nNależy dokładnie przeanalizować oficjalne informacje dotyczące prawidłowego zastosowania leków przeciwbakteryjnych.",
                 "tytul": "ucho / zatoki / gardło"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1635,6 +1703,10 @@
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10541/characteristic",
                 "tekst": "Owrzodzenia rogówki i powierzchniowe zakażenia oka (oczu) oraz jego przydatków spowodowane przez wrażliwe szczepy bakterii tych gatunków, co do których wykazano, że reagują na cyprofloksacynę (patrz punkt 5.1)."
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1728,6 +1800,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/34967/characteristic",
                 "tekst": "Levomer, 5 mg/ml, krople do oczu jest wskazany do stosowania w miejscowym leczeniu powierzchniowych bakteryjnych zakażeń oczu wywołanych przez drobnoustroje wrażliwe na lewofloksacynę u pacjentów od ukończenia pierwszego roku życia (patrz również punkty 4.4. i 5.1).\nLevomer, 5 mg/ml, krople do oczu jest wskazany do stosowania u dorosłych, dzieci od ukończenia pierwszego roku życia do 12 lat oraz młodzieży w wieku od 12 do 18 lat.\nNależy przestrzegać oficjalnych wytycznych dotyczących właściwego stosowania leków przeciwbakteryjnych.",
                 "tytul": "oko"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1746,6 +1822,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19375/characteristic",
                 "tekst": "Lewofloksacyna jest wskazana do stosowania u dorosłych w leczeniu niżej wymienionych zakażeń (patrz punkty 4.4 i 5.1):\n- ostre odmiedniczkowe zapalenie nerek i powikłane zakażenia układu moczowego (patrz punkt 4.4)\n- przewlekłe bakteryjne zapalenie gruczołu krokowego\n- płucna postać wąglika: zapobieganie zakażeniom po kontakcie z bakteriami i leczenie (patrz punkt 4.4).\nW przypadku wymienionych poniżej zakażeń, lewofloksacynę należy stosować tylko wtedy, gdy użycie innych leków przeciwbakteryjnych powszechnie zalecanych do leczenia tych zakażeń uzna się za niewłaściwe.\n- ostre bakteryjne zapalenie zatok\n- ostre nasilenia przewlekłej obturacyjnej choroby płuc, w tym zapalenia oskrzeli\n- pozaszpitalne zapalenie płuc\n- powikłane zakażenie skóry i tkanek miękkich\n- niepowikłane zapalenie pęcherza moczowego (patrz punkt 4.4) Produkt leczniczy Levoxa, tabletki powlekane może być także stosowany w celu ukończenia leczenia u pacjentów, u których nastąpiła poprawa po początkowym leczeniu lewofloksacyną w postaci dożylnej.\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego stosowania leków przeciwbakteryjnych.",
                 "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; skóra i tkanki miękkie; gruczoł krokowy; wąglik"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1764,6 +1844,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/24585/characteristic",
                 "tekst": "Produkt leczniczy Xyvelam jest wskazany do stosowania u osób dorosłych w leczeniu następujących zakażeń (patrz punkty 4.4 i 5.1):\n- ostre odmiedniczkowe zapalenie nerek i powikłane zakażenia układu moczowego (patrz punkt 4.4)\n- przewlekłe bakteryjne zapalenie gruczołu krokowego\n- płucna postać wąglika: zapobieganie zakażeniom po kontakcie z bakteriami i leczenie (patrz punkt 4.4) W wymienionych poniżej zakażeniach produkt leczniczy Xyvelam należy stosować tylko wtedy, gdy użycie innych leków przeciwbakteryjnych powszechnie zalecanych do leczenia tych zakażeń uzna się za niewłaściwe:\n- ostre bakteryjne zapalenie zatok\n- ostre nasilenie przewlekłej obturacyjnej choroby płuc, w tym zapalenia oskrzeli\n- pozaszpitalne zapalenie płuc\n- powikłane zakażenia skóry i tkanek miękkich\n- niepowikłane zakażenia układu moczowego (patrz punkt 4.4) Produkt leczniczy Xyvelam może być także stosowany w celu ukończenia leczenia u pacjentów, u których nastąpiła poprawa po początkowym leczeniu lewofloksacyną w postaci dożylnej.\nNależy uwzględnić oficjalne wytyczne dotyczące właściwego stosowania leków przeciwbakteryjnych.",
                 "tytul": "drogi oddechowe; ucho / zatoki / gardło; ZUM; skóra i tkanki miękkie; gruczoł krokowy; wąglik"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -1797,6 +1881,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/41322/characteristic",
                 "tekst": "Produkt leczniczy Fosfomycyna Aflofarm jest wskazany:\n- w leczeniu ostrego, niepowikłanego zapalenia pęcherza moczowego u kobiet i dziewcząt;\n- w ramach okołooperacyjnej antybiotykoterapii profilaktycznej w przypadku biopsji przezodbytniczej gruczołu krokowego u dorosłych mężczyzn.",
                 "tytul": "ZUM; profilaktyka przy biopsji prostaty"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1812,6 +1900,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/4453/characteristic",
                 "tekst": "Monural jest wskazany:\n- w leczeniu ostrego, niepowikłanego zapalenia pęcherza moczowego u kobiet i dziewcząt;\n- w ramach okołooperacyjnej antybiotykoterapii profilaktycznej w przypadku biopsji przezodbytniczej gruczołu krokowego u dorosłych mężczyzn.",
                 "tytul": "ZUM; profilaktyka przy biopsji prostaty"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1880,6 +1972,10 @@
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42361/characteristic",
                 "tekst": "Leczenie:\n- rzęsistkowicy wywołanej przez Trichomonas vaginalis;\n- bakteryjnego zapalenia pochwy wywołanego przez Gardnerella vaginalis, Bacteroides spp., Mycoplasma hominis."
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -1907,6 +2003,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/13652/characteristic",
                 "tekst": "Leczenie chorób przewodu pokarmowego, takich jak:\nU dorosłych i dzieci powyżej 12 lat:\n- zakażenia jelitowe, bakteriami wrażliwymi na ryfaksyminę z wyjątkiem biegunek przebiegających z gorączką i (lub) krwią w kale i także gdy liczba nieuformowanych stolców jest równa lub przekracza 8 na dobę,\n- biegunka podróżnych, z wyjątkiem biegunek przebiegających z gorączką i (lub) krwią w kale i także gdy liczba nieuformowanych stolców jest równa lub przekracza 8 na dobę;\nU dorosłych:\n- encefalopatia wątrobowa,\n- objawowa, niepowikłana choroba uchyłkowa jelita grubego u pacjentów dorosłych stosujących dietę bogatoresztkową.",
                 "tytul": "przewód pokarmowy; encefalopatia wątrobowa"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -1975,6 +2075,10 @@
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12908/characteristic",
                 "tekst": "Miejscowe leczenie bakteryjnych zakażeń skóry (np. liszajca, zapalenia mieszków włosowych oraz czyraczności) wywołanych przez Staphylococcus aureus, w tym przez szczepy metycylinooporne oraz inne gronkowce lub paciorkowce."
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -2001,6 +2105,10 @@
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/17859/characteristic",
                 "tekst": "W miejscowym leczeniu zakażeń wywołanych przez drobnoustroje wrażliwe na kwas fusydynowy, zwłaszcza Staphylococcus aureus."
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -2016,6 +2124,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/27482/characteristic",
                 "tekst": "Leczenie łagodnych, powierzchownych, nierozległych, pierwotnych zakażeń skóry wywołanych przez drobnoustroje wrażliwe na kwas fusydynowy, szczególnie zakażeń wywołanych przez bakterie z rodzaju Staphylococcus (patrz punkt 5.1).\nOczekuje się odpowiedzi na leczenie kwasem fusydynowym stosowanym miejscowo w przypadku pierwotnych zakażeń skóry obejmujących: liszajec zakaźny, powierzchowne zapalenie mieszków włosowych, figówkę brody, zanokcicę i łupież rumieniowaty.\nNależy uwzględnić oficjalne wytyczne dotyczące prawidłowego stosowania produktów przeciwbakteryjnych.",
                 "tytul": "skóra i tkanki miękkie"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -2052,6 +2164,10 @@
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/29716/characteristic",
                 "tekst": "Miejscowe leczenie stanów zapalnych skóry z obecnym lub możliwym zakażeniem bakteryjnym, wywołanym przez bakterie wrażliwe na kwas fusydynowy."
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]

@@ -512,6 +512,7 @@ $(document).on('submit', '#f-lek', function (ev) {
   if (dup) { errorAt($f, 'nazwa', 'Taki lek już jest przy tej substancji'); ok = false; }
   if (!ok) { $f.find('.has-err')[0] && $f.find('.has-err')[0].scrollIntoView({ block: 'center' }); return; }
   delete o._prod; delete o._prodTxt;
+  if (orig && orig.dostepnosc) o.dostepnosc = orig.dostepnosc; // formularz tego pola nie edytuje
   if (!o.senior && o.senior !== false) o.senior = false;
   // zapis
   var oldEntry = uid ? DB.lekByUid[uid] : null;

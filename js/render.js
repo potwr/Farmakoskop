@@ -234,7 +234,22 @@ R.isVaccList = function (entries) {
   return entries.length > 0 && entries.every(function (e) { return e.g.typ === 'szczepionki'; });
 };
 R.drugHead = function (vacc) {
-  return '<div class="drug-head' + (vacc ? ' vacc' : '') + '"><span>Lek</span><span class="c">ChPL</span><span>Kraj · producent</span><span>' + (vacc ? 'Schemat' : 'Dawki') + '</span><span>Refundacja</span><span' + (vacc ? ' title="Bezpłatnie: S – 65+, DZ – dzieci, C – w ciąży">Ref' : '>65+') + '</span><span class="r">Cena</span></div>';
+  return '<div class="drug-head' + (vacc ? ' vacc' : '') + '"><span>Lek</span><span class="c">ChPL</span><span>Kraj · producent</span><span>' + (vacc ? 'Schemat' : 'Dawki') + '</span><span>Refundacja</span><span' + (vacc ? ' title="Bezpłatnie: S – 65+, DZ – dzieci, C – w ciąży">Ref' : '>65+') + '</span><span class="r">Cena</span>' +
+    (vacc ? '' : '<span class="avail-head" title="Dostępność w aptekach">' + R.availIcon(3) + '</span>') + '</div>';
+};
+/* dostępność w aptekach: 3 słupki jak zasięg, lek.dostepnosc = { poziom: 0–3, data: "RRRR-MM-DD" } */
+R.AVAIL = ['Trudno dostępny', 'Dostępny w mniej niż połowie aptek', 'Dostępny w ponad połowie aptek', 'Dostępny w większości aptek'];
+R.availIcon = function (n) {
+  return '<svg class="avail-ico" viewBox="0 0 13 13" aria-hidden="true">' + [5, 9, 13].map(function (h, i) {
+    return '<rect' + (i < n ? ' class="on"' : '') + ' x="' + i * 5 + '" y="' + (13 - h) + '" width="3" height="' + h + '" rx="1"/>';
+  }).join('') + '</svg>';
+};
+R.availCell = function (l) {
+  var a = l.dostepnosc;
+  if (!a) return '<div class="avail"><span class="muted"' + tipAttr('Brak danych o dostępności') + '>–</span></div>';
+  var d = String(a.data || '').split('-').reverse().join('.');
+  return '<div class="avail"><span class="avail-tip" role="img" aria-label="' + esc(R.AVAIL[a.poziom]) + '"' +
+    tipAttr('<b>' + esc(R.AVAIL[a.poziom]) + '</b>' + (d ? '<br>Stan na ' + esc(d) + '&nbsp;r.' : '')) + '>' + R.availIcon(a.poziom) + '</span></div>';
 };
 /* cena w wierszu: zakres pokazany jako średnia (≈), pełny zakres w tooltipie */
 R.priceCell = function (c) {
@@ -340,6 +355,7 @@ R.drugRow = function (e, o) {
     '<div class="refunds">' + R.refunds(e, o.hlNr) + '</div>' +
     '<div class="s-cell">' + R.senior(e) + '</div>' +
     R.priceCell(l.cena) +
+    (o.vacc ? '' : R.availCell(l)) +
     extra +
     '</div>';
 };

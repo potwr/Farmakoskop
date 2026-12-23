@@ -482,7 +482,8 @@ DB.SORTS = [
   ['nazwa', 'Alfabetycznie wg leku'],
   ['producent', 'Alfabetycznie wg producenta'],
   ['cena', 'Cena rosnąco'],
-  ['doplata', 'Najniższa dopłata pacjenta']
+  ['doplata', 'Najniższa dopłata pacjenta'],
+  ['dostepnosc', 'Najlepiej dostępne']
 ];
 DB.sortLeki = function (entries, mode) {
   var pl = function (a, b) { return a.localeCompare(b, 'pl'); };
@@ -500,6 +501,10 @@ DB.sortLeki = function (entries, mode) {
         d = DB.priceValue(la.cena) - DB.priceValue(lb.cena);
         if (d) return d;
         return pl(la.nazwa, lb.nazwa);
+      case 'dostepnosc':
+        // brak danych → na końcu
+        d = (lb.dostepnosc ? lb.dostepnosc.poziom : -1) - (la.dostepnosc ? la.dostepnosc.poziom : -1);
+        return d || pl(la.nazwa, lb.nazwa);
       case 'doplata':
         // brak ceny po refundacji → cena pełna (lek nierefundowany) → koniec
         var pa = la.cenaPoRefundacji ? DB.priceValue(la.cenaPoRefundacji) : DB.priceValue(la.cena);
