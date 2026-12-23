@@ -1646,6 +1646,139 @@
         }
       ],
       "zrodlo": "aktualne (2018) polskie wytyczne dotyczące suplementacji witaminy D; mp.pl, grudzień 2026 r."
+    },
+    {
+      "tytul": "Różnicowanie niedokrwistości mikrocytarnych",
+      "szukaj": [
+        "niedokrwistość mikrocytarna",
+        "anemia",
+        "mikrocytoza",
+        "talasemia"
+      ],
+      "kolumny": [
+        "Parametr",
+        "Niedokrwistość z niedoboru żelaza",
+        "Niedokrwistość chorób przewlekłych",
+        "Talasemie",
+        "Niedokrwistości syderoblastyczne"
+      ],
+      "szerokosci": ["24%", "19%", "19%", "19%", "19%"],
+      "klasa": "cheat-sek-lekka",
+      "wiersze": [
+        [
+          "Objawy podmiotowe zależne od niedokrwistości",
+          "mogą być ciężkie",
+          "niewielkie",
+          "mogą być ciężkie",
+          "mogą być ciężkie"
+        ],
+        [
+          "Współistnienie choroby przewlekłej",
+          "możliwe",
+          "tak",
+          "możliwe",
+          "możliwe"
+        ],
+        {
+          "sekcja": "MORFOLOGIA KRWI"
+        },
+        [
+          "Stopień niedokrwistości",
+          "każdy",
+          "rzadko {{Hb|hemoglobina}} <9 g/dl",
+          "każdy",
+          "każdy"
+        ],
+        [
+          "{{RBC|liczba erytrocytów}}",
+          "↓",
+          "↓",
+          "↑ lub N",
+          "↓"
+        ],
+        [
+          "{{MCV|średnia objętość erytrocytu}}",
+          "↓ lub N",
+          "N lub ↓",
+          "↓↓",
+          "N, ↓ lub ↑"
+        ],
+        [
+          "{{MCH|średnia masa hemoglobiny w erytrocycie}}",
+          "↓ lub N",
+          "N lub ↓",
+          "↓",
+          "N lub ↓"
+        ],
+        [
+          "{{RDW|rozpiętość rozkładu objętości erytrocytów}}",
+          "↑",
+          "N lub ↑",
+          "N",
+          "↑"
+        ],
+        [
+          "Liczba retikulocytów",
+          "N lub ↓",
+          "N lub ↓",
+          "N lub ↑",
+          "N lub ↓"
+        ],
+        [
+          "{{Hb|hemoglobina}} w retikulocytach",
+          "↓",
+          "N",
+          "↓",
+          "N"
+        ],
+        [
+          "Erytrocyty w rozmazie krwi",
+          "mikrocytowe, hipochromiczne",
+          "normochromiczne i normocytowe; mogą być mikrocytowe i hipochromiczne^{{a|przy znacznej i długotrwałej niedokrwistości lub dołączeniu się niedoboru żelaza}}^",
+          "mikrocytowe, hipochromiczne, tarczowate",
+          "hipochromiczne"
+        ],
+        [
+          "Leukocyty i płytki krwi",
+          "czasem nadpłytkowość",
+          "może wystąpić leukocytoza i nadpłytkowość^{{b|w przebiegu choroby podstawowej}}^",
+          "prawidłowe",
+          "w zależności od przyczyny"
+        ],
+        {
+          "sekcja": "GOSPODARKA ŻELAZOWA"
+        },
+        [
+          "Żelazo w surowicy",
+          "↓↓",
+          "↓",
+          "N/↑",
+          "↑"
+        ],
+        [
+          "{{TIBC|całkowita zdolność wiązania żelaza}} / transferyna w surowicy",
+          "↑",
+          "↓",
+          "N/↓",
+          "N"
+        ],
+        [
+          "{{TSAT|wysycenie transferyny żelazem}}",
+          "↓",
+          "N lub ↓",
+          "N/↑",
+          "↑"
+        ],
+        [
+          "Ferrytyna w surowicy",
+          "↓^{{c|gdy nie współistnieje stan zapalny}}^ lub N",
+          "↑ lub rzadziej N",
+          "N/↑",
+          "↑"
+        ]
+      ],
+      "uwagi": "↓ zmniejszony, ↑ zwiększony, N – prawidłowy",
+      "zrodlo": "Interna Szczeklika, grudzień 2026 r."
     }
   ]
 }
