@@ -63,6 +63,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43371/characteristic",
                 "tekst": "Objawowe leczenie alergicznego zapalenia błony śluzowej nosa i spojówek (sezonowego i całorocznego) oraz pokrzywki.\nLek ADABLIX jest wskazany do stosowania u osób dorosłych i młodzieży (w wieku od 12 lat).",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa i spojówek; pokrzywka"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -85,6 +89,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45189/characteristic",
                 "tekst": "Objawowe leczenie alergicznego zapalenia błony śluzowej nosa i spojówek (sezonowego i całorocznego) oraz pokrzywki.\nProdukt leczniczy Bellix jest wskazany do stosowania u dorosłych i młodzieży (w wieku 12 lat i powyżej).",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa i spojówek; pokrzywka"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -100,6 +108,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42908/characteristic",
                 "tekst": "Objawowe leczenie alergicznego zapalenia błony śluzowej nosa i spojówek (sezonowego i całorocznego) oraz pokrzywki.\nBilagra jest wskazana do stosowania u dorosłych i młodzieży w wieku 12 lat i powyżej.",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa i spojówek; pokrzywka"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -115,6 +127,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43730/characteristic",
                 "tekst": "Objawowe leczenie alergicznego zapalenia błony śluzowej nosa i spojówek (sezonowego i całorocznego) oraz pokrzywki.\nClatexo jest wskazany do stosowania u dorosłych i młodzieży (w wieku 12 lat i powyżej).",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa i spojówek; pokrzywka"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -134,6 +150,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/24023/characteristic",
                 "tekst": "Objawowe leczenie uczuleniowego zapalenia błony śluzowej nosa i spojówek (sezonowego i całorocznego) oraz pokrzywki.\nClatra jest wskazana do stosowania u dorosłych i młodzieży w wieku 12 lat i powyżej.",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa i spojówek; pokrzywka"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -171,6 +191,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8923/characteristic",
                 "tekst": "U dorosłych i dzieci w wieku 6 lat i powyżej:\n- Cetyryzyna jest wskazana w łagodzeniu objawów dotyczących nosa i oczu, związanych z sezonowym i przewlekłym alergicznym zapaleniem błony śluzowej nosa.\n- Cetyryzyna jest wskazana w łagodzeniu objawów przewlekłej idiopatycznej pokrzywki.",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa; przewlekła pokrzywka idiopatyczna"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -186,6 +210,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12394/characteristic",
                 "tekst": "U dorosłych i dzieci w wieku 6 lat i powyżej:\n- Cetyryzyna jest wskazana w łagodzeniu objawów dotyczących nosa i oczu, związanych z sezonowym i przewlekłym alergicznym zapaleniem błony śluzowej nosa.\n- Cetyryzyna jest wskazana w łagodzeniu objawów przewlekłej idiopatycznej pokrzywki.",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa; przewlekła pokrzywka idiopatyczna"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -210,6 +238,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8587/characteristic",
                 "tekst": "U dorosłych oraz dzieci w wieku 6 lat i starszych:\n- cetyryzyna jest wskazana w łagodzeniu objawów dotyczących nosa i oczu, związanych z sezonowym i przewlekłym alergicznym zapaleniem błony śluzowej nosa;\n- cetyryzyna jest wskazana w łagodzeniu objawów przewlekłej idiopatycznej pokrzywki.",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa; przewlekła pokrzywka idiopatyczna"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -240,6 +272,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/7485/characteristic",
                 "tekst": "Zyrtec, 10 mg, tabletki powlekane jest wskazany u dorosłych i dzieci w wieku 6 lat i starszych:\n- w łagodzeniu objawów dotyczących nosa i oczu, związanych z sezonowym i przewlekłym alergicznym zapaleniem błony śluzowej nosa.\n- w łagodzeniu objawów przewlekłej idiopatycznej pokrzywki.",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa; przewlekła pokrzywka idiopatyczna"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -274,6 +310,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/27837/characteristic",
                 "tekst": "Delortan jest wskazany u dorosłych i młodzieży w wieku 12 lat i starszych w celu łagodzenia objawów związanych z:\n- alergicznym zapaleniem błony śluzowej nosa (patrz punkt 5.1),\n- pokrzywką (patrz punkt 5.1).",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa; pokrzywka"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -301,6 +341,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/28065/characteristic",
                 "tekst": "Hitaxa jest wskazana u dorosłych, młodzieży w wieku od 12 lat i starszych oraz dzieci w wieku od 6 do 11 lat, w celu łagodzenia objawów związanych z:\n- alergicznym zapaleniem błony śluzowej nosa (patrz punkt 5.1),\n- pokrzywką (patrz punkt 5.1).",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa; pokrzywka"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -327,6 +371,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/28239/characteristic",
                 "tekst": "Produkt leczniczy Jovesto jest wskazany do stosowania u dorosłych i młodzieży w wieku co najmniej 12 lat w celu łagodzenia objawów związanych z:\n alergicznym zapaleniem błony śluzowej nosa (patrz punkt 5.1),  pokrzywką (patrz punkt 5.1).",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa; pokrzywka"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -356,6 +404,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/18200/characteristic",
                 "tekst": "Produkt Telfexo 120 mg jest wskazany do stosowania u dorosłych i dzieci w wieku 12 lat i starszych w celu łagodzenia objawów sezonowego alergicznego zapalenia błony śluzowej nosa.",
                 "tytul": "Sezonowe alergiczne zapalenie błony śluzowej nosa"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -394,6 +446,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19716/characteristic",
                 "tekst": "Leczenie objawowe alergicznego zapalenia błony śluzowej nosa (w tym przewlekłego zapalenia błony śluzowej nosa) oraz pokrzywki u dorosłych oraz dzieci w wieku 6 lat i starszych.",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa; pokrzywka"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -422,6 +478,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/25440/characteristic",
                 "tekst": "Objawowe leczenie alergicznego zapalenia błony śluzowej nosa (w tym przewlekłego zapalenia błony śluzowej nosa) i pokrzywki u dorosłych i dzieci w wieku od 6 lat.",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa; pokrzywka"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -450,6 +510,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/14791/characteristic",
                 "tekst": "Xyzal, 5 mg, tabletki powlekane jest wskazany w objawowym leczeniu alergicznego zapalenia błony śluzowej nosa (w tym przewlekłego alergicznego zapalenia błony śluzowej nosa) i pokrzywki u dorosłych i dzieci w wieku od 6 lat.",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa; pokrzywka"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -474,6 +538,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22289/characteristic",
                 "tekst": "Objawowe leczenie alergicznego zapalenia błony śluzowej nosa (w tym przewlekłego alergicznego zapalenia błony śluzowej nosa) i pokrzywki u dorosłych i dzieci w wieku powyżej 6 lat.",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa; pokrzywka"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -512,6 +580,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/7789/characteristic",
                 "tekst": " Objawy alergicznego (sezonowego i całorocznego) zapalenia błony śluzowej nosa.\n Objawy przewlekłej pokrzywki idiopatycznej.",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa; przewlekła pokrzywka idiopatyczna"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -537,6 +609,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10519/characteristic",
                 "tekst": "Objawowe leczenie alergicznego zapalenia błony śluzowej nosa i przewlekłej pokrzywki idiopatycznej.",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa; przewlekła pokrzywka idiopatyczna"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -567,6 +643,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/18236/characteristic",
                 "tekst": "Objawowe leczenie alergicznego zapalenia błony śluzowej nosa i pokrzywki u dorosłych i młodzieży (w wieku powyżej 12 lat).",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa; pokrzywka"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -589,6 +669,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/39258/characteristic",
                 "tekst": "Objawowe leczenie alergicznego zapalenia błony śluzowej nosa i pokrzywki u dorosłych i młodzieży (w wieku powyżej 12 lat).",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa; pokrzywka"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -629,6 +713,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/802/characteristic",
                 "tekst": "Atarax wskazany jest w:\n- objawowym leczeniu lęku u dorosłych;\n- objawowym leczeniu świądu;\n- premedykacji przed zabiegami chirurgicznymi.",
                 "tytul": "Lęk; świąd; premedykacja przed zabiegami"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -649,6 +737,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/34274/characteristic",
                 "tekst": "- Objawowe leczenia lęku u osób dorosłych\n- Objawowe leczenie świądu\n- Premedykacja przed zabiegami chirurgicznymi",
                 "tytul": "Lęk; świąd; premedykacja przed zabiegami"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -668,6 +760,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/38548/characteristic",
                 "tekst": "Hydroxyzinum Polfarmex wskazany jest w:\n- objawowym leczeniu lęku u dorosłych;\n- objawowym leczeniu świądu;\n- premedykacji przed zabiegami chirurgicznymi.",
                 "tytul": "Lęk; świąd; premedykacja przed zabiegami"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -684,6 +780,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44577/characteristic",
                 "tekst": "Hydroxyzinum PPH wskazany jest w:\n- objawowym leczeniu lęku u dorosłych,\n- objawowym leczeniu świądu,\n- premedykacji przed zabiegami chirurgicznymi.",
                 "tytul": "Lęk; świąd; premedykacja przed zabiegami"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -710,6 +810,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10965/characteristic",
                 "tekst": "- Leczenie objawów związanych z alergicznym nieżytem nosa, takich jak: wodnista wydzielina z nosa, kichanie, łzawienie, świąd nosa.\n- Łagodzenie objawów niektórych alergii skórnych, takich jak: pokrzywka, zapalenie kontaktowe skóry, wyprysk atopowy, świąd, obrzęk Quinckego.",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa; alergie skórne (pokrzywka, świąd, obrzęk Quinckego)"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -729,6 +833,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/13093/characteristic",
                 "tekst": "Produkt leczniczy zalecany do stosowania w celu łagodzenia objawów:\n- alergii skórnych (takich jak: zapalenie kontaktowe skóry, pokrzywka, świąd) oraz skórnych objawów obrzęku naczynioruchowego (obrzęku Quinckego);\n- alergicznego zapalenia błony śluzowej nosa, takich jak wodnista wydzielina z nosa, kichanie, łzawienie.",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa; alergie skórne (pokrzywka, świąd, obrzęk Quinckego)"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -748,6 +856,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/1484/characteristic",
                 "tekst": " Alergiczne zapalenie błony śluzowej nosa\n Kontaktowe zapalenie skóry\n Świąd skóry\n Pokrzywka\n Wyprysk atopowy\n Obrzęk naczynioruchowy (obrzęk Quinckego)",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa; alergie skórne (pokrzywka, świąd, obrzęk Quinckego)"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -782,6 +894,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/36878/characteristic",
                 "tekst": "Leczenie objawowe sezonowego i całorocznego (niesezonowego) alergicznego zapalenia błony śluzowej nosa.\nDla dzieci w wieku powyżej 6 lat, młodzieży i dorosłych.",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -797,6 +913,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/36004/characteristic",
                 "tekst": "Leczenie objawowe sezonowego alergicznego zapalenia błony śluzowej nosa (katar sienny) u dorosłych, młodzieży i dzieci w wieku powyżej 6 lat.",
                 "tytul": "Sezonowe alergiczne zapalenie błony śluzowej nosa"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -812,6 +932,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/49344/characteristic",
                 "tekst": "Leczenie i profilaktyka objawów alergicznego, sezonowego zapalenia spojówek u dorosłych i dzieci w wieku 4 lat i powyżej. Leczenie objawowe niesezonowego (całorocznego), alergicznego zapalenia spojówek u dorosłych i dzieci w wieku 12 lat i powyżej.",
                 "tytul": "Alergiczne zapalenie spojówek"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -836,6 +960,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/30747/characteristic",
                 "tekst": "Leczenie objawów ocznych u pacjentów z rozpoznanym sezonowym alergicznym zapaleniem spojówek.\nProdukt leczniczy Oftahist może być stosowany tylko u dorosłych.",
                 "tytul": "Sezonowe alergiczne zapalenie spojówek"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -851,6 +979,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/37644/characteristic",
                 "tekst": "Leczenie ocznych objawów przedmiotowych i podmiotowych sezonowego alergicznego zapalenia spojówek.",
                 "tytul": "Sezonowe alergiczne zapalenie spojówek"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -866,6 +998,10 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/opatanol-epar-product-information_pl.pdf",
                 "tekst": "Leczenie ocznych objawów przedmiotowych i podmiotowych sezonowego alergicznego zapalenia spojówek.",
                 "tytul": "Sezonowe alergiczne zapalenie spojówek"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -881,6 +1017,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/37924/characteristic",
                 "tekst": "Leczenie objawów ocznych u pacjentów z rozpoznanym sezonowym alergicznym zapaleniem spojówek.\nProdukt może być stosowany tylko u osób dorosłych.",
                 "tytul": "Sezonowe alergiczne zapalenie spojówek"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -906,6 +1046,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/3333/characteristic",
                 "tekst": "Zapobieganie astmie oskrzelowej.\nObjawowe leczenie chorób alergicznych: alergicznego zapalenia błony śluzowej nosa i alergicznego zapalenia spojówek.\nUwaga: Produkt nie jest skuteczny w leczeniu ostrej reakcji alergicznej oraz w przerywaniu napadów duszności w przebiegu astmy.",
                 "tytul": "Zapobieganie astmie; alergiczne zapalenie nosa i spojówek"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -961,6 +1105,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19373/characteristic",
                 "tekst": "Tafen Nasal stosuje się w leczeniu:\n sezonowego i całorocznego alergicznego zapalenia błony śluzowej nosa oraz polipów nosa u dorosłych i dzieci w wieku powyżej 6 lat  niealergicznego zapalenia błony śluzowej nosa u dorosłych.",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa; polipy nosa"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -995,6 +1143,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/15957/characteristic",
                 "tekst": "Fanipos jest wskazany w zapobieganiu i leczeniu sezonowego alergicznego zapalenia błony śluzowej nosa (w tym kataru siennego) oraz całorocznego zapalenia błony śluzowej nosa u dorosłych i dzieci w wieku od 4 lat.",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1017,6 +1169,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/2451/characteristic",
                 "tekst": "Zapobieganie i leczenie alergicznego, sezonowego zapalenia błony śluzowej nosa (w tym kataru siennego) oraz całorocznego zapalenia błony śluzowej nosa.\nObjawowe leczenie polipów nosa.",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa; polipy nosa"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -1051,6 +1207,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/31744/characteristic",
                 "tekst": "Produkt leczniczy Metmin aerozol do nosa jest wskazany w leczeniu objawów sezonowego alergicznego zapalenia błony śluzowej nosa lub całorocznego zapalenia błony śluzowej nosa u osób dorosłych i dzieci w wieku 3 lat i starszych.\nProdukt leczniczy Metmin aerozol do nosa wskazany jest w leczeniu polipów nosa u osób dorosłych w wieku 18 lat i starszych.",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa; polipy nosa"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1076,6 +1236,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/32754/characteristic",
                 "tekst": "Produkt leczniczy Momester aerozol do nosa wskazany jest w leczeniu objawów sezonowego alergicznego zapalenia błony śluzowej nosa lub całorocznego zapalenia błony śluzowej nosa u osób dorosłych i dzieci w wieku 3 lat i starszych.\nProdukt leczniczy Momester aerozol do nosa wskazany jest w leczeniu polipów nosa u osób dorosłych w wieku 18 lat i starszych.",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa; polipy nosa"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1101,6 +1265,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/29093/characteristic",
                 "tekst": "Aerozol do nosa Nasometin wskazany jest w leczeniu objawów sezonowego alergicznego lub całorocznego zapalenia błony śluzowej nosa u dorosłych i u dzieci w wieku 3 lat i starszych.\nAerozol do nosa Nasometin jest wskazany w leczeniu polipów nosa u dorosłych w wieku co najmniej 18 lat.",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa; polipy nosa"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1121,6 +1289,10 @@
               "cena": {
                 "min": 15,
                 "max": 34
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -1174,6 +1346,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/46061/characteristic",
                 "tekst": "Łagodzenie objawów sezonowego i całorocznego alergicznego zapalenia błony śluzowej nosa o nasileniu umiarkowanym do ciężkiego, jeśli monoterapia donosowymi lekami przeciwhistaminowymi lub glikokortykosteroidami nie jest wystarczająca.",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa (umiarkowane do ciężkiego)"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1189,6 +1365,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/48127/characteristic",
                 "tekst": "Łagodzenie objawów sezonowego i całorocznego alergicznego zapalenia błony śluzowej nosa o nasileniu umiarkowanym do ciężkiego, jeśli stosowanie innych, podawanych donosowo produktów leczniczych, zawierających tylko lek przeciwhistaminowy lub glikokortykosteroid, uważa się za niewystarczające.",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa (umiarkowane do ciężkiego)"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1211,6 +1391,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47135/characteristic",
                 "tekst": "Łagodzenie objawów sezonowego i całorocznego alergicznego zapalenia błony śluzowej nosa o nasileniu umiarkowanym do ciężkiego, jeśli stosowanie innych podawanych donosowo produktów zawierających tylko lek przeciwhistaminowy lub glikokortykosteroid uważa się za niewystarczające.",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa (umiarkowane do ciężkiego)"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1226,6 +1410,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/30253/characteristic",
                 "tekst": "Łagodzenie objawów sezonowego i całorocznego alergicznego zapalenia błony śluzowej nosa o nasileniu umiarkowanym do ciężkiego, jeśli stosowanie innych podawanych donosowo produktów zawierających tylko lek przeciwhistaminowy lub glikokortykosteroid uważa się za niewystarczające.",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa (umiarkowane do ciężkiego)"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1248,6 +1436,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45821/characteristic",
                 "tekst": "Łagodzenie objawów sezonowego i całorocznego alergicznego zapalenia błony śluzowej nosa o nasileniu umiarkowanym do ciężkiego, jeśli stosowanie innych, podawanych donosowo produktów leczniczych, zawierających tylko lek przeciwhistaminowy lub glikokortykosteroid, uważa się za niewystarczające.",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa (umiarkowane do ciężkiego)"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1270,6 +1462,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/48219/characteristic",
                 "tekst": "Łagodzenie objawów sezonowego i całorocznego alergicznego zapalenia błony śluzowej nosa o nasileniu umiarkowanym do ciężkiego, jeśli stosowanie innych podawanych donosowo produktów zawierających tylko lek przeciwhistaminowy lub glikokortykosteroid uważa się za niewystarczające.",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa (umiarkowane do ciężkiego)"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1292,6 +1488,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/48229/characteristic",
                 "tekst": "Łagodzenie objawów sezonowego i całorocznego alergicznego zapalenia błony śluzowej nosa o nasileniu umiarkowanym do ciężkiego, jeśli stosowanie innych podawanych donosowo produktów zawierających tylko lek przeciwhistaminowy lub glikokortykosteroid uważa się za niewystarczające.",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa (umiarkowane do ciężkiego)"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -1320,6 +1520,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43139/characteristic",
                 "tekst": "Produkt leczniczy Ryaltris wskazany jest u dorosłych i młodzieży w wieku 12 lat i starszych w leczeniu umiarkowanych lub ciężkich objawów alergicznego zapalenia błony śluzowej nosa.",
                 "tytul": "Alergiczne zapalenie błony śluzowej nosa (umiarkowane lub ciężkie)"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             }
           ]

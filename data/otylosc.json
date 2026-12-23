@@ -32,7 +32,11 @@
                 "tekst": "**Dorośli**\nProdukt leczniczy Plyzari jest wskazany do stosowania wraz z dietą o obniżonej wartości kalorycznej i zwiększonym wysiłkiem fizycznym w celu kontroli masy ciała u dorosłych pacjentów, u których początkowa wartość wskaźnika masy ciała (ang. Body Mass Index, BMI) wynosi:\n- ≥30 kg/m² (otyłość), lub\n- ≥27 kg/m² do <30 kg/m² (nadwaga) z przynajmniej jedną chorobą współistniejącą związaną z nieprawidłową masą ciała, taką jak zaburzenia gospodarki węglowodanowej (stan przedcukrzycowy lub cukrzyca typu 2), nadciśnienie tętnicze, dyslipidemia lub obturacyjny bezdech senny.\nNależy przerwać leczenie, jeżeli po 12 tygodniach stosowania produktu leczniczego Plyzari w dawce 3,0 mg na dobę u pacjenta nie stwierdzono zmniejszenia początkowej masy ciała o co najmniej 5%.\nMłodzież (≥ 12 lat) Produkt leczniczy Plyzari może być stosowany jako uzupełnienie zdrowego sposobu odżywiania i zwiększonego wysiłku fizycznego w celu kontroli masy ciała u młodzieży w wieku 12 lat i powyżej z:\n- otyłością (wskaźnik masy ciała (ang. Body Mass Index, BMI) odpowiadający ≥30 kg/m2 u osób dorosłych z uwzględnieniem punktów odcięcia określonych w standardzie międzynarodowym)* oraz\n- masą ciała powyżej 60 kg.\nNależy przerwać i poddać ocenie efekty leczenia, jeżeli nie stwierdzono zmniejszenia wartości wskaźnika BMI lub BMI z jednym odchyleniem standardowym o co najmniej 4% po 12 tygodniach stosowania produktu leczniczego Plyzari w dawce 3,0 mg na dobę lub w maksymalnej dawce tolerowanej przez pacjenta.\n*Punkty odcięcia BMI określone przez międzynarodowy standard IOTF (ang. International Obesity Task Force) dla otyłości według płci w przedziale wiekowym 12–18 lat (patrz tabela 1), zgodnie z projektem badania 4180, patrz punkt 5.1:\nTabela 1. Punkty odcięcia BMI określone przez międzynarodowy standard IOTF dla otyłości według płci w przedziale wiekowym 12–18 lat Wiek (lata) Wskaźnik BMI odpowiadający 30 kg/m2 u osób dorosłych z uwzględnieniem punktów odcięcia określonych w standardzie międzynarodowym.\nPłeć męska Płeć żeńska 12 26,02 26,67 12,5 26,43 27,24 13 26,84 27,76 13,5 27,25 28,20 14 27,63 28,57 14,5 27,98 28,87 15 28,30 29,11 15,5 28,60 29,29 16 28,88 29,43 16,5 29,14 29,56 17 29,41 29,69 17,5 29,70 29,84 18 30,00 30,00 Dzieci (6 do < 12 lat) Produkt leczniczy Plyzari jest wskazany jako uzupełnienie zdrowego sposobu odżywiania i zwiększonego wysiłku fizycznego w celu kontroli masy ciała u dzieci w wieku od 6 do < 12 lat z:\n- otyłością (BMI ≥ 95 percentyla)* i\n- masą ciała ≥ 45 kg.\nLeczenie produktem Plyzari należy przerwać i poddać ocenie, jeżeli u pacjentów nie stwierdzono zmniejszenia wartości wskaźnika BMI lub Z-score BMI o co najmniej 4% po 12 tygodniach stosowania produktu w dawce 3,0 mg na dobę lub w maksymalnej dawce tolerowanej przez pacjenta.\n*Punkty odcięcia BMI określone przez CDC (ang. Centers for Disease Control and Prevention) dla otyłości (≥ 95 percentyla) według płci w przedziale wiekowym 6 do < 12 lat (patrz tabela 2) zgodnie z projektem badania 4392, patrz punkt 5.1.\nTabela 2. Punkty odcięcia BMI (Masa ciała w kg/Wzrost w m2) dla otyłości (≥ 95 percentyla) według płci u dzieci w wieku od 6 do < 12 lat Wiek (lata) Otyłość BMI ≥ 95 percentyla Płeć męska Płeć żeńska 6 18,41 18,84 6,5 18,76 19,23 7 19,15 19,68 7,5 19,59 20,17 8 20,07 20,70 8,5 20,57 21,25 9 21,09 21,82 9,5 21,62 22,40 10 22,15 22,98 10,5 22,69 23,57 11 23,21 24,14 11,5 23,73 24,71",
                 "tytul": "kontrola masy ciała"
               },
-              "uwagi": "3 wstrzykiwacze po 3 ml\nTrzeba dokupić igły."
+              "uwagi": "3 wstrzykiwacze po 3 ml\nTrzeba dokupić igły.",
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
+              }
             },
             {
               "nazwa": "Polidia",
@@ -48,7 +52,11 @@
                 "tekst": "**Dorośli**\nProdukt leczniczy Polidia jest wskazany do stosowania wraz z dietą o obniżonej wartości kalorycznej i zwiększonym wysiłkiem fizycznym w celu kontroli masy ciała u dorosłych pacjentów, u których początkowa wartość wskaźnika masy ciała (ang. BMI, Body Mass Index) wynosi:\n- ≥30 kg/m² (otyłość), lub\n- ≥27 kg/m² do <30 kg/m² (nadwaga) z przynajmniej jedną chorobą współistniejącą związaną z nieprawidłową masą ciała, taką jak zaburzenia gospodarki węglowodanowej (stan przedcukrzycowy lub cukrzyca typu 2), nadciśnienie tętnicze, dyslipidemia lub obturacyjny bezdech senny.\nNależy przerwać leczenie, jeżeli po 12 tygodniach stosowania produktu leczniczego Polidia w dawce 3,0 mg na dobę u pacjenta nie stwierdzono zmniejszenia początkowej masy ciała o co najmniej 5%.\nMłodzież (w wieku ≥12 lat) Produkt leczniczy Polidia może być stosowany jako uzupełnienie zdrowego sposobu odżywiania i zwiększonego wysiłku fizycznego w celu kontroli masy ciała u młodzieży w wieku 12 lat i powyżej z:\n- otyłością (wskaźnik masy ciała (ang. BMI, Body Mass Index) odpowiadający ≥30 kg/m2 u dorosłych z uwzględnieniem punktów odcięcia określonych w standardzie międzynarodowym)* i\n- masą ciała powyżej 60 kg.\nNależy przerwać i poddać ocenie efekty leczenia, jeżeli nie stwierdzono zmniejszenia wartości wskaźnika BMI lub BMI z jednym odchyleniem standardowym o co najmniej 4% po 12 tygodniach stosowania produktu leczniczego Polidia w dawce 3,0 mg na dobę lub w maksymalnej dawce tolerowanej przez pacjenta.\n*Punkty odcięcia BMI określone przez międzynarodowy standard IOTF (ang. International Obesity Task Force) dla otyłości według płci w przedziale wiekowym 12-18 lat (patrz tabela 1), zgodnie z metodyką Badania 4180, patrz punkt 5.1.\nTabela 1. Punkty odcięcia BMI określone przez międzynarodowy standard IOTF dla otyłości według płci w przedziale wiekowym 12-18 lat Wiek (lata) BMI odpowiadający 30 kg/m2 u dorosłych z uwzględnieniem punktów odcięcia określonych w standardzie międzynarodowym Płeć męska Płeć żeńska 12 26,02 26,67 12,5 26,43 27,24 13 26,84 27,76 13,5 27,25 28,20 14 27,63 28,57 14,5 27,98 28,87 15 28,30 29,11 15,5 28,60 29,29 16 28,88 29,43 16,5 29,14 29,56 17 29,41 29,69 17,5 29,70 29,84 18 30,00 30,00 Dzieci (w wieku od 6 do <12 lat) Produkt leczniczy Polidia jest wskazany jako uzupełnienie zdrowego sposobu odżywiania i zwiększonego wysiłku fizycznego w celu kontroli masy ciała u dzieci w wieku od 6 do <12 lat z:\n- otyłością (BMI ≥95 percentyla)* i\n- masą ciała ≥45 kg.\nLeczenie produktem leczniczym Polidia należy przerwać i poddać ocenie, jeżeli u pacjentów nie stwierdzono zmniejszenia wartości wskaźnika BMI lub BMI z jednym odchyleniem standardowym o co najmniej 4% po 12 tygodniach stosowania produktu leczniczego w dawce 3,0 mg na dobę lub w maksymalnej dawce tolerowanej przez pacjenta.\n* Punkty odcięcia BMI określone przez CDC (ang. Centers for Disease Control and Prevention) dla otyłości (≥95 percentyla) według płci w przedziale wiekowym od 6 do <12 lat (patrz tabela 2) zgodnie z metodyką Badania 4392, patrz punkt 5.1.\nTabela 2. Punkty odcięcia BMI (Masa ciała w kg/Wzrost w m2) dla otyłości (≥ 95 percentyla) według płci u dzieci w wieku od 6 do <12 lat Wiek (lata) Otyłość BMI ≥95 percentyla Płeć męska Płeć żeńska 6 18,41 18,84 6,5 18,76 19,23 7 19,15 19,68 7,5 19,59 20,17 8 20,07 20,70 8,5 20,57 21,25 9 21,09 21,82 9,5 21,62 22,40 10 22,15 22,98 10,5 22,69 23,57 11 23,21 24,14 11,5 23,73 24,71",
                 "tytul": "kontrola masy ciała"
               },
-              "uwagi": "3 wstrzykiwacze po 3 ml\nTrzeba dokupić igły."
+              "uwagi": "3 wstrzykiwacze po 3 ml\nTrzeba dokupić igły.",
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
+              }
             },
             {
               "nazwa": "Saxenda",
@@ -64,7 +72,11 @@
                 "tekst": "**Dorośli**\nProdukt leczniczy Saxenda jest wskazany do stosowania wraz z dietą o obniżonej wartości kalorycznej i zwiększonym wysiłkiem fizycznym w celu kontroli masy ciała u dorosłych pacjentów, u których początkowa wartość wskaźnika masy ciała (ang. BMI, Body Mass Index) wynosi:\n- ≥ 30 kg/m² (otyłość), lub\n- ≥ 27 kg/m² do < 30 kg/m² (nadwaga) z przynajmniej jedną chorobą współistniejącą związaną z nieprawidłową masą ciała, taką jak zaburzenia gospodarki węglowodanowej (stan przedcukrzycowy lub cukrzyca typu 2), nadciśnienie tętnicze, dyslipidemia lub obturacyjny bezdech senny.\nNależy przerwać leczenie, jeżeli po 12 tygodniach stosowania produktu Saxenda w dawce 3,0 mg na dobę u pacjenta nie stwierdzono zmniejszenia początkowej masy ciała o co najmniej 5%.\nMłodzież (≥ 12 lat) Produkt leczniczy Saxenda może być stosowany jako uzupełnienie zdrowego sposobu odżywiania i zwiększonego wysiłku fizycznego w celu kontroli masy ciała u młodzieży w wieku 12 lat i powyżej z:\n- otyłością (wskaźnik masy ciała (ang. BMI, Body Mass Index) odpowiadający ≥ 30 kg/m2 u dorosłych z uwzględnieniem punktów odcięcia określonych w standardzie międzynarodowym)*,\n- masą ciała powyżej 60 kg.\nNależy przerwać i poddać ocenie efekty leczenia, jeżeli nie stwierdzono zmniejszenia wartości wskaźnika BMI lub BMI z jednym odchyleniem standardowym o co najmniej 4% po 12 tygodniach stosowania produktu Saxenda w dawce 3,0 mg na dobę lub w maksymalnej dawce tolerowanej przez pacjenta.\n*Punkty odcięcia BMI określone przez międzynarodowy standard IOTF (ang. International Obesity Task Force) dla otyłości według płci w przedziale wiekowym 12-18 lat (patrz tabela 1), zgodnie z projektem badania 4180, patrz punkt 5.1:\nTabela 1 Punkty odcięcia BMI określone przez międzynarodowy standard IOTF dla otyłości według płci w przedziale wiekowym 12–18 lat Wiek (lata) BMI odpowiadający 30 kg/m2 u dorosłych z uwzględnieniem punktów odcięcia określonych w standardzie międzynarodowym.\nPłeć męska Płeć żeńska 12 26,02 26,67 12,5 26,43 27,24 13 26,84 27,76 13,5 27,25 28,20 14 27,63 28,57 14,5 27,98 28,87 15 28,30 29,11 15,5 28,60 29,29 16 28,88 29,43 16,5 29,14 29,56 17 29,41 29,69 17,5 29,70 29,84 18 30,00 30,00 Dzieci (6 do < 12 lat) Produkt leczniczy Saxenda jest wskazany jako uzupełnienie zdrowego sposobu odżywiania i zwiększonego wysiłku fizycznego w celu kontroli masy ciała u dzieci w wieku od 6 do < 12 lat z:\n- otyłością (BMI ≥ 95 percentyla)* i\n- masą ciała ≥ 45 kg.\nLeczenie produktem Saxenda należy przerwać i poddać ocenie, jeżeli u pacjentów nie stwierdzono zmniejszenia wartości wskaźnika BMI lub Z-score BMI o co najmniej 4% po 12 tygodniach stosowania produktu w dawce 3,0 mg na dobę lub w maksymalnej dawce tolerowanej przez pacjenta.\n*Punkty odcięcia BMI określone przez CDC (ang. Centers for Disease Control and Prevention) dla otyłości (≥ 95 percentyla) według płci w przedziale wiekowym 6 do < 12 lat (patrz tabela 2) zgodnie z projektem badania 4392, patrz punkt 5.1.\nTabela 2 Punkty odcięcia BMI (Masa ciała w kg/Wzrost w m2) dla otyłości (≥ 95 percentyla) według płci u dzieci w wieku od 6 do < 12 lat Wiek (lata) Otyłość BMI ≥ 95 percentyla Płeć męska Płeć żeńska 6 18,41 18,84 6,5 18,76 19,23 7 19,15 19,68 7,5 19,59 20,17 8 20,07 20,70 8,5 20,57 21,25 9 21,09 21,82 Wiek (lata) Otyłość BMI ≥ 95 percentyla Płeć męska Płeć żeńska 9,5 21,62 22,40 10 22,15 22,98 10,5 22,69 23,57 11 23,21 24,14 11,5 23,73 24,71",
                 "tytul": "kontrola masy ciała"
               },
-              "uwagi": "3 wstrzykiwacze po 3 ml\nTrzeba dokupić igły."
+              "uwagi": "3 wstrzykiwacze po 3 ml\nTrzeba dokupić igły.",
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
+              }
             },
             {
               "nazwa": "Diavic",
@@ -113,6 +125,10 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/wegovy-epar-product-information_pl.pdf",
                 "tekst": "**Dorośli**\nProdukt leczniczy Wegovy jest wskazany do stosowania wraz z dietą o obniżonej wartości kalorycznej i zwiększonym wysiłkiem fizycznym w celu kontroli masy ciała, w tym w celu zmniejszenia i utrzymania masy ciała u dorosłych pacjentów, u których początkowa wartość wskaźnika masy ciała (ang. BMI, Body Mass Index) wynosi:\n- ≥ 30 kg/m2 (otyłość) lub\n- ≥ 27 kg/m2 do < 30 kg/m2 (nadwaga) z co najmniej jednym współistniejącym schorzeniem związanym z nieprawidłową masą ciała, np. zaburzenia gospodarki węglowodanowej (stan przedcukrzycowy lub cukrzyca typu 2), nadciśnienie tętnicze, dyslipidemia, obturacyjny bezdech senny lub choroba sercowo-naczyniowa.\nMłodzież (w wieku 12 lat i powyżej) Produkt leczniczy Wegovy jest wskazany do stosowania wraz z dietą o obniżonej wartości kalorycznej i zwiększonym wysiłkiem fizycznym w celu kontroli masy ciała u młodzieży w wieku 12 lat i powyżej z:\n- otyłością* oraz\n- masą ciała powyżej 60 kg.\nLeczenie produktem Wegovy należy przerwać i poddać ocenie, jeżeli u nastoletnich pacjentów nie stwierdzono zmniejszenia wartości wskaźnika BMI o co najmniej 5% po 12 tygodniach stosowania produktu w dawce 2,4 mg lub w maksymalnej dawce tolerowanej przez pacjenta.\n*Otyłość (BMI ≥ 95 percentyla) zgodnie z siatką centylową BMI dla danej płci i wieku (CDC.gov) (patrz Tabela 1).\nTabela 1 Punkty odcięcia BMI dla otyłości (≥ 95 percentyla) według płci i wieku dla dzieci i młodzieży w wieku 12 lat i powyżej (kryteria CDC) Wiek (lata) BMI (kg/m2) – percentyl 95 Płeć męska Płeć żeńska 12 24,2 25,2 12,5 24,7 25,7 13 25,1 26,3 13,5 25,6 26,8 14 26,0 27,2 14,5 26,4 27,7 Wiek (lata) BMI (kg/m2) – percentyl 95 Płeć męska Płeć żeńska 15 26,8 28,1 15,5 27,2 28,5 16 27,5 28,9 16,5 27,9 29,3 17 28,2 29,6 17,5 28,6 30,0",
                 "tytul": "kontrola masy ciała"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -131,7 +147,11 @@
                 "tekst": "Produkt leczniczy Ozempic jest wskazany do stosowania u dorosłych z niedostatecznie kontrolowaną cukrzycą typu 2 łącznie z odpowiednią dietą i wysiłkiem fizycznym:\n- w monoterapii, u pacjentów, u których stosowanie metforminy jest niewskazane ze względu na nietolerancję lub istniejące przeciwwskazania,\n- w skojarzeniu z innymi produktami leczniczymi stosowanymi w leczeniu cukrzycy.",
                 "tytul": "DM2"
               },
-              "uwagi": "Zarejestrowany do leczenia cukrzycy, nie otyłości."
+              "uwagi": "Zarejestrowany do leczenia cukrzycy, nie otyłości.",
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
+              }
             }
           ]
         },
@@ -162,6 +182,10 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/wegovy-epar-product-information_pl.pdf",
                 "tekst": "**Dorośli**\nProdukt leczniczy Wegovy jest wskazany do stosowania wraz z dietą o obniżonej wartości kalorycznej i zwiększonym wysiłkiem fizycznym w celu kontroli masy ciała, w tym w celu zmniejszenia i utrzymania masy ciała u dorosłych pacjentów, u których początkowa wartość wskaźnika masy ciała (ang. BMI, Body Mass Index) wynosi:\n- ≥ 30 kg/m2 (otyłość) lub\n- ≥ 27 kg/m2 do < 30 kg/m2 (nadwaga) z co najmniej jednym współistniejącym schorzeniem związanym z nieprawidłową masą ciała, np. zaburzenia gospodarki węglowodanowej (stan przedcukrzycowy lub cukrzyca typu 2), nadciśnienie tętnicze, dyslipidemia, obturacyjny bezdech senny lub choroba sercowo-naczyniowa.\nMłodzież (w wieku 12 lat i powyżej) Produkt leczniczy Wegovy jest wskazany do stosowania wraz z dietą o obniżonej wartości kalorycznej i zwiększonym wysiłkiem fizycznym w celu kontroli masy ciała u młodzieży w wieku 12 lat i powyżej z:\n- otyłością* oraz\n- masą ciała powyżej 60 kg.\nLeczenie produktem Wegovy należy przerwać i poddać ocenie, jeżeli u nastoletnich pacjentów nie stwierdzono zmniejszenia wartości wskaźnika BMI o co najmniej 5% po 12 tygodniach stosowania produktu w dawce 2,4 mg lub w maksymalnej dawce tolerowanej przez pacjenta.\n*Otyłość (BMI ≥ 95 percentyla) zgodnie z siatką centylową BMI dla danej płci i wieku (CDC.gov) (patrz Tabela 1).\nTabela 1 Punkty odcięcia BMI dla otyłości (≥ 95 percentyla) według płci i wieku dla dzieci i młodzieży w wieku 12 lat i powyżej (kryteria CDC) Wiek (lata) BMI (kg/m2) – percentyl 95 Płeć męska Płeć żeńska 12 24,2 25,2 12,5 24,7 25,7 13 25,1 26,3 13,5 25,6 26,8 14 26,0 27,2 14,5 26,4 27,7 Wiek (lata) BMI (kg/m2) – percentyl 95 Płeć męska Płeć żeńska 15 26,8 28,1 15,5 27,2 28,5 16 27,5 28,9 16,5 27,9 29,3 17 28,2 29,6 17,5 28,6 30,0",
                 "tytul": "kontrola masy ciała"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -180,7 +204,11 @@
                 "tekst": "Produkt leczniczy Rybelsus jest wskazany do stosowania u dorosłych z niedostatecznie kontrolowaną cukrzycą typu 2 w celu poprawy kontroli glikemii, łącznie z odpowiednią dietą i wysiłkiem fizycznym:\n- w monoterapii, u pacjentów, u których stosowanie metforminy jest niewskazane;\n- w skojarzeniu z innymi produktami leczniczymi stosowanymi w leczeniu cukrzycy.",
                 "tytul": "DM2"
               },
-              "uwagi": "Zarejestrowany do leczenia cukrzycy, nie otyłości."
+              "uwagi": "Zarejestrowany do leczenia cukrzycy, nie otyłości.",
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
+              }
             }
           ]
         }
@@ -222,7 +250,11 @@
                 "tekst": "**Cukrzyca typu 2**\nProdukt leczniczy Mounjaro jest wskazany w leczeniu osób dorosłych, młodzieży i dzieci w wieku 10 lat i starszych z niedostatecznie kontrolowaną cukrzycą typu 2 jako uzupełnienie diety i ćwiczeń fizycznych\n- w monoterapii, gdy stosowanie metforminy uważa się za niewłaściwe z powodu nietolerancji lub przeciwwskazań,\n- w skojarzeniu z innymi produktami leczniczymi stosowanymi w leczeniu cukrzycy.\n**Kontrola masy ciała**\nProdukt leczniczy Mounjaro jest wskazany w uzupełnieniu diety o obniżonej wartości kalorycznej i zwiększonej aktywności fizycznej w celu kontroli masy ciała, w tym utraty i utrzymania masy ciała, u osób dorosłych z początkowym wskaźnikiem masy ciała (BMI) wynoszącym\n- ≥30 kg/m2 (otyłość) lub\n- od ≥27 kg/m2 do <30 kg/m2 (nadwaga) z współistniejącą co najmniej jedną chorobą związaną z nieprawidłową masą ciała (np. nadciśnienie tętnicze, dyslipidemia, obturacyjny bezdech senny, choroba układu sercowo-naczyniowego, stan przedcukrzycowy lub cukrzyca typu 2).",
                 "tytul": "DM2; kontrola masy ciała"
               },
-              "uwagi": "Trzeba dokupić igły."
+              "uwagi": "Trzeba dokupić igły.",
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
+              }
             }
           ]
         }
@@ -260,6 +292,10 @@
               "chpl": {
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/mysimba-epar-product-information_pl.pdf",
                 "tekst": "Produkt leczniczy Mysimba jest wskazany do stosowania jako uzupełnienie diety o obniżonej kaloryczności i zwiększonej aktywności fizycznej w celu obniżenia masy ciała u pacjentów dorosłych (w wieku ≥18 lat) z wyjściową wartością wskaźnika masy ciała (BMI) wynoszącą:\n- ≥30 kg/m2 (otyłość),\n- ≥27 kg/m2 do <30 kg/m2 (nadwaga), jeśli u pacjenta występuje jedna lub więcej chorób związanych z otyłością (np. cukrzyca typu 2, dyslipidemia, wyrównane nadciśnienie tętnicze).\nProdukt leczniczy Mysimba należy odstawić po 16 tygodniach stosowania, jeśli masa ciała pacjenta nie uległa obniżeniu o co najmniej 5% początkowej masy ciała."
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -296,7 +332,11 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42526/characteristic",
                 "tekst": "**Dorośli**\nProdukt leczniczy Qsiva, jako uzupełnienie diety o obniżonej kaloryczności oraz aktywności fizycznej, jest wskazany do kontroli masy ciała u pacjentów dorosłych z początkowym wskaźnikiem masy ciała (BMI) wynoszącym\n- ≥30 kg/m² (otyłość) lub\n- ≥27 kg/m² (nadwaga) ze związanymi z masą ciała chorobami współistniejącymi, takimi jak nadciśnienie tętnicze, cukrzyca typu 2 lub dyslipidemia.\n**Młodzież (w wieku co najmniej 12 lat)**\nKontrola masy ciała u dzieci i młodzieży w wieku 12 lat i starszych ze wskaźnikiem BMI w 95. percentylu lub powyżej, standaryzowanym dla wieku i płci."
               },
-              "uwagi": "Niska dostępność."
+              "uwagi": "Niska dostępność.",
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
+              }
             }
           ]
         }

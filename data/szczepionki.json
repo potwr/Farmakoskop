@@ -86,6 +86,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/50032/characteristic",
                 "tekst": "Szczepionka Vaxigrip jest wskazana do zapobiegania grypie wywołanej przez dwa podtypy wirusa grypy A oraz typ wirusa grypy B, które są zawarte w szczepionce:\n- czynne uodpornienie dorosłych, w tym kobiet w ciąży, oraz dzieci od ukończenia 6. miesiąca życia,\n- bierne uodpornienie niemowląt od urodzenia do wieku poniżej 6 miesięcy po szczepieniu kobiet w ciąży (patrz punkty 4.4, 4.6 i 5.1).\nZastosowanie szczepionki Vaxigrip powinno być zgodne z oficjalnymi zaleceniami dotyczącymi szczepień przeciw grypie.",
                 "tytul": "Grypa – od 6. mies. ż., także w ciąży"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -112,6 +116,10 @@
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/49462/characteristic",
                 "tekst": "Szczepionka Influvac jest wskazana do czynnego uodpornienia osób dorosłych i dzieci od ukończenia 6. miesiąca życia w celu zapobiegania zachorowaniu na grypę.\nSzczepionka Influvac powinna być stosowana zgodnie z oficjalnymi zaleceniami."
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -138,6 +146,10 @@
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/49963/characteristic",
                 "tekst": "Szczepionka Efluelda jest wskazana do czynnego uodpornienia osób dorosłych w wieku 60 lat i starszych w celu zapobiegania grypie.\nStosowanie szczepionki Efluelda powinno być zgodne z oficjalnymi zaleceniami dotyczącymi szczepień przeciw grypie."
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -165,6 +177,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/36891/characteristic",
                 "tekst": "Szczepionka ADACEL (Tdap) jest wskazana do szczepienia przypominającego przeciw tężcowi, błonicy i krztuścowi u osób w wieku od 4 lat po szczepieniu podstawowym.\nSzczepionkę ADACEL podaje się podczas ciąży w celu biernej ochrony przed krztuścem we wczesnym okresie niemowlęcym (patrz punkty 4.2, 4.6 i 5.1).\nSzczepionkę ADACEL należy stosować zgodnie z oficjalnymi zaleceniami.",
                 "tytul": "Tdap – dawka przypominająca od 4 r.ż.; szczepienie w ciąży (ochrona niemowlęcia)"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -185,6 +201,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/21134/characteristic",
                 "tekst": "Szczepionka Boostrix jest wskazana do szczepienia przypominającego (tzw. booster) przeciwko błonicy, tężcowi i krztuścowi osób w wieku od lat 4 (patrz punkt 4.2).\nSzczepionka Boostrix jest również wskazana do biernej ochrony przed krztuścem we wczesnym niemowlęctwie, uzyskiwanej po zaszczepieniu matki w czasie trwania ciąży (patrz punkty 4.2, 4.6 i 5.1).\nSzczepionkę Boostrix należy podawać zgodnie z oficjalnymi zaleceniami.",
                 "tytul": "Tdap – dawka przypominająca od 4 r.ż.; szczepienie w ciąży (ochrona niemowlęcia)"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -212,6 +232,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8245/characteristic",
                 "tekst": "Szczepionka służy do czynnego uodparniania przeciw tężcowi dzieci, młodzieży i dorosłych:\n- w ramach Programu Szczepień Ochronnych:\n- jeśli istnieją przeciwwskazania do stosowania szczepionek skojarzonych, zawierających oprócz toksoidu tężcowego, toksoid błoniczy (DT, Td) lub toksoid błoniczy i antygeny pałeczki krztuśca (np. DTP),\n- jako dawka przypominająca,\n- kobiet w ciąży, nieszczepionych, a spodziewających się, że poród może się odbywać w warunkach niehigienicznych,\n- w profilaktyce czynno-biernej tężca w przypadku ran zanieczyszczonych i z dużym prawdopodobieństwem obecności Clostridium tetani.\nOsoby chore na AIDS lub nosiciele wirusa HIV powinni być szczepieni wg standardowego schematu, a w przypadku zranienia powinni zawsze otrzymać ludzką immunoglobulinę przeciwtężcową (immunoglobulinę o wysokim mianie przeciwciał przeciwtężcowych) bez względu na ich historię szczepień przeciw tężcowi.\nSzczepionka przeznaczona jest do szczepienia podstawowego i przypominającego.",
                 "tytul": "Tężec – szczepienie podstawowe i przypominające; profilaktyka po zranieniu"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -239,6 +263,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/121/characteristic",
                 "tekst": "Clodivac służy do czynnego uodparniania dzieci, które ukończyły 7. rok życia, młodzieży i dorosłych przeciw tężcowi i błonicy.\nSzczepienie podstawowe:\n- osoby, które ukończyły 7. rok życia i nie były szczepione przeciw błonicy i tężcowi (szczepionkami DTP lub DT).\nSzczepienie przypominające:\n- dzieci, które ukończyły 7. rok życia i nie otrzymały dawki przypominającej DTPa w 6. roku życia (w przypadku przeciwwskazań do szczepień przeciwko krztuścowi),\n- młodzież w 14. i 19. roku życia,\n- dorośli, którzy otrzymali pełny cykl szczepienia podstawowego przeciw tężcowi i błonicy (dawka przypominająca co 10 lat).\n**Szczepienia przeciw tężcowi u osób zranionych**\nSzczepionka Clodivac może być podawana w przypadku zranienia zgodnie z Programem Szczepień Ochronnych.",
                 "tytul": "Td – od 7 r.ż.; szczepienie podstawowe i przypominające"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -266,6 +294,10 @@
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/3071/characteristic",
                 "tekst": "Szczepionka przeznaczona jest do czynnego uodpornienia przeciw wirusowemu zapaleniu wątroby typu B (WZW B) wywoływanemu przez wszystkie podtypy wirusa zapalenia wątroby typu B (HBV)."
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -287,6 +319,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19604/characteristic",
                 "tekst": "Szczepionka Engerix B wskazana jest dla osób nieuodpornionych w celu uzyskania uodpornienia przeciwko zakażeniom spowodowanym przez wszystkie znane podtypy wirusa zapalenia wątroby typu B (HBV). Grupy osób, które powinny być szczepione określają lokalne wytyczne.\nNależy oczekiwać, że szczepienie zapobiega także wirusowemu zapaleniu wątroby typu D, wywołanemu przez HDV, ponieważ wirusowe zapalenie wątroby typu D występuje jednocześnie z wirusowym zapaleniem wątroby typu B (WZW typu B).",
                 "tytul": "WZW B – osoby nieuodpornione"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -314,6 +350,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19567/characteristic",
                 "tekst": "Szczepionka AVAXIM 160 U jest wskazana do czynnego uodpornienia przeciw wirusowemu zapaleniu wątroby typu A (wzw A) u młodzieży od ukończenia 16. roku życia i u dorosłych.\nSzczepionka nie chroni przed zakażeniem wywołanym wirusem zapalenia wątroby typu B, typu C lub typu E, ani żadnymi innymi znanymi drobnoustrojami wywołującymi choroby wątroby.\nZakażenie wirusem zapalenia wątroby typu A jest zazwyczaj skutkiem spożycia zakażonej wody lub zakażonego pożywienia. Osoby mające kontakt z zakażonymi osobami ulegają zazwyczaj zakażeniu na drodze fekalno-oralnej.\nUdowodniona jest także możliwość przenoszenia zakażenia poprzez krew lub kontakty seksualne (stosunki oralno-analne).\nSzczepionka powinna być stosowana zgodnie z oficjalnymi zaleceniami.",
                 "tytul": "WZW A – od 16 r.ż."
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -334,6 +374,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22429/characteristic",
                 "tekst": "Szczepionkę Havrix stosuje się w celu uzyskania czynnej odporności przeciwko wirusowemu zapaleniu wątroby typu A (WZW A) u dzieci, młodzieży i dorosłych:\n- Havrix 720 Junior: osoby w wieku od ukończonego 1. roku życia do 15 lat włącznie. Szczepionka może być również stosowana u młodzieży w wieku do 18 lat włącznie.\n- Havrix Adult: osoby w wieku 16 lat i starsze.\nStosowanie tej szczepionki powinno być zgodne z oficjalnymi zaleceniami.",
                 "tytul": "WZW A – od 16 r.ż."
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -361,6 +405,10 @@
               "chpl": {
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/twinrix-adult-epar-product-information_pl.pdf",
                 "tekst": "Szczepionka Twinrix Adult przeznaczona jest do uodparniania wcześniej nieuodpornionych dorosłych i młodzieży od ukończenia 16. roku życia, narażonych na zakażenie wirusami zapalenia wątroby typu A i typu B."
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -388,6 +436,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/9225/characteristic",
                 "tekst": "Szczepionka Varilrix jest wskazana do czynnego uodparniania przeciw ospie wietrznej:\n- osób zdrowych w wieku od ukończenia 9. miesiąca życia do 11 miesięcy włącznie (patrz punkt 5.1), w szczególnych okolicznościach;\n- osób zdrowych w wieku od ukończenia 12. miesiąca życia (patrz punkt 5.1);\n- w ramach profilaktyki poekspozycyjnej osób zdrowych, podatnych na ospę wietrzną, stosowanej w ciągu 72 godzin od kontaktu z osobą zakażoną (patrz punkty 4.4 i 5.1);\n- osób zagrożonych ciężkim przebiegiem ospy wietrznej (patrz punkty 4.3, 4.4 i 5.1).\nStosowanie szczepionki Varilrix powinno być zgodne z oficjalnymi zaleceniami.",
                 "tytul": "Ospa wietrzna – od 9. mies. ż.; profilaktyka poekspozycyjna; grupy ryzyka"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -421,6 +473,10 @@
               "chpl": {
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/shingrix-epar-product-information_pl.pdf",
                 "tekst": "Szczepionka Shingrix jest wskazana do profilaktyki półpaśca (herpes zoster, HZ) oraz neuralgii półpaścowej (ang. post-herpetic neuralgia, PHN) u:\n- osób w wieku 50 lat i starszych\n- osób w wieku 18 lat i starszych, o zwiększonym ryzyku zachorowania na półpasiec.\nSzczepionkę Shingrix należy stosować zgodnie z oficjalnymi zaleceniami."
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -455,6 +511,10 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/cervarix-epar-product-information_pl.pdf",
                 "tekst": "Cervarix jest szczepionką stosowaną u osób od ukończenia 9. roku życia przeznaczoną do profilaktyki zmian przednowotworowych narządów płciowych i odbytu (szyjki macicy, sromu, pochwy i odbytu) oraz raka szyjki macicy i raka odbytu związanych przyczynowo z określonymi onkogennymi typami wirusa brodawczaka ludzkiego (HPV). W celu uzyskania ważnych informacji na temat danych wspierających to wskazanie patrz punkty 4.4 i 5.1.\nCervarix powinien być stosowany zgodnie z oficjalnymi zaleceniami.",
                 "tytul": "HPV – od 9 r.ż.; zmiany przednowotworowe i rak szyjki macicy oraz odbytu"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -475,6 +535,10 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/gardasil-9-epar-product-information_pl.pdf",
                 "tekst": "Szczepionka Gardasil 9 jest wskazana do czynnego uodparniania osób w wieku od 9 lat przeciw następującym chorobom wywoływanym przez wirusa HPV:\n- zmiany przednowotworowe oraz rak szyjki macicy, sromu, pochwy i odbytu, wywoływane przez szczepionkowe typy HPV\n- brodawki narządów płciowych (kłykciny kończyste) wywoływane przez określone typy wirusa HPV.\nW celu uzyskania istotnych informacji dotyczących danych, na których oparto te wskazania patrz punkty 4.4 i 5.1.\nZastosowanie szczepionki Gardasil 9 powinno być zgodne z oficjalnymi zaleceniami.",
                 "tytul": "HPV – od 9 r.ż.; zmiany przednowotworowe i raki, brodawki narządów płciowych"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -502,6 +566,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/21888/characteristic",
                 "tekst": "Szczepionka PNEUMOVAX 23 jest wskazana do czynnego uodporniania przeciw zakażeniom wywoływanym przez pneumokoki, u dzieci w wieku 2 lat i starszych, młodzieży oraz dorosłych.\nInformacje na temat zapobiegania zakażeniom wywoływanym przez określone serotypy pneumokoków przedstawiono w punkcie 5.1.\nSzczepienie zalecane jest u następujących osób:\nOsoby z prawidłową czynnością układu odpornościowego\n- osoby w wieku powyżej 50 lat;\n- osoby w wieku ≥2 lat z przewlekłą chorobą serca i naczyń (w tym z zastoinową niewydolnością serca oraz kardiomiopatią), przewlekłą chorobą układu oddechowego (w tym z przewlekłą obturacyjną chorobą płuc i rozedmą płuc) lub osoby chore na cukrzycę;\n- osoby w wieku ≥2 lat z przewlekłym schorzeniem wątroby (w tym z marskością) oraz uzależnione od alkoholu, osoby z wyciekiem płynu mózgowo-rdzeniowego;\n- osoby w wieku ≥2 lat z wrodzonym brakiem śledziony lub jej dysfunkcją (w tym osoby z anemią sierpowatą oraz osoby po splenektomii);\n- osoby w wieku ≥2 lat przebywające w określonym środowisku lub grupie społecznej, np. w domach opieki społecznej.\nOsoby z zaburzoną czynnością układu odpornościowego\n- osoby w wieku ≥2 lat, w tym osoby zakażone wirusem HIV, osoby z białaczką, chłoniakiem, chorobą Hodgkina, szpiczakiem mnogim, uogólnioną chorobą nowotworową, przewlekłą niewydolnością nerek lub zespołem nefrotycznym; osoby poddawane chemioterapii immunosupresyjnej (w tym osoby leczone kortykosteroidami); osoby po przeszczepieniu narządu lub przeszczepieniu szpiku kostnego.",
                 "tytul": "Pneumokoki (PPSV23) – od 2 r.ż."
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -522,6 +590,10 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/prevenar-20-epar-product-information_pl.pdf",
                 "tekst": "Czynne uodparnianie niemowląt, dzieci i młodzieży w wieku od ukończenia 6. tygodnia do poniżej 18 lat w celu zapobiegania chorobie inwazyjnej, zapaleniu płuc i ostremu zapaleniu ucha środkowego (OZUŚ), wywołanym przez bakterie Streptococcus pneumoniae.\nCzynne uodparnianie osób w wieku 18 lat i starszych w celu zapobiegania chorobie inwazyjnej i zapaleniu płuc wywoływanym przez bakterie Streptococcus pneumoniae.\nInformacje dotyczące ochrony przeciw określonym serotypom pneumokokowym zamieszczono w punktach 4.4 i 5.1.\nSzczepionkę Prevenar 20 należy stosować zgodnie z oficjalnymi zaleceniami.",
                 "tytul": "Pneumokoki – od 6. tyg. ż. do <18 lat oraz dorośli ≥18 lat"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -549,6 +621,10 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/prevenar-13-epar-product-information_pl.pdf",
                 "tekst": "Czynne uodpornienie przeciwko chorobie inwazyjnej, zapaleniu płuc i ostremu zapaleniu ucha środkowego wywoływanym przez bakterie Streptococcus pneumoniae u niemowląt, dzieci i młodzieży od ukończenia 6. tygodnia do ukończenia 17. roku życia.\nCzynne uodpornienie przeciwko chorobie inwazyjnej i zapaleniu płuc wywoływanym przez bakterie Streptococcus pneumoniae u dorosłych w wieku ≥18 lat i osób w podeszłym wieku.\nInformacje dotyczące ochrony przeciw określonym serotypom pneumokokowym, patrz punkty 4.4 i 5.1.\nStosowanie szczepionki Prevenar 13 powinno być ustalone zgodnie z oficjalnymi zaleceniami z uwzględnieniem ryzyka występowania choroby inwazyjnej i zapalenia płuc w różnych grupach wiekowych, chorób współistniejących, jak również danych epidemiologicznych o zmienności serotypów w różnych obszarach geograficznych.",
                 "tytul": "Pneumokoki – od 6. tyg. do 17 r.ż. oraz dorośli ≥18 lat"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -569,6 +645,10 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/synflorix-epar-product-information_pl.pdf",
                 "tekst": "Czynne uodparnianie przeciwko chorobie inwazyjnej, zapaleniu płuc oraz ostremu zapaleniu ucha środkowego wywoływanym przez Streptococcus pneumoniae u niemowląt i dzieci w wieku od ukończenia 6. tygodnia życia do ukończenia 5 lat. Informacje na temat zapobiegania zakażeniom wywoływanym przez określone serotypy pneumokokowe przedstawiono w punktach 4.4 i 5.1.\nSchemat stosowania szczepionki Synflorix należy ustalić zgodnie z lokalnymi zaleceniami, z uwzględnieniem wpływu chorób wywoływanych przez pneumokoki w różnych grupach wiekowych, jak również zmienności danych epidemiologicznych na różnych obszarach geograficznych.",
                 "tytul": "Pneumokoki – od 6. tyg. do 5 r.ż."
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -604,6 +684,10 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/abrysvo-epar-product-information_pl.pdf",
                 "tekst": "Szczepionka Abrysvo jest wskazana do:\n- czynnego uodparniania kobiet w ciąży w celu ochrony niemowląt od urodzenia do 6 miesiąca życia przed chorobami dolnych dróg oddechowych wywoływanymi przez syncytialny wirus oddechowy (ang. respiratory syncytial virus, RSV). Patrz punkty 4.2 i 5.1.\n- czynnego uodparniania osób w wieku 18 lat i starszych przeciwko chorobom dolnych dróg oddechowych wywoływanym przez RSV.\nSzczepionkę tę należy stosować zgodnie z oficjalnymi zaleceniami.",
                 "tytul": "RSV – kobiety w ciąży (ochrona niemowlęcia) oraz dorośli ≥18 lat"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -630,6 +714,10 @@
               "chpl": {
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/arexvy-epar-product-information_pl.pdf",
                 "tekst": "Szczepionka Arexvy jest wskazana do czynnego uodparniania w celu zapobiegania chorobie dolnych dróg oddechowych wywoływanej przez syncytialny wirus oddechowy (RSV) u osób dorosłych w wieku 18 lat i starszych.\nSzczepionkę tę należy stosować zgodnie z oficjalnymi zaleceniami."
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -657,6 +745,10 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/beyfortus-epar-product-information_pl.pdf",
                 "tekst": "Beyfortus jest wskazany w zapobieganiu chorobie dolnych dróg oddechowych wywołanej przez syncytialny wirus oddechowy (ang. respiratory syncytial virus, RSV) u:\n- Noworodków i niemowląt w pierwszym dla nich sezonie występowania zakażeń RSV.\n- Dzieci do ukończenia 24. miesiąca życia, które pozostają narażone na ciężką chorobę wywołaną przez RSV w drugim dla nich sezonie występowania zakażeń RSV (patrz punkt 5.1).\nProdukt leczniczy Beyfortus należy stosować zgodnie z oficjalnymi zaleceniami.",
                 "tytul": "RSV – noworodki i niemowlęta w 1. sezonie; dzieci do 24 mies. zagrożone w 2. sezonie"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -677,6 +769,10 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/synagis-epar-product-information_pl.pdf",
                 "tekst": "Synagis jest wskazany w zapobieganiu ciężkiej chorobie dolnych dróg oddechowych, wymagającej hospitalizacji i wywołanej przez syncytialny wirus oddechowy (ang. respiratory syncytial virus, RSV) u dzieci z dużym zagrożeniem chorobą wywołaną przez RSV:\n- u dzieci urodzonych w 35. tygodniu ciąży lub wcześniej i w wieku poniżej 6 miesięcy na początku sezonu występowania zakażeń RSV,\n- u dzieci poniżej 2. roku życia wymagających leczenia z powodu dysplazji oskrzelowo-płucnej w okresie poprzednich 6 miesięcy,\n- u dzieci poniżej 2. roku życia z istotną hemodynamicznie, wrodzoną wadą serca.",
                 "tytul": "RSV – dzieci z dużym ryzykiem (wcześniaki, dysplazja oskrzelowo-płucna, wady serca)"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -703,6 +799,10 @@
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/16072/characteristic",
                 "tekst": "FSME-IMMUN 0,5 ml jest wskazana do czynnego (profilaktycznego) uodporniania osób w wieku 16 lat i starszych przeciw kleszczowemu zapaleniu mózgu.\nFSME-IMMUN 0,5 ml należy stosować zgodnie z oficjalnymi zaleceniami dotyczącymi wskazań oraz terminu wykonania szczepienia przeciw kleszczowemu zapaleniu mózgu."
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -749,6 +849,10 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/bexsero-epar-product-information_pl.pdf",
                 "tekst": "Szczepionka Bexsero jest wskazana do czynnego uodparniania osób w wieku 2 miesięcy i starszych przeciw inwazyjnej chorobie meningokokowej wywoływanej przez Neisseria meningitidis grupy B.\nPrzy szczepieniu należy rozważyć wpływ chorób inwazyjnych w różnych grupach wiekowych oraz zróżnicowanie antygenowe szczepów z grupy B występujących w różnych obszarach geograficznych.\nInformacje na temat ochrony przeciw poszczególnym szczepom grupy B, patrz punkt 5.1.\nTę szczepionkę należy stosować zgodnie z oficjalnymi zaleceniami.",
                 "tytul": "MenB – od 2. miesiąca życia"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -775,6 +879,10 @@
               "chpl": {
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/nimenrix-epar-product-information_pl.pdf",
                 "tekst": "Szczepionka Nimenrix jest wskazana do czynnego uodparnianie osób w wieku od 6 tygodni przeciwko inwazyjnej chorobie meningokokowej wywoływanej przez Neisseria meningitidis grup A, C, W-135 i Y."
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]

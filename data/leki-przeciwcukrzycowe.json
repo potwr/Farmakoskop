@@ -79,6 +79,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22300/characteristic",
                 "tekst": "Leczenie cukrzycy typu 2, zwłaszcza u pacjentów z nadwagą, gdy za pomocą przestrzeganej diety i ćwiczeń fizycznych nie można uzyskać właściwego stężenia glukozy we krwi.\n- U dorosłych produkt leczniczy Avamina można stosować w monoterapii lub w skojarzeniu z innymi doustnymi lekami przeciwcukrzycowymi lub insuliną.\n- U dzieci w wieku powyżej 10 lat i młodzieży produkt leczniczy Avamina może być stosowany w monoterapii lub w skojarzeniu z insuliną.\nU pacjentów z cukrzycą typu 2 i nadwagą leczonych metforminą, stosowaną jako lek pierwszego rzutu, w razie nieskuteczności diety, wykazano zmniejszenie powikłań cukrzycy (patrz punkt 5.1).",
                 "tytul": "DM2"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -107,6 +111,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/36354/characteristic",
                 "tekst": "Leczenie cukrzycy typu 2 u dorosłych, zwłaszcza u pacjentów z nadwagą. Metforminę w postaci tabletek o przedłużonym uwalnianiu można stosować w monoterapii lub w skojarzeniu z innymi doustnymi lekami przeciwcukrzycowymi lub z insuliną.\nU dorosłych pacjentów z cukrzycą typu 2 i nadwagą leczonych metforminą, stosowaną jako lek pierwszego rzutu w razie nieskuteczności diety, wykazano zmniejszenie ilości powikłań cukrzycy (patrz punkt 5.1).\nW zapobieganiu cukrzycy typu 2 u pacjentów ze stanem przedcukrzycowym.\nZespół policystycznych jajników (ang. Polycystic Ovary Syndrome - PCOS).",
                 "tytul": "DM2; stan przedcukrzycowy; PCOS"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -135,6 +143,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42919/characteristic",
                 "tekst": "- Zmniejszenie ryzyka lub opóźnienie wystąpienia cukrzycy typu 2 u dorosłych pacjentów z nadwagą i nieprawidłową tolerancją glukozy (IGT) i/lub nieprawidłową glikemią na czczo (IFG) i/lub podwyższoną wartością HbA1C, którzy mają:\n- duże ryzyko wystąpienia jawnej cukrzycy typu 2 (patrz punkt 5.1) i\n- progresję w kierunku cukrzycy typu 2 pomimo wprowadzenia intensywnej zmiany stylu życia przez okres od 3 do 6 miesięcy.\nLeczenie tym produktem leczniczym musi być oparte na wyniku oceny ryzyka uwzględniającym odpowiednie pomiary kontroli glikemii, jak też dowody na podwyższone ryzyko sercowo-naczyniowe (patrz punkt 5.1).\nPo rozpoczęciu leczenia metforminą należy kontynuować zmianę stylu życia, chyba że pacjent nie będzie w stanie jej nadal stosować ze względów medycznych.\n- Leczenie cukrzycy typu 2 u dorosłych, szczególnie u pacjentów z nadwagą, u których stosowanie diety i samych ćwiczeń fizycznych nie zapewnia odpowiedniej kontroli glikemii. Produkt Diabufor XR w postaci tabletek o przedłużonym uwalnianiu można stosować w monoterapii lub w skojarzeniu z innymi doustnymi lekami przeciwcukrzycowymi lub insuliną.",
                 "tytul": "DM2; stan przedcukrzycowy"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -171,6 +183,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/18127/characteristic",
                 "tekst": "- Leczenie cukrzycy typu 2, zwłaszcza u pacjentów z nadwagą, gdy za pomocą ściśle przestrzeganej diety i ćwiczeń fizycznych nie można uzyskać właściwej kontroli glikemii.\n- U dorosłych metforminy chlorowodorek może być stosowany w monoterapii lub w skojarzeniu z innymi doustnymi lekami przeciwcukrzycowymi lub insuliną.\n- U dzieci w wieku powyżej 10 lat i młodzieży metforminy chlorowodorek może być stosowany w monoterapii lub w skojarzeniu z insuliną.\nWykazano zmniejszenie powikłań cukrzycowych u dorosłych pacjentów z nadwagą z cukrzycą typu 2, leczonych metforminy chlorowodorkiem jako lekiem pierwszego rzutu, u których leczenie dietą nie przyniosło oczekiwanych rezultatów (patrz punkt 5.1).\n- Stan przedcukrzycowy: nieprawidłowa glikemia na czczo (ang. IFG - Impaired Fasting Glycaemia) i (lub) nieprawidłowa tolerancja glukozy (ang. IGT - Impaired Glucose Tolerance), gdy za pomocą ściśle przestrzeganej diety i ćwiczeń fizycznych nie można uzyskać właściwej kontroli glikemii.\n- Zespół policystycznych jajników (ang. Polycystic Ovary Syndrome - PCOS).",
                 "tytul": "DM2; stan przedcukrzycowy; PCOS"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -191,6 +207,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22922/characteristic",
                 "tekst": "Leczenie cukrzycy typu 2, zwłaszcza u pacjentów z nadwagą, gdy za pomocą ściśle przestrzeganej diety i ćwiczeń fizycznych nie można uzyskać prawidłowego stężenia glukozy we krwi.\n- U dorosłych produkt leczniczy Glucophage można stosować w monoterapii lub w skojarzeniu z innymi doustnymi lekami przeciwcukrzycowymi lub insuliną.\n- U dzieci w wieku od 10 lat i młodzieży produkt leczniczy Glucophage może być stosowany w monoterapii lub w skojarzeniu z insuliną.\nU dorosłych pacjentów z cukrzycą typu 2 i nadwagą leczonych metforminą, stosowaną jako lek pierwszego rzutu w razie nieskuteczności diety, wykazano zmniejszenie powikłań cukrzycy (patrz punkt 5.1).",
                 "tytul": "DM2"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -219,6 +239,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/16164/characteristic",
                 "tekst": "Leczenie cukrzycy typu 2 u dorosłych, zwłaszcza u pacjentów z nadwagą.\nGlucophage XR można stosować w monoterapii lub w skojarzeniu z innymi doustnymi lekami przeciwcukrzycowymi lub insuliną.\nU dorosłych pacjentów z cukrzycą typu 2 i nadwagą leczonych metforminą, stosowaną jako lek pierwszego rzutu w razie nieskuteczności diety, wykazano zmniejszenie ilości powikłań cukrzycy (patrz punkt 5.1).\nW zapobieganiu cukrzycy typu 2 u pacjentów ze stanem przedcukrzycowym.\nZespół policystycznych jajników (ang. Polycystic Ovary Syndrome - PCOS).",
                 "tytul": "DM2; stan przedcukrzycowy; PCOS"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -254,6 +278,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/4300/characteristic",
                 "tekst": "Leczenie cukrzycy typu 2, zwłaszcza u pacjentów otyłych, gdy za pomocą ściśle przestrzeganej diety i ćwiczeń fizycznych nie można uzyskać prawidłowego stężenia glukozy we krwi.\nMetformax 500 można stosować w monoterapii lub w skojarzeniu z innymi doustnymi lekami przeciwcukrzycowymi lub insuliną.\nMetformax 500 stosuje się w nieprawidłowej tolerancji glukozy (stanie przedcukrzycowym) gdy za pomocą ściśle przestrzeganej diety i ćwiczeń fizycznych nie można uzyskać prawidłowego stężenia glukozy we krwi.\nMetformax 500 stosuje się w leczeniu zespołu policystycznych jajników (ang. Polycystic Ovary Syndrome - PCOS).",
                 "tytul": "DM2; stan przedcukrzycowy; PCOS"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -282,6 +310,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19570/characteristic",
                 "tekst": "Leczenie cukrzycy typu 2 u dorosłych, zwłaszcza u pacjentów z nadwagą, gdy za pomocą diety i ćwiczeń fizycznych nie można uzyskać prawidłowego stężenia glukozy we krwi. Metformax SR 500 może być stosowany w monoterapii lub w leczeniu skojarzonym z innymi doustnymi lekami przeciwcukrzycowymi lub z insuliną.\nU dorosłych pacjentów z cukrzycą typu 2 i nadwagą leczonych metforminą, stosowaną jako lek pierwszego rzutu w razie nieskuteczności diety, wykazano zmniejszenie ilości powikłań cukrzycy (patrz punkt 5.1).",
                 "tytul": "DM2"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -310,6 +342,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/9101/characteristic",
                 "tekst": "Leczenie cukrzycy typu 2, zwłaszcza u pacjentów z nadwagą, w celu właściwej kontroli stężenia glukozy we krwi.\n- U dorosłych z cukrzycą typu 2 Siofor 500 można stosować w monoterapii lub w skojarzeniu z innymi lekami przeciwcukrzycowymi, w tym z insuliną.\n- U dzieci w wieku powyżej 10 lat i młodzieży z cukrzycą typu 2 Siofor 500 może być stosowany w monoterapii lub w skojarzeniu z insuliną.\nU dorosłych pacjentów z cukrzycą typu 2 i nadwagą leczonych metforminą jako lekiem pierwszego rzutu w razie nieskuteczności diety wykazano zmniejszenie powikłań cukrzycy (patrz punkt 5.1).\nW zapobieganiu cukrzycy typu 2 u pacjentów ze stanem przedcukrzycowym.\nW czasie leczenia produktem leczniczym Siofor 500 należy przestrzegać diety i podejmować wysiłek fizyczny.",
                 "tytul": "DM2; stan przedcukrzycowy"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -337,6 +373,10 @@
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/39807/characteristic",
                 "tekst": "Leczenie cukrzycy typu 2 u dorosłych, w szczególności u pacjentów z nadwagą, gdy za pomocą ściśle przestrzeganej diety i ćwiczeń fizycznych nie można uzyskać właściwej kontroli stężenia glukozy we krwi. Siofor XR 500 mg można stosować w monoterapii lub w skojarzeniu z innymi doustnymi lekami przeciwcukrzycowymi lub z insuliną."
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -456,6 +496,10 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/trajenta-epar-product-information_pl.pdf",
                 "tekst": "Produkt leczniczy Trajenta jest wskazany do stosowania u dorosłych z cukrzycą typu 2 jako uzupełnienie diety i aktywności fizycznej w celu poprawy kontroli glikemii:\nw monoterapii\n- kiedy nie można stosować metforminy z powodu jej nietolerancji lub jest ona przeciwwskazana z powodu zaburzenia czynności nerek.\nw skojarzeniu\n- w skojarzeniu z innymi produktami leczniczymi stosowanymi w leczeniu cukrzycy, w tym z insuliną, jeżeli nie zapewniają one odpowiedniej kontroli glikemii (dostępne dane dotyczące różnych skojarzeń, patrz punkty 4.4, 4.5 i 5.1).",
                 "tytul": "DM2"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -492,6 +536,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43432/characteristic",
                 "tekst": "Produkt leczniczy Lonamo jest wskazany do stosowania u dorosłych z cukrzycą typu 2 w celu poprawy kontroli glikemii.\nW monoterapii\n- u pacjentów nieodpowiednio kontrolowanych wyłącznie dietą i ćwiczeniami fizycznymi, u których stosowanie metforminy jest niewłaściwe z powodu przeciwwskazań lub nietolerancji.\nW dwuskładnikowej terapii doustnej w skojarzeniu z\n- metforminą w przypadku, gdy dieta i ćwiczenia fizyczne oraz stosowanie jedynie metforminy nie zapewniają odpowiedniej kontroli glikemii;\n- pochodną sulfonylomocznika w przypadku, gdy dieta i ćwiczenia fizyczne oraz stosowanie jedynie maksymalnej tolerowanej dawki pochodnej sulfonylomocznika nie zapewniają odpowiedniej kontroli glikemii oraz w przypadku, gdy stosowanie metforminy jest niewłaściwe z powodu przeciwwskazań lub nietolerancji;\n- agonistą receptora aktywowanego przez proliferatory peroksysomów typu gamma (PPAR[γ]gamma) (tj. tiazolidynedionem), jeśli zastosowanie agonisty receptora PPAR[γ]gamma jest wskazane i kiedy stosowanie diety i ćwiczeń fizycznych w połączeniu z agonistą receptora PPAR[γ]gamma w monoterapii nie zapewnia odpowiedniej kontroli glikemii.\nW trójskładnikowej terapii doustnej w skojarzeniu z\n- pochodną sulfonylomocznika i metforminą, gdy dieta i ćwiczenia fizyczne oraz dwuskładnikowa terapia tymi produktami leczniczymi nie zapewnia odpowiedniej kontroli glikemii;\n- agonistą receptora PPAR[γ]gamma i metforminą, kiedy zastosowanie agonisty receptora PPAR[γ]gamma jest wskazane i kiedy stosowanie diety i ćwiczeń fizycznych oraz dwuskładnikowa terapia tymi produktami leczniczymi nie zapewnia odpowiedniej kontroli glikemii.\nProdukt leczniczy Lonamo jest także wskazany do stosowania jako lek uzupełniający w stosunku do insuliny (z metforminą lub bez), kiedy dieta i ćwiczenia fizyczne w połączeniu ze stałą dawką insuliny nie zapewniają odpowiedniej kontroli glikemii.",
                 "tytul": "DM2"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -519,6 +567,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/41550/characteristic",
                 "tekst": "Produkt leczniczy Maysiglu jest wskazany do stosowania u dorosłych z cukrzycą typu 2 w celu poprawy kontroli glikemii:\nw monoterapii:\n- u pacjentów nieodpowiednio kontrolowanych wyłącznie dietą i ćwiczeniami fizycznymi, u których stosowanie metforminy jest niewłaściwe z powodu przeciwwskazań lub nietolerancji.\nw dwuskładnikowej terapii doustnej w skojarzeniu z:\n- metforminą w przypadku, gdy dieta i ćwiczenia fizyczne oraz stosowanie jedynie metforminy nie wystarczają do odpowiedniej kontroli glikemii;\n- pochodną sulfonylomocznika w przypadku, gdy dieta i ćwiczenia fizyczne oraz stosowanie jedynie maksymalnej tolerowanej dawki pochodnej sulfonylomocznika nie wystarczają do odpowiedniej kontroli glikemii oraz w przypadku, gdy stosowanie metforminy jest niewłaściwe z powodu przeciwwskazań lub nietolerancji;\n- agonistą receptora aktywowanego przez proliferatory peroksysomów typu gamma (PPARγ) (tj.\ntiazolidynedionem), jeśli zastosowanie agonisty receptora PPARγ jest wskazane i kiedy stosowanie diety i ćwiczeń fizycznych w połączeniu z agonistą receptora PPARγ w monoterapii nie zapewnia odpowiedniej kontroli glikemii.\nw trójskładnikowej terapii doustnej w skojarzeniu z:\n- pochodną sulfonylomocznika i metforminą w przypadku, gdy dieta i ćwiczenia fizyczne oraz stosowanie tych produktów leczniczych nie wystarczają do odpowiedniej kontroli glikemii;\n- agonistą receptora PPARγ i metforminą, kiedy zastosowanie agonisty receptora PPARγ jest wskazane i kiedy stosowanie diety i ćwiczeń fizycznych w połączeniu z tymi produktami leczniczymi nie wystarczają do odpowiedniej kontroli glikemii.\nProdukt leczniczy Maysiglu jest także wskazany do stosowania jako lek uzupełniający w stosunku do insuliny (z metforminą lub bez), kiedy dieta i ćwiczenia fizyczne w połączeniu ze stałą dawką insuliny nie zapewniają odpowiedniej kontroli glikemii.",
                 "tytul": "DM2"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -541,6 +593,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/40241/characteristic",
                 "tekst": "Produkt leczniczy Sigletic jest wskazany do stosowania u dorosłych z cukrzycą typu 2 w celu poprawy kontroli glikemii:\nw monoterapii:\n- u pacjentów nieodpowiednio kontrolowanych wyłącznie dietą i ćwiczeniami fizycznymi, u których stosowanie metforminy jest niewłaściwe z powodu przeciwwskazań lub nietolerancji.\nw dwuskładnikowej terapii doustnej w skojarzeniu z:\n- metforminą w przypadku, gdy dieta i ćwiczenia fizyczne oraz stosowanie jedynie metforminy nie wystarczają do odpowiedniej kontroli glikemii;\n- pochodną sulfonylomocznika w przypadku, gdy dieta i ćwiczenia fizyczne oraz stosowanie jedynie maksymalnej tolerowanej dawki pochodnej sulfonylomocznika nie wystarczają do odpowiedniej kontroli glikemii oraz w przypadku, gdy stosowanie metforminy jest niewłaściwe z powodu przeciwwskazań lub nietolerancji;\n- agonistą receptora aktywowanego przez proliferatory peroksysomów typu gamma (PPARγ) (tj.\ntiazolidynedionem), jeśli zastosowanie agonisty receptora PPARγ jest wskazane i kiedy stosowanie diety i ćwiczeń fizycznych w połączeniu z agonistą receptora PPARγ w monoterapii nie zapewnia odpowiedniej kontroli glikemii.\nw trójskładnikowej terapii doustnej w skojarzeniu z:\n- pochodną sulfonylomocznika i metforminą w przypadku, gdy dieta i ćwiczenia fizyczne oraz stosowanie tych produktów leczniczych nie wystarczają do odpowiedniej kontroli glikemii;\n- agonistą receptora PPARγ i metforminą, kiedy zastosowanie agonisty receptora PPARγ jest wskazane i kiedy stosowanie diety i ćwiczeń fizycznych w połączeniu z tymi produktami leczniczymi nie wystarczają do odpowiedniej kontroli glikemii.\nProdukt leczniczy Sigletic jest także wskazany do stosowania jako lek uzupełniający w stosunku do insuliny (z metforminą lub bez), kiedy dieta i ćwiczenia fizyczne w połączeniu ze stałą dawką insuliny nie zapewniają odpowiedniej kontroli glikemii.",
                 "tytul": "DM2"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -567,6 +623,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/41262/characteristic",
                 "tekst": "Produkt leczniczy Sitagliptin Adamed jest wskazany do stosowania u dorosłych z cukrzycą typu 2 w celu poprawy kontroli glikemii:\nw monoterapii\n- u pacjentów nieodpowiednio kontrolowanych wyłącznie dietą i ćwiczeniami fizycznymi, u których stosowanie metforminy jest niewłaściwe z powodu przeciwwskazań lub nietolerancji.\nw dwuskładnikowej terapii doustnej w skojarzeniu z\n- metforminą w przypadku, gdy dieta i ćwiczenia fizyczne oraz stosowanie jedynie metforminy nie wystarczają do odpowiedniej kontroli glikemii;\n- pochodną sulfonylomocznika w przypadku, gdy dieta i ćwiczenia fizyczne oraz stosowanie jedynie maksymalnej tolerowanej dawki pochodnej sulfonylomocznika nie wystarczają do odpowiedniej kontroli glikemii oraz w przypadku, gdy stosowanie metforminy jest niewłaściwe z powodu przeciwwskazań lub nietolerancji;\n- agonistą receptora aktywowanego przez proliferatory peroksysomów typu gamma (PPAR- ) (tj. tiazolidynedionem), jeśli zastosowanie agonisty receptora PPAR- jest wskazane i kiedy stosowanie diety i ćwiczeń fizycznych w połączeniu z agonistą receptora PPAR- w monoterapii nie zapewnia odpowiedniej kontroli glikemii.\nw trójskładnikowej terapii doustnej w skojarzeniu z\n- pochodną sulfonylomocznika i metforminą w przypadku, gdy dieta i ćwiczenia fizyczne oraz stosowanie tych produktów leczniczych nie wystarczają do odpowiedniej kontroli glikemii;\n- agonistą receptora PPAR- i metforminą, kiedy zastosowanie agonisty receptora PPAR- jest wskazane i kiedy stosowanie diety i ćwiczeń fizycznych w połączeniu z tymi produktami leczniczymi nie wystarczają do odpowiedniej kontroli glikemii.\nProdukt leczniczy Sitagliptin Adamed jest także wskazany do stosowania jako lek uzupełniający w stosunku do insuliny (z metforminą lub bez), kiedy dieta i ćwiczenia fizyczne w połączeniu ze stałą dawką insuliny nie zapewniają odpowiedniej kontroli glikemii.",
                 "tytul": "DM2"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -589,6 +649,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43833/characteristic",
                 "tekst": "Produkt leczniczy Symgliptin jest wskazany do stosowania u dorosłych z cukrzycą typu 2 w celu poprawy kontroli glikemii:\nw monoterapii:\n- u pacjentów nieodpowiednio kontrolowanych wyłącznie dietą i ćwiczeniami fizycznymi, u których stosowanie metforminy jest niewłaściwe z powodu przeciwwskazań lub nietolerancji;\n- metforminą w przypadku, gdy dieta i ćwiczenia fizyczne oraz stosowanie jedynie metforminy nie wystarczają do odpowiedniej kontroli glikemii;\n- pochodną sulfonylomocznika w przypadku, gdy dieta i ćwiczenia fizyczne oraz stosowanie jedynie maksymalnej tolerowanej dawki pochodnej sulfonylomocznika nie wystarczają do odpowiedniej kontroli glikemii oraz w przypadku, gdy stosowanie metforminy jest niewłaściwe z powodu przeciwwskazań lub nietolerancji;\n- agonistą receptora aktywowanego przez proliferatory peroksysomów typu gamma (PPAR- ) (tj.\ntiazolidynedionem), jeśli zastosowanie agonisty receptora PPAR- jest wskazane i kiedy stosowanie diety i ćwiczeń fizycznych w połączeniu z agonistą receptora PPAR- w monoterapii nie zapewnia odpowiedniej kontroli glikemii;\nw trójskładnikowej terapii doustnej w skojarzeniu z:\n- pochodną sulfonylomocznika i metforminą w przypadku, gdy dieta i ćwiczenia fizyczne oraz stosowanie tych produktów leczniczych nie wystarczają do odpowiedniej kontroli glikemii;\n- agonistą receptora PPAR- i metforminą, kiedy zastosowanie agonisty receptora PPAR- jest wskazane i kiedy stosowanie diety i ćwiczeń fizycznych w połączeniu z tymi produktami leczniczymi nie wystarczają do odpowiedniej kontroli glikemii.\nProdukt leczniczy Symgliptin jest także wskazany do stosowania jako lek uzupełniający w stosunku do insuliny (z metforminą lub bez), kiedy dieta i ćwiczenia fizyczne w połączeniu ze stałą dawką insuliny nie zapewniają odpowiedniej kontroli glikemii.",
                 "tytul": "DM2"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -625,6 +689,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42520/characteristic",
                 "tekst": "Wildagliptyna jest wskazana w leczeniu cukrzycy typu 2 u osób dorosłych:\nw monoterapii:\n- u pacjentów niedostatecznie kontrolowanych za pomocą diety i aktywności fizycznej oraz u których stosowanie metforminy jest niewłaściwe ze względu na przeciwwskazania lub nietolerancję.\nw dwulekowej terapii doustnej, w skojarzeniu z:\n- metforminą u pacjentów, u których glikemia jest niewystarczająco kontrolowana, pomimo podawania maksymalnej tolerowanej dawki metforminy w monoterapii,\n- sulfonylomocznikiem, u pacjentów, u których glikemia jest niewystarczająco kontrolowana, pomimo podawania maksymalnej tolerowanej dawki sulfonylomocznika w monoterapii, oraz u których nie można stosować metforminy z powodu przeciwwskazań lub nietolerancji,\n- tiazolidynodionem u pacjentów, u których glikemia jest niewystarczająco kontrolowana oraz u których można stosować tiazolidynodion.\nw trzylekowej terapii doustnej, w skojarzeniu z:\n- sylfonylomocznikiem i metforminą w przypadku, gdy dieta i ćwiczenia fizyczne oraz stosowanie dwulekowej terapii tymi produktami leczniczymi nie zapewniają odpowiedniej kontroli glikemii.\nWildagliptyna jest również wskazana do stosowania w skojarzeniu z insuliną (z metforminą lub bez niej) w przypadku, gdy dieta i ćwiczenia fizyczne oraz insulina w ustalonej dawce nie zapewniają odpowiedniej kontroli glikemii.",
                 "tytul": "DM2"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -647,6 +715,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/37836/characteristic",
                 "tekst": "Wildagliptyna jest wskazana do stosowania jako uzupełnienie diety i ćwiczeń fizycznych w celu poprawy kontroli glikemii u osób dorosłych z cukrzycą typu 2:\n- w monoterapii u pacjentów, u których metformina jest nieodpowiednia z powodu występowania przeciwwskazań lub nietolerancji.\n- w skojarzeniu z innymi produktami leczniczymi stosowanymi w leczeniu cukrzycy, w tym z insuliną, gdy produkty te nie zapewniają wystarczającej kontroli glikemii (dostępne dane o różnych terapiach skojarzonych, patrz punkty 4.4, 4.5 i 5.1).",
                 "tytul": "DM2"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -669,6 +741,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/39265/characteristic",
                 "tekst": "Wildagliptyna jest wskazana do stosowania jako uzupełnienie diety i ćwiczeń fizycznych w celu poprawy kontroli glikemii u osób dorosłych z cukrzycą typu 2:\n- w monoterapii u pacjentów, u których metformina jest nieodpowiednia z powodu występowania przeciwwskazań lub nietolerancji.\n- w skojarzeniu z innymi produktami leczniczymi stosowanymi w leczeniu cukrzycy, w tym z insuliną, gdy produkty te nie zapewniają wystarczającej kontroli glikemii (dostępne dane o różnych terapiach skojarzonych, patrz punkty 4.4, 4.5 i 5.1)",
                 "tytul": "DM2"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -724,6 +800,10 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/trulicity-epar-product-information_pl.pdf",
                 "tekst": "**Cukrzyca typu 2**\nProdukt leczniczy Trulicity jest wskazany w leczeniu pacjentów w wieku 10 lat i powyżej z niedostatecznie kontrolowaną cukrzycą typu 2 jako uzupełnienie diety i ćwiczeń\n- w monoterapii, gdy stosowanie metforminy uważa się za niewłaściwe z powodu nietolerancji lub przeciwwskazań,\n- w skojarzeniu z innymi produktami leczniczymi stosowanymi w leczeniu cukrzycy.",
                 "tytul": "DM2"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -765,6 +845,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47725/characteristic",
                 "tekst": "**Dorośli**\nProdukt leczniczy Plyzari jest wskazany do stosowania wraz z dietą o obniżonej wartości kalorycznej i zwiększonym wysiłkiem fizycznym w celu kontroli masy ciała u dorosłych pacjentów, u których początkowa wartość wskaźnika masy ciała (ang. Body Mass Index, BMI) wynosi:\n- ≥30 kg/m² (otyłość), lub\n- ≥27 kg/m² do <30 kg/m² (nadwaga) z przynajmniej jedną chorobą współistniejącą związaną z nieprawidłową masą ciała, taką jak zaburzenia gospodarki węglowodanowej (stan przedcukrzycowy lub cukrzyca typu 2), nadciśnienie tętnicze, dyslipidemia lub obturacyjny bezdech senny.\nNależy przerwać leczenie, jeżeli po 12 tygodniach stosowania produktu leczniczego Plyzari w dawce 3,0 mg na dobę u pacjenta nie stwierdzono zmniejszenia początkowej masy ciała o co najmniej 5%.\nMłodzież (≥ 12 lat) Produkt leczniczy Plyzari może być stosowany jako uzupełnienie zdrowego sposobu odżywiania i zwiększonego wysiłku fizycznego w celu kontroli masy ciała u młodzieży w wieku 12 lat i powyżej z:\n- otyłością (wskaźnik masy ciała (ang. Body Mass Index, BMI) odpowiadający ≥30 kg/m2 u osób dorosłych z uwzględnieniem punktów odcięcia określonych w standardzie międzynarodowym)* oraz\n- masą ciała powyżej 60 kg.\nNależy przerwać i poddać ocenie efekty leczenia, jeżeli nie stwierdzono zmniejszenia wartości wskaźnika BMI lub BMI z jednym odchyleniem standardowym o co najmniej 4% po 12 tygodniach stosowania produktu leczniczego Plyzari w dawce 3,0 mg na dobę lub w maksymalnej dawce tolerowanej przez pacjenta.\n*Punkty odcięcia BMI określone przez międzynarodowy standard IOTF (ang. International Obesity Task Force) dla otyłości według płci w przedziale wiekowym 12–18 lat (patrz tabela 1), zgodnie z projektem badania 4180, patrz punkt 5.1:\nTabela 1. Punkty odcięcia BMI określone przez międzynarodowy standard IOTF dla otyłości według płci w przedziale wiekowym 12–18 lat Wiek (lata) Wskaźnik BMI odpowiadający 30 kg/m2 u osób dorosłych z uwzględnieniem punktów odcięcia określonych w standardzie międzynarodowym.\nPłeć męska Płeć żeńska 12 26,02 26,67 12,5 26,43 27,24 13 26,84 27,76 13,5 27,25 28,20 14 27,63 28,57 14,5 27,98 28,87 15 28,30 29,11 15,5 28,60 29,29 16 28,88 29,43 16,5 29,14 29,56 17 29,41 29,69 17,5 29,70 29,84 18 30,00 30,00 Dzieci (6 do < 12 lat) Produkt leczniczy Plyzari jest wskazany jako uzupełnienie zdrowego sposobu odżywiania i zwiększonego wysiłku fizycznego w celu kontroli masy ciała u dzieci w wieku od 6 do < 12 lat z:\n- otyłością (BMI ≥ 95 percentyla)* i\n- masą ciała ≥ 45 kg.\nLeczenie produktem Plyzari należy przerwać i poddać ocenie, jeżeli u pacjentów nie stwierdzono zmniejszenia wartości wskaźnika BMI lub Z-score BMI o co najmniej 4% po 12 tygodniach stosowania produktu w dawce 3,0 mg na dobę lub w maksymalnej dawce tolerowanej przez pacjenta.\n*Punkty odcięcia BMI określone przez CDC (ang. Centers for Disease Control and Prevention) dla otyłości (≥ 95 percentyla) według płci w przedziale wiekowym 6 do < 12 lat (patrz tabela 2) zgodnie z projektem badania 4392, patrz punkt 5.1.\nTabela 2. Punkty odcięcia BMI (Masa ciała w kg/Wzrost w m2) dla otyłości (≥ 95 percentyla) według płci u dzieci w wieku od 6 do < 12 lat Wiek (lata) Otyłość BMI ≥ 95 percentyla Płeć męska Płeć żeńska 6 18,41 18,84 6,5 18,76 19,23 7 19,15 19,68 7,5 19,59 20,17 8 20,07 20,70 8,5 20,57 21,25 9 21,09 21,82 9,5 21,62 22,40 10 22,15 22,98 10,5 22,69 23,57 11 23,21 24,14 11,5 23,73 24,71",
                 "tytul": "kontrola masy ciała"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -780,6 +864,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/51839/characteristic",
                 "tekst": "**Dorośli**\nProdukt leczniczy Polidia jest wskazany do stosowania wraz z dietą o obniżonej wartości kalorycznej i zwiększonym wysiłkiem fizycznym w celu kontroli masy ciała u dorosłych pacjentów, u których początkowa wartość wskaźnika masy ciała (ang. BMI, Body Mass Index) wynosi:\n- ≥30 kg/m² (otyłość), lub\n- ≥27 kg/m² do <30 kg/m² (nadwaga) z przynajmniej jedną chorobą współistniejącą związaną z nieprawidłową masą ciała, taką jak zaburzenia gospodarki węglowodanowej (stan przedcukrzycowy lub cukrzyca typu 2), nadciśnienie tętnicze, dyslipidemia lub obturacyjny bezdech senny.\nNależy przerwać leczenie, jeżeli po 12 tygodniach stosowania produktu leczniczego Polidia w dawce 3,0 mg na dobę u pacjenta nie stwierdzono zmniejszenia początkowej masy ciała o co najmniej 5%.\nMłodzież (w wieku ≥12 lat) Produkt leczniczy Polidia może być stosowany jako uzupełnienie zdrowego sposobu odżywiania i zwiększonego wysiłku fizycznego w celu kontroli masy ciała u młodzieży w wieku 12 lat i powyżej z:\n- otyłością (wskaźnik masy ciała (ang. BMI, Body Mass Index) odpowiadający ≥30 kg/m2 u dorosłych z uwzględnieniem punktów odcięcia określonych w standardzie międzynarodowym)* i\n- masą ciała powyżej 60 kg.\nNależy przerwać i poddać ocenie efekty leczenia, jeżeli nie stwierdzono zmniejszenia wartości wskaźnika BMI lub BMI z jednym odchyleniem standardowym o co najmniej 4% po 12 tygodniach stosowania produktu leczniczego Polidia w dawce 3,0 mg na dobę lub w maksymalnej dawce tolerowanej przez pacjenta.\n*Punkty odcięcia BMI określone przez międzynarodowy standard IOTF (ang. International Obesity Task Force) dla otyłości według płci w przedziale wiekowym 12-18 lat (patrz tabela 1), zgodnie z metodyką Badania 4180, patrz punkt 5.1.\nTabela 1. Punkty odcięcia BMI określone przez międzynarodowy standard IOTF dla otyłości według płci w przedziale wiekowym 12-18 lat Wiek (lata) BMI odpowiadający 30 kg/m2 u dorosłych z uwzględnieniem punktów odcięcia określonych w standardzie międzynarodowym Płeć męska Płeć żeńska 12 26,02 26,67 12,5 26,43 27,24 13 26,84 27,76 13,5 27,25 28,20 14 27,63 28,57 14,5 27,98 28,87 15 28,30 29,11 15,5 28,60 29,29 16 28,88 29,43 16,5 29,14 29,56 17 29,41 29,69 17,5 29,70 29,84 18 30,00 30,00 Dzieci (w wieku od 6 do <12 lat) Produkt leczniczy Polidia jest wskazany jako uzupełnienie zdrowego sposobu odżywiania i zwiększonego wysiłku fizycznego w celu kontroli masy ciała u dzieci w wieku od 6 do <12 lat z:\n- otyłością (BMI ≥95 percentyla)* i\n- masą ciała ≥45 kg.\nLeczenie produktem leczniczym Polidia należy przerwać i poddać ocenie, jeżeli u pacjentów nie stwierdzono zmniejszenia wartości wskaźnika BMI lub BMI z jednym odchyleniem standardowym o co najmniej 4% po 12 tygodniach stosowania produktu leczniczego w dawce 3,0 mg na dobę lub w maksymalnej dawce tolerowanej przez pacjenta.\n* Punkty odcięcia BMI określone przez CDC (ang. Centers for Disease Control and Prevention) dla otyłości (≥95 percentyla) według płci w przedziale wiekowym od 6 do <12 lat (patrz tabela 2) zgodnie z metodyką Badania 4392, patrz punkt 5.1.\nTabela 2. Punkty odcięcia BMI (Masa ciała w kg/Wzrost w m2) dla otyłości (≥ 95 percentyla) według płci u dzieci w wieku od 6 do <12 lat Wiek (lata) Otyłość BMI ≥95 percentyla Płeć męska Płeć żeńska 6 18,41 18,84 6,5 18,76 19,23 7 19,15 19,68 7,5 19,59 20,17 8 20,07 20,70 8,5 20,57 21,25 9 21,09 21,82 9,5 21,62 22,40 10 22,15 22,98 10,5 22,69 23,57 11 23,21 24,14 11,5 23,73 24,71",
                 "tytul": "kontrola masy ciała"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -795,6 +883,10 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/saxenda-epar-product-information_pl.pdf",
                 "tekst": "**Dorośli**\nProdukt leczniczy Saxenda jest wskazany do stosowania wraz z dietą o obniżonej wartości kalorycznej i zwiększonym wysiłkiem fizycznym w celu kontroli masy ciała u dorosłych pacjentów, u których początkowa wartość wskaźnika masy ciała (ang. BMI, Body Mass Index) wynosi:\n- ≥ 30 kg/m² (otyłość), lub\n- ≥ 27 kg/m² do < 30 kg/m² (nadwaga) z przynajmniej jedną chorobą współistniejącą związaną z nieprawidłową masą ciała, taką jak zaburzenia gospodarki węglowodanowej (stan przedcukrzycowy lub cukrzyca typu 2), nadciśnienie tętnicze, dyslipidemia lub obturacyjny bezdech senny.\nNależy przerwać leczenie, jeżeli po 12 tygodniach stosowania produktu Saxenda w dawce 3,0 mg na dobę u pacjenta nie stwierdzono zmniejszenia początkowej masy ciała o co najmniej 5%.\nMłodzież (≥ 12 lat) Produkt leczniczy Saxenda może być stosowany jako uzupełnienie zdrowego sposobu odżywiania i zwiększonego wysiłku fizycznego w celu kontroli masy ciała u młodzieży w wieku 12 lat i powyżej z:\n- otyłością (wskaźnik masy ciała (ang. BMI, Body Mass Index) odpowiadający ≥ 30 kg/m2 u dorosłych z uwzględnieniem punktów odcięcia określonych w standardzie międzynarodowym)*,\n- masą ciała powyżej 60 kg.\nNależy przerwać i poddać ocenie efekty leczenia, jeżeli nie stwierdzono zmniejszenia wartości wskaźnika BMI lub BMI z jednym odchyleniem standardowym o co najmniej 4% po 12 tygodniach stosowania produktu Saxenda w dawce 3,0 mg na dobę lub w maksymalnej dawce tolerowanej przez pacjenta.\n*Punkty odcięcia BMI określone przez międzynarodowy standard IOTF (ang. International Obesity Task Force) dla otyłości według płci w przedziale wiekowym 12-18 lat (patrz tabela 1), zgodnie z projektem badania 4180, patrz punkt 5.1:\nTabela 1 Punkty odcięcia BMI określone przez międzynarodowy standard IOTF dla otyłości według płci w przedziale wiekowym 12–18 lat Wiek (lata) BMI odpowiadający 30 kg/m2 u dorosłych z uwzględnieniem punktów odcięcia określonych w standardzie międzynarodowym.\nPłeć męska Płeć żeńska 12 26,02 26,67 12,5 26,43 27,24 13 26,84 27,76 13,5 27,25 28,20 14 27,63 28,57 14,5 27,98 28,87 15 28,30 29,11 15,5 28,60 29,29 16 28,88 29,43 16,5 29,14 29,56 17 29,41 29,69 17,5 29,70 29,84 18 30,00 30,00 Dzieci (6 do < 12 lat) Produkt leczniczy Saxenda jest wskazany jako uzupełnienie zdrowego sposobu odżywiania i zwiększonego wysiłku fizycznego w celu kontroli masy ciała u dzieci w wieku od 6 do < 12 lat z:\n- otyłością (BMI ≥ 95 percentyla)* i\n- masą ciała ≥ 45 kg.\nLeczenie produktem Saxenda należy przerwać i poddać ocenie, jeżeli u pacjentów nie stwierdzono zmniejszenia wartości wskaźnika BMI lub Z-score BMI o co najmniej 4% po 12 tygodniach stosowania produktu w dawce 3,0 mg na dobę lub w maksymalnej dawce tolerowanej przez pacjenta.\n*Punkty odcięcia BMI określone przez CDC (ang. Centers for Disease Control and Prevention) dla otyłości (≥ 95 percentyla) według płci w przedziale wiekowym 6 do < 12 lat (patrz tabela 2) zgodnie z projektem badania 4392, patrz punkt 5.1.\nTabela 2 Punkty odcięcia BMI (Masa ciała w kg/Wzrost w m2) dla otyłości (≥ 95 percentyla) według płci u dzieci w wieku od 6 do < 12 lat Wiek (lata) Otyłość BMI ≥ 95 percentyla Płeć męska Płeć żeńska 6 18,41 18,84 6,5 18,76 19,23 7 19,15 19,68 7,5 19,59 20,17 8 20,07 20,70 8,5 20,57 21,25 9 21,09 21,82 Wiek (lata) Otyłość BMI ≥ 95 percentyla Płeć męska Płeć żeńska 9,5 21,62 22,40 10 22,15 22,98 10,5 22,69 23,57 11 23,21 24,14 11,5 23,73 24,71",
                 "tytul": "kontrola masy ciała"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -810,6 +902,10 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/victoza-epar-product-information_pl.pdf",
                 "tekst": "Produkt leczniczy Victoza jest wskazany do stosowania u dorosłych, młodzieży i dzieci w wieku 10 lat i powyżej z niedostatecznie kontrolowaną cukrzycą typu 2 jako uzupełnienie odpowiedniej diety i wysiłku fizycznego\n- w monoterapii, u pacjentów, u których stosowanie metforminy jest niewskazane ze względu na nietolerancję lub istniejące przeciwwskazania,\n- jako leczenie dodane do terapii cukrzycy innymi produktami leczniczymi.",
                 "tytul": "DM2"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -844,6 +940,10 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/ozempic-epar-product-information_pl.pdf",
                 "tekst": "Produkt leczniczy Ozempic jest wskazany do stosowania u dorosłych z niedostatecznie kontrolowaną cukrzycą typu 2 łącznie z odpowiednią dietą i wysiłkiem fizycznym:\n- w monoterapii, u pacjentów, u których stosowanie metforminy jest niewskazane ze względu na nietolerancję lub istniejące przeciwwskazania,\n- w skojarzeniu z innymi produktami leczniczymi stosowanymi w leczeniu cukrzycy.",
                 "tytul": "DM2"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -867,6 +967,10 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/wegovy-epar-product-information_pl.pdf",
                 "tekst": "**Dorośli**\nProdukt leczniczy Wegovy jest wskazany do stosowania wraz z dietą o obniżonej wartości kalorycznej i zwiększonym wysiłkiem fizycznym w celu kontroli masy ciała, w tym w celu zmniejszenia i utrzymania masy ciała u dorosłych pacjentów, u których początkowa wartość wskaźnika masy ciała (ang. BMI, Body Mass Index) wynosi:\n- ≥ 30 kg/m2 (otyłość) lub\n- ≥ 27 kg/m2 do < 30 kg/m2 (nadwaga) z co najmniej jednym współistniejącym schorzeniem związanym z nieprawidłową masą ciała, np. zaburzenia gospodarki węglowodanowej (stan przedcukrzycowy lub cukrzyca typu 2), nadciśnienie tętnicze, dyslipidemia, obturacyjny bezdech senny lub choroba sercowo-naczyniowa.\nMłodzież (w wieku 12 lat i powyżej) Produkt leczniczy Wegovy jest wskazany do stosowania wraz z dietą o obniżonej wartości kalorycznej i zwiększonym wysiłkiem fizycznym w celu kontroli masy ciała u młodzieży w wieku 12 lat i powyżej z:\n- otyłością* oraz\n- masą ciała powyżej 60 kg.\nLeczenie produktem Wegovy należy przerwać i poddać ocenie, jeżeli u nastoletnich pacjentów nie stwierdzono zmniejszenia wartości wskaźnika BMI o co najmniej 5% po 12 tygodniach stosowania produktu w dawce 2,4 mg lub w maksymalnej dawce tolerowanej przez pacjenta.\n*Otyłość (BMI ≥ 95 percentyla) zgodnie z siatką centylową BMI dla danej płci i wieku (CDC.gov) (patrz Tabela 1).\nTabela 1 Punkty odcięcia BMI dla otyłości (≥ 95 percentyla) według płci i wieku dla dzieci i młodzieży w wieku 12 lat i powyżej (kryteria CDC) Wiek (lata) BMI (kg/m2) – percentyl 95 Płeć męska Płeć żeńska 12 24,2 25,2 12,5 24,7 25,7 13 25,1 26,3 13,5 25,6 26,8 14 26,0 27,2 14,5 26,4 27,7 Wiek (lata) BMI (kg/m2) – percentyl 95 Płeć męska Płeć żeńska 15 26,8 28,1 15,5 27,2 28,5 16 27,5 28,9 16,5 27,9 29,3 17 28,2 29,6 17,5 28,6 30,0",
                 "tytul": "kontrola masy ciała"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -894,6 +998,10 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/rybelsus-epar-product-information_pl.pdf",
                 "tekst": "Produkt leczniczy Rybelsus jest wskazany do stosowania u dorosłych z niedostatecznie kontrolowaną cukrzycą typu 2 w celu poprawy kontroli glikemii, łącznie z odpowiednią dietą i wysiłkiem fizycznym:\n- w monoterapii, u pacjentów, u których stosowanie metforminy jest niewskazane;\n- w skojarzeniu z innymi produktami leczniczymi stosowanymi w leczeniu cukrzycy.",
                 "tytul": "DM2"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -915,6 +1023,10 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/wegovy-epar-product-information_pl.pdf",
                 "tekst": "**Dorośli**\nProdukt leczniczy Wegovy jest wskazany do stosowania wraz z dietą o obniżonej wartości kalorycznej i zwiększonym wysiłkiem fizycznym w celu kontroli masy ciała, w tym w celu zmniejszenia i utrzymania masy ciała u dorosłych pacjentów, u których początkowa wartość wskaźnika masy ciała (ang. BMI, Body Mass Index) wynosi:\n- ≥ 30 kg/m2 (otyłość) lub\n- ≥ 27 kg/m2 do < 30 kg/m2 (nadwaga) z co najmniej jednym współistniejącym schorzeniem związanym z nieprawidłową masą ciała, np. zaburzenia gospodarki węglowodanowej (stan przedcukrzycowy lub cukrzyca typu 2), nadciśnienie tętnicze, dyslipidemia, obturacyjny bezdech senny lub choroba sercowo-naczyniowa.\nMłodzież (w wieku 12 lat i powyżej) Produkt leczniczy Wegovy jest wskazany do stosowania wraz z dietą o obniżonej wartości kalorycznej i zwiększonym wysiłkiem fizycznym w celu kontroli masy ciała u młodzieży w wieku 12 lat i powyżej z:\n- otyłością* oraz\n- masą ciała powyżej 60 kg.\nLeczenie produktem Wegovy należy przerwać i poddać ocenie, jeżeli u nastoletnich pacjentów nie stwierdzono zmniejszenia wartości wskaźnika BMI o co najmniej 5% po 12 tygodniach stosowania produktu w dawce 2,4 mg lub w maksymalnej dawce tolerowanej przez pacjenta.\n*Otyłość (BMI ≥ 95 percentyla) zgodnie z siatką centylową BMI dla danej płci i wieku (CDC.gov) (patrz Tabela 1).\nTabela 1 Punkty odcięcia BMI dla otyłości (≥ 95 percentyla) według płci i wieku dla dzieci i młodzieży w wieku 12 lat i powyżej (kryteria CDC) Wiek (lata) BMI (kg/m2) – percentyl 95 Płeć męska Płeć żeńska 12 24,2 25,2 12,5 24,7 25,7 13 25,1 26,3 13,5 25,6 26,8 14 26,0 27,2 14,5 26,4 27,7 Wiek (lata) BMI (kg/m2) – percentyl 95 Płeć męska Płeć żeńska 15 26,8 28,1 15,5 27,2 28,5 16 27,5 28,9 16,5 27,9 29,3 17 28,2 29,6 17,5 28,6 30,0",
                 "tytul": "kontrola masy ciała"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -956,6 +1068,10 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/mounjaro-epar-product-information_pl.pdf",
                 "tekst": "**Cukrzyca typu 2**\nProdukt leczniczy Mounjaro jest wskazany w leczeniu osób dorosłych, młodzieży i dzieci w wieku 10 lat i starszych z niedostatecznie kontrolowaną cukrzycą typu 2 jako uzupełnienie diety i ćwiczeń fizycznych\n- w monoterapii, gdy stosowanie metforminy uważa się za niewłaściwe z powodu nietolerancji lub przeciwwskazań,\n- w skojarzeniu z innymi produktami leczniczymi stosowanymi w leczeniu cukrzycy.\n**Kontrola masy ciała**\nProdukt leczniczy Mounjaro jest wskazany w uzupełnieniu diety o obniżonej wartości kalorycznej i zwiększonej aktywności fizycznej w celu kontroli masy ciała, w tym utraty i utrzymania masy ciała, u osób dorosłych z początkowym wskaźnikiem masy ciała (BMI) wynoszącym\n- ≥30 kg/m2 (otyłość) lub\n- od ≥27 kg/m2 do <30 kg/m2 (nadwaga) z współistniejącą co najmniej jedną chorobą związaną z nieprawidłową masą ciała (np. nadciśnienie tętnicze, dyslipidemia, obturacyjny bezdech senny, choroba układu sercowo-naczyniowego, stan przedcukrzycowy lub cukrzyca typu 2).",
                 "tytul": "DM2; kontrola masy ciała"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -1037,6 +1153,10 @@
               "cena": 70,
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/46502/characteristic"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1057,6 +1177,10 @@
               "cena": 65,
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/50071/characteristic"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1077,6 +1201,10 @@
               "cena": 68,
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/49364/characteristic"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1097,6 +1225,10 @@
               "cena": 73,
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45838/characteristic"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1122,6 +1254,10 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/forxiga-epar-product-information_pl.pdf",
                 "tytul": "DM2 od 10 r.ż.; przewlekła niewydolność serca; przewlekła choroba nerek",
                 "tekst": "**Cukrzyca typu 2**\nProdukt Forxiga jest wskazany do stosowania u dorosłych pacjentów i dzieci w wieku 10 lat i starszych w leczeniu niewystarczająco kontrolowanej cukrzycy typu 2, jako leczenie wspomagające dietę i ćwiczenia fizyczne:\n- w monoterapii, gdy stosowanie metforminy nie jest właściwe ze względu na brak tolerancji.\n- w skojarzeniu z innymi produktami leczniczymi przyjmowanymi w leczeniu cukrzycy typu 2.\n**Niewydolność serca**\nProdukt Forxiga jest wskazany do stosowania u osób dorosłych w leczeniu objawowej przewlekłej niewydolności serca.\n**Przewlekła choroba nerek**\nProdukt Forxiga jest wskazany do stosowania u osób dorosłych w leczeniu przewlekłej choroby nerek."
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             }
           ],
@@ -1159,6 +1295,10 @@
               "cena": 145,
               "chpl": {
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/jardiance-epar-product-information_pl.pdf"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             }
           ],
@@ -1195,6 +1335,10 @@
               "cena": 160,
               "chpl": {
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/invokana-epar-product-information_pl.pdf"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ],
@@ -1250,6 +1394,10 @@
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8947/characteristic",
                 "tekst": "Cukrzyca insulinoniezależna (typ 2) u dorosłych, kiedy leczenie dietetyczne i wysiłek fizyczny oraz zmniejszenie masy ciała nie wystarczają do utrzymania prawidłowego stężenia glukozy we krwi."
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1276,6 +1424,10 @@
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19419/characteristic",
                 "tekst": "Nieinsulinozależna cukrzyca (typu 2) u dorosłych, w przypadkach, gdy właściwego stężenia glukozy we krwi nie można uzyskać za pomocą diety, aktywności fizycznej i zmniejszenia masy ciała."
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1298,6 +1450,10 @@
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/34839/characteristic",
                 "tekst": "Cukrzyca insulinoniezależna (typ 2) u osób dorosłych, kiedy przestrzeganie diety, ćwiczenia fizyczne oraz zmniejszenie masy ciała nie wystarczają do utrzymania prawidłowego stężenia glukozy we krwi."
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -1336,6 +1492,10 @@
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/7832/characteristic",
                 "tekst": "Amaryl stosuje się w leczeniu cukrzycy typu 2, gdy same ograniczenia dietetyczne, ćwiczenia fizyczne i redukcja masy ciała nie są wystarczająco skuteczne.\nAmaryl może być również stosowany w leczeniu skojarzonym z metforminą lub insuliną."
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1363,6 +1523,10 @@
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12922/characteristic",
                 "tekst": "Glibetic stosuje się w leczeniu cukrzycy typu 2, gdy dieta, ćwiczenia fizyczne oraz zmniejszenie masy ciała nie są wystarczająco skuteczne."
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1391,6 +1555,10 @@
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/14512/characteristic",
                 "tekst": "Leczenie cukrzycy typu 2, gdy samo zastosowanie diety, ćwiczeń fizycznych i zmniejszenie masy ciała jest niewystarczające.\n2 NL/H/xxxx/WS/1148"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1419,6 +1587,10 @@
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/15937/characteristic",
                 "tekst": "Symglic stosuje się w leczeniu cukrzycy typu 2, gdy same ograniczenia dietetyczne, ćwiczenia fizyczne oraz zmniejszenie masy ciała nie są wystarczająco skuteczne."
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -1457,6 +1629,10 @@
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/25269/characteristic",
                 "tekst": "Cukrzyca typu 2 (insulinoniezależna), zwłaszcza u osób otyłych, u których stosowanie samej diety i wysiłku fizycznego okazało się nieskuteczne."
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -1522,6 +1698,10 @@
               "chpl": {
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/abasaglar-epar-product-information_pl.pdf",
                 "tekst": "Leczenie cukrzycy u dorosłych, młodzieży i dzieci w wieku od 2 lat i starszych."
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1543,6 +1723,10 @@
               "chpl": {
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/lantus-epar-product-information_pl.pdf",
                 "tekst": "Leczenie cukrzycy u dorosłych, młodzieży i dzieci w wieku od 2 lat i starszych."
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1564,6 +1748,10 @@
               "chpl": {
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/lantus-epar-product-information_pl.pdf",
                 "tekst": "Leczenie cukrzycy u dorosłych, młodzieży i dzieci w wieku od 2 lat i starszych."
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1585,6 +1773,10 @@
               "chpl": {
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/toujeo-epar-product-information_pl.pdf",
                 "tekst": "Leczenie cukrzycy u dorosłych, młodzieży i dzieci w wieku powyżej 6 lat."
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -1616,6 +1808,10 @@
               "chpl": {
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/levemir-epar-product-information_pl.pdf",
                 "tekst": "Levemir jest wskazany w leczeniu cukrzycy u dorosłych, młodzieży i dzieci powyżej 1. roku życia."
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -1687,6 +1883,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47626/characteristic",
                 "tekst": "Produkt leczniczy Diaflix Combo jest wskazany w leczeniu cukrzycy typu 2 u osób dorosłych jako leczenie uzupełniające do diety i wysiłku fizycznego:\n- u pacjentów, u których nie uzyskano wystarczającej kontroli podczas stosowania maksymalnej tolerowanej dawki metforminy w monoterapii;\n- w terapii skojarzonej z innymi produktami leczniczymi w leczeniu cukrzycy, u pacjentów, u których nie uzyskano wystarczającej kontroli podczas stosowania metforminy w skojarzeniu z tymi produktami leczniczymi;\n- u pacjentów już leczonych dapagliflozyną w skojarzeniu z metforminą podawanymi w postaci osobnych tabletek.",
                 "tytul": "DM2"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1703,6 +1903,10 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/xigduo-epar-product-information_pl.pdf",
                 "tekst": "Produkt Xigduo jest wskazany w leczeniu cukrzycy typu 2 u osób dorosłych jako leczenie uzupełniające do diety i wysiłku fizycznego:\n- u pacjentów, u których nie uzyskano wystarczającej kontroli podczas stosowania maksymalnej tolerowanej dawki metforminy w monoterapii\n- w terapii skojarzonej z innymi produktami leczniczymi w leczeniu cukrzycy, u pacjentów, u których nie uzyskano wystarczającej kontroli podczas stosowania metforminy w skojarzeniu z tymi produktami leczniczymi\n- u pacjentów już leczonych dapagliflozyną w skojarzeniu z metforminą podawanymi w postaci osobnych tabletek.",
                 "tytul": "DM2"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -1767,6 +1971,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44115/characteristic",
                 "tekst": "Depepsit Met jest wskazany do stosowania u dorosłych z cukrzycą typu 2:\nDepepsit Met jest wskazany do stosowania, oprócz diety i ćwiczeń fizycznych w celu poprawy kontroli glikemii u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy w monoterapii lub u pacjentów już leczonych sytagliptyną w skojarzeniu z metforminą.\nDepepsit Met wskazany jest do stosowania w skojarzeniu z pochodną sulfonylomocznika (tj. w leczeniu potrójnie skojarzonym), oprócz diety i ćwiczeń fizycznych, u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy i pochodnej sulfonylomocznika.\nDepepsit Met jest wskazany w leczeniu potrójnie skojarzonym z agonistą receptora aktywowanego przez proliferatory peroksysomów typu gamma (PPARγ) (tj. tiazolidynedionem), oprócz diety i ćwiczeń fizycznych, u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy i agonisty receptora PPARγ.\nDepepsit Met jest także wskazany do stosowania, jako lek uzupełniający podanie insuliny (tj. w leczeniu potrójnie skojarzonym) pomocniczo wraz z dietą i ćwiczeniami fizycznymi w celu poprawy kontroli glikemii u pacjentów, u których stosowanie stałej dawki insuliny i metforminy nie zapewnia odpowiedniej kontroli glikemii.",
                 "tytul": "DM2"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1790,6 +1998,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43753/characteristic",
                 "tekst": "U dorosłych pacjentów z cukrzycą typu 2:\nJamesi wskazany jest do stosowania, oprócz diety i ćwiczeń fizycznych, w celu poprawy kontroli glikemii u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy w monoterapii, lub u pacjentów już leczonych sytagliptyną w skojarzeniu z metforminą.\nJamesi wskazany jest do stosowania w skojarzeniu z pochodną sulfonylomocznika (tj. w leczeniu potrójnie skojarzonym), oprócz diety i ćwiczeń fizycznych, u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy i pochodnej sulfonylomocznika.\nJamesi jest wskazany w leczeniu potrójnie skojarzonym z agonistą receptora aktywowanego przez proliferatory peroksysomów typu gamma (PPARγ) (tj. tiazolidynedionem) oprócz diety i ćwiczeń fizycznych u pacjentów z glikemią niedostatecznie wyrównaną, podczas stosowania maksymalnej tolerowanej dawki metforminy i agonisty receptora PPARγ.\nJamesi jest także wskazany do stosowania, jako lek uzupełniający podanie insuliny (tj. w leczeniu potrójnie skojarzonym), pomocniczo wraz z dietą i ćwiczeniami fizycznymi w celu poprawy kontroli glikemii u pacjentów, gdy stała dawka insuliny i metforminy nie zapewnia odpowiedniej kontroli glikemii.",
                 "tytul": "DM2"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1813,6 +2025,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43433/characteristic",
                 "tekst": "U dorosłych pacjentów z cukrzycą typu 2:\nLonamo Duo wskazany jest do stosowania, oprócz diety i ćwiczeń fizycznych, w celu poprawy kontroli glikemii u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy w monoterapii, lub u pacjentów już leczonych sytagliptyną w skojarzeniu z metforminą.\nLonamo Duo wskazany jest do stosowania w skojarzeniu z pochodną sulfonylomocznika (tj. w leczeniu potrójnie skojarzonym), oprócz diety i ćwiczeń fizycznych, u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy i pochodnej sulfonylomocznika.\nLonamo Duo jest wskazany w leczeniu potrójnie skojarzonym z agonistą receptora aktywowanego przez proliferatory peroksysomów typu gamma (PPARγ) (np. tiazolidynedionem) oprócz diety i ćwiczeń fizycznych, u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy i agonisty receptora PPARγ.\nLonamo Duo jest także wskazany do stosowania, jako lek uzupełniający podanie insuliny (tj. w leczeniu potrójnie skojarzonym), pomocniczo wraz z dietą i ćwiczeniami fizycznymi w celu poprawy kontroli glikemii u pacjentów, u których stosowanie stałej dawki insuliny i metforminy nie zapewnia odpowiedniej kontroli glikemii.",
                 "tytul": "DM2"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1836,6 +2052,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42867/characteristic",
                 "tekst": "U dorosłych pacjentów z cukrzycą typu 2:\nMaymetsi wskazany jest do stosowania, oprócz diety i ćwiczeń fizycznych, w celu poprawy kontroli glikemii u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy w monoterapii lub u pacjentów już leczonych sitagliptyną w skojarzeniu z metforminą.\nMaymetsi wskazany jest do stosowania w skojarzeniu z pochodną sulfonylomocznika (tj. w leczeniu potrójnie skojarzonym), oprócz diety i ćwiczeń fizycznych, u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy i pochodnej sulfonylomocznika.\nMaymetsi jest wskazany w leczeniu potrójnie skojarzonym z agonistą receptora aktywowanego przez proliferatory peroksysomów typu gamma (PPARγ) (np. tiazolidynedionem), oprócz diety i ćwiczeń fizycznych, u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy i agonisty receptora PPARγ.\nMaymetsi jest także wskazany do stosowania, jako lek uzupełniający podanie insuliny (tj. w leczeniu potrójnie skojarzonym), pomocniczo wraz z dietą i ćwiczeniami fizycznymi, w celu poprawy kontroli glikemii u pacjentów, u których stosowanie stałej dawki insuliny i metforminy nie zapewnia odpowiedniej kontroli glikemii.",
                 "tytul": "DM2"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1862,6 +2082,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43407/characteristic",
                 "tekst": "U dorosłych pacjentów z cukrzycą typu 2:\nMetformax Combi wskazany jest do stosowania, oprócz diety i ćwiczeń fizycznych, w celu poprawy kontroli glikemii u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy w monoterapii, lub u pacjentów już leczonych sytagliptyną w skojarzeniu z metforminą.\nMetformax Combi wskazany jest do stosowania w skojarzeniu z pochodną sulfonylomocznika (tj. w leczeniu potrójnie skojarzonym), oprócz diety i ćwiczeń fizycznych, u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy i pochodnej sulfonylomocznika.\nMetformax Combi jest wskazany w leczeniu potrójnie skojarzonym z agonistą receptora aktywowanego przez proliferatory peroksysomów typu gamma (PPAR- ) (np. tiazolidynedionem) oprócz diety i ćwiczeń fizycznych, u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy i agonisty receptora PPAR- .\nMetformax Combi jest także wskazany do stosowania, jako lek uzupełniający podanie insuliny (tj. w leczeniu potrójnie skojarzonym), pomocniczo wraz z dietą i ćwiczeniami fizycznymi w celu poprawy kontroli glikemii u pacjentów, u których stosowanie stałej dawki insuliny i metforminy nie zapewnia odpowiedniej kontroli glikemii.",
                 "tytul": "DM2"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1885,6 +2109,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/41024/characteristic",
                 "tekst": "U dorosłych pacjentów z cukrzycą typu 2:\nMetsigletic wskazany jest do stosowania, oprócz diety i ćwiczeń fizycznych, w celu poprawy kontroli glikemii u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy w monoterapii, lub u pacjentów już leczonych sytagliptyną w skojarzeniu z metforminą.\nMetsigletic wskazany jest do stosowania w skojarzeniu z pochodną sulfonylomocznika (tj. w leczeniu potrójnie skojarzonym), oprócz diety i ćwiczeń fizycznych, u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy i pochodnej sulfonylomocznika.\nMetsigletic jest wskazany w leczeniu potrójnie skojarzonym z agonistą receptora aktywowanego przez proliferatory peroksysomów typu gamma (PPARγ) (np. tiazolidynedionem) oprócz diety i ćwiczeń fizycznych, u pacjentów z glikemią niedostatecznie wyrównaną podczas stosowania maksymalnej tolerowanej dawki metforminy i agonisty receptora PPARγ.\nMetsigletic jest także wskazany do stosowania, jako lek uzupełniający podanie insuliny (tj. w leczeniu potrójnie skojarzonym), pomocniczo wraz z dietą i ćwiczeniami fizycznymi w celu poprawy kontroli glikemii u pacjentów, u których stosowanie stałej dawki insuliny i metforminy nie zapewnia odpowiedniej kontroli glikemii.",
                 "tytul": "DM2"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -1922,6 +2150,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45328/characteristic",
                 "tekst": "Produkt leczniczy Anvildis Duo jest wskazany do stosowania jako uzupełnienie diety i ćwiczeń fizycznych w celu poprawy kontroli glikemii u osób dorosłych z cukrzycą typu 2:\n- u pacjentów, u których nie uzyskano wystarczającej kontroli glikemii po zastosowaniu chlorowodorku metforminy w monoterapii.\n- u pacjentów już leczonych wildagliptyną w skojarzeniu z chlorowodorkiem metforminy, w postaci oddzielnych tabletek.\n- w skojarzeniu z innymi produktami leczniczymi stosowanymi w leczeniu cukrzycy, w tym z insuliną, gdy produkty te nie zapewniają wystarczającej kontroli glikemii (dostępne dane o różnych terapiach skojarzonych, patrz punkty 4.4, 4.5 i 5.1).",
                 "tytul": "DM2"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1945,6 +2177,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42863/characteristic",
                 "tekst": "Produkt leczniczy Vimetso jest wskazany do stosowania jako uzupełnienie diety i ćwiczeń fizycznych w celu poprawy kontroli glikemii u osób dorosłych z cukrzycą typu 2:\n- u pacjentów, u których nie uzyskano wystarczającej kontroli glikemii po zastosowaniu chlorowodorku metforminy w monoterapii.\n- u pacjentów już leczonych wildagliptyną w skojarzeniu z chlorowodorkiem metforminy, w postaci oddzielnych tabletek.\n- w skojarzeniu z innymi produktami leczniczymi stosowanymi w leczeniu cukrzycy, w tym z insuliną, gdy produkty te nie zapewniają wystarczającej kontroli glikemii (dostępne dane o różnych terapiach skojarzonych, patrz punkty 4.4, 4.5 i 5.1).",
                 "tytul": "DM2"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -2000,6 +2236,10 @@
               "chpl": {
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/suliqua-epar-product-information_pl.pdf",
                 "tekst": "Produkt leczniczy Suliqua jest wskazany w leczeniu dorosłych pacjentów z niedostatecznie kontrolowaną cukrzycą typu 2 w celu poprawy kontroli glikemii, wspomagająco z dietą i ćwiczeniami fizycznymi, w uzupełnieniu leczenia metforminą lub metforminą stosowaną z inhibitorami kotransportera sodowo-glukozowego 2 (SGLT-2)."
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]

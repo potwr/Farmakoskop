@@ -39,6 +39,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/24788/characteristic",
                 "tekst": "Bolesne skurcze mięśni\n związane ze statycznymi i czynnościowymi schorzeniami kręgosłupa (zespoły szyjne i lędźwiowe),  w następstwie zabiegu chirurgicznego, np. przepukliny jądra miażdżystego lub zapalenia stawu biodrowego.\nZwiększone napięcie mięśni w chorobach neurologicznych np. stwardnieniu rozsianym, przewlekłych chorobach rdzenia kręgowego, chorobach zwyrodnieniowych rdzenia kręgowego, w następstwie udaru mózgu oraz w mózgowym porażeniu dziecięcym*.\n* u dorosłych, u których wcześniej rozpoznano porażenie mózgowe dziecięce",
                 "tytul": "Bolesne skurcze mięśni w chorobach kręgosłupa; spastyczność w chorobach neurologicznych (SM, udar)"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -58,6 +62,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43210/characteristic",
                 "tekst": "Skurcze mięśni szkieletowych\n- związane z zaburzeniami statycznymi i czynnościowymi kręgosłupa (zespoły szyjno-lędźwiowe),\n- po zabiegach chirurgicznych na narządzie ruchu, m.in. przepuklina dysku lub zaburzenia stawu biodrowego.\nSpastyczność spowodowana zaburzeniami neurologicznymi, takimi jak\n- stwardnienie rozsiane, przewlekła mielopatia, choroba zwyrodnieniowa rdzenia kręgowego, udary mózgowo-naczyniowe i pora żenie mózgowe.",
                 "tytul": "Bolesne skurcze mięśni w chorobach kręgosłupa; spastyczność w chorobach neurologicznych (SM, udar)"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -84,6 +92,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22808/characteristic",
                 "tekst": "Bolesne skurcze mięśni\n- spowodowane statycznymi i czynnościowymi chorobami kręgosłupa (zespoły szyjne i lędźwiowe)\n- w następstwie zabiegu chirurgicznego, np. przepukliny jądra miażdżystego lub zapalenia stawu biodrowego.\nZwiększone napięcie mięśni w chorobach neurologicznych\n- np. w stwardnieniu rozsianym, przewlekłych chorobach rdzenia kręgowego, chorobach zwyrodnieniowych rdzenia kręgowego, w następstwie udaru mózgu oraz w mózgowym porażeniu*.\n* u osób dorosłych, u których wcześniej rozpoznano porażenie mózgowe dziecięce.",
                 "tytul": "Bolesne skurcze mięśni w chorobach kręgosłupa; spastyczność w chorobach neurologicznych (SM, udar)"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -109,6 +121,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43083/characteristic",
                 "tekst": "Skurcze mięśni pochodzenia ośrodkowego i obwodowego u dorosłych: bóle kręgosłupa w części lędźwiowej, kręcz szyi, ogólny ból mięśni.",
                 "tytul": "Skurcze mięśni (ból lędźwiowy kręgosłupa, kręcz szyi)"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -124,6 +140,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/4886/characteristic",
                 "tekst": "Choroba Parkinsona.\nJako leczenie wspomagające we wszystkich postaciach parkinsonizmu.\nZespoły spastyczne (wzmożone napięcie mięśniowe) pochodzenia ośrodkowego i obwodowego.\nWspomagająco w leczeniu i zapobieganiu nocnym skurczom mięśni.\nLeczenie objawowe ślinotoku w przebiegu różnych schorzeń (m.in. SLA - postępujące porażenie opuszkowe).",
                 "tytul": "Choroba Parkinsona (wspomagająco); zespoły spastyczne; nocne skurcze mięśni; ślinotok"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -149,6 +169,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/4303/characteristic",
                 "tekst": "Leczenie objawowe zaburzeń mięśniowo-szkieletowych z bólem w wyniku zwiększonego napięcia mięśni (zapalenia mięśni, stawów, ścięgien, zespół dyskowo-korzonkowy, po urazach i zabiegach chirurgicznych). Ułatwianie wykonywania zabiegów rehabilitacyjnych lub umożliwianie wcześniejszego ich rozpoczęcia.",
                 "tytul": "Zaburzenia mięśniowo-szkieletowe z bólem i wzmożonym napięciem mięśni"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -174,6 +198,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/36999/characteristic",
                 "tekst": "Leczenie wspomagające bolesnych przykurczów mięśni w ostrych chorobach kręgosłupa, u dorosłych i młodzieży w wieku od 16 lat.",
                 "tytul": "Bolesne przykurcze mięśni w ostrych chorobach kręgosłupa"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -249,6 +277,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/34175/characteristic",
                 "tekst": "Ból neuropatyczny\nProdukt Egzysta jest wskazany w leczeniu bólu neuropatycznego pochodzenia obwodowego i ośrodkowego u osób dorosłych.\nPadaczka\nProdukt Egzysta jest wskazany w leczeniu skojarzonym napadów częściowych u dorosłych, które są lub nie są wtórnie uogólnione.\nUogólnione zaburzenia lękowe\nProdukt Egzysta jest wskazany w leczeniu uogólnionych zaburzeń lękowych (Generalised Anxiety Disorder – GAD) u osób dorosłych.",
                 "tytul": "Ból neuropatyczny; padaczka (napady częściowe); uogólnione zaburzenia lękowe"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -270,6 +302,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/36294/characteristic",
                 "tekst": "Ból neuropatyczny\nLinefor jest wskazany w leczeniu bólu neuropatycznego pochodzenia obwodowego i ośrodkowego u osób dorosłych.\nPadaczka\nLinefor jest wskazany w leczeniu skojarzonym napadów częściowych u dorosłych, które są lub nie są wtórnie uogólnione.\nUogólnione zaburzenia lękowe\nLinefor jest wskazany w leczeniu uogólnionych zaburzeń lękowych (Generalised Anxiety Disorder - GAD) u osób dorosłych.",
                 "tytul": "Ból neuropatyczny; padaczka (napady częściowe); uogólnione zaburzenia lękowe"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -290,6 +326,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47248/characteristic",
                 "tekst": "Produkt leczniczy Lynagex XR jest wskazany w leczeniu bólu neuropatycznego pochodzenia obwodowego i ośrodkowego u pacjentów dorosłych.",
                 "tytul": "Ból neuropatyczny"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -316,6 +356,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/38801/characteristic",
                 "tekst": "Ból neuropatyczny\nProdukt Naxalgan jest wskazany w leczeniu bólu neuropatycznego pochodzenia obwodowego i ośrodkowego u osób dorosłych.\nPadaczka\nProdukt Naxalgan jest wskazany w leczeniu skojarzonym napadów częściowych u dorosłych, które są lub nie są wtórnie uogólnione.\nUogólnione zaburzenia lękowe\nProdukt Naxalgan jest wskazany w leczeniu uogólnionych zaburzeń lękowych (ang. Generalised Anxiety Disorder – GAD) u osób dorosłych.",
                 "tytul": "Ból neuropatyczny; padaczka (napady częściowe); uogólnione zaburzenia lękowe"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -340,6 +384,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/34119/characteristic",
                 "tekst": "Ból neuropatyczny\nProdukt leczniczy Pragiola jest wskazany w leczeniu bólu neuropatycznego pochodzenia obwodowego i ośrodkowego u osób dorosłych.\nPadaczka\nProdukt leczniczy Pragiola jest wskazany w leczeniu skojarzonym napadów częściowych u dorosłych, które są lub nie są wtórnie uogólnione.\nZaburzenia lękowe uogólnione\nProdukt leczniczy Pragiola jest wskazany w leczeniu zaburzeń lękowych uogólnionych (ang.\nGeneralised Anxiety Disorder - GAD) u osób dorosłych.",
                 "tytul": "Ból neuropatyczny; padaczka (napady częściowe); uogólnione zaburzenia lękowe"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -368,6 +416,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/39463/characteristic",
                 "tekst": "Ból neuropatyczny\nProdukt leczniczy Preato jest wskazany w leczeniu bólu neuropatycznego pochodzenia obwodowego i ośrodkowego u osób dorosłych.\nPadaczka\nProdukt leczniczy Preato jest wskazany u osób dorosłych w leczeniu skojarzonym napadów częściowych, które są lub nie są wtórnie uogólnione.\nUogólnione zaburzenia lękowe\nProdukt lecz niczy Preato jest wskazany w leczeniu uogólnionych zaburzeń lękowych (Generalised Anxiety Disorder – GAD) u osób dorosłych.",
                 "tytul": "Ból neuropatyczny; padaczka (napady częściowe); uogólnione zaburzenia lękowe"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -391,6 +443,10 @@
               "cena": {
                 "min": 18,
                 "max": 102
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -420,6 +476,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/39013/characteristic",
                 "tekst": "Padaczka\nProdukt leczniczy Epigapent wskazany jest jako lek wspomagający w leczeniu napadów częściowych, z lub bez napadów wtórnie uogólnionych, u dorosłych i dzieci w wieku 6 lat i starszych (patrz punkt 5.1).\nProdukt leczniczy Epigapent wskazany jest w monoterapii napadów częściowych, z lub bez napadów wtórnie uogólnionych, u dorosłych i młodzieży w wieku 12 lat i starszych.\nLeczenie obwodowego bólu neuropatycznego\nProdukt leczniczy Epigapent wskazany jest w leczeniu obwodowego bólu neuropatycznego, takiego jak bolesna neuropatia cukrzycowa i nerwoból po przebytym półpaścu u dorosłych.",
                 "tytul": "Padaczka (napady częściowe); obwodowy ból neuropatyczny"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -448,6 +508,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/35402/characteristic",
                 "tekst": "Padaczka\nGabapentyna wskazana jest jako lek wspomagający w leczeniu napadów częściowych, z lub bez napadów wtórnie uogólnionych, u dorosłych i dzieci w wieku 6 lat i starszych (patrz punkt 5.1).\nGabapentyna wskazana jest do stosowania w monoterapii napadów częściowych, z lub bez napadów wtórnie uogólnionych, u dorosłych i młodzieży w wieku 12 lat i starszych.\nLeczenie obwodowego bólu neuropatycznego\nGabapentyna wskazana jest do stosowania w leczeniu obwodowego bólu neuropatycznego, np. bolesnej neuropatii cukrzycowej i nerwobólu po przebytym półpaścu u dorosłych.",
                 "tytul": "Padaczka (napady częściowe); obwodowy ból neuropatyczny"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -478,6 +542,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/14537/characteristic",
                 "tekst": "Padaczka\nGabapentyna jest wskazana jako lek wspomagający w leczeniu napadów częściowych z napadami wtórnie uogólnionymi lub bez nich u dorosłych i dzieci w wieku 6 lat i starszych (patrz punkt 5.1).\nGabapentyna wskazana jest do stosowania w monoterapii napadów częściowych z napadami wtórnie uogólnionymi lub bez nich u dorosłych i młodzieży w wieku 12 lat i starszej.\nLeczenie obwodowego bólu neuropatycznego\nGabapentyna wskazana jest do stosowania w leczeniu obwodowego bólu neuropatycznego, np. bolesnej neuropatii cukrzycowej i nerwobólu po przebytym półpaścu u dorosłych.",
                 "tytul": "Padaczka (napady częściowe); obwodowy ból neuropatyczny"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -508,6 +576,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8127/characteristic",
                 "tekst": "Padaczka\nNeurontin wskazany jest jako produkt leczniczy wspomagający w leczeniu napadów częściowych, z lub bez napadów wtórnie uogólnionych, u dorosłych i dzieci w wieku 6 lat i starszych (patrz punkt 5.1).\nNeurontin wskazany jest do stosowania w monoterapii napadów częściowych, z lub bez napadów wtórnie uogólnionych, u dorosłych i młodzieży w wieku 12 lat i starszych.\nLeczenie obwodowego bólu neuropatycznego\nNeurontin wskazany jest do stosowania w leczeniu obwodowego bólu neuropatycznego, np. bolesnej neuropatii cukrzycowej i nerwobólu po przebytym półpaścu u dorosłych.",
                 "tytul": "Padaczka (napady częściowe); obwodowy ból neuropatyczny"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -563,6 +635,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/24104/characteristic",
                 "tekst": "Produkt leczniczy Versatis jest wskazany w objawowym leczeniu bólu neuropatycznego związanego z przebytym zakażeniem wirusem Herpes zoster (neuralgia popółpaścowa, ang. post-herpetic neuralgia, PHN) u dorosłych.",
                 "tytul": "Neuralgia popółpaścowa"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -588,6 +664,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43251/characteristic",
                 "tekst": "Capsagamma jest produktem leczniczym roślinnym stosowanym u pacjentów dorosłych w łagodzeniu bólu mięśni, takiego jak ból okolicy lędźwiowo-krzyżowej.",
                 "tytul": "Bóle mięśni (np. okolicy lędźwiowo-krzyżowej) u dorosłych"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]

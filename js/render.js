@@ -235,7 +235,7 @@ R.isVaccList = function (entries) {
 };
 R.drugHead = function (vacc) {
   return '<div class="drug-head' + (vacc ? ' vacc' : '') + '"><span>Lek</span><span class="c">ChPL</span><span>Kraj · producent</span><span>' + (vacc ? 'Schemat' : 'Dawki') + '</span><span>Refundacja</span><span' + (vacc ? ' title="Bezpłatnie: S – 65+, DZ – dzieci, C – w ciąży">Ref' : '>65+') + '</span><span class="r">Cena</span>' +
-    (vacc ? '' : '<span class="avail-head" title="Dostępność w aptekach">' + R.availIcon(3) + '</span>') + '</div>';
+    '<span class="avail-head" title="Dostępność w aptekach">' + R.availIcon(3) + '</span></div>';
 };
 /* dostępność w aptekach: 3 słupki jak zasięg, lek.dostepnosc = { poziom: 0–3, data: "RRRR-MM-DD" } */
 R.AVAIL = ['Trudno dostępny', 'Dostępny w mniej niż połowie aptek', 'Dostępny w ponad połowie aptek', 'Dostępny w większości aptek'];
@@ -355,7 +355,7 @@ R.drugRow = function (e, o) {
     '<div class="refunds">' + R.refunds(e, o.hlNr) + '</div>' +
     '<div class="s-cell">' + R.senior(e) + '</div>' +
     R.priceCell(l.cena) +
-    (o.vacc ? '' : R.availCell(l)) +
+    R.availCell(l) +
     extra +
     '</div>';
 };

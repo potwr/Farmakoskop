@@ -50,6 +50,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/29817/characteristic",
                 "tekst": "Miejscowe leczenie grzybic paznokci (bez zajęcia macierzy, np. powierzchowna biała grzybica paznokci, podpaznokciowa grzybica paznokci, obejmujące poniżej 50% powierzchni paznokcia, na mniej niż 3 paznokciach).",
                 "tytul": "Grzybica paznokci"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -69,6 +73,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/29950/characteristic",
                 "tekst": "Grzybica paznokci wywołana przez dermatofity, drożdże i pleśnie bez zajęcia macierzy paznokcia i ograniczona do dwóch płytek paznokciowych.",
                 "tytul": "Grzybica paznokci"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -87,6 +95,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/3051/characteristic",
                 "tekst": "Grzybica paznokci wywołana przez dermatofity, drożdże i pleśnie bez zajęcia macierzy paznokcia.",
                 "tytul": "Grzybica paznokci"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -105,6 +117,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/24845/characteristic",
                 "tekst": "Leczenie grzybicy paznokci bez zajęcia macierzy.",
                 "tytul": "Grzybica paznokci"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -143,6 +159,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/9455/characteristic",
                 "tekst": "Flucofast jest wskazany w leczeniu wymienionych niżej zakażeń grzybiczych (patrz punkt 5.1).\nFlucofast jest wskazany do stosowania u pacjentów dorosłych w leczeniu następujących zakażeń:\n- kryptokokowe zapalenie opon mózgowych (patrz punkt 4.4);\n- kokcydioidomikoza (patrz punkt 4.4);\n- inwazyjne kandydozy;\n- drożdżakowe zakażenia błon śluzowych, w tym zakażenia gardła, przełyku, występowanie drożdżaków w moczu oraz przewlekłe drożdżakowe zakażenia skóry i błon śluzowych;\n- przewlekłe zanikowe drożdżakowe zapalenie jamy ustnej (związane ze stosowaniem protez zębowych), jeśli higiena jamy ustnej lub leczenie miejscowe są niewystarczające;\n- drożdżyca pochwy, ostra lub nawracająca, gdy leczenie miejscowe jest niewystarczające;\n- drożdżakowe zapalenie żołędzi, gdy leczenie miejscowe jest niewystarczające;\n- grzybice skóry, w tym stóp, tułowia, podudzi, łupież pstry, zakażenia drożdżakowe skóry właściwej, gdy zalecane jest podjęcie leczenia ogólnoustrojowego;\n- grzybica paznokci (onychomikoza), gdy uzna się, że inne leki są nieodpowiednie.\nFlucofast jest wskazany do stosowania u pacjentów dorosłych w zapobieganiu następującym zakażeniom:\n- nawroty kryptokokowego zapalenia opon mózgowych u pacjentów z podwyższonym ryzykiem nawrotów;\n- nawroty drożdżakowego zapalenia błony śluzowej jamy ustnej, gardła i przełyku u pacjentów zakażonych HIV, u których jest zwiększone ryzyko nawrotów;\n- nawroty drożdżycy pochwy (4 lub więcej zakażeń w ciągu roku);\n- zakażenia grzybicze u pacjentów z przedłużającą się neutropenią [np. u pacjentów z nowotworami krwi, otrzymujących chemioterapię lub u pacjentów po przeszczepieniu krwiotwórczych komórek macierzystych (patrz punkt 5.1)].\nFlucofast jest wskazany do stosowania w następujących zakażeniach u noworodków, niemowląt, dzieci i młodzieży w wieku od 0 do 17 lat:\nFlucofast stosuje się w leczeniu drożdżakowego zakażenia błon śluzowych (jamy ustnej, gardła i przełyku), inwazyjnej kandydozy i kryptokokowego zapalenia opon mózgowych oraz w zapobieganiu zakażeniom drożdżakami u pacjentów z osłabioną odpornością. Flucofast można stosować jako leczenie podtrzymujące w celu zapobiegania nawrotom kryptokokowego zapalenia opon mózgowych u dzieci z wysokim ryzykiem nawrotów (patrz punkt 4.4).\nLeczenie można rozpocząć przed otrzymaniem wyników posiewu lub innych badań laboratoryjnych.\nJednakże po ich otrzymaniu należy odpowiednio dostosować dostępne leczenie.\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego zastosowania leków przeciwgrzybiczych.",
                 "tytul": "Kandydozy (inwazyjne, błon śluzowych, pochwy), grzybice skóry i paznokci, kryptokokoza, kokcydioidomikoza; profilaktyka"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -165,6 +185,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12915/characteristic",
                 "tekst": "Leczenie zakażeń wywołanych przez grzyby drożdżakopodobne:\n- kandydoza pochwy,\n- kandydoza jamy ustnej i przełyku,\n- kandydozy układowe, w tym kandydemia, kandydoza rozsiana i inne formy kandydozy inwazyjnej (kandydoza płuc, kandydoza otrzewnej, kandydoza dróg moczowych),\n- kryptokokowe zapalenie opon mózgowo-rdzeniowych,\n- kryptokokowe zapalenie opon mózgowo-rdzeniowych u chorych na AIDS,\n- grzybice skóry.\nZapobiegawczo: profilaktyka występowania kandydozy u pacjentów z grup zwiększonego ryzyka (pacjentów z nowotworami złośliwymi, po przeszczepach narządów oraz u pacjentów poddawanych chemioterapii i/lub radioterapii), zgodnie z aktualnie obowiązującymi wytycznymi na temat prowadzenia leczenia zakażeń grzybiczych.",
                 "tytul": "Kandydozy, kryptokokowe zapalenie opon, grzybice skóry; profilaktyka"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -191,6 +215,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/41511/characteristic",
                 "tekst": "Fluconazole Aurovitas jest wskazany w leczeniu wymienionych poniżej zakażeń grzybiczych (patrz punkt 5.1).\nFluconazole Aurovitas jest wskazany do stosowania u pacjentów dorosłych w leczeniu następujących zakażeń:\n- kryptokokowe zapalenie opon mózgowych (patrz punkt 4.4);\n- kokcydioidomikoza (patrz punkt 4.4);\n- inwazyjne kandydozy;\n- drożdżakowe zakażenia błon śluzowych, w tym zakażenia gardła, przełyku, występowanie drożdżaków w moczu oraz przewlekłe drożdżakowe zakażenia skóry i błon śluzowych;\n- przewlekła zanikowa kandydoza jamy ustnej (związane ze stosowaniem protez zębowych), w przypadku gdy higiena jamy ustnej lub leczenie miejscowe są niewystarczające;\n- drożdżyca pochwy, ostra lub nawracająca, gdy leczenie miejscowe jest niewystarczające;\n- drożdżakowego zapalenia żołędzi, w przypadku gdy leczenie miejscowe jest niewystarczające,\n- grzybice skóry, w tym stóp, tułowia, podudzi, łupież pstry, zakażenia drożdżakowe skóry właściwej, gdy zalecane jest podjęcie leczenia ogólnoustrojowego;\n- grzybica paznokci (onychomikoza), gdy uzna się, że inne leki są nieodpowiednie.\nFluconazole Aurovitas jest wskazany do stosowania u pacjentów dorosłych w zapobieganiu następującym zakażeniom:\n- nawroty kryptokokowego zapalenia opon mózgowych u pacjentów z podwyższonym ryzykiem nawrotów;\n- nawroty drożdżakowego zapalenia błony śluzowej jamy ustnej, gardła i przełyku u pacjentów zakażonych HIV, u których jest zwiększone ryzyko nawrotów;\n- nawroty drożdżycy pochwy (4 lub więcej zakażeń w ciągu roku);\n- zakażenia grzybicze u pacjentów z przedłużającą się neutropenią [np. u pacjentów z nowotworami krwi, otrzymujących chemioterapię lub u pacjentów po przeszczepieniu krwiotwórczych komórek macierzystych (patrz punkt 5.1)].\nFluconazole Aurovitas jest wskazany do stosowania w następujących zakażeniach u noworodków, niemowląt, dzieci i młodzieży w wieku od 0 do 17 lat\nFluconazole Aurovitas stosuje się w leczeniu drożdżakowego zakażenia błon śluzowych (jamy ustnej, gardła i przełyku), inwazyjnej kandydozy i kryptokokowego zapalenia opon mózgowych oraz w zapobieganiu zakażeniom drożdżakami u pacjentów z osłabioną odpornością. Fluconazole Aurovitas można stosować jako leczenie podtrzymujące w celu zapobiegania nawrotom kryptokokowego zapalenia opon mózgowych u dzieci z wysokim ryzykiem nawrotów (patrz punkt 4.4). Leczenie można rozpocząć przed otrzymaniem wyników posiewu lub innych badań laboratoryjnych. Jednakże po ich otrzymaniu należy odpowiednio dostosować dostępne leczenie.\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego zastosowania leków przeciwgrzybiczych.",
                 "tytul": "Kandydozy (inwazyjne, błon śluzowych, pochwy), grzybice skóry i paznokci, kryptokokoza, kokcydioidomikoza; profilaktyka"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -220,6 +248,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10003/characteristic",
                 "tekst": "Produkt leczniczy Fluconazole Polfarmex jest wskazany w leczeniu zakażeń grzybiczych (patrz punkt 5.1).\nProdukt leczniczy Fluconazole Polfarmex jest wskazany do stosowania u pacjentów dorosłych w leczeniu następujących zakażeń:\n- kryptokokowe zapalenie opon mózgowych (patrz punkt 4.4);\n- kokcydioidomikoza (patrz punkt 4.4);\n- inwazyjne kandydozy;\n- drożdżakowe zakażenia błon śluzowych, w tym zakażenia gardła, przełyku, występowanie drożdżaków w moczu oraz przewlekłe drożdżakowe zakażenia skóry i błon śluzowych;\n- przewlekłe zanikowe drożdżakowe zapalenie jamy ustnej (związane ze stosowaniem protez zębowych), jeśli higiena jamy ustnej lub leczenie miejscowe są niewystarczające;\n- drożdżyca pochwy, ostra lub nawracająca, gdy leczenie miejscowe jest niewystarczające;\n- drożdżakowe zapalenie żołędzi, gdy leczenie miejscowe jest niewystarczające;\n- grzybice skóry, w tym stóp, tułowia, podudzi, łupież pstry, zakażenia drożdżakowe skóry właściwej, gdy zalecane jest podjęcie leczenia ogólnoustrojowego;\n- grzybica paznokci (onychomikoza), gdy uzna się, że inne leki są nieodpowiednie.\nProdukt leczniczy Fluconazole Polfarmex jest wskazany do stosowania u pacjentów dorosłych w zapobieganiu następującym zakażeniom:\n- nawroty kryptokokowego zapalenia opon mózgowych u pacjentów z podwyższonym ryzykiem nawrotów;\n- nawroty drożdżakowego zapalenia błony śluzowej jamy ustnej, gardła i przełyku u pacjentów zakażonych HIV, u których jest zwiększone ryzyko nawrotów;\n- nawroty drożdżycy pochwy (4 lub więcej zakażeń w ciągu roku);\n- zakażenia grzybicze u pacjentów z przedłużającą się neutropenią (np. u pacjentów z nowotworami krwi, otrzymujących chemioterapię lub u pacjentów po przeszczepieniu krwiotwórczych komórek macierzystych (patrz punkt 5.1).\nProdukt leczniczy Fluconazole Polfarmex jest wskazany do stosowania w następujących zakażeniach u dzieci i młodzieży w wieku od 3 do 17 lat\nProdukt leczniczy Fluconazole Polfarmex stosuje się w leczeniu drożdżakowego zakażenia błon śluzowych (jamy ustnej, gardła i przełyku), inwazyjnej kandydozy i kryptokokowego zapalenia opon mózgowych oraz w zapobieganiu zakażeniom drożdżakami u pacjentów z osłabioną odpornością.\nProdukt leczniczy Fluconazole Polfarmex można stosować jako leczenie podtrzymujące w celu zapobiegania nawrotom kryptokokowego zapalenia opon mózgowych u dzieci z wysokim ryzykiem nawrotów (patrz punkt 4.4).\nLeczenie można rozpocząć przed otrzymaniem wyników posiewu lub innych badań laboratoryjnych.\nJednakże po ich otrzymaniu należy odpowiednio dostosować dostępne leczenie.\nNależy wziąć pod uwagę oficjalne wytyczne dotyczące właściwego zastosowania leków przeciwgrzybiczych.",
                 "tytul": "Kandydozy (inwazyjne, błon śluzowych, pochwy), grzybice skóry i paznokci, kryptokokoza, kokcydioidomikoza; profilaktyka"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -256,6 +288,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/24460/characteristic",
                 "tekst": "Itrax w postaci kapsułek jest wskazany w leczeniu następujących zakażeń:\n- zakażenia narządów płciowych:\n- grzybica pochwy i sromu;\n- zakażenia skóry, błony śluzowej lub oczu:\n- grzybica skóry,\n- łupież pstry,\n- kandydoza jamy ustnej,\n- grzybicze zakażenie rogówki;\n- grzybice paznokci, wywołane przez dermatofity i (lub) drożdżaki;\n- grzybice układowe:\n- aspergiloza układowa i kandydoza układowa,\n- kryptokokoza (w tym kryptokokowe zapalenie opon mózgowo-rdzeniowych): u pacjentów z kryptokokozą i osłabioną odpornością oraz u wszystkich pacjentów z kryptokokozą ośrodkowego układu nerwowego itrakonazol jest wskazany tylko wtedy, gdy leczenie pierwszego rzutu jest nieskuteczne,\n- histoplazmoza,\n- blastomikoza,\n- sporotrychoza,\n- parakokcydioidomikoza,\n- inne, rzadko występujące, układowe lub tropikalne zakażenia grzybicze.",
                 "tytul": "Grzybice pochwy, skóry, jamy ustnej, rogówki, paznokci; grzybice układowe"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -282,6 +318,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/4990/characteristic",
                 "tekst": "Orungal w postaci kapsułek jest wskazany w leczeniu następujących zakażeń:\n- zakażenia narządów płciowych:\n- grzybica pochwy i sromu;\n- zakażenia skóry, błony śluzowej lub oczu:\n- grzybica skóry,\n- łupież pstry,\n- kandydoza jamy ustnej,\n- grzybicze zakażenie rogówki.\n- grzybice paznokci wywołane przez dermatofity i (lub) drożdżaki;\n- grzybice układowe:\n- aspergiloza układowa i kandydoza układowa,\n- kryptokokoza (w tym kryptokokowe zapalenie opon mózgowo-rdzeniowych):\nu pacjentów z kryptokokozą i osłabioną odpornością oraz u wszystkich pacjentów z kryptokokozą ośrodkowego układu nerwowego; Orungal jest wskazany tylko wtedy, gdy leczenie pierwszego rzutu jest nieskuteczne,\n- histoplazmoza,\n- blastomikoza,\n- sporotrychoza, w tym limfatyczno-skórna/skórna i pozaskórna,\n- parakokcydioidomikoza,\n- chromoblastomikoza (dawniej chromomikoza).",
                 "tytul": "Grzybice pochwy, skóry, jamy ustnej, rogówki, paznokci; grzybice układowe"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -308,6 +348,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12252/characteristic",
                 "tekst": "Trioxal w postaci kapsułek twardych jest wskazany w leczeniu następujących zakażeń:\n- zakażenia narządów płciowych:\n- grzybica pochwy i sromu;\n- zakażenia skóry, błony śluzowej lub oczu:\n- grzybica skóry,\n- łupież pstry,\n- ciężkie lub nawrotowe łojotokowe zapalenie skóry,\n- kandydoza jamy ustnej,\n- grzybicze zakażenie rogówki;\n- grzybice paznokci, wywołane przez dermatofity i (lub) drożdżaki;\n- grzybice układowe:\n- aspergiloza układowa i kandydoza układowa,\n- kryptokokoza (w tym kryptokokowe zapalenie opon mózgowo-rdzeniowych):\nu pacjentów z kryptokokozą i osłabioną odpornością oraz u wszystkich pacjentów z kryptokokozą ośrodkowego układu nerwowego; Trioxal jest wskazany tylko wtedy, gdy leczenie pierwszego rzutu jest nieskuteczne,\n- histoplazmoza,\n- blastomikoza,\n- sporotrychoza,\n- parakokcydioidomikoza,\n- inne, rzadko występujące, układowe lub tropikalne zakażenia grzybicze.",
                 "tytul": "Grzybice pochwy, skóry, jamy ustnej, rogówki, paznokci; grzybice układowe"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -334,6 +378,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/31751/characteristic",
                 "tekst": "Produkt leczniczy Nizax Activ w postaci szamponu leczniczego jest wskazany w leczeniu i profilaktyce chorób skóry wywołanych przez drożdżaki z rodzaju Malassezia (Pityrosporum), jak:\n- łupież owłosionej skóry głowy;\n- łojotokowe zapalenie skóry;\n- łupież pstry (wywołany przez Pityriasis versicolor).",
                 "tytul": "Łupież, łojotokowe zapalenie skóry, łupież pstry"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -354,6 +402,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/4780/characteristic",
                 "tekst": "Krem:\nMiejscowe leczenie grzybicy skóry tułowia, pachwin, rąk i stóp wywołanych następującymi dermatofitami: Trichophyton rubrum, Trichophyton mentagrophytes, Microsporum canis, Epidermophyton floccosum, a także drożdżycy skóry i łupieżu pstrego (Pityriasis versicolor).\nProdukt leczniczy Nizoral, krem jest także zalecany w leczeniu łojotokowego zapalenia skóry, związanego z obecnością Malassezia ovale (Pityrosporum ovale).\n\nSzampon:\nProdukt leczniczy Nizoral w postaci szamponu leczniczego wskazany jest w leczeniu i profilaktyce następujących chorób skóry wywołanych przez drożdżaki z rodzaju Malassezia (wcześniej nazywane Pityrosporum):\n- łupieżu owłosionej skóry głowy,\n- łojotokowego zapalenia skóry.\nProdukt leczniczy Nizoral w postaci szamponu leczniczego wskazany jest także w leczeniu:\n- łupieżu pstrego (wywołanego przez Pityriasis versicolor).",
                 "tytul": "Grzybice skóry, łupież, łojotokowe zapalenie skóry"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -373,6 +425,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12301/characteristic",
                 "tekst": "Produkt leczniczy Zoxin-med jest wskazany w profilaktyce i leczeniu miejscowym zakażeń grzybiczych skóry, wywołanych przez drożdżaki z rodzaju Malassezia:\n- w łupieżu skóry głowy;\n- w łojotokowym zapaleniu skóry;\n- w łupieżu pstrym.",
                 "tytul": "Łupież, łojotokowe zapalenie skóry, łupież pstry"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -408,6 +464,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/16397/characteristic",
                 "tekst": "Zakażenia grzybicze skóry (pachwin, innych powierzchni ciała, stóp, owłosionej skóry głowy) wywołane przez dermatofity z rodzaju Trichophyton, Microsporum canis i Epidermophyton floccosum, gdy leczenie jest uzasadnione ze względu na umiejscowienie i rozległość zakażenia.\nGrzybica paznokci wywołana przez dermatofity.\nUwaga:\nTerbinafina stosowana doustnie nie jest skuteczna w leczeniu łupieżu pstrego.",
                 "tytul": "Grzybice paznokci, skóry owłosionej głowy i skóry (leczenie doustne)"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -433,6 +493,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/14726/characteristic",
                 "tekst": "Leczenie zakażeń grzybiczych skóry wrażliwych na terbinafinę, takich jak: grzybica tułowia, grzybica pachwin , grzybica stóp (wywołanych przez dermatofity; patrz punkt 5.1), gdy leczenie to jest uzasadnione ze względu na umiejscowienie lub rozległość zakażenia.\nLeczenie grzybiczych zakażeń paznokci (wrażliwych na terbinafinę) wywołanych przez dermatofity.\nUwaga: Terbinafina w postaci tabletek stosowanych doustnie nie jest skuteczna w leczeniu łupieżu pstrego. Należy brać pod uwagę oficjalne lokalne wytyczne, np. zalecenia narodowe dotyczące prawidłowego stosowania i przepisywania leków przeciwdrobnoustrojowych.",
                 "tytul": "Grzybice paznokci, skóry owłosionej głowy i skóry (leczenie doustne)"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -449,6 +513,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/20554/characteristic",
                 "tekst": "Zakażenia grzybicze skóry wywołane przez dermatofity z rodzaju Trichophyton (np. T. rubrum, T. mentagrophytes, T. verrucosum, T. violaceum), Microsporum canis i Epidermophyton floccosum np. grzybica stóp, grzybica podeszwowa stóp (grzybica mokasynowa), grzybica fałdów skórnych, grzybica skóry gładkiej.\nDrożdżakowe zakażenia skóry wywołane przez rodzaj Candida (np. Candida albicans).\nŁupież pstry wywołany przez Pityrosporum orbiculare (inaczej Malassezia furfur).",
                 "tytul": "Grzybice skóry, drożdżyca skóry, łupież pstry"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -465,6 +533,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/27867/characteristic",
                 "tekst": "Zakażenia grzybicze skóry (np. grzybica stóp, grzybica podeszwowa stóp, grzybica fałdów skórnych, grzybica skóry gładkiej) wywołane przez dermatofity Trichophyton (np. T. rubrum, T. mentagrophytes, T. verrucosum, T. violaceum), Microsporum canis i Epidermophyton floccosum.\nZakażenia drożdżakowe skóry wywołane przez rodzaj Candida (np. C. albicans).\nŁupież pstry wywołany przez Pityrosporum orbiculare (Malassezia farfur).",
                 "tytul": "Grzybice skóry, drożdżyca skóry, łupież pstry"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -485,6 +557,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/26471/characteristic",
                 "tekst": "Krem:\nZakażenia grzybicze skóry wywołane przez dermatofity, takie jak Trichophyton (np. T. rubrum, T. mentagrophytes, T. verrucosum, T. violaceum), Microsporum canis i Epidermophyton floccosum.\nDrożdżakowe zakażenia skóry, głównie wywołane przez rodzaj Candida (np. Candida albicans).\nŁupież pstry wywołany przez Pityrosporum orbiculare (Malassezia furfur).\n\nAerozol:\nZakażenia grzybicze skóry (grzybica stóp, grzybica fałdów skórnych, grzybica skóry gładkiej) wywołane przez dermatofity.\nŁupież pstry.",
                 "tytul": "Grzybice skóry, drożdżyca skóry, łupież pstry"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -507,6 +583,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19357/characteristic",
                 "tekst": "Grzybicze zakażenia skóry, takie jak:\n- grzybica tułowia, grzybica pachwin, grzybica stóp, grzybica owłosionej skóry głowy, grzybica paznokci wywołane przez dermatofity,\n- grzybice skórne wywołane przez drożdżaki z rodzaju Candida (np. Candida albicans).\nW przypadku grzybicy tułowia, pachwin, stóp leczenie doustne terbinafiną zależy od umiejscowienia, ciężkości i rozległości zakażenia.\nW przeciwieństwie do produktów terbinafiny do stosowania miejscowego na skórę, Zelefion tabletki doustne nie jest skuteczny w leczeniu łupieżu pstrego i kandydozy pochwy.",
                 "tytul": "Grzybice paznokci, skóry owłosionej głowy i skóry (leczenie doustne)"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -557,6 +637,10 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/ebilfumin-epar-product-information_pl.pdf",
                 "tekst": "Leczenie grypy:\nProdukt Ebilfumin jest wskazany do stosowania u osób dorosłych i dzieci, w tym noworodków urodzonych w terminie, u których występują objawy typowe dla grypy, kiedy wirus grypy krąży w danym środowisku. Skuteczność leczenia wykazano wtedy, gdy rozpoczyna się je w ciągu dwóch dni od wystąpienia pierwszych objawów.\nZapobieganie grypie:\n- Zapobieganie po ekspozycji u osób w wieku 1 roku lub starszych po kontakcie z przypadkiem klinicznie rozpoznanej grypy, kiedy wirus grypy występuje w danym środowisku.\n- Właściwe stosowanie produktu Ebilfumin do zapobiegania grypie powinno wynikać z indywidualnej analizy każdego przypadku, uwzględniającej okoliczności i specyfikę populacji wymagającej ochrony. W wyjątkowych sytuacjach (np. w przypadku, gdy szczepy krążące nie odpowiadają szczepom wirusa zawartym w szczepionce lub w przypadku pandemii) można rozważyć sezonową profilaktykę u osób w wieku jednego roku lub starszych.\n- Produkt Ebilfumin jest wskazany do zapobiegania grypie po ekspozycji u niemowląt w wieku poniżej 1 roku podczas pandemii grypy (patrz punkt 5.2).\nEbilfumin nie zastępuje szczepienia przeciw grypie.\nStosowanie leków przeciwwirusowych do leczenia grypy i zapobiegania jej powinno się opierać na oficjalnych zaleceniach. Decyzja dotycząca użycia oseltamiwiru do leczenia i profilaktyki powinna być podjęta po uwzględnieniu charakterystyki krążących wirusów grypy, dostępnych informacji dotyczących wrażliwości na leki szczepów wirusa w danym sezonie oraz skutków choroby w różnych obszarach geograficznych i w różnych populacjach pacjentów (patrz punkt 5.1).",
                 "tytul": "Leczenie grypy i zapobieganie po ekspozycji"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -577,6 +661,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/41270/characteristic",
                 "tekst": "Leczenie grypy:\nOseltamiwir jest wskazany do stosowania u osób dorosłych i dzieci, w tym noworodków urodzonych w terminie, u których występują objawy typowe dla grypy, kiedy wirus grypy krąży w danym środowisku. Skuteczność leczenia wykazano wtedy, gdy zostaje rozpoczęte w ciągu dwóch dni od wystąpienia pierwszych objawów.\nZapobieganie grypie:\n- Zapobieganie poekspozycyjne u osób od 1 roku życia, po kontakcie z przypadkiem klinicznie rozpoznanej grypy, kiedy wirus grypy występuje w danym środowisku.\n- Właściwe stosowanie oseltamiwiru do zapobiegania grypie powinno wynikać z indywidualnej analizy każdego przypadku, uwzględniającej okoliczności i specyfikę populacji wymagającej ochrony. W wyjątkowych sytuacjach (np. w przypadku, gdy szczepy krążące nie odpowiadają szczepom wirusa zawartym w szczepionce, lub w przypadku pandemii) można rozważyć sezonową profilaktykę u osób od 1 roku życia.\n- Oseltamiwir jest wskazany do poekspozycyjnego zapobiegania grypie u niemowląt poniżej 1 roku życia podczas pandemii grypy (patrz punkt 5.2).\nOseltamiwir nie zastępuje szczepienia przeciw grypie.\nStosowanie leków przeciwwirusowych do leczenia grypy i zapobiegania jej powinno się opierać na oficjalnych zaleceniach. Decyzja dotycząca użycia oseltamiwiru do leczenia i profilaktyki powinna być podjęta po uwzględnieniu charakterystyki krążących wirusów grypy, dostępnych informacji dotyczących wrażliwości na leki szczepów wirusa w danym sezonie oraz skutków choroby w różnych obszarach geograficznych i w różnych populacjach pacjentów (patrz punkt 5.1).",
                 "tytul": "Leczenie grypy i zapobieganie po ekspozycji"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -597,6 +685,10 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/tamiflu-epar-product-information_pl.pdf",
                 "tekst": "Leczenie grypy:\nProdukt Tamiflu jest wskazany do stosowania u osób dorosłych i dzieci, w tym u noworodków urodzonych w terminie, u których występują objawy typowe dla grypy, kiedy wirus grypy krąży w danym środowisku. Skuteczność leczenia wykazano wtedy, gdy rozpoczyna się je w ciągu dwóch dni od wystąpienia pierwszych objawów.\nZapobieganie grypie:\n- Zapobieganie po ekspozycji u osób w wieku 1 roku lub starszych po kontakcie z przypadkiem klinicznie rozpoznanej grypy, kiedy wirus grypy występuje w danym środowisku.\n- Właściwe stosowanie Tamiflu do zapobiegania grypie powinno wynikać z indywidualnej analizy każdego przypadku, uwzględniającej okoliczności i specyfikę populacji wymagającej ochrony. W wyjątkowych sytuacjach (np. w przypadku, gdy szczepy krążące nie odpowiadają szczepom wirusa zawartym w szczepionce lub w przypadku pandemii) można rozważyć sezonową profilaktykę u osób w wieku jednego roku lub starszych.\n- Tamiflu jest wskazany do zapobiegania grypie po ekspozycji u niemowląt w wieku poniżej 1 roku podczas pandemii grypy (patrz punkt 5.2).\nTamiflu nie zastępuje szczepienia przeciw grypie.\nStosowanie leków przeciwwirusowych do leczenia grypy i zapobiegania jej powinno się opierać na oficjalnych zaleceniach. Decyzja dotycząca użycia oseltamiwiru do leczenia i profilaktyki powinna być podjęta po uwzględnieniu charakterystyki krążących wirusów grypy, dostępnych informacji dotyczących wrażliwości na leki szczepów wirusa w danym sezonie oraz skutków choroby w różnych obszarach geograficznych i w różnych populacjach pacjentów (patrz punkt 5.1).",
                 "tytul": "Leczenie grypy i zapobieganie po ekspozycji"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -618,6 +710,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/50870/characteristic",
                 "tekst": "Leczenie grypy:\nOseltamiwir jest wskazany do stosowania u osób dorosłych i dzieci, w tym u noworodków urodzonych w terminie, u których występują objawy typowe dla grypy, gdy wirus grypy krąży w danym środowisku. Skuteczność leczenia wykazano wtedy, gdy leczenie zostanie rozpoczęte w ciągu dwóch dni od wystąpienia pierwszych objawów.\nZapobieganie grypie:\n Zapobieganie po ekspozycji u osób w wieku jednego roku lub starszych po kontakcie z przypadkiem klinicznie rozpoznanej grypy, kiedy wirus grypy występuje w danym środowisku.  Właściwe stosowanie oseltamiwiru do zapobiegania grypie powinno wynikać z indywidualnej analizy każdego przypadku, uwzględniającej okoliczności i specyfikę populacji wymagającej ochrony. W wyjątkowych sytuacjach (np. w przypadku, gdy szczepy krążące nie odpowiadają szczepom wirusa zawartym w szczepionce lub w przypadku pandemii) można rozważyć sezonową profilaktykę u osób w wieku jednego roku lub starszych.  Oseltamiwir jest wskazany w zapobieganiu grypie po ekspozycji u niemowląt w wieku poniżej 1 roku podczas pandemii grypy (patrz punkt 5.2).\nOseltamiwir nie zastępuje szczepienia przeciwko grypie.\nStosowanie leków przeciwwirusowych w leczeniu i zapobieganiu grypie powinno się opierać na oficjalnych zaleceniach. Decyzja dotycząca stosowania oseltamiwiru w leczeniu i profilaktyce powinna być podjęta po uwzględnieniu charakterystyki krążących wirusów grypy, dostępnych informacji dotyczących wrażliwości na leki szczepów wirusa w danym sezonie oraz skutków choroby w różnych obszarach geograficznych i w różnych populacjach pacjentów (patrz punkt 5.1).",
                 "tytul": "Leczenie grypy i zapobieganie po ekspozycji"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -633,6 +729,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47317/characteristic",
                 "tekst": "Leczenie grypy:\nU osób dorosłych i dzieci w wieku powyżej 6 lat, o masie ciała większej niż 40 kg, u których występują objawy typowe dla grypy, kiedy wirus grypy krąży w danym środowisku. Skuteczność leczenia wykazano wtedy, gdy rozpoczyna się je w ciągu dwóch dni od wystąpienia pierwszych objawów.\nZapobieganie grypie:\n- Zapobieganie po ekspozycji u osób w wieku powyżej 6 lat, o masie ciała większej niż 40 kg, po kontakcie z przypadkiem klinicznie rozpoznanej grypy, kiedy wirus grypy występuje w danym środowisku.\n- Właściwe stosowanie produktu leczniczego Trustar do zapobiegania grypie powinno wynikać z indywidualnej analizy każdego przypadku, uwzględniającej okoliczności i specyfikę populacji wymagającej ochrony. W wyjątkowych sytuacjach (np. w przypadku, gdy szczepy krążące nie odpowiadają szczepom wirusa zawartym w szczepionce lub w przypadku pandemii) można rozważyć sezonową profilaktykę u osób w wieku powyżej sześciu lat, o masie ciała większej niż 40 kg.\nProdukt leczniczy Trustar nie zastępuje szczepienia przeciw grypie.\nStosowanie leków przeciwwirusowych do leczenia grypy i jej zapobiegania powinno się opierać na oficjalnych zaleceniach. Decyzja dotycząca użycia oseltamiwiru do leczenia i profilaktyki powinna być podjęta po uwzględnieniu charakterystyki krążących wirusów grypy, dostępnych informacji dotyczących wrażliwości na leki szczepów wirusa w danym sezonie oraz skutków choroby w różnych obszarach geograficznych i w różnych populacjach pacjentów (patrz punkt 5.1).",
                 "tytul": "Leczenie grypy i zapobieganie po ekspozycji (>6 lat, >40 kg)"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -660,6 +760,10 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/xofluza-epar-product-information_pl.pdf",
                 "tekst": "Leczenie grypy:\nProdukt leczniczy Xofluza jest wskazany do stosowania w leczeniu niepowikłanej grypy u pacjentów w wieku 3 tygodni i starszych.\nProfilaktyka poekspozycyjna grypy:\nProdukt leczniczy Xofluza jest wskazany do stosowania w profilaktyce poekspozycyjnej grypy u osób w wieku 3 tygodni i starszych.\nProdukt leczniczy Xofluza powinien być stosowany zgodnie z oficjalnymi zaleceniami.",
                 "tytul": "Leczenie grypy i profilaktyka poekspozycyjna"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -699,6 +803,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12237/characteristic",
                 "tekst": "- leczenie zakażeń skóry i błon śluzowych wywołanych przez wirus opryszczki pospolitej (Herpes simplex), włącznie z opryszczkowym zakażeniem narządów płciowych (zakażenia pierwotne i nawracające);\n- zapobieganie nawrotom opryszczki pospolitej u pacjentów z prawidłową odpornością;\n- zapobieganie zakażeniom wywołanym przez wirus opryszczki pospolitej u pacjentów ze zmniejszoną odpornością;\n- leczenie zakażeń wywołanych przez wirus ospy wietrznej i półpaśca (Varicella–zoster).",
                 "tytul": "Opryszczka skóry i błon śluzowych (w tym narządów płciowych), ospa wietrzna, półpasiec"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -718,6 +826,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/37919/characteristic",
                 "tekst": "Produkt leczniczy Hascovir, 200 mg/5 ml, zawiesina doustna jest wskazany:\n- do leczenia zakażeń skóry i błon śluzowych wywołanych przez wirus opryszczki pospolitej (Herpes simplex virus), w tym pierwotnego i nawracającego opryszczkowego zakażenia narządów płciowych (z wyjątkiem zakażeń wirusem opryszczki pospolitej u noworodków oraz ciężkich zakażeń wirusem opryszczki pospolitej u dzieci ze znacznie zmniejszoną odpornością);\n- do zapobiegania nawrotom opryszczki pospolitej (Herpes simplex virus) u pacjentów z prawidłową odpornością;\n- do zapobiegania zakażeniom wywołanym przez wirus opryszczki pospolitej (Herpes simplex virus) u pacjentów ze zmniejszoną odpornością;\n- do leczenia zakażeń wywołanych przez wirus ospy wietrznej i półpaśca (Varicella-zoster virus).",
                 "tytul": "Opryszczka skóry i błon śluzowych (w tym narządów płciowych), ospa wietrzna, półpasiec"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -745,6 +857,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/9816/characteristic",
                 "tekst": "Produkt wskazany jest do stosowania:\n- w leczeniu zakażeń skóry i błon śluzowych wywołanych przez wirus opryszczki pospolitej (Herpes simplex virus), w tym pierwotnego i nawracającego opryszczkowego zakażenia narządów płciowych,\n- w zapobieganiu nawrotom opryszczki pospolitej (Herpes simplex virus) u pacjentów z prawidłową odpornością,\n- w zapobieganiu zakażeniom wywołanym przez wirus opryszczki pospolitej (Herpes simplex virus) u pacjentów ze zmniejszoną odpornością,\n- w leczeniu zakażeń wywołanych przez wirus ospy wietrznej i półpaśca (Varicella-Zoster virus).",
                 "tytul": "Opryszczka skóry i błon śluzowych (w tym narządów płciowych), ospa wietrzna, półpasiec"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -791,6 +907,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/24657/characteristic",
                 "tekst": "Zentel jest wskazany do leczenia następujących chorób, wywołanych przez robaki wrażliwe na albendazol:\n- owsica (zarażenie owsikiem ludzkim - Enterobius vermicularis);\n- ankylostomatoza (zarażenie tęgoryjcem dwunastniczym - Ancylostoma duodenale);\n- nekatorioza (zarażenie tęgoryjcem amerykańskim - Necator americanus);\n- strongyloidoza (zarażenie węgorkiem jelitowym - Strongyloides stercoralis);\n- glistnica (zarażenie glistą ludzką - Ascaris lumbricoides);\n- trichuroza (zarażenie włosogłówką ludzką - Trichuris trichiura);\n- tasiemczyca (zarażenie tasiemcem z rodzaju Taenia).",
                 "tytul": "Owsica, glistnica, tęgoryjce, węgorczyca, włosogłówka, tasiemczyca"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -819,6 +939,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43240/characteristic",
                 "tekst": "- Leczenie strongyloidozy jelitowej (anguillulosis).\n- Leczenie w przypadku podejrzenia lub rozpoznania mikrofilaremii u pacjentów z filariozą limfatyczną wywołaną przez Wuchereria bancrofti.\n- Leczenie świerzbu skórnego u ludzi. Leczenie jest uzasadnione, gdy rozpoznanie świerzbu zostało ustalone klinicznie i (lub) na podstawie badania parazytologicznego. Bez formalnej diagnozy leczenie świądu nie jest uzasadnione.",
                 "tytul": "Węgorczyca jelitowa, mikrofilaremia, świerzb"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -837,6 +961,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/34188/characteristic",
                 "tekst": "Produkt Soolantra jest wskazany w miejscowym leczeniu zmian zapalnych w trądziku różowatym (grudkowo-krostkowym) u pacjentów dorosłych.",
                 "tytul": "Trądzik różowaty (grudkowo-krostkowy)"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -869,6 +997,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/7028/characteristic",
                 "tekst": "Produkt leczniczy Vermox jest wskazany do stosowania w leczeniu infestacji pojedynczych lub mieszanych przewodu pokarmowego pasożytami z gatunków:\n- Enterobius vermicularis (owsik ludzki);\n- Ascaris lumbricoides (glista ludzka);\n- Trichuris trichiura (włosogłówka);\n- Ancylostoma duodenale (tęgoryjec dwunastniczy);\n- Necator americanus (tęgoryjec amerykański).",
                 "tytul": "Owsica, glistnica, włosogłówka, tęgoryjce"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -894,6 +1026,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/17558/characteristic",
                 "tekst": "Produkt leczniczy Infectoscab 5 % krem jest wskazany do stosowania w leczeniu świerzbu (wywołanego przez Sarcoptes scabiei) u dorosłych i dzieci w wieku >2 miesięcy.",
                 "tytul": "Świerzb (od 2. miesiąca życia)"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -909,6 +1045,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/39945/characteristic",
                 "tekst": "Żel jest wskazany do leczenia zakażeń świerzbowcem u dorosłych, młodzieży i dzieci w wieku powyżej 2 miesięcy.",
                 "tytul": "Świerzb (od 2. miesiąca życia)"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -924,6 +1064,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47328/characteristic",
                 "tekst": "Żel jest wskazany do leczenia zakażeń świerzbowcem u dorosłych, młodzieży i dzieci w wieku powyżej 2 miesięcy.",
                 "tytul": "Świerzb (od 2. miesiąca życia)"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -940,6 +1084,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/20688/characteristic",
                 "tekst": "Wszawica głowowa u osób dorosłych oraz u dzieci w wieku powyżej 3 lat.\nSora forte, szampon leczniczy stosuje się leczniczo we wszawicy głowowej w celu usunięcia pasożytów, a także profilaktycznie u osób pozostających w bezpośrednim kontakcie z osobami, u których stwierdzono występowanie wszawicy głowowej.",
                 "tytul": "Wszawica głowowa (od 3 lat)"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -967,6 +1115,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/5703/characteristic",
                 "tekst": "Tabletki: owsica u dzieci w wieku od 6 lat i dorosłych, wywołana przez Enterobius vermicularis.\nZawiesina doustna: owsica u dzieci od 2 lat i dorosłych, wywołana przez Enterobius vermicularis.",
                 "tytul": "Owsica (tabl. od 6 lat, zawiesina od 2 lat)"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -1057,7 +1209,11 @@
               ],
               "refundacja": [],
               "senior": false,
-              "cena": null
+              "cena": null,
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
+              }
             }
           ]
         },

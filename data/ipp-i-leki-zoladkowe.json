@@ -152,6 +152,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/30688/characteristic",
                 "tekst": "Produkt leczniczy DEXILANT jest wskazany do stosowania u dorosłych i młodzieży w wieku od 12 do 17 lat w następujących wskazaniach:\n- Leczenie nadżerkowego refluksowego zapalenia przełyku;\n- Leczenie podtrzymujące nadżerkowego refluksowego zapalenia przełyku i zgagi;\n- Krótkotrwałe leczenie zgagi i zarzucania kwasu żołądkowego związanego z nienadżerkową objawową postacią choroby refluksowej przełyku (ang. GERD, gastro-oesophageal reflux disease).",
                 "tytul": "GERD / refluks; zgaga / dyspepsja"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -188,6 +192,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10220/characteristic",
                 "tekst": "- choroba wrzodowa żołądka lub dwunastnicy, również współistniejąca z zakażeniem Helicobacter pylori, - refluksowe zapalenie przełyku, - objawowe leczenie choroby refluksowej przełyku (pieczenie w przełyku – zgaga), - zespół Zollingera-Ellisona, - profilaktyka zachłystowego zapalenia płuc przed znieczuleniem ogólnym u pacjentów, u których istnieje ryzyko aspiracji kwaśnej treści żołądkowej, - objawy niestrawności związane z działaniem kwasu, - leczenie i profilaktyka łagodnego wrzodu żołądka i wrzodu dwunastnicy oraz nadżerek spowodowanych stosowaniem niesteroidowych leków przeciwzapalnych (NLPZ) u pacjentów z uszkodzeniem błony śluzowej żołądka i dwunastnicy w wywiadzie, którzy wymagają leczenia NLPZ.",
                 "tytul": "GERD / refluks; choroba wrzodowa; eradykacja H. pylori; NLPZ – owrzodzenia; zespół Zollingera-Ellisona; zgaga / dyspepsja"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -210,6 +218,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8708/characteristic",
                 "tekst": "Gasec-20 Gastrocaps, kapsułki, jest wskazany do stosowania w następujących przypadkach:\nDorośli\n- Leczenie owrzodzenia dwunastnicy\n- Zapobieganie nawrotom owrzodzenia dwunastnicy\n- Leczenie owrzodzenia żołądka\n- Zapobieganie nawrotom owrzodzenia żołądka\n- W skojarzeniu z odpowiednimi antybiotykami, terapia eradykacyjna Helicobacter pylori (H. pylori) w chorobie wrzodowej\n- Leczenie owrzodzeń żołądka i dwunastnicy związanych z przyjmowaniem (NLPZ) (niesteroidowych leków przeciwzapalnych)\n- Zapobieganie powstawaniu owrzodzeń żołądka i dwunastnicy związanych z przyjmowaniem NLPZ (niesteroidowych leków przeciwzapalnych) u pacjentów narażonych na ryzyko ich wystąpienia\n- Leczenie refluksowego zapalenia przełyku\n- Długoterminowe leczenie podtrzymujące pacjentów po wygojeniu refluksowego zapalenia przełyku\n- Leczenie objawowej choroby refluksowej przełyku\n- Leczenie zespołu Zollingera-Ellisona Dzieci Dzieci w wieku powyżej 1 roku oraz o masie ciała ≥ 10 kg\n- Leczenie refluksowego zapalenia przełyku.\n- Leczenie objawowe zgagi i zarzucania kwaśnej treści żołądkowej w chorobie refluksowej przełyku Dzieci i młodzież w wieku powyżej 4 lat\n- W skojarzeniu z antybiotykami w leczeniu owrzodzenia dwunastnicy wywołanego przez H. pylori",
                 "tytul": "GERD / refluks; choroba wrzodowa; eradykacja H. pylori; NLPZ – owrzodzenia; zespół Zollingera-Ellisona; zgaga / dyspepsja"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -233,6 +245,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/18110/characteristic",
                 "tekst": "Produkt leczniczy Goprazol jest wskazany w:\nDorośli\n- Leczenie owrzodzenia dwunastnicy\n- Zapobieganie nawrotom owrzodzenia dwunastnicy\n- Leczenie owrzodzenia żołądka\n- Zapobieganie nawrotom owrzodzenia żołądka\n- W skojarzeniu z odpowiednimi antybiotykami, terapia eradykacyjna Helicobacter pylori (H. pylori) w chorobie wrzodowej\n- Leczenie owrzodzeń żołądka i dwunastnicy związanych z przyjmowaniem NLPZ (niesteroidowych leków przeciwzapalnych)\n- Zapobieganie powstawaniu owrzodzeń żołądka i dwunastnicy związanych z przyjmowaniem NLPZ (niesteroidowych leków przeciwzapalnych) u pacjentów narażonych na ryzyko ich wystąpienia\n- Leczenie refluksowego zapalenia przełyku\n- Długoterminowe leczenie podtrzymujące pacjentów po wygojeniu refluksowego zapalenia przełyku\n- Leczenie objawowej choroby refluksowej przełyku\n- Leczenie zespołu Zollingera-Ellisona.\nDzieci i młodzież\nDzieci w wieku powyżej 1 roku oraz o masie ciała ≥ 10 kg\n- Leczenie refluksowego zapalenia przełyku\n- Leczenie objawowe zgagi i zarzucania kwaśnej treści żołądkowej w chorobie refluksowej przełyku.\nDzieci i młodzież w wieku powyżej 4 lat\n- W skojarzeniu z antybiotykami w leczeniu owrzodzenia dwunastnicy wywołanego przez H. pylori.",
                 "tytul": "Choroba wrzodowa; eradykacja H. pylori; NLPZ – owrzodzenia; GERD; zespół Zollingera-Ellisona"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -278,6 +294,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/16241/characteristic",
                 "tekst": "Ortanol 20 Plus wskazany jest u następujących pacjentów:\nDorośli:\n- Leczenie choroby wrzodowej dwunastnicy.\n- Zapobieganie nawrotowi choroby wrzodowej dwunastnicy.\n- Leczenie choroby wrzodowej żołądka.\n- Zapobieganie nawrotowi choroby wrzodowej żołądka.\n- Eradykacja Helicobacter pylori (H. pylori) w skojarzeniu z odpowiednimi antybiotykami u pacjentów z wrzodem trawiennym.\n- Leczenie wrzodów żołądka i dwunastnicy spowodowanych stosowaniem niesteroidowych leków przeciwzapalnych (NLPZ).\n- Zapobieganie wrzodom żołądka i dwunastnicy związanym ze stosowaniem NLPZ u pacjentów narażonych na ryzyko ich wystąpienia.\n- Leczenie refluksowego zapalenia przełyku.\n- Długotrwałe leczenie podtrzymujące w zapobieganiu nawrotom refluksowego zapalenia przełyku.\n- Leczenie objawowe choroby refluksowej przełyku.\n- Leczenie zespołu Zollingera-Ellisona.\n**Dzieci i młodzież**\nDzieci w wieku powyżej 1 roku i o masie ciała co najmniej 10 kg - Leczenie refluksowego zapalenia przełyku - Objawowe leczenie zgagi i zarzucania treści żołądkowej w przebiegu choroby refluksowej przełyku 2 DE/H/5655/001-003/IB/106 Młodzież i dzieci w wieku powyżej 4 lat\n- Leczenie w skojarzeniu z antybiotykami choroby wrzodowej dwunastnicy wywołanej przez Helicobacter pylori",
                 "tytul": "GERD / refluks; choroba wrzodowa; eradykacja H. pylori; NLPZ – owrzodzenia; zespół Zollingera-Ellisona; zgaga / dyspepsja"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -352,6 +372,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8161/characteristic",
                 "tekst": "Zastosowanie u pacjentów dorosłych\n- leczenie owrzodzenia dwunastnicy,\n- zapobieganie nawrotom owrzodzenia dwunastnicy,\n- leczenie owrzodzenia żołądka,\n- zapobieganie nawrotom owrzodzenia żołądka,\n- w skojarzeniu z odpowiednimi antybiotykami, terapia eradykacyjna Helicobacter pylori (H. pylori) w chorobie wrzodowej,\n- leczenie refluksowego zapalenia przełyku,\n- długoterminowe leczenie podtrzymujące pacjentów po wygojeniu refluksowego zapalenia przełyku,\n- leczenie objawowej choroby refluksowej przełyku,\n- zespół Zollingera – Ellisona,\n- leczenie owrzodzeń żołądka i dwunastnicy związanych z przyjmowaniem NLPZ (niesteroidowych leków przeciwzapalnych),\n- zapobieganie powstawaniu owrzodzeń żołądka i dwunastnicy związanych z przyjmowaniem NLPZ (niesteroidowych leków przeciwzapalnych) u pacjentów narażonych na ryzyko ich wystąpienia.\n**Zastosowanie u dzieci**\nDzieci w wieku powyżej 1 roku oraz o masie ciała ≥ 10 kg\n- leczenie refluksowego zapalenia przełyku,\n- leczenie objawowe zgagi i zarzucania kwaśnej treści żołądkowej w chorobie refluksowej przełyku.\nDzieci i młodzież w wieku powyżej 4 lat\n- w skojarzeniu z antybiotykami w leczeniu owrzodzenia dwunastnicy wywołanego przez H. pylori.",
                 "tytul": "GERD / refluks; choroba wrzodowa; eradykacja H. pylori; NLPZ – owrzodzenia; zespół Zollingera-Ellisona; zgaga / dyspepsja"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -449,7 +473,7 @@
                 "tekst": "Controloc wskazany jest do stosowania u dorosłych w:\n- Refluksowym zapaleniu przełyku.\n- Chorobie wrzodowej żołądka i (lub) dwunastnicy.\n- Zespole Zollingera-Ellisona oraz innych stanach chorobowych związanych z nadmiernym wydzielaniem kwasu solnego."
               },
               "dostepnosc": {
-                "poziom": 2,
+                "poziom": 3,
                 "data": "2026-12-23"
               }
             },
@@ -504,6 +528,10 @@
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/17739/characteristic",
                 "tekst": "IPP wskazany jest do stosowania u dorosłych w:\n- Refluksowym zapaleniu przełyku.\n- Chorobie wrzodowej żołądka i dwunastnicy.\n- Zespole Zollingera-Ellisona i innych zaburzeniach przebiegających z nieprawidłowym, nadmiernym wydzielaniem kwasu solnego."
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -529,6 +557,10 @@
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/23033/characteristic",
                 "tekst": "Produkt leczniczy Nolpaza jest wskazany do stosowania u dorosłych w leczeniu:\n- Choroby refluksowej przełyku.\n- Choroby wrzodowej żołądka i dwunastnicy.\n- Zespołu Zollingera-Ellisona i innych stanów związanych z nadmiernym nieprawidłowym wydzielaniem kwasu solnego."
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -555,6 +587,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/25252/characteristic",
                 "tekst": "**Dorośli i młodzież w wieku 12 lat i powyżej**\nLeczenie choroby refluksowej (refluksu żołądkowo-przełykowego) z objawami.\nDługotrwałe leczenie i zapobieganie nawrotom refluksowego zapalenia przełyku.\n**Dorośli**\nZapobieganie owrzodzeniom żołądka i dwunastnicy wywołanym przez stosowanie nieselektywnych niesteroidowych leków przeciwzapalnych (NLPZ) u pacjentów z grup ryzyka, wymagających długotrwałego leczenia NLPZ (patrz punkt 4.4).",
                 "tytul": "GERD / refluks; choroba wrzodowa; NLPZ – owrzodzenia"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -670,6 +706,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/30715/characteristic",
                 "tekst": "Leczenie objawów żołądkowo-jelitowych czynnościowej, niestrawności nie związanej z chorobą wrzodową, takich jak uczucie wzdęcia brzucha, uczucie nadmiernej pełności w żołądku, ból w nadbrzuszu, dyskomfort, brak łaknienia, zgaga, nudności i wymioty.\nLeczenie objawowe choroby refluksowej przełyku w monoterapii lub jako terapia dodana u pacjentów leczonych inhibitorami pompy protonowej (ang. proton pump inhibitors, PPI).\nProdukt leczniczy jest wskazany do stosowania u dorosłych.",
                 "tytul": "Czynnościowa niestrawność; GERD (dodatkowo do IPP)"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -785,6 +825,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22606/characteristic",
                 "tekst": "Dorośli:\nLeczenie nudności i wymiotów wywoływanych przez chemioterapię cytotoksyczną i radioterapię oraz zapobieganie nudnościom i wymiotom w okresie pooperacyjnym u dorosłych.\nDzieci:\nLeczenie nudności i wymiotów wywoływanych przez chemioterapię u dzieci w wieku ≥ 6 miesięcy.\nZapobieganie i leczenie nudności i wymiotów w okresie pooperacyjnym u dzieci w wieku ≥ 1 miesiąca.",
                 "tytul": "Nudności i wymioty po chemio- i radioterapii oraz pooperacyjne"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -813,6 +857,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/11369/characteristic",
                 "tekst": "Dorośli\nZapobieganie i hamowanie nudności oraz wymiotów wywołanych chemioterapią i radioterapią nowotworów.\nZapobieganie nudnościom i wymiotom okresu pooperacyjnego.\nDzieci i młodzież\nStosowanie ondansetronu w celu zapobiegania i hamowania nudności oraz wymiotów wywołanych chemioterapią nowotworów wskazane jest u dzieci w wieku ≥ 6 miesięcy.\nNie przeprowadzono badań dotyczących stosowania ondansetronu doustnie w zapobieganiu i leczeniu nudności i wymiotów w okresie pooperacyjnym. W celu zapobiegania i leczenia nudności i wymiotów w okresie pooperacyjnym zalecane jest podawanie ondansetronu w postaci wstrzyknięć dożylnych.",
                 "tytul": "Nudności i wymioty po chemio- i radioterapii oraz pooperacyjne"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -845,6 +893,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/7470/characteristic",
                 "tekst": "Dorośli\nZapobieganie i hamowanie nudności oraz wymiotów wywołanych chemioterapią i radioterapią nowotworów.\nZapobieganie nudnościom i wymiotom okresu pooperacyjnego.\nDzieci i młodzież\nStosowanie ondansetronu jest wskazane w celu zapobiegania i hamowania nudności oraz wymiotów wywołanych chemioterapią nowotworów u dzieci w wieku ≥ 6 miesięcy.\nNie przeprowadzono badań dotyczących stosowania ondansetronu doustnie w zapobieganiu i leczeniu pooperacyjnych nudności i wymiotów; zaleca się stosowanie w tym wskazaniu ondansetronu w powolnym wstrzyknięciu dożylnym.\n- 2 -",
                 "tytul": "Nudności i wymioty po chemio- i radioterapii oraz pooperacyjne"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -867,6 +919,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10313/characteristic",
                 "tekst": "Dorośli\nZapobieganie i hamowanie nudności oraz wymiotów wywołanych chemioterapią i radioterapią nowotworów.\nZapobieganie nudnościom i wymiotom okresu pooperacyjnego.\nDzieci i młodzież\nStosowanie ondansetronu jest wskazane w celu zapobiegania i hamowania nudności oraz wymiotów wywołanych chemioterapią nowotworów u dzieci w wieku ≥ 6 miesięcy.\nNie przeprowadzono badań dotyczących stosowania ondansetronu doustnie w zapobieganiu i leczeniu pooperacyjnych nudności i wymiotów. Zaleca się stosowanie w tym wskazaniu ondansetronu w powolnym wstrzyknięciu dożylnym.",
                 "tytul": "Nudności i wymioty po chemio- i radioterapii oraz pooperacyjne"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -893,6 +949,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/4344/characteristic",
                 "tekst": "Dorośli\nMetoclopramidum Polpharma jest wskazany do stosowania u dorosłych w następujących przypadkach:\n- Zapobieganie opóźnionym nudnościom i wymiotom po chemioterapii (ang. CINV - chemotherapy induced nausea and vomiting).\n- Zapobieganie nudnościom i wymiotom związanym z radioterapią (ang. RINV - radiotherapy induced nausea and vomiting).\n- Objawowe leczenie nudności i wymiotów, w tym nudności i wymiotów związanych z ostrym napadem migreny. Metoklopramid może być stosowany w skojarzeniu z doustnymi lekami przeciwbólowymi w celu zwiększenia wchłaniania leków przeciwbólowych w ostrych napadach migreny.\nMłodzież\nMetoclopramidum Polpharma tabletki jest wskazany do stosowania u młodzieży (w wieku od 15 do 18 lat) w następujących przypadkach:\n- Zapobieganie opóźnionym nudnościom i wymiotom po chemioterapii (CINV), jako lek drugiego rzutu.",
                 "tytul": "Nudności i wymioty (po chemio-/radioterapii, pooperacyjne, w migrenie)"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             }
           ]

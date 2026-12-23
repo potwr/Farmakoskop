@@ -79,6 +79,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42809/characteristic",
                 "tekst": "**Dorośli**\nZapobieganie epizodom żylnej choroby zakrzepowo-zatorowej (ŻChZZ) u dorosłych pacjentów po przebytej planowej aloplastyce stawu biodrowego lub kolanowego.\nZapobieganie udarom mózgu i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (ang. Non-Valvular Atrial Fibrillation, NVAF) z co najmniej jednym czynnikiem ryzyka, takim jak przebyty udar mózgu lub przemijający napad niedokrwienny (ang.\ntransient ischaemic attack, TIA); wiek ≥ 75 lat; nadciśnienie tętnicze; cukrzyca; objawowa niewydolność serca (klasa wg NYHA ≥ II).\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 „Pacjenci hemodynamicznie niestabilni z zatorowością płucną”).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży w wieku od 28 dni do mniej niż 18 lat.",
                 "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru; alloplastyka biodra/kolana"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -104,6 +108,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42810/characteristic",
                 "tekst": "**Dorośli**\nZapobieganie udarom mózgu i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (ang. Non-Valvular Atrial Fibrillation, NVAF) z co najmniej jednym czynnikiem ryzyka, takim jak przebyty udar mózgu lub przemijający napad niedokrwienny (ang.\ntransient ischaemic attack, TIA); wiek ≥ 75 lat; nadciśnienie tętnicze; cukrzyca; objawowa niewydolność serca (klasa wg NYHA ≥ II).\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 „Pacjenci hemodynamicznie niestabilni z zatorowością płucną”).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży w wieku od 28 dni do mniej niż 18 lat.",
                 "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -131,6 +139,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47719/characteristic",
                 "tekst": "**Dorośli**\nZapobieganie epizodom żylnej choroby zakrzepowo-zatorowej (ŻChZZ) u dorosłych pacjentów po planowej operacji protezoplastyki stawu biodrowego lub kolanowego.\nZapobieganie udarowi mózgu i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (ang. non-valvular atrial fibrillation, NVAF) z co najmniej jednym czynnikiem ryzyka, takim jak przebyty udar mózgu lub przemijający napad niedokrwienny (ang.\ntransient ischaemic attack, TIA); wiek ≥ 75 lat; nadciśnienie tętnicze; cukrzyca; objawowa niewydolność serca (klasa wg NYHA ≥ II).\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz zapobieganie nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży w wieku od 28 dni do mniej niż 18 lat.",
                 "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru; alloplastyka biodra/kolana"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -156,6 +168,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47720/characteristic",
                 "tekst": "**Dorośli**\nZapobieganie udarowi mózgu i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (ang. non-valvular atrial fibrillation, NVAF) z co najmniej jednym czynnikiem ryzyka, takim jak przebyty udar mózgu lub przemijający napad niedokrwienny (ang.\ntransient ischaemic attack, TIA); wiek ≥ 75 lat; nadciśnienie tętnicze; cukrzyca; objawowa niewydolność serca (klasa wg NYHA ≥ II).\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz zapobieganie nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży w wieku od 28 dni do mniej niż 18 lat.",
                 "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -183,6 +199,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47410/characteristic",
                 "tekst": "**Dorośli**\nZapobieganie epizodom żylnej choroby zakrzepowo-zatorowej (ŻChZZ) u dorosłych pacjentów po planowej operacji protezoplastyki stawu biodrowego lub kolanowego.\nZapobieganie udarom mózgu i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (ang. Non-Valvular Atrial Fibrillation, NVAF) z co najmniej jednym czynnikiem ryzyka, takim jak przebyty udar mózgu lub przemijający napad niedokrwienny (ang. transient ischaemic attack, TIA); wiek ≥ 75 lat; nadciśnienie tętnicze; cukrzyca; objawowa niewydolność serca (klasa wg NYHA ≥ II).\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz zapobieganie nawrotowej ZŻG i ZP u osób dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży w wieku od 28 dni do mniej niż 18 lat.",
                 "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru; alloplastyka biodra/kolana"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -208,6 +228,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47411/characteristic",
                 "tekst": "**Dorośli**\nZapobieganie udarom mózgu i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (ang. Non-Valvular Atrial Fibrillation, NVAF) z co najmniej jednym czynnikiem ryzyka, takim jak przebyty udar mózgu lub przemijający napad niedokrwienny (ang.\ntransient ischaemic attack, TIA); wiek ≥ 75 lat; nadciśnienie tętnicze; cukrzyca; objawowa niewydolność serca (klasa wg NYHA ≥ II).\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz zapobieganie nawrotowej ZŻG i ZP u osób dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży w wieku od 28 dni do mniej niż 18 lat.",
                 "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -231,6 +255,10 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/eliquis-epar-product-information_pl.pdf",
                 "tekst": "**Dorośli**\nZapobieganie epizodom żylnej choroby zakrzepowo-zatorowej (ŻChZZ) u dorosłych pacjentów po planowej operacji protezoplastyki stawu biodrowego lub kolanowego.\nZapobieganie udarom mózgu i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (ang. Non-Valvular Atrial Fibrillation, NVAF) z co najmniej jednym czynnikiem ryzyka, takim jak przebyty udar mózgu lub przemijający napad niedokrwienny (ang.\ntransient ischaemic attack, TIA); wiek ≥ 75 lat; nadciśnienie tętnicze; cukrzyca; objawowa niewydolność serca (klasa wg NYHA ≥ II).\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz zapobieganie nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży w wieku od 28 dni do mniej niż 18 lat.",
                 "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru; alloplastyka biodra/kolana"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -253,6 +281,10 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/eliquis-epar-product-information_pl.pdf",
                 "tekst": "**Dorośli**\nZapobieganie epizodom żylnej choroby zakrzepowo-zatorowej (ŻChZZ) u dorosłych pacjentów po planowej operacji protezoplastyki stawu biodrowego lub kolanowego.\nZapobieganie udarom mózgu i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (ang. Non-Valvular Atrial Fibrillation, NVAF) z co najmniej jednym czynnikiem ryzyka, takim jak przebyty udar mózgu lub przemijający napad niedokrwienny (ang.\ntransient ischaemic attack, TIA); wiek ≥ 75 lat; nadciśnienie tętnicze; cukrzyca; objawowa niewydolność serca (klasa wg NYHA ≥ II).\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz zapobieganie nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży w wieku od 28 dni do mniej niż 18 lat.",
                 "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru; alloplastyka biodra/kolana"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -280,6 +312,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47995/characteristic",
                 "tekst": "**Dorośli**\nZapobieganie epizodom żylnej choroby zakrzepowo-zatorowej (ŻChZZ) u dorosłych pacjentów po planowej operacji protezoplastyki stawu biodrowego lub kolanowego.\nZapobieganie udarowi mózgu i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (NVAF, ang. non-valvular atrial fibrillation) i co najmniej jednym czynnikiem ryzyka, takim jak: przebyty udar mózgu lub przemijający napad niedokrwienny (TIA, ang.\ntransient ischaemic attack); wiek ≥ 75 lat; nadciśnienie tętnicze; cukrzyca; objawowa niewydolność serca (klasa ≥II wg NYHA).\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz zapobieganie nawrotowej ZŻG i ZP u dorosłych (Niestabilni hemodynamicznie pacjenci z ZP, patrz punkt 4.4).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) oraz zapobieganie nawrotom ŻChZZ u dzieci i młodzieży w wieku od 28 dni do poniżej 18 lat.",
                 "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru; alloplastyka biodra/kolana"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -305,6 +341,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47996/characteristic",
                 "tekst": "**Dorośli**\nZapobieganie udarowi mózgu i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (NVAF, ang. non-valvular atrial fibrillation) i co najmniej jednym czynnikiem ryzyka, takim jak: przebyty udar mózgu lub przemijający napad niedokrwienny (TIA, ang. transient ischaemic attack); wiek ≥ 75 lat; nadciśnienie tętnicze; cukrzyca; objawowa niewydolność serca (klasa ≥II wg NYHA).\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz zapobieganie nawrotowej ZŻG i ZP u dorosłych (Niestabilni hemodynamicznie pacjenci z ZP, patrz punkt 4.4).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) oraz zapobieganie nawrotom ŻChZZ u dzieci i młodzieży w wieku od 28 dni do poniżej 18 lat.",
                 "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -332,6 +372,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44992/characteristic",
                 "tekst": "**Dorośli**\nZapobieganie epizodom żylnej choroby zakrzepowo-zatorowej (ŻChZZ) u dorosłych pacjentów po planowej operacji protezoplastyki stawu biodrowego lub kolanowego.\nZapobieganie udarom mózgu i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (ang. Non-Valvular Atrial Fibrillation, NVAF) z co najmniej jednym czynnikiem ryzyka, takim jak przebyty udar mózgu lub przemijający napad niedokrwienny (ang.\ntransient ischaemic attack, TIA); wiek ≥75 lat; nadciśnienie tętnicze; cukrzyca; objawowa niewydolność serca (klasa wg NYHA ≥II).\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz zapobieganie nawrotowej ZŻG i ZP u dorosłych pacjentów (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży w wieku od 28 dni do mniej niż 18 lat.",
                 "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru; alloplastyka biodra/kolana"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -357,6 +401,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44993/characteristic",
                 "tekst": "**Dorośli**\nZapobieganie udarom mózgu i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (ang. Non-Valvular Atrial Fibrillation, NVAF) z co najmniej jednym czynnikiem ryzyka, takim jak przebyty udar mózgu lub przemijający napad niedokrwienny (ang.\ntransient ischaemic attack, TIA); wiek ≥75 lat; nadciśnienie tętnicze; cukrzyca; objawowa niewydolność serca (klasa wg NYHA ≥II).\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz zapobieganie nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży w wieku od 28 dni do mniej niż 18 lat.",
                 "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             }
           ],
@@ -401,6 +449,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/46617/characteristic",
                 "tekst": "Prewencja pierwotna żylnej choroby zakrzepowo-zatorowej - ŻChZZ (VTE, ang. venous thromboembolic events) u dorosłych pacjentów po przebytej planowej alloplastyce całkowitej stawu biodrowego lub kolanowego.\nPrewencja udarów i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (NVAF, ang. non-valvular atrial fibrillation), z jednym lub więcej czynnikami ryzyka, takimi jak wcześniejszy udar lub przemijający atak niedokrwienny (TIA, ang. transient ischemic attack); wiek ≥75 lat; niewydolność serca (klasa ≥II wg NYHA); cukrzyca; nadciśnienie tętnicze.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz prewencja nawrotów ZŻG i ZP u osób dorosłych.\nLeczenie ŻChZZ i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży od momentu, gdy dziecko potrafi połykać miękkie pokarmy, do wieku poniżej 18 lat.\nPostaci farmaceutyczne odpowiednie dla wieku, patrz punkt 4.2.",
                 "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru; alloplastyka biodra/kolana"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -426,6 +478,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/46616/characteristic",
                 "tekst": "Prewencja udarów i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (NVAF, ang. non-valvular atrial fibrillation), z jednym lub więcej czynnikami ryzyka, takimi jak wcześniejszy udar lub przemijający atak niedokrwienny (TIA, ang. transient ischemic attack); wiek ≥75 lat; niewydolność serca (klasa ≥II wg NYHA); cukrzyca; nadciśnienie tętnicze.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz prewencja nawrotów ZŻG i ZP u osób dorosłych.\nLeczenie żylnej choroby zakrzepowo-zatorowej - ŻChZZ (VTE, ang. venous thromboembolic events) i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży od momentu, gdy dziecko potrafi połykać miękkie pokarmy, do wieku poniżej 18 lat.\nPostaci farmaceutyczne odpowiednie dla wieku, patrz punkt 4.2.",
                 "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -458,6 +514,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45217/characteristic",
                 "tekst": "Prewencja pierwotna żylnej choroby zakrzepowo-zatorowej – ŻChZZ (ang. VTE – venous thromboembolic events) u dorosłych pacjentów po przebytej planowej alloplastyce całkowitej stawu biodrowego lub kolanowego.\nPrewencja udarów i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (ang. NVAF - non-valvular atrial fibrillation), z jednym lub więcej czynnikami ryzyka, takimi jak wcześniejszy udar lub przemijający atak niedokrwienny (ang. TIA – transient ischemic attack); wiek ≥ 75 lat; niewydolność serca (klasa ≥ II wg NYHA); cukrzyca; nadciśnienie tętnicze.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz prewencja nawrotów ZŻG i ZP u dorosłych.\nLeczenie ŻChZZ i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży od momentu, gdy dziecko potrafi połykać miękkie pokarmy, do wieku poniżej 18 lat.\nPostaci farmaceutyczne odpowiednie dla wieku, patrz punkt 4.2.",
                 "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru; alloplastyka biodra/kolana"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -483,6 +543,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45218/characteristic",
                 "tekst": "Prewencja udarów i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (ang. NVAF - non-valvular atrial fibrillation), z jednym lub więcej czynnikami ryzyka, takimi jak wcześniejszy udar lub przemijający atak niedokrwienny (ang. TIA - transient ischemic attack);\nwiek ≥75 lat; niewydolność serca (klasa ≥ II wg NYHA); cukrzyca; nadciśnienie tętnicze.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz prewencja nawrotów ZŻG i ZP u dorosłych.\nLeczenie żylnej choroby zakrzepowo-zatorowej - ŻChZZ (ang. VTE – venous thromboembolic events) i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży od momentu, gdy dziecko potrafi połykać miękkie pokarmy, do wieku poniżej 18 lat.\nPostaci farmaceutyczne odpowiednie dla wieku, patrz punkt 4.2.",
                 "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -506,6 +570,10 @@
               "chpl": {
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/pradaxa-epar-product-information_pl.pdf",
                 "tekst": "Prewencja pierwotna żylnej choroby zakrzepowo-zatorowej – ŻChZZ (ang. VTE – venous thromboembolic events) u dorosłych pacjentów po przebytej planowej alloplastyce całkowitej stawu biodrowego lub kolanowego.\nLeczenie ŻChZZ i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży w wieku od 8 do poniżej 18 lat."
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -521,6 +589,10 @@
               "chpl": {
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/pradaxa-epar-product-information_pl.pdf",
                 "tekst": "Prewencja pierwotna żylnej choroby zakrzepowo-zatorowej – ŻChZZ (ang. VTE – venous thromboembolic events) u dorosłych pacjentów po przebytej planowej alloplastyce całkowitej stawu biodrowego lub kolanowego.\nLeczenie ŻChZZ i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży w wieku od 8 do poniżej 18 lat."
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -553,6 +625,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45483/characteristic",
                 "tekst": "Prewencja pierwotna żylnej choroby zakrzepowo-zatorowej – ŻChZZ (ang. VTE – venous thromboembolic events) u dorosłych pacjentów po przebytej planowej alloplastyce całkowitej stawu biodrowego lub kolanowego.\nPrewencja udarów i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (ang. NVAF – non-valvular atrial fibrillation), z jednym lub więcej czynnikami ryzyka, takimi jak wcześniejszy udar lub przemijający atak niedokrwienny (ang. TIA – transient ischemic attack); wiek ≥ 75 lat; niewydolność serca (klasa ≥ II wg NYHA); cukrzyca; nadciśnienie tętnicze.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz prewencja nawrotów ZŻG i ZP u osób dorosłych.\nLeczenie ŻChZZ i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży, od momentu, gdy dziecko potrafi połykać miękkie pokarmy, do wieku poniżej 18 lat.\nPostaci farmaceutyczne odpowiednie dla wieku, patrz punkt 4.2.",
                 "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru; alloplastyka biodra/kolana"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -582,6 +658,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45484/characteristic",
                 "tekst": "Prewencja udarów i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (ang. NVAF – non-valvular atrial fibrillation), z jednym lub więcej czynnikami ryzyka, takimi jak wcześniejszy udar lub przemijający atak niedokrwienny (ang. TIA – transient ischemic attack); wiek ≥ 75 lat; niewydolność serca (klasa ≥ II wg NYHA); cukrzyca; nadciśnienie tętnicze.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz prewencja nawrotów ZŻG i ZP u osób dorosłych.\nLeczenie żylnej choroby zakrzepowo-zatorowej – ŻChZZ (ang. VTE – venous thromboembolic events) i zapobieganie nawrotom ŻChZZ u dzieci i młodzieży, od momentu, gdy dziecko potrafi połykać miękkie pokarmy, do wieku poniżej 18 lat.\nPostaci farmaceutyczne odpowiednie dla wieku, patrz punkt 4.2.",
                 "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             }
           ],
@@ -620,6 +700,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45193/characteristic",
                 "tekst": "**Dorośli**\nProfilaktyka udaru i zatorowości obwodowej u dorosłych pacjentów z migotaniem przedsionków niezwiązanym z wadą zastawkową z jednym lub kilkoma czynnikami ryzyka, takimi jak zastoinowa niewydolność serca, nadciśnienie tętnicze, wiek ≥75 lat, cukrzyca, udar lub przemijający napad niedokrwienny w wywiadzie.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i profilaktyka nawrotów ŻChZZ u dzieci i młodzieży w wieku poniżej 18 lat i o masie ciała od 30 kg do 50 kg po co najmniej 5 dniach początkowego pozajelitowego leczenia przeciwzakrzepowego.",
                 "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -647,6 +731,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/46535/characteristic",
                 "tekst": "**Dorośli**\nProfilaktyka udaru i zatorowości obwodowej u dorosłych pacjentów z migotaniem przedsionków niezwiązanym z wadą zastawkową z jednym lub kilkoma czynnikami ryzyka, takimi jak zastoinowa niewydolność serca, nadciśnienie tętnicze, wiek ≥ 75 lat, cukrzyca, udar lub przemijający napad niedokrwienny w wywiadzie.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i profilaktyka nawrotów ŻChZZ u dzieci i młodzieży w wieku poniżej 18 lat i o masie ciała od 30 kg do 50 kg po co najmniej 5 dniach początkowego pozajelitowego leczenia przeciwzakrzepowego.",
                 "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -671,6 +759,10 @@
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/46534/characteristic",
                 "tekst": "Profilaktyka żylnej choroby zakrzepowo-zatorowej (ŻChZZ) u dorosłych pacjentów po przebytej planowej aloplastyce stawu biodrowego lub kolanowego.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni)."
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -694,6 +786,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/46533/characteristic",
                 "tekst": "Produkt leczniczy Diwleiz, podawany w skojarzeniu z samym kwasem acetylosalicylowym (ASA) lub z ASA oraz klopidogrelem lub tyklopidyną, jest wskazany do profilaktyki zdarzeń zakrzepowych na podłożu miażdżycowym u dorosłych pacjentów po ostrym zespole wieńcowym (OZW) z podwyższonymi biomarkerami sercowymi (patrz punkty 4.3, 4.4 oraz 5.1).\nProdukt leczniczy Diwleiz, podawany w skojarzeniu z kwasem acetylosalicylowym (ASA), jest wskazany do profilaktyki zdarzeń zakrzepowych o podłożu miażdżycowym u dorosłych pacjentów, u których występuje choroba wieńcowa (ang. coronary artery disease, CAD) lub objawowa choroba tętnic obwodowych (ang. peripheral artery disease, PAD) obciążonych wysokim ryzykiem zdarzeń niedokrwiennych.",
                 "tytul": "CAD/PAD (z ASA)"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -720,6 +816,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45481/characteristic",
                 "tekst": "**Dorośli**\nProfilaktyka udaru i zatorowości obwodowej u dorosłych pacjentów z migotaniem przedsionków niezwiązanym z wadą zastawkową z jednym lub kilkoma czynnikami ryzyka, takimi jak zastoinowa niewydolność serca, nadciśnienie tętnicze, wiek ≥75 lat, cukrzyca, wcześniejszy udar lub przemijający napad niedokrwienny w wywiadzie.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych. (Patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni) Dzieci i młodzież Leczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i profilaktyka nawrotów ŻChZZ u dzieci i młodzieży w wieku poniżej 18 lat i o masie ciała od 30 kg do 50 kg, po co najmniej 5 dniach początkowego pozajelitowego leczenia przeciwzakrzepowego.",
                 "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -744,6 +844,10 @@
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45480/characteristic",
                 "tekst": "Profilaktyka żylnej choroby zakrzepowo-zatorowej (ŻChZZ) u dorosłych pacjentów po przebytej planowej aloplastyce stawu biodrowego lub kolanowego.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych. (Patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni)."
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -771,6 +875,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/40124/characteristic",
                 "tekst": "**Dorośli**\nProfilaktyka udaru i zatorowości obwodowej u dorosłych pacjentów z migotaniem przedsionków niezwiązanym z wadą zastawkową z jednym lub kilkoma czynnikami ryzyka, takimi jak zastoinowa niewydolność serca, nadciśnienie tętnicze, wiek ≥ 75 lat, cukrzyca, udar lub przemijający napad niedokrwienny w wywiadzie.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) iprofilaktyka nawrotów ŻChZZ u dzieci i młodzieży w wieku poniżej 18 lat i o masie ciała od 30 kg do 50 kg po co najmniej 5 dniach początkowego pozajelitowego leczenia przeciwzakrzepowego.",
                 "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -794,6 +902,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/40122/characteristic",
                 "tekst": "Produkt Mibrex, podawany w skojarzeniu z samym kwasem acetylosalicylowym (ASA) lub z ASA oraz klopidogrelem lub tyklopidyną, jest wskazany do profilaktyki zdarzeń zakrzepowych na podłożu miażdżycowym u dorosłych pacjentów po ostrym zespole wieńcowym (OZW) z podwyższonymi biomarkerami sercowymi (patrz punkty 4.3, 4.4 oraz 5.1).\nProdukt Mibrex, podawany w skojarzeniu z kwasem acetylosalicylowym (ASA), jest wskazany do profilaktyki zdarzeń zakrzepowych o podłożu miażdżycowym u dorosłych pacjentów, u których występuje choroba wieńcowa (ang. Coronary Artery Disease, CAD) lub objawowa choroba tętnic obwodowych (ang. Peripheral Artery Disease, PAD) obciążonych wysokim ryzykiem zdarzeń niedokrwiennych.",
                 "tytul": "CAD/PAD (z ASA)"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -820,6 +932,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44741/characteristic",
                 "tekst": "**Dorośli**\nProfilaktyka udaru i zatorowości obwodowej u dorosłych pacjentów z migotaniem przedsionków niezwiązanym z wadą zastawkową z jednym lub kilkoma czynnikami ryzyka, takimi jak zastoinowa niewydolność serca, nadciśnienie tętnicze, wiek ≥75 lat, cukrzyca, udar lub przemijający napad niedokrwienny w wywiadzie.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i profilaktyka nawrotów ŻChZZ u dzieci i młodzieży w wieku poniżej 18 lat i o masie ciała od 30 kg do 50 kg po co najmniej 5 dniach początkowego pozajelitowego leczenia przeciwzakrzepowego.",
                 "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -843,6 +959,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44739/characteristic",
                 "tekst": "Produkt leczniczy Rivanoptim, podawany w skojarzeniu z samym kwasem acetylosalicylowym (ang.\nAcetylsalicylic Acid, ASA) lub z ASA oraz klopidogrelem lub tyklopidyną, jest wskazany do profilaktyki zdarzeń zakrzepowych na podłożu miażdżycowym u dorosłych pacjentów po ostrym zespole wieńcowym (OZW) z podwyższonymi biomarkerami sercowymi (patrz punkty 4.3, 4.4 oraz 5.1).\nProdukt leczniczy Rivanoptim, podawany w skojarzeniu z kwasem acetylosalicylowym (ASA), jest wskazany do profilaktyki zdarzeń zakrzepowych o podłożu miażdżycowym u dorosłych pacjentów, u których występuje choroba wieńcowa (ang. Coronary Artery Disease, CAD) lub objawowa choroba tętnic obwodowych (ang. Peripheral Artery Disease, PAD), obciążonych wysokim ryzykiem zdarzeń niedokrwiennych.",
                 "tytul": "CAD/PAD (z ASA)"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -869,6 +989,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44133/characteristic",
                 "tekst": "**Dorośli**\nProfilaktyka udaru i zatorowości obwodowej u dorosłych pacjentów z migotaniem przedsionków niezwiązanym z wadą zastawkową z jednym lub kilkoma czynnikami ryzyka, takimi jak zastoinowa niewydolność serca, nadciśnienie tętnicze, wiek ≥ 75 lat, cukrzyca, udar lub przemijający napad niedokrwienny w wywiadzie.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i profilaktyka nawrotów ŻChZZ u dzieci i młodzieży w wieku poniżej 18 lat i o masie ciała od 30 kg do 50 kg po co najmniej 5 dniach początkowego pozajelitowego leczenia przeciwzakrzepowego.",
                 "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -900,6 +1024,10 @@
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44132/characteristic",
                 "tekst": "Profilaktyka żylnej choroby zakrzepowo-zatorowej (ŻChZZ) u dorosłych pacjentów po przebytej planowej aloplastyce stawu biodrowego lub kolanowego.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni)."
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -923,6 +1051,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44131/characteristic",
                 "tekst": "RIXACAM, podawany w skojarzeniu z samym kwasem acetylosalicylowym (ASA) lub z ASA oraz klopidogrelem lub tyklopidyną, jest wskazany do profilaktyki zdarzeń zakrzepowych na podłożu miażdżycowym u dorosłych pacjentów po ostrym zespole wieńcowym (OZW) z podwyższonymi biomarkerami sercowymi (patrz punkty 4.3, 4.4 oraz 5.1).\nRIXACAM, podawany w skojarzeniu z kwasem acetylosalicylowym (ASA), jest wskazany do profilaktyki zdarzeń zakrzepowych o podłożu miażdżycowym u dorosłych pacjentów, u których występuje choroba wieńcowa (ang. coronary artery disease, CAD) lub objawowa choroba tętnic obwodowych (ang. peripheral artery disease, PAD) obciążonych wysokim ryzykiem zdarzeń niedokrwiennych.",
                 "tytul": "CAD/PAD (z ASA)"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -949,6 +1081,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/37886/characteristic",
                 "tekst": "**Dorośli**\nProfilaktyka udaru i zatorowości obwodowej u dorosłych pacjentów z migotaniem przedsionków niezwiązanym z wadą zastawkową z jednym lub więcej czynnikami ryzyka, takimi jak zastoinowa niewydolność serca, nadciśnienie tętnicze, wiek ≥75 lat, cukrzyca, udar lub przemijający napad niedokrwienny w wywiadzie.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 „Pacjenci hemodynamicznie niestabilni z zatorowością płucną”).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i profilaktyka nawrotów ŻChZZ u dzieci i młodzieży w wieku poniżej 18 lat i o masie ciała od 30 kg do 50 kg po co najmniej 5 dniach początkowego pozajelitowego leczenia przeciwzakrzepowego.",
                 "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -973,6 +1109,10 @@
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/37885/characteristic",
                 "tekst": "Zapobieganie żylnej chorobie zakrzepowo-zatorowej (ŻChZZ) u dorosłych pacjentów po przebytej planowej aloplastyce stawu biodrowego lub kolanowego.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 „Pacjenci hemodynamicznie niestabilni z zatorowością płucną”)."
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -999,6 +1139,10 @@
                 "url": "https://leki.pl/dokumenty/chpl/thinban__tabletki-powlekane__chpl__100419256.pdf",
                 "tekst": "**Dorośli**\nProfilaktyka udaru i zatorowości obwodowej u dorosłych pacjentów z migotaniem przedsionków niezwiązanym z wadą zastawkową z jednym lub kilkoma czynnikami ryzyka, takimi jak zastoinowa niewydolność serca, nadciśnienie tętnicze, wiek ≥ 75 lat, cukrzyca, udar lub przemijający napad niedokrwienny w wywiadzie.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i profilaktyka nawrotów ŻChZZ u dzieci i młodzieży w wieku poniżej 18 lat i o masie ciała od 30 kg do 50 kg po co najmniej 5 dniach początkowego pozajelitowego leczenia przeciwzakrzepowego.",
                 "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1023,6 +1167,10 @@
               "chpl": {
                 "url": "https://leki.pl/dokumenty/chpl/thinban__tabletki-powlekane__chpl__100419240.pdf",
                 "tekst": "Profilaktyka żylnej choroby zakrzepowo-zatorowej (ŻChZZ) u dorosłych pacjentów po przebytej planowej aloplastyce stawu biodrowego lub kolanowego.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4, pacjenci z ZP hemodynamicznie niestabilni)."
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1049,6 +1197,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44096/characteristic",
                 "tekst": "**Dorośli**\nProfilaktyka udaru i zatorowości obwodowej u dorosłych pacjentów z migotaniem przedsionków niezwiązanym z wadą zastawkową z jednym lub kilkoma czynnikami ryzyka, takimi jak zastoinowa niewydolność serca, nadciśnienie tętnicze, wiek ≥75 lat, cukrzyca, udar lub przemijający napad niedokrwienny w wywiadzie.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i profilaktyka nawrotów ŻChZZ u dzieci i młodzieży w wieku poniżej 18 lat i o masie ciała od 30 kg do 50 kg po co najmniej 5 dniach początkowego pozajelitowego leczenia przeciwzakrzepowego.",
                 "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1080,6 +1232,10 @@
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44095/characteristic",
                 "tekst": "Profilaktyka żylnej choroby zakrzepowo-zatorowej (ŻChZZ) u dorosłych pacjentów po przebytej planowej aloplastyce stawu biodrowego lub kolanowego.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni)."
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1103,6 +1259,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44094/characteristic",
                 "tekst": "Produkt leczniczy VIXARGIO, podawany w skojarzeniu z samym kwasem acetylosalicylowym (ASA) lub z ASA oraz klopidogrelem lub tyklopidyną, jest wskazany do profilaktyki zdarzeń zakrzepowych na podłożu miażdżycowym u dorosłych pacjentów po ostrym zespole wieńcowym (OZW) z podwyższonymi biomarkerami sercowymi (patrz punkty 4.3, 4.4 oraz 5.1).\nProdukt VIXARGIO, podawany w skojarzeniu z kwasem acetylosalicylowym (ASA), jest wskazany do profilaktyki zdarzeń zakrzepowych o podłożu miażdżycowym u dorosłych pacjentów, u których występuje choroba wieńcowa (ang. coronary artery disease, CAD) lub objawowa choroba tętnic obwodowych (ang. peripheral artery disease, PAD) obciążonych wysokim ryzykiem zdarzeń niedokrwiennych.",
                 "tytul": "CAD/PAD (z ASA)"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1129,6 +1289,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/41021/characteristic",
                 "tekst": "**Dorośli**\nProfilaktyka udaru i zatorowości obwodowej u dorosłych pacjentów z migotaniem przedsionków niezwiązanym z wadą zastawkową z jednym lub kilkoma czynnikami ryzyka, takimi jak zastoinowa niewydolność serca, nadciśnienie tętnicze krwi, wiek ≥ 75 lat, cukrzyca, udar lub przemijający napad niedokrwienny w wywiadzie.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i profilaktyka nawrotów ŻChZZ u dzieci i młodzieży w wieku poniżej 18 lat i o masie ciała od 30 kg do 50 kg po co najmniej 5 dniach początkowego pozajelitowego leczenia przeciwzakrzepowego.",
                 "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1153,6 +1317,10 @@
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/41020/characteristic",
                 "tekst": "Profilaktyka żylnej choroby zakrzepowo-zatorowej (ŻChZZ) u dorosłych pacjentów po przebytej planowej aloplastyce stawu biodrowego lub kolanowego.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni)."
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1179,6 +1347,10 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/xarelto-epar-product-information_pl.pdf",
                 "tekst": "Produkt Xarelto, podawany w skojarzeniu z samym kwasem acetylosalicylowym (ASA) lub z ASA oraz klopidogrelem lub tyklopidyną, jest wskazany do profilaktyki zdarzeń zakrzepowych na podłożu miażdżycowym u dorosłych pacjentów po ostrym zespole wieńcowym (OZW) z podwyższonymi biomarkerami sercowymi (patrz punkty 4.3, 4.4 oraz 5.1).\nProdukt Xarelto, podawany w skojarzeniu z kwasem acetylosalicylowym (ASA), jest wskazany do profilaktyki zdarzeń zakrzepowych o podłożu miażdżycowym u dorosłych pacjentów, u których występuje choroba wieńcowa (ang. coronary artery disease, CAD) lub objawowa choroba tętnic obwodowych (ang. peripheral artery disease, PAD) obciążonych wysokim ryzykiem zdarzeń niedokrwiennych.",
                 "tytul": "CAD/PAD (z ASA)"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1204,6 +1376,10 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/xarelto-epar-product-information_pl.pdf",
                 "tekst": "Produkt Xarelto, podawany w skojarzeniu z samym kwasem acetylosalicylowym (ASA) lub z ASA oraz klopidogrelem lub tyklopidyną, jest wskazany do profilaktyki zdarzeń zakrzepowych na podłożu miażdżycowym u dorosłych pacjentów po ostrym zespole wieńcowym (OZW) z podwyższonymi biomarkerami sercowymi (patrz punkty 4.3, 4.4 oraz 5.1).\nProdukt Xarelto, podawany w skojarzeniu z kwasem acetylosalicylowym (ASA), jest wskazany do profilaktyki zdarzeń zakrzepowych o podłożu miażdżycowym u dorosłych pacjentów, u których występuje choroba wieńcowa (ang. coronary artery disease, CAD) lub objawowa choroba tętnic obwodowych (ang. peripheral artery disease, PAD) obciążonych wysokim ryzykiem zdarzeń niedokrwiennych.",
                 "tytul": "CAD/PAD (z ASA)"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1230,6 +1406,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42136/characteristic",
                 "tekst": "**Dorośli**\nProfilaktyka udaru i zatorowości obwodowej u dorosłych pacjentów z migotaniem przedsionków niezwiązanym z wadą zastawkową z jednym lub kilkoma czynnikami ryzyka, takimi jak zastoinowa niewydolność serca, nadciśnienie tętnicze, wiek ≥75 lat, cukrzyca, udar lub przemijający napad niedokrwienny w wywiadzie.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i profilaktyka nawrotów ŻChZZ u dzieci i młodzieży w wieku poniżej 18 lat i o masie ciała od 30 kg do 50 kg po co najmniej 5 dniach początkowego pozajelitowego leczenia przeciwzakrzepowego.",
                 "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1253,6 +1433,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42134/characteristic",
                 "tekst": "Produkt leczniczy Xerdoxo, podawany w skojarzeniu z samym kwasem acetylosalicylowym (ASA) lub z ASA oraz klopidogrelem lub tyklopidyną, jest wskazany do profilaktyki zdarzeń zakrzepowych na podłożu miażdżycowym u dorosłych pacjentów po ostrym zespole wieńcowym (OZW) z podwyższonymi biomarkerami sercowymi (patrz punkty 4.3, 4.4 oraz 5.1).\nProdukt leczniczy Xerdoxo, podawany w skojarzeniu z kwasem acetylosalicylowym (ASA), jest wskazany do profilaktyki zdarzeń zakrzepowych o podłożu miażdżycowym u dorosłych pacjentów, u których występuje choroba wieńcowa (ang. coronary artery disease, CAD) lub objawowa choroba tętnic obwodowych (ang. peripheral artery disease, PAD) obciążonych wysokim ryzykiem zdarzeń niedokrwiennych.",
                 "tytul": "CAD/PAD (z ASA)"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1279,6 +1463,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45500/characteristic",
                 "tekst": "**Dorośli**\nProfilaktyka udaru i zatorowości obwodowej u dorosłych pacjentów z migotaniem przedsionków niezwiązanym z wadą zastawkową z jednym lub kilkoma czynnikami ryzyka, takimi jak zastoinowa niewydolność serca, nadciśnienie tętnicze, wiek ≥ 75 lat, cukrzyca, udar lub przemijający napad niedokrwienny w wywiadzie.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u osób dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i profilaktyka nawrotów ŻChZZ u dzieci i młodzieży w wieku poniżej 18 lat i o masie ciała od 30 kg do 50 kg po co najmniej 5 dniach początkowego pozajelitowego leczenia przeciwzakrzepowego.",
                 "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1303,6 +1491,10 @@
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45499/characteristic",
                 "tekst": "Profilaktyka żylnej choroby zakrzepowo-zatorowej (ŻChZZ) u dorosłych pacjentów po przebytej planowej aloplastyce stawu biodrowego lub kolanowego.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u osób dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni)."
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1326,6 +1518,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45498/characteristic",
                 "tekst": "Xiltess, 2,5 mg, tabletki powlekane, podawany w skojarzeniu z samym kwasem acetylosalicylowym (ASA) lub z ASA oraz klopidogrelem lub tyklopidyną, jest wskazany do profilaktyki zdarzeń zakrzepowych na podłożu miażdżycowym u dorosłych pacjentów po ostrym zespole wieńcowym (OZW) z podwyższonymi biomarkerami sercowymi (patrz punkty 4.3, 4.4 oraz 5.1).\nXiltess, 2,5 mg, tabletki powlekane, podawany w skojarzeniu z kwasem acetylosalicylowym (ASA), jest wskazany do profilaktyki zdarzeń zakrzepowych o podłożu miażdżycowym u dorosłych pacjentów, u których występuje choroba wieńcowa (ang. coronary artery disease, CAD) lub objawowa choroba tętnic obwodowych (ang. peripheral artery disease, PAD) obciążonych wysokim ryzykiem zdarzeń niedokrwiennych.",
                 "tytul": "CAD/PAD (z ASA)"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1353,6 +1549,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47771/characteristic",
                 "tekst": "**Dorośli**\nProfilaktyka udaru i zatorowości obwodowej u dorosłych pacjentów z migotaniem przedsionków niezwiązanym z wadą zastawkową z jednym lub kilkoma czynnikami ryzyka, takimi jak zastoinowa niewydolność serca, nadciśnienie tętnicze krwi, wiek ≥75 lat, cukrzyca, udar lub przemijający napad niedokrwienny w wywiadzie.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni).\n**Dzieci i młodzież**\nLeczenie żylnej choroby zakrzepowo-zatorowej (ŻChZZ) i profilaktyka nawrotów ŻChZZ u dzieci i młodzieży w wieku poniżej 18 lat i o masie ciała od 30 kg do 50 kg (ZARIXA 15 mg) lub ponad 50 kg (ZARIXA 20 mg) po co najmniej 5 dniach początkowego pozajelitowego leczenia przeciwzakrzepowego.",
                 "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1377,6 +1577,10 @@
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47770/characteristic",
                 "tekst": "Profilaktyka żylnej choroby zakrzepowo-zatorowej (ŻChZZ) u dorosłych pacjentów po przebytej planowej aloplastyce stawu biodrowego lub kolanowego.\nLeczenie zakrzepicy żył głębokich (ZŻG) i zatorowości płucnej (ZP) oraz profilaktyka nawrotowej ZŻG i ZP u dorosłych (patrz punkt 4.4 pacjenci z ZP hemodynamicznie niestabilni)."
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1400,6 +1604,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47769/characteristic",
                 "tekst": "Produkt leczniczy ZARIXA podawany w skojarzeniu z samym kwasem acetylosalicylowym (ASA) lub z ASA oraz klopidogrelem lub tyklopidyną jest wskazany do profilaktyki zdarzeń zakrzepowych na podłożu miażdżycowym u dorosłych pacjentów po ostrym zespole wieńcowym (OZW) z podwyższonymi biomarkerami sercowymi (patrz punkty 4.3, 4.4 oraz 5.1).\nProdukt leczniczy ZARIXA podawany w skojarzeniu z kwasem acetylosalicylowym (ASA) jest wskazany do profilaktyki zdarzeń zakrzepowych o podłożu miażdżycowym u dorosłych pacjentów, u których występuje choroba wieńcowa (ang. coronary artery disease, CAD) lub objawowa choroba tętnic obwodowych (ang. peripheral artery disease, PAD) obciążonych wysokim ryzykiem zdarzeń niedokrwiennych.",
                 "tytul": "CAD/PAD (z ASA)"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -1453,6 +1661,10 @@
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/224/characteristic",
                 "tekst": "Profilaktyka powikłań zakrzepowo-zatorowych i ich leczenie."
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -1487,6 +1699,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/16431/characteristic",
                 "tekst": "- Leczenie i zapobieganie zakrzepicy żył głębokich i zatorowości płucnej.\n- Wtórne zapobieganie zawałowi mięśnia sercowego i zapobieganie powikłaniom zakrzepowo--zatorowym (udar lub zator w krążeniu obwodowym) po zawale mięśnia sercowego.\n- Zapobieganie powikłaniom zakrzepowo-zatorowym (udar lub zator w krążeniu obwodowym) u pacjentów z migotaniem przedsionków, z patologią zastawek lub po protezowaniu zastawek serca.\n1(14)",
                 "tytul": "ŻChZZ – leczenie i nawroty; AF – profilaktyka udaru"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             }
           ]

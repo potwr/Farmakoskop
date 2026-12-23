@@ -31,6 +31,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/766/characteristic",
                 "tekst": "- stany niedoboru żelaza związane z utratą krwi (po urazach, przewlekłych krwawieniach, zabiegach operacyjnych, dializach, u kobiet z obfitymi krwawieniami miesiączkowymi);\n- stany zwiększonego zapotrzebowania organizmu na żelazo (u dzieci w czasie intensywnego wzrostu, w czasie ciąży i karmienia piersią);\n- stany związane z zaburzeniami wchłaniania (po resekcji żołądka, zespół złego wchłaniania, uporczywe biegunki) lub z dietą zawierającą za mało żelaza.",
                 "tytul": "Stany niedoboru żelaza"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -55,6 +59,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/46203/characteristic",
                 "tekst": "Niedobór żelaza.\nProdukt leczniczy Obsidan jest wskazany do stosowania u osób dorosłych i dzieci w wieku od 6 lat (o minimalnej masie ciała 20 kg).",
                 "tytul": "Niedobór żelaza od 6 lat"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -79,6 +87,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/6570/characteristic",
                 "tekst": "- Niedokrwistości z niedoboru żelaza (niedokrwistości niedobarwliwe) wynikające z niedoboru żelaza w pożywieniu przy fizjologicznie zwiększonym zapotrzebowaniu na żelazo lub wskutek przewlekłych krwawień.\n- Utajony niedobór żelaza szczególnie u kobiet w wieku rozrodczym, u młodzieży w okresie dorastania, u osób w podeszłym wieku.\n- Niedobór w przypadkach zwiększonego zapotrzebowania organizmu na żelazo w celu uniknięcia niedokrwistości u kobiet w okresie ciąży, połogu i karmienia piersią.\nTardyferon jest wskazany do stosowania u dzieci w wieku powyżej 10 lat i u osób dorosłych.",
                 "tytul": "Niedokrwistość i niedobór żelaza od 10 lat"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -94,6 +106,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47956/characteristic",
                 "tekst": "Leczenie niedokrwistości z niedoboru żelaza u dzieci w wieku powyżej 2 lat i u dorosłych.\nZapobieganie niedokrwistości z niedoboru żelaza u kobiet w ciąży, gdy nie można zapewnić wystarczającego spożycia żelaza dostarczanego w diecie.",
                 "tytul": "Niedokrwistość z niedoboru żelaza od 2 lat"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -109,6 +125,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47955/characteristic",
                 "tekst": "Leczenie niedokrwistości z niedoboru żelaza u dzieci w wieku od 6 do 24 miesięcy.",
                 "tytul": "Niedokrwistość z niedoboru żelaza, 6–24 mies."
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -146,6 +166,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/24699/characteristic",
                 "tekst": "Produkt leczniczy Tardyferon-Fol wskazany jest do stosowania u kobiet w ciąży.\nZapobieganie oraz leczenie niedoborów żelaza i kwasu foliowego u kobiet w ciąży.",
                 "tytul": "Niedobór żelaza i kwasu foliowego w ciąży"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -183,6 +207,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/24679/characteristic",
                 "tekst": "- Leczenie niedokrwistości z niedoboru żelaza.\n- Leczenie utajonego niedoboru żelaza.\n- Profilaktyka w okresie ciąży.",
                 "tytul": "Niedobór żelaza, profilaktyka w ciąży"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -222,6 +250,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/41466/characteristic",
                 "tekst": "Produkt leczniczy Neurobion Advance jest wskazany do stosowania u osób dorosłych w celu zapobiegania i leczenia niedoborów witaminy B1, B6 i B12, które w przypadku niedostatecznego spożycia, zaburzeń wchłaniania, zwiększonej utraty lub zwiększonego zapotrzebowania mogą powodować mieszaną polineuropatię czuciowo-ruchową.",
                 "tytul": "Niedobory wit. B1, B6 i B12 u dorosłych"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -240,6 +272,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22195/characteristic",
                 "tekst": "Leczenie wspomagające w schorzeniach nerwów obwodowych różnego pochodzenia, takich jak polineuropatia, nerwoból i zapalenie nerwów obwodowych.",
                 "tytul": "Wspomagająco w schorzeniach nerwów obwodowych"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -284,6 +320,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/49261/characteristic",
                 "tekst": "- Leczenie niedoboru witaminy B12 spowodowanego niedożywieniem,\n- długotrwałe leczenie niedoboru witaminy B12, na przykład z powodu zaburzeń wchłaniania,\n- doustne leczenie niedokrwistości złośliwej i niedoboru witaminy B12 z objawami neurologicznymi, po szybkiej normalizacji biomarkerów związanych z witaminą B12 przy pozajelitowym podawaniu witaminy B12.\nW przypadku pacjentów, u których konieczna jest szybka normalizacja biomarkerów związanych z witaminą B12, należy przeprowadzić leczenie za pomocą witaminy B12 podawanej pozajelitowo do osiągnięcia stabilizacji.\nProdukt leczniczy Cobalaxin jest wskazany do stosowania u dorosłych.",
                 "tytul": "Niedobór wit. B12 u dorosłych, także niedokrwistość złośliwa (po leczeniu pozajelitowym)"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -302,6 +342,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43684/characteristic",
                 "tekst": "W leczeniu potwierdzonych niedoborów witaminy B12 pochodzenia pokarmowego, wynikających z zaburzeń czynności układu pokarmowego, w tym po resekcji żołądka, oraz w niedokrwistości złośliwej.\nProdukt Energamma jest wskazany do stosowania u dorosłych i młodzieży w wieku powyżej 12 lat.",
                 "tytul": "Niedobór wit. B12, niedokrwistość złośliwa (od 12 lat)"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -334,6 +378,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/48472/characteristic",
                 "tekst": "Leczenie, w tym leczenie podtrzymujące, u pacjentów z niedoborem witaminy B12 występującym z następujących powodów:\n- niedokrwistość złośliwa,\n- zaburzenie wchłaniania witaminy B12 (np. z powodu atroficznego zapalenia błony śluzowej żołądka, choroby zapalnej jelit, celiakii, całkowitej lub częściowej resekcji żołądka, resekcji jelita krętego, zabiegu pomostowania żołądka (ang. gastric bypass) lub innej operacji bariatrycznej),\n- długotrwałe stosowanie blokerów receptora histaminowego H2, inhibitorów pompy protonowej, aminosalicylanów i metforminy.\n\nLeczenie niedoboru spowodowanego zmniejszonym spożyciem witaminy B12 w diecie (np. dietą wegetariańską).\nProdukt leczniczy Vitaminum B12 Energamma jest wskazany do stosowania u dorosłych.",
                 "tytul": "Niedobór wit. B12 u dorosłych (wchłanianie, leki, dieta)"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -349,6 +397,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/7114/characteristic",
                 "tekst": "- Niedokrwistość złośliwa Addisona-Biermera\n- Inne niedokrwistości megaloblastyczne z niedoboru witaminy B12\n\nNiedobory witaminy B12 z następujących powodów:\n- całkowite wyłączenie z diety produktów pochodzenia zwierzęcego (ścisły wegetarianizm);\n- zahamowanie (wrodzone lub nabyte) wydzielania czynnika wewnętrznego, umożliwiającego wchłanianie witaminy B12 (czynnik Castle’a);\n- brak czynnika Castle’a na skutek resekcji żołądka;\n- przewlekłe atroficzne zapalenie błony śluzowej żołądka;\n- zespoły złego wchłaniania: po resekcji jelita krętego, w przebiegu celiakii, sprue tropikalnej (psylozy), choroby Leśniowskiego-Crohna;\n- kompetycyjne wykorzystywanie witaminy B12 przez bakterie jelitowe (zespół ślepej pętli) lub przez pasożyty (zarażenie bruzdogłowcem szerokim).\n\nTest Schillinga – badanie wchłaniania witaminy B12",
                 "tytul": "Niedokrwistości megaloblastyczne i niedobory wit. B12"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -388,6 +440,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43241/characteristic",
                 "tekst": "- Leczenie niedoboru witaminy B12 spowodowanego niedożywieniem,\n- długotrwałe leczenie niedoboru witaminy B12, na przykład z powodu zaburzeń wchłaniania,\n- doustne leczenie niedokrwistości złośliwej i niedoboru witaminy B12 z objawami neurologicznymi, po szybkiej normalizacji biomarkerów związanych z witaminą B12 przy pozajelitowym podawaniu witaminy B12.\nW przypadku pacjentów, u których konieczna jest szybka normalizacja biomarkerów związanych z witaminą B12, należy przeprowadzić leczenie za pomocą witaminy B12 podawanej pozajelitowo do osiągnięcia remisji.",
                 "tytul": "Niedobór wit. B12 u dorosłych, także niedokrwistość złośliwa (po leczeniu pozajelitowym)"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -403,6 +459,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/38096/characteristic",
                 "tekst": "Niedobór witaminy B12, którego nie można uzupełnić odpowiednią dietą. W szczególności:\n- niedokrwistość złośliwa Addisona-Biermera,\n- inne niedokrwistości megaloblastyczne z niedoboru witaminy B12.\n\nNiedobory witaminy B12 z następujących powodów:\n- całkowite wyłączenie z diety produktów pochodzenia zwierzęcego (ścisły wegetarianizm);\n- zahamowanie (wrodzone lub nabyte) wydzielania czynnika wewnętrznego, umożliwiającego wchłanianie witaminy B12 (czynnik Castle’a);\n- brak czynnika Castle’a na skutek resekcji żołądka;\n- przewlekłe atroficzne zapalenie błony śluzowej żołądka;\n- zespoły złego wchłaniania: po resekcji jelita krętego, w przebiegu celiakii, sprue tropikalnej (psylozy), choroby Leśniowskiego-Crohna;\n- kompetycyjne wykorzystywanie witaminy B12 przez bakterie jelitowe (zespół ślepej pętli) lub przez pasożyty (zarażenie bruzdogłowcem szerokim).\n\nTest Schillinga – badanie wchłaniania witaminy B12",
                 "tytul": "Niedobór wit. B12 nie do uzupełnienia dietą"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -467,6 +527,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/11991/characteristic",
                 "tekst": "5 mg:\nKwas foliowy stosuje się profilaktycznie i leczniczo w stanach jego niedoboru:\n- w niedokrwistości megaloblastycznej\n- w zaburzeniach wchłaniania jelitowego, sprue\n- w niedożywieniu, alkoholizmie, łuszczycy\n- u pacjentów przyjmujących leki przeciwdrgawkowe lub doustne środki antykoncepcyjne\n- u pacjentów przyjmujących leki przeciwbakteryjne\n- w chorobach związanych z przewlekłą hemolizą (talasemia, niedokrwistość sierpowata) i w długo trwających dializach\n- we wtórnej profilaktyce wrodzonych wad cewy nerwowej (u kobiet ze zwiększonym ryzykiem wystąpienia wad cewy nerwowej u ich potomstwa, przez miesiąc przed planowaną ciążą i pierwsze 3 miesiące ciąży).\n\n15 mg:\nKwas foliowy stosuje się profilaktycznie i leczniczo w stanach jego niedoboru:\n- w zaburzeniach wchłaniania jelitowego, sprue",
                 "tytul": "Niedobór kwasu foliowego (15 mg: złe wchłanianie)"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -496,6 +560,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/240/characteristic",
                 "tekst": "Profilaktyka i leczenie niedoboru kwasu foliowego w organizmie w następujących stanach i chorobach:\n- przewlekłe choroby związane z hemolizą krwi (talasemie, niedokrwistość sierpowatokrwinkowa, malaria);\n- niedokrwistość megaloblastyczna;\n- przewlekłe niedożywienie, alkoholizm;\n- u pacjentów leczonych dializą oraz u pacjentów przyjmujących niektóre leki (barbiturany, prymidon, cyklosporyna, sulfasalazyna, trimetoprym);\n- u kobiet stosujących doustne środki antykoncepcyjne.",
                 "tytul": "Niedobór kwasu foliowego"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -512,6 +580,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8506/characteristic",
                 "tekst": "Zapobieganie niedoborom kwasu foliowego u kobiet przed poczęciem i we wczesnym okresie ciąży, w celu zmniejszenia ryzyka powstawania wad cewy nerwowej u potomstwa.",
                 "tytul": "Profilaktyka wad cewy nerwowej"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -546,6 +618,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12998/characteristic",
                 "tekst": "Dolegliwości związane z polineuropatią cukrzycową.",
                 "tytul": "Polineuropatia cukrzycowa"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -557,7 +633,11 @@
               "refundacja": [],
               "senior": false,
               "cena": 29,
-              "sd": true
+              "sd": true,
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
+              }
             },
             {
               "nazwa": "Thiogamma",
@@ -572,6 +652,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/28961/characteristic",
                 "tekst": "Zaburzenia czucia związane z polineuropatią cukrzycową.",
                 "tytul": "Zaburzenia czucia w polineuropatii cukrzycowej"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -583,7 +667,11 @@
               "refundacja": [],
               "senior": false,
               "cena": 46,
-              "sd": true
+              "sd": true,
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
+              }
             }
           ]
         }
@@ -617,6 +705,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/9612/characteristic",
                 "tekst": "Profilaktyka i leczenie następstw stanów niedoboru potasu w organizmie spowodowanych różnymi stanami chorobowymi, jak wymioty, biegunka, nadczynność nadnerczy, zwiększona utrata potasu przez nerki, leczenie sodopędnymi lekami moczopędnymi i kortykosteroidami.",
                 "tytul": "Profilaktyka i leczenie niedoboru potasu"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -632,6 +724,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/3275/characteristic",
                 "tekst": "Profilaktyka i leczenie stanów niedoboru potasu.\nNiedobory potasu w organizmie powstają najczęściej na skutek:\n- podawania leków moczopędnych, produktów glikokortykosteroidowych, glikozydów nasercowych,\n- przewlekłych biegunek i wymiotów,\n- przebiegu niektórych chorób nerek.\nNiedobór potasu towarzyszy także takim chorobom, jak:\n- wtórny hiperaldosteronizm,\n- marskość wątroby z wodobrzuszem,\n- choroby układu krążenia,\n- cukrzyca.",
                 "tytul": "Profilaktyka i leczenie niedoboru potasu"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -643,7 +739,11 @@
               "refundacja": [],
               "senior": false,
               "cena": 17,
-              "sd": true
+              "sd": true,
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
+              }
             },
             {
               "nazwa": "PotazeK MAX",
@@ -654,7 +754,11 @@
               "refundacja": [],
               "senior": false,
               "cena": 20,
-              "sd": true
+              "sd": true,
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
+              }
             }
           ]
         }
@@ -714,6 +818,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43574/characteristic",
                 "tekst": "- Leczenie początkowe niedoboru witaminy D (stężenie w surowicy < 25 nmol/l (< 10 ng/ml)) u dorosłych pacjentów i młodzieży.\n- Zapobieganie niedoborowi witaminy D u dorosłych pacjentów i młodzieży z grup dużego ryzyka.\n- Uzupełnienie właściwego leczenia osteoporozy u dorosłych pacjentów z niedoborem witaminy D lub zagrożonych niedoborem witaminy D, najlepiej w połączeniu z wapniem.",
                 "tytul": "Leczenie i zapobieganie niedoborowi wit. D, uzupełnienie leczenia osteoporozy"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -732,6 +840,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44228/characteristic",
                 "tekst": "- Leczenie niedoboru witaminy D,\n- Zapobieganie niedoborowi witaminy D u dorosłych pacjentów z grupy wysokiego ryzyka.",
                 "tytul": "Leczenie i zapobieganie niedoborowi wit. D u dorosłych"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -747,6 +859,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/40544/characteristic",
                 "tekst": "- Leczenie niedoboru witaminy D (stężenie 25(OH)D w surowicy < 25 nmol/l)\n- Zapobieganie niedoborowi witaminy D u dorosłych pacjentów z grup ryzyka, gdy przestrzeganie zaleceń terapeutycznych nie jest osiągnięte po codziennym podawaniu małych dawek cholekalcyferolu.\nDekristol Pro jest wskazany u osób dorosłych.",
                 "tytul": "Leczenie i zapobieganie niedoborowi wit. D u dorosłych"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -770,6 +886,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/39743/characteristic",
                 "tekst": "Profilaktyka niedoboru witaminy D i stanów wynikających z niedoboru witaminy D u pacjentów z grupy wysokiego ryzyka.\nLeczenie niedoboru witaminy D i stanów wynikających z niedoboru witaminy D.\nNiedobór witaminy D definiuje się jako stężenie w surowicy 25-hydroksycholekalcyferolu (25(OH)D) < 20 ng/ml (< 50 nmol/l); docelowe stężenie dla optymalnego działania witaminy D definiuje się jako 30–50 ng/ml (75–125 nmol/l).",
                 "tytul": "Leczenie i profilaktyka niedoboru wit. D"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -791,6 +911,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/41388/characteristic",
                 "tekst": "Profilaktyka niedoboru witaminy D i stanów wynikających z niedoboru witaminy D (np. krzywica, osteomalacja) u dorosłych z prawidłową masą ciała oraz dzieci i młodzieży z prawidłową masą ciała, w wieku 11 lat i powyżej.\nLeczenie wspomagające w osteoporozie u dorosłych.\nProfilaktyka niedoboru witaminy D u kobiet planujących ciążę, w ciąży i karmiących piersią, w porozumieniu z lekarzem.",
                 "tytul": "Profilaktyka niedoboru wit. D, leczenie wspomagające osteoporozy"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -807,6 +931,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/48372/characteristic",
                 "tekst": "Profilaktyka niedoboru witaminy D i stanów wynikających z niedoboru witaminy D (np. krzywica).\nProfilaktyka niedoboru witaminy D u kobiet planujących ciążę, w ciąży i karmiących piersią.",
                 "tytul": "Profilaktyka niedoboru wit. D (krzywicy)"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -831,6 +959,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12194/characteristic",
                 "tekst": "- zapobieganie krzywicy u dzieci,\n- zapobieganie schorzeniom, gdy stwierdzono ryzyko niedoboru witaminy D,\n- leczenie krzywicy i osteomalacji wywołanych niedoborem witaminy D.",
                 "tytul": "Zapobieganie krzywicy i niedoborowi wit. D, leczenie krzywicy i osteomalacji"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -850,6 +982,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/33148/characteristic",
                 "tekst": "- Leczenie niedoboru witaminy D (stężenie 25(OH)D w surowicy < 25 nmol/l)\n- Zapobieganie niedoborowi witaminy D u pacjentów z grup dużego ryzyka\n- Jako uzupełnienie swoistego leczenia osteoporozy u pacjentów z niedoborem witaminy D lub u pacjentów z ryzykiem niedoboru witaminy D",
                 "tytul": "Leczenie i zapobieganie niedoborowi wit. D, uzupełnienie leczenia osteoporozy"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -869,6 +1005,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44919/characteristic",
                 "tekst": "Wstępne leczenie objawów klinicznych niedoboru witaminy D (stężenie w surowicy < 25 nmol/l (10 ng/ml)) u osób dorosłych.",
                 "tytul": "Wstępne leczenie niedoboru wit. D u dorosłych"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -885,6 +1025,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/7051/characteristic",
                 "tekst": "- zapobieganie krzywicy u dzieci i osteomalacji u dorosłych,\n- zapobieganie krzywicy u wcześniaków,\n- zapobieganie schorzeniom w przypadku występowania ryzyka niedoboru witaminy D u dzieci i osób dorosłych,\n- zapobieganie niedoborom witaminy D u dzieci i osób dorosłych,\n- leczenie wspomagające w osteoporozie u osób dorosłych.",
                 "tytul": "Zapobieganie krzywicy, osteomalacji i niedoborowi wit. D, leczenie wspomagające osteoporozy"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             }
           ]

@@ -641,14 +641,14 @@ a.chip:hover, .chip.click:hover { border-color: var(--accent); text-decoration: 
   .drug > .price { justify-content: flex-end; }
   .drug > .schedule { align-items: flex-start; justify-content: center; }
 }
-.drug.vacc, .drug-head.vacc { grid-template-columns: minmax(100px, 1.35fr) 36px minmax(125px, 1.15fr) minmax(105px, 1.25fr) minmax(105px, .8fr) 66px 62px; }
+.drug.vacc, .drug-head.vacc { grid-template-columns: minmax(100px, 1.35fr) 36px minmax(125px, 1.15fr) minmax(105px, 1.25fr) minmax(105px, .8fr) 66px 62px 15px; }
 .drug.vacc > .s-cell, .drug-head.vacc > span:nth-child(6) { justify-self: start; justify-content: flex-start; margin-right: 0; }
 .drug.vacc .s-cell .badge:not(.s-badge) { padding: 1px 4px; letter-spacing: -.01em; }
 /* okno obok systemu gabinetowego: węższe minima kolumn, żeby „Cena” nie wychodziła poza kartę */
 @media (min-width: 861px) and (max-width: 1320px) {
   .drug .prod .ctry { white-space: normal; }
   .drug, .drug-head { grid-template-columns: minmax(90px, 1.35fr) 28px minmax(115px, 1.15fr) minmax(84px, 1.25fr) minmax(96px, .8fr) 28px 56px 15px; column-gap: 8px; }
-  .drug.vacc, .drug-head.vacc { grid-template-columns: minmax(90px, 1.35fr) 28px minmax(100px, 1.15fr) minmax(84px, 1.25fr) minmax(80px, .8fr) 62px 52px; }
+  .drug.vacc, .drug-head.vacc { grid-template-columns: minmax(90px, 1.35fr) 28px minmax(100px, 1.15fr) minmax(84px, 1.25fr) minmax(80px, .8fr) 62px 52px 15px; }
 }
 @media (min-width: 861px) and (max-width: 1100px) {
   :root { --sidebar-w: 230px; }
@@ -1195,7 +1195,8 @@ body.route-home .view-body { display: flex; flex-direction: column; }
   .drug.vacc { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr) auto auto; }
   .drug.vacc .refunds { grid-column: 3 / -1; }
   .drug.vacc > .s-cell { grid-column: 3 / -1; grid-row: 2; justify-self: end; }
-  .drug.vacc .price { grid-column: 3 / -1; grid-row: 3; }
+  .drug.vacc .price { grid-column: 3; grid-row: 3; }
+  .drug.vacc .avail { grid-row: 3; }
   .drug.vacc .vacc-extra { grid-row: 4; }
   .drug .sched { white-space: normal; }
   .c-full { display: none; }

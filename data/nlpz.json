@@ -35,6 +35,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22295/characteristic",
                 "tekst": "Leczenie objawowe gorączki trwającej nie dłużej niż 3 dni oraz bólu o nasileniu łagodnym do umiarkowanego.",
                 "tytul": "Gorączka (do 3 dni), ból łagodny do umiarkowanego"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -65,6 +69,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/46278/characteristic",
                 "tekst": "Produkt leczniczy Domilgan jest wskazany w:\n- ostrym, silnym bólu po urazach lub operacjach,\n- kolkach,\n- bólu nowotworowym,\n- innym ostrym silnym lub przewlekłym bólu, gdy inne środki lecznicze są przeciwwskazane,\n- wysokiej gorączce, która nie reaguje na inne środki.",
                 "tytul": "Ostry silny ból, kolki, ból nowotworowy, wysoka gorączka"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -83,6 +91,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/44612/characteristic",
                 "tekst": "Produkt leczniczy Pixalzina jest wskazany w leczeniu:\n- ostrego, silnego i przewlekłego bólu,\n- wysokiej gorączki, gdy inne metody leczenia są nieskuteczne.\nProdukt leczniczy Pixalzina jest wskazany do stosowania u dorosłych i młodzieży w wieku 15 lat lub starszej.",
                 "tytul": "Ostry silny i przewlekły ból, wysoka gorączka"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -101,6 +113,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/39669/characteristic",
                 "tekst": "Pyralgin jest wskazany u dorosłych i dzieci w:\n- ostrym silnym bólu po urazach lub operacjach;\n- kolkach;\n- bólu nowotworowym;\n- innym ostrym lub przewlekłym silnym bólu, gdy zastosowanie innych środków leczniczych jest przeciwwskazane;\n- wysokiej gorączce, która nie reaguje na inne środki.",
                 "tytul": "Ostry silny ból, kolki, ból nowotworowy, wysoka gorączka"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -119,6 +135,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/5696/characteristic",
                 "tekst": "Ból różnego pochodzenia o dużym nasileniu, gorączka, gdy zastosowanie innych środków jest przeciwwskazane lub nieskuteczne.",
                 "tytul": "Ból o dużym nasileniu, gorączka (gdy inne środki nie wchodzą w grę)"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -134,6 +154,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/48163/characteristic",
                 "tekst": "Produkt leczniczy Pyralgina MAX jest wskazany u dorosłych i młodzieży w wieku 15 lat i starszej w:\n- ostrym, silnym bólu po urazach lub operacjach;\n- kolkach;\n- bólu nowotworowym;\n- innym ostrym lub przewlekłym silnym bólu, gdy zastosowanie innych środków leczniczych jest przeciwwskazane;\n- wysokiej gorączce, która nie reaguje na inne środki.",
                 "tytul": "Ostry silny ból, kolki, ból nowotworowy, wysoka gorączka"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -152,6 +176,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47041/characteristic",
                 "tekst": "Produkt leczniczy Pyreox jest wskazany do stosowania w poniższych przypadkach:\n- ciężki ostry lub przewlekły ból;\n- wysoka gorączka, która nie reaguje na inne środki.\nProdukt leczniczy Pyreox jest wskazany do stosowania u dorosłych i młodzieży w wieku od 15 lat.",
                 "tytul": "Ciężki ból ostry lub przewlekły, wysoka gorączka"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -224,6 +252,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47712/characteristic",
                 "tekst": "Produkt leczniczy Aceklik jest wskazany do stosowania u dorosłych w objawowym leczeniu bólu i stanu zapalnego w przebiegu choroby zwyrodnieniowej stawów, reumatoidalnego zapalenia stawów oraz zesztywniającego zapalenia stawów kręgosłupa.",
                 "tytul": "Ból i zapalenie w ChZS, RZS, ZZSK"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -243,6 +275,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/25096/characteristic",
                 "tekst": "Objawowe leczenie bólu i stanów zapalnych w chorobie zwyrodnieniowej stawów, reumatoidalnym zapaleniu stawów oraz zesztywniającym zapaleniu stawów kręgosłupa.",
                 "tytul": "Ból i zapalenie w ChZS, RZS, ZZSK"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -261,6 +297,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/33396/characteristic",
                 "tekst": "Produkt leczniczy Digavar, 100 mg, tabletki powlekane jest wskazany do stosowania w łagodzeniu bólu i stanów zapalnych w chorobie zwyrodnieniowej stawów, reumatoidalnym zapaleniu stawów i zesztywniającym zapaleniu stawów kręgosłupa u dorosłych.",
                 "tytul": "Ból i zapalenie w ChZS, RZS, ZZSK"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -287,6 +327,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8613/characteristic",
                 "tekst": "Jako lek przeciwbólowy i przeciwzapalny w:\n- chorobach zwyrodnieniowych stawów,\n- bólach okolicy lędźwiowo-krzyżowej,\n- reumatoidalnym zapaleniu stawów,\n- zesztywniającym zapaleniu stawów kręgosłupa,\n- bólu pooperacyjnym,\n- ostrych napadach dny moczanowej.",
                 "tytul": "Choroby reumatyczne, ból lędźwiowo-krzyżowy, ból pooperacyjny, dna moczanowa"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -302,6 +346,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8614/characteristic",
                 "tekst": "Jako lek przeciwbólowy i przeciwzapalny w:\n- chorobach zwyrodnieniowych stawów,\n- bólach okolicy lędźwiowo-krzyżowej,\n- reumatoidalnym zapaleniu stawów,\n- zesztywniającym zapaleniu stawów kręgosłupa,\n- bólu pooperacyjnym,\n- ostrych napadach dny moczanowej.",
                 "tytul": "Choroby reumatyczne, ból lędźwiowo-krzyżowy, ból pooperacyjny, dna moczanowa"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -332,6 +380,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/31681/characteristic",
                 "tekst": "Produkt Aclexa jest wskazany do leczenia objawowego choroby zwyrodnieniowej stawów, reumatoidalnego zapalenia stawów oraz zesztywniającego zapalenia stawów kręgosłupa u dorosłych.\nDecyzję o przepisaniu selektywnego inhibitora cyklooksygenazy-2 (COX-2) należy podejmować na podstawie oceny indywidualnych zagrożeń mogących wystąpić u pacjenta (patrz punkty 4.3 i 4.4).",
                 "tytul": "ChZS, RZS, ZZSK (objawowo)"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -351,6 +403,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/18843/characteristic",
                 "tekst": "CELEBREX jest wskazany do leczenia objawowego choroby zwyrodnieniowej stawów, reumatoidalnego zapalenia stawów oraz zesztywniającego zapalenia stawów kręgosłupa u osób dorosłych.\nDecyzję o przepisaniu selektywnego inhibitora cyklooksygenazy-2 (COX-2) należy podejmować na podstawie oceny indywidualnych zagrożeń mogących wystąpić u pacjenta (patrz punkty 4.3 i 4.4).",
                 "tytul": "ChZS, RZS, ZZSK (objawowo)"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -399,6 +455,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/9858/characteristic",
                 "tekst": "Objawowe leczenie:\n- bólu i zapalenia w chorobie zwyrodnieniowej stawów,\n- ostrego bólu menstruacyjnego,\n- innych rodzajów bólu o nasileniu łagodnym do umiarkowanego, takich jak: bóle mięśniowo-szkieletowe lub bóle zębów.",
                 "tytul": "ChZS, ból menstruacyjny, ból łagodny do umiarkowanego"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -429,6 +489,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/16366/characteristic",
                 "tekst": "Objawowe leczenie bólu o nasileniu łagodnym do umiarkowanego np. bólu w układzie mięśniowym i kostno-stawowym, bolesnego miesiączkowania, bólu zębów.",
                 "tytul": "Ból łagodny do umiarkowanego (m.in. mięśniowo-szkieletowy, miesiączkowy, zębów)"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -444,6 +508,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/39490/characteristic",
                 "tekst": "Objawowe leczenie bólu o nasileniu łagodnym do umiarkowanego, takie jak ból w układzie mięśniowym i kostno-stawowym, bolesne miesiączkowanie, ból zębów.",
                 "tytul": "Ból łagodny do umiarkowanego (m.in. mięśniowo-szkieletowy, miesiączkowy, zębów)"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -475,6 +543,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/7511/characteristic",
                 "tekst": "Leczenie:\n- zapalnych lub zwyrodnieniowych postaci choroby reumatycznej: reumatoidalnego zapalenia stawów, młodzieńczego reumatoidalnego zapalenia stawów (choroba Stilla), zesztywniającego zapalenia stawów kręgosłupa, choroby zwyrodnieniowej stawów, zapalenia stawów kręgosłupa, zespołów bólowych związanych ze zmianami w kręgosłupie, reumatyzmu pozastawowego;\n- ostrych napadów dny;\n- bólów spowodowanych pourazowymi i pooperacyjnymi stanami zapalnymi i obrzękami, np. po zabiegach stomatologicznych lub ortopedycznych;\n- stanów bólowych i zapalnych w ginekologii, np. pierwotnego bolesnego miesiączkowania lub zapalenia przydatków;\n- wspomagające w ciężkich, bolesnych zakażeniach uszu, nosa lub gardła, np. zapalenie gardła i migdałków, zapalenie ucha. Zgodnie z ogólnymi zasadami terapeutycznymi, w przypadku wyżej wymienionych chorób w pierwszej kolejności należy zastosować leczenie przyczynowe. Gorączka, jako jedyny objaw, nie jest wskazaniem do stosowania produktu leczniczego Diclac 50.",
                 "tytul": "Choroby reumatyczne, dna, ból pourazowy i pooperacyjny, ginekologia, zakażenia LOZ"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -494,6 +566,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10987/characteristic",
                 "tekst": "Leczenie:  zapalnych lub zwyrodnieniowych postaci choroby reumatycznej: reumatoidalnego zapalenia stawów, zesztywniającego zapalenia stawów kręgosłupa, choroby zwyrodnieniowej stawów, zapalenia stawów kręgosłupa, zespołów bólowych związanych ze zmianami w kręgosłupie, reumatyzmu pozastawowego;  bólów spowodowanych pourazowymi i pooperacyjnymi stanami zapalnymi i obrzękami, np. po zabiegach stomatologicznych lub ortopedycznych;  stanów bólowych i zapalnych w ginekologii, np. pierwotnego bolesnego miesiączkowania lub zapalenia przydatków.",
                 "tytul": "Choroby reumatyczne, ból pourazowy i pooperacyjny, ginekologia"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -513,6 +589,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19956/characteristic",
                 "tekst": "Leczenie objawowe bólu i stanu zapalnego w:\n- ostrym zapaleniu stawów (w tym w atakach dny moczanowej);\n- przewlekłym zapaleniu stawów, szczególnie w reumatoidalnym zapaleniu stawów (przewlekłe zapalenie wielostawowe);\n- zesztywniającym zapaleniu stawów kręgosłupa (choroba Bechterewa) i innych reumatycznych stanach zapalnych kręgosłupa;\n- zaostrzeniach w chorobie zwyrodnieniowej stawów i chorobie zwyrodnieniowej kręgosłupa;\n- zapalnych chorobach reumatycznych tkanek miękkich;\n- pourazowych stanach zapalnych i obrzękach.",
                 "tytul": "Zapalenia stawów, ZZSK, ChZS, tkanki miękkie, stany pourazowe (objawowo)"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -528,6 +608,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/9471/characteristic",
                 "tekst": "Leczenie objawowe bólu i stanu zapalnego w:\n- ostrym zapaleniu stawów, w tym atakach dny moczanowej\n- przewlekłym zapaleniu stawów, szczególnie w reumatoidalnym zapaleniu stawów (przewlekłe zapalenie wielostawowe),\n- zesztywniającym zapaleniu stawów kręgosłupa (choroba Bechterewa) i innych zapalnych chorobach reumatycznych kręgosłupa,\n- zaostrzeniach w chorobie zwyrodnieniowej stawów i chorobie zwyrodnieniowej kręgosłupa\n- zapalnych chorobach reumatycznych tkanek miękkich,\n- pourazowych stanach zapalnych i obrzękach.\nZ powodu opóźnionego uwalniania substancji czynnej Dicloberl retard nie jest odpowiedni do leczenia chorób, w których wymagane jest natychmiastowe działanie terapeutyczne produktu leczniczego.",
                 "tytul": "Zapalenia stawów, ZZSK, ChZS, tkanki miękkie, stany pourazowe (objawowo)"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -550,6 +634,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/7932/characteristic",
                 "tekst": "Leczenie objawowe:\n- zapalnych postaci chorób reumatycznych (np. reumatoidalne zapalenie stawów, zesztywniające zapalenie stawów kręgosłupa, choroby zwyrodnieniowe stawów).\n- reumatycznych i pourazowych stanów zapalnych ścięgien, więzadeł i tkanek miękkich okołostawowych.\nPrzeciwbólowo:\n- po zabiegach chirurgicznych,\n- w bolesnym miesiączkowaniu.",
                 "tytul": "Choroby reumatyczne, stany zapalne tkanek miękkich, ból pooperacyjny i miesiączkowy"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -565,6 +653,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/30534/characteristic",
                 "tekst": "Młodzież w wieku powyżej 14 lat – leczenie krótkotrwałe\n- miejscowe leczenie objawowe bólu w ostrych nadwyrężeniach, skręceniach lub stłuczeniach wywołanych tępymi urazami\nDorośli\n- pourazowe stany zapalne ścięgien, więzadeł, mięśni i stawów powstałe wskutek skręceń, nadwyrężeń lub stłuczeń\n- bóle pleców\n- ograniczone stany zapalne tkanek miękkich np. zapalenie ścięgien, czy łokieć tenisisty\n- ograniczone i łagodne postaci choroby zwyrodnieniowej stawów",
                 "tytul": "Miejscowo: urazy, ból pleców, zapalenia tkanek miękkich, łagodna ChZS"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -580,6 +672,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19338/characteristic",
                 "tekst": "Leczenie objawowe stanów zapalnych błony śluzowej jamy ustnej i gardła (np. objawów zapalenia dziąseł, zapalenia jamy ustnej, zapalenia gardła, w stanach po zabiegach stomatologicznych, objawów podrażnienia mechanicznego).",
                 "tytul": "Stany zapalne błony śluzowej jamy ustnej i gardła (objawowo)"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -595,6 +691,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/21613/characteristic",
                 "tekst": "- Zapalne lub zwyrodnieniowe postacie choroby reumatycznej: reumatoidalne zapalenie stawów, młodzieńcze reumatoidalne zapalenie stawów, choroba zwyrodnieniowa stawów, w tym zesztywniające zapalenie stawów kręgosłupa.\n- Zespół bolesnego barku.\n- Ostry napad dny moczanowej.\n- Bóle po zabiegach chirurgicznych lub pourazowe stany zapalne i obrzęki, np. po zabiegach stomatologicznych lub ortopedycznych.\n- Leczenie objawowe pierwotnego bolesnego miesiączkowania.\n- Choroby przebiegające z gorączką, szczególnie jako produkt leczniczy wspomagający krótkotrwałe leczenie chorób zapalnych chemioterapeutykami. Gorączka jako jedyny objaw, nie jest wskazaniem do stosowania produktu leczniczego.",
                 "tytul": "Choroby reumatyczne, dna, ból pooperacyjny i pourazowy, bolesne miesiączkowanie"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -617,6 +717,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/4068/characteristic",
                 "tekst": "Diklofenak jest stosowany jako produkt leczniczy przeciwzapalny i przeciwbólowy w leczeniu następujących ostrych i przewlekłych stanów chorobowych:\n- reumatoidalne zapalenie stawów,\n- zesztywniające zapalenie stawów kręgosłupa,\n- choroba zwyrodnieniowa stawów,\n- zespoły bólowe tkanek miękkich (zapalenie mięśni, więzadeł, powięzi, kaletek maziowych, pochewek ścięgnistych).",
                 "tytul": "RZS, ZZSK, ChZS, zespoły bólowe tkanek miękkich"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -632,6 +736,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19869/characteristic",
                 "tekst": "Leczenie objawowe bólu i stanów zapalnych u osób dorosłych w przypadku:\n- ostrych stanów zapalnych stawów (włączając ostrą dnę moczanową);\n- przewlekłych stanów zapalnych stawów, a w szczególności reumatoidalnego zapalenia stawów (przewlekłe zapalenie stawów); zesztywniającego zapalenia stawów kręgosłupa (choroba Bechterewa) i innych zapalnych reumatycznych chorób kręgosłupa;\n- młodzieńczego reumatoidalnego zapalenia stawów (choroba Stilla);\n- zaburzeń powstałych w trakcie choroby zwyrodnieniowej stawów i zapaleń stawów kręgosłupa;\n- reumatycznych stanów zapalnych tkanek miękkich;\n- stanów bólowych i zapalnych w ginekologii, np. pierwotnego bolesnego miesiączkowania lub zapalenia przydatków;\n- bólów spowodowanych pourazowymi i pooperacyjnymi stanami zapalnymi i obrzękami, np., po zabiegach stomatologicznych lub ortopedycznych;\n- jako produkt wspomagający w ciężkich, bolesnych zakażeniach uszu, nosa lub gardła, np.: zapalenie gardła i migdałków, zapalenie ucha. Zgodnie z ogólnymi zasadami terapeutycznymi, w przypadku wyżej wymienionych chorób w pierwszej kolejności należy zastosować leczenie przyczynowe. Gorączka, jako jedyny objaw, nie jest wskazaniem do stosowania.",
                 "tytul": "Choroby reumatyczne, ból pourazowy i pooperacyjny, ginekologia (objawowo)"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -659,6 +767,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/11163/characteristic",
                 "tekst": "Leczenie objawowe bólu i stanów zapalnych w przypadku:\n- ostrych stanów zapalnych stawów;\n- przewlekłych stanów zapalnych stawów, w szczególności reumatoidalnego zapalenia stawów (przewlekłe zapalenie stawów);\n- zesztywniającego zapalenia stawów kręgosłupa (choroba Bechterewa) i innych zapalnych reumatycznych chorób kręgosłupa;\n- zaburzeń powstałych w trakcie choroby zwyrodnieniowej stawów i zapaleń stawów kręgosłupa;\n- reumatycznych stanów zapalnych tkanek miękkich;\n- bólów spowodowanych pourazowymi i pooperacyjnymi stanami zapalnymi i obrzękami, np.: po zabiegach stomatologicznych lub ortopedycznych;\n- stanów bólowych i zapalnych w ginekologii, np.: pierwotnego bolesnego miesiączkowania lub zapalenia przydatków.",
                 "tytul": "Choroby reumatyczne, ból pourazowy i pooperacyjny, ginekologia (objawowo)"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -691,6 +803,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/41441/characteristic",
                 "tekst": "Produkt leczniczy Coxitex jest wskazany do stosowania u dorosłych i młodzieży w wieku od 16 lat, w leczeniu objawowym choroby zwyrodnieniowej stawów (ChZS), reumatoidalnego zapalenia stawów (RZS), zesztywniającego zapalenia stawów kręgosłupa oraz w leczeniu bólu i objawów stanu zapalnego stawów w ostrej fazie dny moczanowej.\nProdukt leczniczy Coxitex jest wskazany do stosowania u dorosłych i młodzieży w wieku od 16 lat, do krótkotrwałego leczenia bólu o nasileniu umiarkowanym związanego ze stomatologicznym zabiegiem chirurgicznym.\nDecyzję o przepisaniu selektywnego inhibitora COX-2 należy podejmować na podstawie oceny indywidualnych zagrożeń mogących wystąpić u pacjenta (patrz punkty 4.3, 4.4).",
                 "tytul": "ChZS, RZS, ZZSK, ostra dna, ból po zabiegu stomatologicznym"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -712,6 +828,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/36820/characteristic",
                 "tekst": "Doloxib jest wskazany do stosowania u dorosłych i młodzieży w wieku od 16 lat, w leczeniu objawowym choroby zwyrodnieniowej stawów (ChZS), reumatoidalnego zapalenia stawów (RZS), zesztywniającego zapalenia stawów kręgosłupa oraz leczeniu bólu i objawów stanu zapalnego stawów w ostrej fazie dny moczanowej.\nDoloxib jest wskazany do stosowania u dorosłych i młodzieży w wieku od 16 lat, do krótkotrwałego leczenia bólu o nasileniu umiarkowanym związanego ze stomatologicznym zabiegiem chirurgicznym.\nDecyzję o przepisaniu selektywnego inhibitora COX-2 należy podejmować na podstawie oceny indywidualnych zagrożeń mogących wystąpić u pacjenta (patrz punkty 4.3, 4.4).",
                 "tytul": "ChZS, RZS, ZZSK, ostra dna, ból po zabiegu stomatologicznym"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -733,6 +853,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/36344/characteristic",
                 "tekst": "Produkt leczniczy Kostarox jest wskazany do stosowania u dorosłych i młodzieży w wieku 16 lat i starszej w objawowym leczeniu choroby zwyrodnieniowej stawów (ChZS), reumatoidalnego zapalenia stawów (RZS), zesztywniającego zapalenia stawów kręgosłupa oraz leczeniu bólu i objawów stanu zapalnego stawów w ostrej fazie dny moczanowej.\nProdukt leczniczy Kostarox jest wskazany do stosowania u dorosłych i młodzieży w wieku 16 lat i starszej w krótkotrwałym leczeniu bólu o umiarkowanym nasileniu, związanego ze stomatologicznym zabiegiem chirurgicznym.\nDecyzję o przepisaniu wybiórczego inhibitora COX-2 należy podejmować na podstawie oceny indywidualnych zagrożeń u pacjenta (patrz punkty 4.3 i 4.4).",
                 "tytul": "ChZS, RZS, ZZSK, ostra dna, ból po zabiegu stomatologicznym"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -754,6 +878,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/35673/characteristic",
                 "tekst": "Produkt leczniczy Roticox jest wskazany do stosowania u dorosłych i młodzieży w wieku od 16 lat, w leczeniu objawowym choroby zwyrodnieniowej stawów (ChZS), reumatoidalnego zapalenia stawów (RZS), zesztywniającego zapalenia stawów kręgosłupa oraz leczeniu bólu i objawów stanu zapalnego stawów w ostrej fazie dny moczanowej.\nProdukt leczniczy Roticox jest wskazany do stosowania u dorosłych i młodzieży w wieku od 16 lat, do krótkotrwałego leczenia bólu o nasileniu umiarkowanym związanego ze stomatologicznym zabiegiem chirurgicznym.\nDecyzję o przepisaniu selektywnego inhibitora COX-2 należy podejmować na podstawie oceny indywidualnych zagrożeń mogących wystąpić u pacjenta (patrz punkty 4.3, 4.4).",
                 "tytul": "ChZS, RZS, ZZSK, ostra dna, ból po zabiegu stomatologicznym"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -783,6 +911,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/31740/characteristic",
                 "tekst": "Gorączka różnego pochodzenia (także w przebiegu zakażeń wirusowych).\nBóle różnego pochodzenia o nasileniu słabym do umiarkowanego (także bóle uszu występujące w stanach zapalnych ucha środkowego).",
                 "tytul": "Gorączka, ból słaby do umiarkowanego (w tym ucha)"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -798,6 +930,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/24254/characteristic",
                 "tekst": "Bóle różnego pochodzenia o nasileniu słabym do umiarkowanego:\n- bóle głowy (również migrenowe),\n- bóle zębów,\n- bóle mięśniowe, stawowe i kostne,\n- bóle po urazach,\n- nerwobóle,\n- bóle towarzyszące przeziębieniu i grypie,\n- bolesne miesiączkowanie,\n- bóle uszu występujące w stanach zapalnych ucha środkowego.\nStany gorączkowe różnego pochodzenia (między innymi w przebiegu grypy, przeziębienia lub innych chorób zakaźnych).",
                 "tytul": "Ból słaby do umiarkowanego, gorączka"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -816,6 +952,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/28004/characteristic",
                 "tekst": "Stany gorączkowe różnego pochodzenia, między innymi w przebiegu grypy, przeziębienia lub innych chorób zakaźnych, a także w przebiegu odczynu poszczepiennego.\nBóle różnego pochodzenia o nasileniu słabym do umiarkowanego, takie jak:\n- bóle głowy, gardła i mięśni (np. w przebiegu zakażeń wirusowych),\n- bóle zębów, bóle po zabiegach stomatologicznych, bóle na skutek ząbkowania,\n- bóle stawów i kości, na skutek urazów narządu ruchu (np. skręcenia),\n- bóle na skutek urazów tkanek miękkich,\n- bóle pooperacyjne,\n- bóle uszu występujące w stanach zapalnych ucha środkowego.",
                 "tytul": "Gorączka, ból słaby do umiarkowanego"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -838,6 +978,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/24385/characteristic",
                 "tekst": "Bóle różnego pochodzenia o nasileniu słabym do umiarkowanego:\n- bóle głowy (w tym także migreny)\n- bóle zębów\n- bóle mięśniowe, stawowe i kostne\n- bóle po urazach\n- nerwobóle\n- bóle towarzyszące przeziębieniu i grypie.\nBolesne miesiączkowanie.\nStany gorączkowe różnego pochodzenia (między innymi w przebiegu grypy, przeziębienia lub innych chorób zakaźnych).\nObjawowe leczenie choroby zwyrodnieniowej stawów i reumatoidalnego zapalenia stawów (w tym młodzieńczego reumatoidalnego zapalenia stawów).",
                 "tytul": "Ból słaby do umiarkowanego, gorączka, ChZS, RZS"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -853,6 +997,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43507/characteristic",
                 "tekst": "Gorączka różnego pochodzenia (także w przebiegu zakażeń wirusowych, w przebiegu odczynu poszczepiennego).\nBóle różnego pochodzenia o nasileniu słabym do umiarkowanego:\n- bóle głowy, gardła i mięśni, np. w przebiegu zakażeń wirusowych;\n- bóle mięśni, stawów i kości, na skutek urazów narządów ruchu (nadwyrężenia, skręcenia);\n- bóle na skutek urazów tkanek miękkich, bóle pooperacyjne;\n- bóle zębów, bóle po zabiegach stomatologicznych, bóle na skutek ząbkowania;\n- bóle głowy;\n- bóle uszu występujące w stanach zapalnych ucha środkowego.",
                 "tytul": "Gorączka, ból słaby do umiarkowanego"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -871,6 +1019,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19752/characteristic",
                 "tekst": "Leczenie objawowe:\n- Bólu o nasileniu łagodnym do umiarkowanego\n- Gorączki",
                 "tytul": "Ból łagodny do umiarkowanego, gorączka"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -897,6 +1049,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/7888/characteristic",
                 "tekst": "Do objawowego, miejscowego stosowania w leczeniu bólu spowodowanego:\n- stanami zapalnymi powstałymi w wyniku ostrych kontuzji, urazów (skręcenia, zwichnięcia, stłuczenia),\n- stanem zapalnym tkanek miękkich np. zapalenie ścięgien i pochewek ścięgnistych, torebek stawowych, zesztywnienie stawu barkowego,\n- zaostrzeniami choroby zwyrodnieniowej stawów.\nJeśli objawy trwają dłużej niż 3 dni, pacjent powinien skontaktować się z lekarzem.",
                 "tytul": "Miejscowo: ból w stanach zapalnych po urazach i tkanek miękkich, zaostrzenie ChZS"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -912,6 +1068,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/4337/characteristic",
                 "tekst": "- Ostre reumatoidalne zapalenie stawów\n- Zesztywniające zapalenie kręgosłupa\n- Choroba zwyrodnieniowa stawów\n- Zapalenie stawu biodrowego\n- Ostre stany zapalne mięśni szkieletowych\n- Ból krzyżowo-lędźwiowego odcinka kręgosłupa\n- Stany zapalne tkanek okołostawowych (zapalenie kaletki maziowej, zapalenie ścięgna, zapalenie błony maziowej, zapalenie pochewki ścięgna, zapalenie torebki stawowej)\n- Stany zapalne, bóle i obrzęki związane z zabiegami ortopedycznymi\n- Bolesne miesiączkowanie pierwotne",
                 "tytul": "RZS, ZZSK, ChZS, stany zapalne mięśni i tkanek okołostawowych, bolesne miesiączkowanie"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -938,6 +1098,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/41981/characteristic",
                 "tekst": "Leczenie objawowe stanów zapalnych i podrażnienia błony śluzowej jamy ustnej i gardła z towarzyszącym bólem (np. zapalenie dziąseł, zapalenie jamy ustnej, zapalenie gardła), powstałych także w wyniku zabiegów stomatologicznych: zachowawczych lub obejmujących ekstrakcję.\nProdukt leczniczy przeznaczony jest do stosowania u osób dorosłych i u młodzieży w wieku powyżej 15 lat.",
                 "tytul": "Stany zapalne jamy ustnej i gardła z bólem (objawowo)"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -956,6 +1120,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/40573/characteristic",
                 "tekst": "Objawowe leczenie ostrego bólu różnego pochodzenia (np. bóle mięśniowe i kostno-stawowe, ból głowy, ból zębów, bolesne miesiączkowanie) o nasileniu łagodnym do umiarkowanego.",
                 "tytul": "Ostry ból łagodny do umiarkowanego"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -979,6 +1147,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/17882/characteristic",
                 "tekst": "Objawowe leczenie:  chorób reumatycznych, w tym reumatoidalnego zapalenia stawów,  zapalenia stawów innego pochodzenia,  stanów zapalnych pozastawowych, jak zapalenie pochewek ścięgnistych lub zespół bolesnego barku,  choroby zwyrodnieniowej stawów kręgosłupa, przebiegającej z dużym nasileniem bólu i znacznie upośledzającej sprawność chorego.",
                 "tytul": "Choroby reumatyczne, zapalenia stawów i tkanek pozastawowych, ChZS kręgosłupa"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1005,6 +1177,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/3330/characteristic",
                 "tekst": "Leczenie objawowe zapalnych, zwyrodnieniowych i metabolicznych schorzeń reumatycznych oraz łagodzenie niektórych zespołów bólowych, jak:  reumatoidalne zapalenie stawów;  osteoartroza (choroba zwyrodnieniowa stawów);  bolesne miesiączkowanie;  bóle o umiarkowanym nasileniu.",
                 "tytul": "RZS, ChZS, bolesne miesiączkowanie, ból umiarkowany"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1023,6 +1199,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/34826/characteristic",
                 "tekst": "Ketoprofen Ziaja jest produktem leczniczym o działaniu przeciwzapalnym i przeciwbólowym do stosowania miejscowego. Substancja czynna produktu leczniczego (ketoprofen) należy do grupy niesteroidowych leków przeciwzapalnych (NLPZ).\nMiejscowe leczenie:\n- bólów mięśniowo-szkieletowych spowodowanych urazami sportowymi (skręcenia i uszkodzenia powysiłkowe)\n- zapalenia mięśni i stawów\n- bólów okolicy lędźwiowej w dyskopatii\n- bólów reumatycznych\nProdukt leczniczy można stosować w fizjoterapii, np. przy zabiegach jonoforezy (z wykorzystaniem katody jako elektrody czynnej), fonoforezy.\nKetoprofen Ziaja jest wskazany do stosowania u osób dorosłych i dzieci w wieku powyżej 15 lat.",
                 "tytul": "Miejscowo: ból mięśniowo-szkieletowy, zapalenie mięśni i stawów, ból reumatyczny"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1038,6 +1218,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/16506/characteristic",
                 "tekst": "Miejscowe, objawowe leczenie bólu i zapalenia tkanek miękkich (w tym w następstwie zwichnięć, skręceń i stłuczeń).",
                 "tytul": "Miejscowo: ból i zapalenie tkanek miękkich"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1061,6 +1245,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/18144/characteristic",
                 "tekst": "Objawowe leczenie:\n- chorób reumatycznych, w tym reumatoidalnego zapalenia stawów oraz zapalenia kości i stawów;\n- zmian zwyrodnieniowych stawów, przebiegających z dużym nasileniem bólu i znacznie upośledzających sprawność chorego.\nBóle różnego pochodzenia o nasileniu słabym do umiarkowanego.\nBolesne miesiączkowanie.",
                 "tytul": "Choroby reumatyczne, zmiany zwyrodnieniowe stawów, ból, bolesne miesiączkowanie"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -1097,6 +1285,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/14044/characteristic",
                 "tekst": "- Krótkotrwałe leczenie objawowe zaostrzeń choroby zwyrodnieniowej stawów.\n- Długotrwałe leczenie objawowe reumatoidalnego zapalenia stawów lub zesztywniającego zapalenia stawów kręgosłupa.\nAglan 15 jest przeznaczony dla dorosłych i młodzieży w wieku od 16 lat.",
                 "tytul": "Zaostrzenia ChZS, RZS, ZZSK"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1122,6 +1314,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/11392/characteristic",
                 "tekst": "Krótkotrwałe leczenie objawowe zaostrzeń choroby zwyrodnieniowej stawów.\nDługotrwałe leczenie objawowe reumatoidalnego zapalenia stawów.\nDługotrwałe leczenie objawowe zesztywniającego zapalenia stawów kręgosłupa.",
                 "tytul": "Zaostrzenia ChZS, RZS, ZZSK"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1147,6 +1343,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/50158/characteristic",
                 "tekst": "- Krótkotrwałe leczenie objawowe zaostrzeń choroby zwyrodnieniowej stawów.\n- Długotrwałe leczenie objawowe reumatoidalnego zapalenia stawów lub zesztywniającego zapalenia stawów kręgosłupa.",
                 "tytul": "Zaostrzenia ChZS, RZS, ZZSK"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1165,6 +1365,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/16230/characteristic",
                 "tekst": "Jako lek przeciwzapalny i przeciwbólowy stosowany w bólach kostno-stawowych i mięśniowych (np. bóle kręgosłupa, pleców, kolan) w przebiegu chorób reumatoidalnych i zwyrodnieniowych stawów.\nStosowany:\n- w krótkotrwałym leczeniu zaostrzeń objawów chorób reumatoidalnych takich jak reumatoidalne zapalenie stawów, młodzieńcze reumatoidalne zapalenie stawów oraz zesztywniające zapalenie stawów kręgosłupa.\nOpokan jest przeznaczony dla osób dorosłych oraz dzieci i młodzieży w wieku 16 lat i starszej.",
                 "tytul": "Ból kostno-stawowy i mięśniowy w chorobach reumatoidalnych i zwyrodnieniowych"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -1202,6 +1406,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/574/characteristic",
                 "tekst": "- reumatoidalne zapalenie stawów, młodzieńcze reumatoidalne zapalenie stawów, zesztywniające zapalenie stawów kręgosłupa, zapalenie kości i stawów, choroba zwyrodnieniowa stawów;\n- ostre stany zapalne narządu ruchu, jak zapalenie kaletek maziowych, zapalenie pochewek ścięgnistych;\n- ostry napad dny moczanowej;\n- bóle słabe do umiarkowanych różnego pochodzenia, ostre lub przewlekłe, w tym bóle pooperacyjne, pourazowe i inne; bóle mięśni, kości, stawów, bóle głowy, również migrenowe, bóle zębów, nerwobóle;\n- bolesne miesiączkowanie;\n- gorączka różnego pochodzenia.\nW związku z powolną penetracją naproksenu do jam stawowych, jego działanie w gośćcu występuje dopiero w kilka do kilkunastu godzin po zażyciu, co należy uwzględnić zarówno podczas ustalania sposobu podawania, jak i oceny reakcji na leczenie.",
                 "tytul": "Choroby reumatyczne, stany zapalne narządu ruchu, dna, ból, gorączka"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1228,6 +1436,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19853/characteristic",
                 "tekst": "1. Leczenie reumatoidalnego zapalenia stawów i innych chorób reumatycznych (choroby zwyrodnieniowej stawów, zesztywniającego zapalenia kręgosłupa, młodzieńczego reumatoidalnego zapalenia stawów).\n2. Leczenie ostrych zaburzeń mięśniowo-szkieletowych, bolesnego miesiączkowania i ostrej dny moczanowej.\n3. Objawowe leczenie gorączki różnego pochodzenia.",
                 "tytul": "RZS i inne choroby reumatyczne, ostre zaburzenia mięśniowo-szkieletowe, dna, gorączka"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1243,6 +1455,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/3/characteristic",
                 "tekst": "Nalgesin stosowany jest w objawowym leczeniu:\n- reumatoidalnego zapalenia stawów, osteoartrozy (choroba zwyrodnieniowa stawów), zesztywniającego zapalenia stawów kręgosłupa, młodzieńczego idiopatycznego zapalenia stawów\n- ostrych stanów zapalnych narządu ruchu (np. zwichnięcia i skręcenia, bezpośrednie urazy, ból odcinka krzyżowo-lędźwiowego, zapalenie kaletek maziowych, zapalenie pochewki maziowej ścięgien)\n- ostrego napadu dny moczanowej\n- bolesnego miesiączkowania\n- ostrego bólu pooperacyjnego i obrzęków (np. po zabiegu chirurgicznym, po ekstrakcji zęba)",
                 "tytul": "Choroby reumatyczne, stany zapalne narządu ruchu, dna, miesiączkowanie, ból pooperacyjny"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1265,6 +1481,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/4/characteristic",
                 "tekst": "Nalgesin Forte stosowany jest w objawowym leczeniu:\n- reumatoidalnego zapalenia stawów, osteoartrozy (choroba zwyrodnieniowa stawów), zesztywniającego zapalenia stawów kręgosłupa, młodzieńczego idiopatycznego zapalenia stawów\n- ostrych stanów zapalnych narządu ruchu (np. zwichnięcia i skręcenia, bezpośrednie urazy, ból odcinka krzyżowo-lędźwiowego, zapalenie kaletek maziowych, zapalenie pochewki maziowej ścięgien)\n- ostrego napadu dny moczanowej\n- bolesnego miesiączkowania\n- ostrego bólu pooperacyjnego i obrzęków (np. po zabiegu chirurgicznym, po ekstrakcji zęba)",
                 "tytul": "Choroby reumatyczne, stany zapalne narządu ruchu, dna, miesiączkowanie, ból pooperacyjny"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1283,6 +1503,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/30097/characteristic",
                 "tekst": "Nalgesin Mini 220 mg tabletki powlekane wskazany jest u dorosłych i dzieci powyżej 16 lat w:\n- krótkotrwałym leczeniu objawowym dolegliwości bólowych o małym i umiarkowanym nasileniu, takich jak: ból głowy, ból zęba, bolesne miesiączkowanie, bóle stawowe, bóle mięśniowe).",
                 "tytul": "Ból słaby do umiarkowanego (głowa, zęby, miesiączka, stawy, mięśnie) – od 16. r. ż."
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1298,6 +1522,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10978/characteristic",
                 "tekst": "Leczenie dolegliwości bólowych o małym i umiarkowanym nasileniu, takich jak:\n- ból towarzyszący chorobom mięśni i stawów, takim jak lekkie postacie skręcenia, uszkodzenia powysiłkowego, bólu okolicy lędźwiowej;\n- bolesne miesiączkowanie.",
                 "tytul": "Ból słaby do umiarkowanego (mięśnie, stawy), bolesne miesiączkowanie"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1326,6 +1554,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10568/characteristic",
                 "tekst": "Choroby reumatyczne:\n- reumatoidalne zapalenie stawów\n- młodzieńcze reumatoidalne zapalenie stawów\n- zesztywniające zapalenie stawów kręgosłupa\nOstry napad dny moczanowej\nOstre bóle mięśniowo-stawowe:\n- skręcenia\n- uszkodzenia powysiłkowe\n- ból lędźwiowy\n- wypadnięcie jądra miażdżystego\n- zapalenie ścięgien\n- zapalenie kaletek maziowych\n- fibromialgia\nBóle innego pochodzenia (np. bóle menstruacyjne, bóle głowy).",
                 "tytul": "Choroby reumatyczne, dna, ostry ból mięśniowo-stawowy, inne bóle"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -1352,6 +1584,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8578/characteristic",
                 "tekst": "Leczenie ostrego bólu (patrz punkt 4.2).\nPierwotne bolesne miesiączkowanie.\nNimesulid należy przepisywać wyłącznie jako leczenie drugiego rzutu. Decyzja o przepisaniu nimesulidu powinna opierać się na ocenie profilu ogólnego ryzyka u poszczególnych pacjentów (patrz punkty 4.3 oraz 4.4).",
                 "tytul": "Ostry ból, pierwotne bolesne miesiączkowanie (II rzut)"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1374,6 +1610,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12121/characteristic",
                 "tekst": "Leczenie ostrego bólu (patrz punkt 4.2).\nPierwotne bolesne miesiączkowanie.\nNimesulid należy przepisywać wyłącznie jako lek drugiego rzutu.\nDecyzja o zastosowaniu nimesulidu powinna być podejmowana na podstawie indywidualnej dla każdego pacjenta oceny całkowitego ryzyka (patrz punkt 4.3 oraz 4.4).",
                 "tytul": "Ostry ból, pierwotne bolesne miesiączkowanie (II rzut)"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -1440,6 +1680,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10591/characteristic",
                 "tekst": "Lek DHC Ennogen stosuje się do zwalczania silnych bólów nowotworowych oraz przewlekłych o innej etiologii.",
                 "tytul": "Silny ból nowotworowy i przewlekły o innej etiologii"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -1491,6 +1735,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/11115/characteristic",
                 "tekst": "Bóle o średnim i dużym natężeniu.",
                 "tytul": "Ból umiarkowany do silnego"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1524,6 +1772,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/11094/characteristic",
                 "tekst": "Bóle o średnim i dużym natężeniu.",
                 "tytul": "Ból umiarkowany do silnego"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1552,6 +1804,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/36182/characteristic",
                 "tekst": "Leczenie bólu o umiarkowanym lub dużym nasileniu.",
                 "tytul": "Ból umiarkowany do silnego"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1583,6 +1839,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/38496/characteristic",
                 "tekst": "Leczenie bólu od umiarkowanego do silnego u dorosłych i młodzieży w wieku 12 lat i starszych.",
                 "tytul": "Ból umiarkowany do silnego – od 12. r. ż."
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1615,6 +1875,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19516/characteristic",
                 "tekst": "Leczenie bólu o nasileniu umiarkowanym do dużego.",
                 "tytul": "Ból umiarkowany do silnego"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1649,6 +1913,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8278/characteristic",
                 "tekst": "Leczenie bólu o nasileniu umiarkowanym do dużego.",
                 "tytul": "Ból umiarkowany do silnego"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -1712,6 +1980,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/1195/characteristic",
                 "tekst": "Bóle różnego pochodzenia umiarkowane do silnych, wymagające zastosowania opioidowego leku przeciwbólowego.",
                 "tytul": "Ból umiarkowany do silnego (wymagający opioidu)"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1745,6 +2017,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/23405/characteristic",
                 "tekst": "Ból o średnim i dużym nasileniu w przebiegu chorób nowotworowych i ból o dużym nasileniu w przebiegu innych chorób, nie ustępujący po podaniu nieopioidowych środków przeciwbólowych.\nProdukt leczniczy Melodyn nie jest odpowiedni do leczenia ostrego bólu.",
                 "tytul": "Ból średni/silny nowotworowy, silny ból nienowotworowy (nie ostry)"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1778,6 +2054,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/36491/characteristic",
                 "tekst": "Ból o średnim i dużym nasileniu w przebiegu chorób nowotworowych oraz ból o dużym nasileniu, który nie ustępuje po zastosowaniu nieopioidowych środków przeciwbólowych.\nProdukt leczniczy Melodyn Long nie jest odpowiedni do leczenia ostrego bólu.",
                 "tytul": "Ból średni/silny nowotworowy, silny ból nienowotworowy (nie ostry)"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1811,6 +2091,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/11099/characteristic",
                 "tekst": "Ból o średnim i dużym nasileniu w przebiegu chorób nowotworowych i ból o dużym nasileniu w przebiegu innych schorzeń, jeżeli nie ustępuje po zastosowaniu nieopioidowych środków przeciwbólowych.\nTranstec nie jest lekiem odpowiednim do leczenia ostrego bólu.",
                 "tytul": "Ból średni/silny nowotworowy, silny ból nienowotworowy (nie ostry)"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -1856,6 +2140,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/9305/characteristic",
                 "tekst": "Do zwalczania średnio natężonych i silnych bólów nieustępujących po lekach przeciwbólowych o słabszym działaniu. Produkt leczniczy może być stosowany w zwalczaniu silnych bólów pooperacyjnych od drugiego dnia po operacji.",
                 "tytul": "Ból średni i silny, także pooperacyjny od 2. doby"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1887,6 +2175,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42873/characteristic",
                 "tekst": "Silny ból lub ból nieustępujący po lekach przeciwbólowych o słabszym działaniu, w szczególności ból nowotworowy.\nLek Oramorph wskazany jest u dorosłych, młodzieży i dzieci powyżej 1. roku życia.",
                 "tytul": "Silny ból, zwłaszcza nowotworowy – od 1. r. ż."
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1902,6 +2194,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42874/characteristic",
                 "tekst": "Silny ból lub ból nieustępujący po lekach przeciwbólowych o słabszym działaniu, w szczególności ból nowotworowy.\nLek Oramorph wskazany jest u dorosłych, młodzieży i dzieci w wieku powyżej 1. roku życia.",
                 "tytul": "Silny ból, zwłaszcza nowotworowy – od 1. r. ż."
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1930,6 +2226,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10251/characteristic",
                 "tekst": "Wskazaniem do stosowania jest zwalczanie średnio natężonych i silnych bólów nieustępujących po lekach przeciwbólowych o słabszym działaniu.",
                 "tytul": "Ból średni i silny"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1965,6 +2265,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/7915/characteristic",
                 "tekst": "Łagodzenie silnego i bardzo silnego bólu, który jest oporny na słabiej działające środki przeciwbólowe.",
                 "tytul": "Silny i bardzo silny ból"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -2005,6 +2309,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19281/characteristic",
                 "tekst": "Produkt leczniczy OxyContin jest wskazany do stosowania u dorosłych i młodzieży (w wieku od 12 lat i powyżej) w leczeniu bólu o dużym nasileniu, który może być właściwie leczony jedynie przy zastosowaniu opioidowych leków przeciwbólowych.",
                 "tytul": "Silny ból – od 12. r. ż."
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -2035,6 +2343,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/24005/characteristic",
                 "tekst": "Produkt leczniczy Oxydolor jest wskazany do stosowania u dorosłych i młodzieży (w wieku od 12 lat i powyżej) w leczeniu bólu o dużym nasileniu, który może być właściwie leczony jedynie przy zastosowaniu opioidowych leków przeciwbólowych.",
                 "tytul": "Silny ból – od 12. r. ż."
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -2054,6 +2366,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/38427/characteristic",
                 "tekst": "Produkt leczniczy Oxydolor Fast jest wskazany do stosowania u dorosłych i młodzieży (w wieku od 12 lat i powyżej) w leczeniu bólu o dużym nasileniu, który może być właściwie leczony jedynie przy zastosowaniu opioidowych leków przeciwbólowych.",
                 "tytul": "Silny ból – od 12. r. ż."
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -2084,6 +2400,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/32341/characteristic",
                 "tekst": "Produkt leczniczy Reltebon jest wskazany do stosowania u dorosłych i młodzieży (w wieku powyżej 12 lat i starszych) w leczeniu bólu o dużym nasileniu, który może być właściwie leczony jedynie przy zastosowaniu opioidowych leków przeciwbólowych.",
                 "tytul": "Silny ból – od 12. r. ż."
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -2110,6 +2430,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/24762/characteristic",
                 "tekst": "Produkt leczniczy Palexia jest wskazany do leczenia ostrego bólu o nasileniu umiarkowanym do dużego u osób dorosłych, który może być właściwie opanowany jedynie po zastosowaniu opioidowych leków przeciwbólowych.",
                 "tytul": "Ostry ból umiarkowany do silnego – dorośli"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -2140,6 +2464,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/24747/characteristic",
                 "tekst": "Produkt leczniczy Palexia retard jest wskazany do leczenia:\n- bólu przewlekłego o dużym nasileniu u osób dorosłych, który może być właściwie opanowany jedynie po zastosowaniu opioidowych leków przeciwbólowych;\n- bólu przewlekłego o dużym nasileniu u dzieci w wieku powyżej 6 lat i młodzieży, który może być właściwie opanowany jedynie po zastosowaniu opioidowych leków przeciwbólowych.",
                 "tytul": "Silny ból przewlekły – dorośli i dzieci od 6. r. ż."
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -2170,6 +2498,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45037/characteristic",
                 "tekst": "Lek Tadomon jest wskazany w leczeniu:\n- silnego bólu przewlekłego u dorosłych, który może być skutecznie opanowany jedynie za pomocą opioidowych leków przeciwbólowych.\n- silnego bólu przewlekłego u dzieci w wieku powyżej 6 lat i młodzieży, który może być właściwie opanowany jedynie po zastosowaniu opioidowych leków przeciwbólowych.",
                 "tytul": "Silny ból przewlekły – dorośli i dzieci od 6. r. ż."
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -2208,6 +2540,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/29951/characteristic",
                 "tekst": "Leczenie gorączki i bólów różnego pochodzenia o nasileniu słabym do umiarkowanego, bólów pooperacyjnych.",
                 "tytul": "Gorączka, ból słaby do umiarkowanego, ból pooperacyjny"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -2226,6 +2562,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/14540/characteristic",
                 "tekst": "Metafen działa przeciwbólowo, przeciwgorączkowo i przeciwzapalnie.\nWskazania do stosowania:\n- bóle różnego pochodzenia, w tym:\n- bóle głowy\n- migrena\n- bóle menstruacyjne\n- bóle zębów\n- bóle mięśni\n- bóle kości i stawów\n- bóle lędźwiowo-krzyżowe\n- bóle pourazowe\n- nerwobóle\n- gorączka.",
                 "tytul": "Ból różnego pochodzenia, gorączka"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -2267,6 +2607,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/49841/characteristic",
                 "tekst": "Objawowe, krótkotrwałe leczenie bólu ostrego o nasileniu umiarkowanym do ciężkiego u dorosłych pacjentów, u których ból wymaga zastosowania połączenia tramadolu i deksketoprofenu.",
                 "tytul": "Krótkotrwałe leczenie bólu ostrego umiarkowanego do ciężkiego"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -2286,6 +2630,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/33641/characteristic",
                 "tekst": "Objawowe, krótkotrwałe leczenie bólu ostrego o nasileniu umiarkowanym do ciężkiego u dorosłych pacjentów, u których ból wymaga zastosowania połączenia tramadolu i deksketoprofenu.",
                 "tytul": "Krótkotrwałe leczenie bólu ostrego umiarkowanego do ciężkiego"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -2315,6 +2663,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/20004/characteristic",
                 "tekst": "Dorośli\nKrótkotrwałe leczenie ostrego bólu o umiarkowanym nasileniu (bóle reumatyczne i mięśniowe, bóle pleców, nerwobóle, migrena, bóle głowy, bóle zębów, bolesne miesiączkowanie), który nie ustępuje po leczeniu samym paracetamolem, ibuprofenem lub kwasem acetylosalicylowym.\nGorączka w przebiegu przeziębienia lub grypy.\nDzieci i młodzież\nKodeina jest wskazana u pacjentów w wieku 12 - 18 lat w leczeniu ostrego bólu o umiarkowanym nasileniu, który nie ustępuje po leczeniu innymi lekami przeciwbólowymi, takimi jak paracetamol lub ibuprofen (stosowanymi w monoterapii).",
                 "tytul": "Ostry ból umiarkowany (krótkotrwale), gorączka w przeziębieniu i grypie"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -2356,6 +2708,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/34341/characteristic",
                 "tekst": "DicloDuo Combi jest wskazany do objawowego leczenia reumatoidalnego zapalenia stawów, choroby zwyrodnieniowej stawów i zesztywniającego zapalenia stawów kręgosłupa u pacjentów z grupy podwyższonego ryzyka występowania owrzodzeń żołądka i (lub) dwunastnicy po zastosowaniu produktów leczniczych z grupy niesteroidowych leków przeciwzapalnych (NLPZ).",
                 "tytul": "RZS, ChZS, ZZSK u pacjentów z ryzykiem owrzodzeń przewodu pokarmowego"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -2388,6 +2744,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47782/characteristic",
                 "tekst": "Produkt leczniczy Emoxen jest wskazany do stosowania u osób dorosłych w leczeniu objawowym choroby zwyrodnieniowej stawów, reumatoidalnego zapalenia stawów i zesztywniającego zapalenia stawów kręgosłupa u pacjentów z ryzykiem owrzodzenia żołądka i (lub) dwunastnicy związanego ze stosowaniem niesteroidowych leków przeciwzapalnych (NLPZ) oraz u których stosowanie małych dawek naproksenu i innych NLPZ nie było wystarczające.",
                 "tytul": "ChZS, RZS, ZZSK u pacjentów z ryzykiem owrzodzeń przewodu pokarmowego"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -2406,6 +2766,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42202/characteristic",
                 "tekst": "Produkt leczniczy Esonalgen jest wskazany do stosowania u osób dorosłych w leczeniu objawowym choroby zwyrodnieniowej stawów, reumatoidalnego zapalenia stawów i zesztywniającego zapalenia stawów kręgosłupa u pacjentów z ryzykiem owrzodzenia żołądka i (lub) dwunastnicy, związanego ze stosowaniem niesteroidowych leków przeciwzapalnych (NLPZ) oraz u których stosowanie mniejszych dawek naproksenu i innych NLPZ nie było wystarczające.",
                 "tytul": "ChZS, RZS, ZZSK u pacjentów z ryzykiem owrzodzeń przewodu pokarmowego"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -2463,6 +2827,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19833/characteristic",
                 "tekst": "Ból o średnim i dużym nasileniu, różnego pochodzenia, np.: ból głowy, ból po ekstrakcji zęba, ból kostno-stawowy (także pourazowy), ból pourazowy tkanek miękkich, ból miesiączkowy.\nKodeinę można stosować u pacjentów w wieku od 12 lat w leczeniu ostrego bólu o umiarkowanym nasileniu, który nie ustępuje po leczeniu innymi lekami przeciwbólowymi, takimi jak paracetamol lub ibuprofen (stosowanymi w monoterapii).",
                 "tytul": "Ból średni i silny – od 12. r. ż."
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -2478,6 +2846,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/24731/characteristic",
                 "tekst": "Efferalgan Codeine jest wskazany dla pacjentów w wieku powyżej 12 lat w objawowym leczeniu umiarkowanego oraz ostrego bólu, który nie ustępuje po leczeniu innymi nieopioidowymi lekami przeciwbólowymi (stosowanymi w monoterapii).",
                 "tytul": "Ból umiarkowany i ostry niereagujący na leki nieopioidowe (>12 r.ż.)"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -2497,6 +2869,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/20477/characteristic",
                 "tekst": "Bóle głowy, migrena, bolesne miesiączkowanie, bóle zębów, nerwobóle, bóle reumatyczne, ból gardła, objawy grypy i przeziębienia, gorączka.\nZe względu na zawartość kodeiny produkt Solpadeine jest wskazany u młodzieży w wieku 12 lat i starszych w krótkotrwałym leczeniu ostrego bólu o umiarkowanym nasileniu, który nie ustąpi po leczeniu innymi lekami przeciwbólowymi, takimi jak paracetamol lub ibuprofen (stosowanymi w monoterapii). Patrz też punkt 4.2 i 4.3.",
                 "tytul": "Ból, migrena, gorączka, przeziębienie – od 12. r. ż."
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -2512,6 +2888,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/20184/characteristic",
                 "tekst": "Bóle o nasileniu średnim do dużego.\nMłodzież w wieku od 12 do 18 lat\nLek Ultracod, ze względu na zawartość kodeiny, jest wskazany u pacjentów w wieku powyżej 12 lat w leczeniu ostrego bólu o umiarkowanym nasileniu, który nie ustąpił po leczeniu innymi lekami przeciwbólowymi, takimi jak paracetamol lub ibuprofen (stosowanymi w monoterapii).",
                 "tytul": "Ból o nasileniu średnim do dużego"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -2558,6 +2938,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/21726/characteristic",
                 "tekst": "Produkt leczniczy Doreta wskazany jest w leczeniu objawowym bólu o nasileniu umiarkowanym do dużego.\nStosowanie produktu leczniczego Doreta powinno ograniczać się do pacjentów, u których bóle o nasileniu umiarkowanym do dużego wymagają skojarzonego użycia tramadolu i paracetamolu (patrz punkt 5.1).",
                 "tytul": "Ból umiarkowany do dużego"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -2573,6 +2957,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/33272/characteristic",
                 "tekst": "Produkt leczniczy Doreta SR wskazany jest w leczeniu objawowym bólu o nasileniu umiarkowanym do dużego u dorosłych i młodzieży w wieku powyżej 12 lat.\nStosowanie produktu leczniczego Doreta SR powinno ograniczać się do pacjentów, u których bóle o nasileniu umiarkowanym do dużego wymagają skojarzonego użycia tramadolu i paracetamolu (patrz także punkt 5.1) i którzy odnieśliby korzyści z zastosowania produktu o przedłużonym uwalnianiu zgodnie z oceną kliniczną lekarza prowadzącego.",
                 "tytul": "Ból umiarkowany do dużego (>12 r.ż.)"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -2605,6 +2993,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/27865/characteristic",
                 "tekst": "Exbol tabletki wskazany jest w objawowym leczeniu bólu o umiarkowanym i dużym nasileniu.\nExbol powinien być podawany wyłącznie pacjentom, u których leczenie bólu o umiarkowanym i dużym nasileniu wymaga zastosowania skojarzenia tramadolu i paracetamolu (patrz także punkt 5.1).",
                 "tytul": "Ból umiarkowany i duży"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -2633,6 +3025,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/23321/characteristic",
                 "tekst": "Tabletki Padolten są wskazane w objawowym leczeniu bólu o umiarkowanym i dużym nasileniu.\nStosowanie skojarzenia tramadolu/paracetamolu należy ograniczyć do pacjentów, u których leczenie umiarkowanego do silnego bólu wymaga zastosowania tramadolu w skojarzeniu z paracetamolem (patrz punkt 5.1).",
                 "tytul": "Ból umiarkowany do silnego"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -2661,6 +3057,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/32734/characteristic",
                 "tekst": "Produkt leczniczy Palgotal jest wskazany do objawowego leczenia umiarkowanego do ciężkiego bólu u osób dorosłych i młodzieży w wieku powyżej 12 lat.\nStosowanie produktu leczniczego Palgotal powinno być ograniczone do pacjentów, u których umiarkowany do ciężkiego ból wymaga skojarzonego zastosowania tramadolu i paracetamolu (patrz punkt 5.1).",
                 "tytul": "Ból umiarkowany do ciężkiego – od 12. r. ż."
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -2692,6 +3092,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/24056/characteristic",
                 "tekst": "Poltram Combo wskazany jest w objawowym leczeniu bólu o umiarkowanym i dużym nasileniu.\nPoltram Combo jest zalecany dla dorosłych i młodzieży w wieku od 12 lat.\nZastosowanie produktu leczniczego Poltram Combo należy ograniczyć do tych pacjentów z bólem o umiarkowanym i dużym nasileniu, którzy wymagają zastosowania połączenia tramadolu z paracetamolem (patrz także punkt 5.1).",
                 "tytul": "Ból umiarkowany i duży (od 12 lat)"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -2723,6 +3127,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/36692/characteristic",
                 "tekst": "Objawowe leczenie bólu o nasileniu umiarkowanym do dużego.\nStosowanie produktu leczniczego Poltram Combo Forte należy ograniczyć do pacjentów, u których bóle o nasileniu umiarkowanym do dużego wymagają skojarzonego użycia tramadolu i paracetamolu (patrz punkt 5.1).",
                 "tytul": "Ból umiarkowany do dużego"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -2751,6 +3159,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/27483/characteristic",
                 "tekst": "Produkt leczniczy Tramapar jest wskazany w objawowym leczeniu bólu o umiarkowanym i dużym nasileniu.\nProdukt leczniczy Tramapar powinien być stosowany u pacjentów, u których leczenie umiarkowanego lub silnego bólu wymaga zastosowania tramadolu w skojarzeniu z paracetamolem (patrz punkt 5.1).",
                 "tytul": "Ból umiarkowany do silnego"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -2782,6 +3194,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12457/characteristic",
                 "tekst": "Objawowe leczenie bólu o nasileniu umiarkowanym do dużego.\nStosowanie produktu leczniczego Zaldiar należy ograniczyć do pacjentów, u których jako leczenie umiarkowanego do ciężkiego bólu rozważa się równoczesne stosowanie tramadolu i paracetamolu (patrz też punkt 5.1).",
                 "tytul": "Ból umiarkowany do dużego"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -2800,6 +3216,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22367/characteristic",
                 "tekst": "Objawowe leczenie bólu o nasileniu umiarkowanym do dużego.\nStosowanie produktu leczniczego Zaldiar Effervescent należy ograniczyć do pacjentów, u których jako leczenie umiarkowanego do ciężkiego bólu rozważa się równoczesne stosowanie tramadolu i paracetamolu (patrz też punkt 5.1).",
                 "tytul": "Ból umiarkowany do dużego"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -2860,6 +3280,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/33010/characteristic",
                 "tekst": "Silny ból, który może być właściwie leczony jedynie przy zastosowaniu opioidowych leków przeciwbólowych.\nLeczenie objawowe drugiego rzutu u pacjentów z idiopatycznym zespołem niespokojnych nóg o nasileniu ciężkim do bardzo ciężkiego po nieskutecznej terapii dopaminergicznej.\nObecność antagonisty receptora opioidowego - naloksonu - przeciwdziała występowaniu zaparć wywołanych przez opioidy, hamując oddziaływanie oksykodonu na receptory opioidowe zlokalizowane w ścianie jelita.\nProdukt leczniczy Oxyduo jest wskazany do stosowania u dorosłych.",
                 "tytul": "Silny ból; zespół niespokojnych nóg (II rzut)"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -2888,6 +3312,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/36439/characteristic",
                 "tekst": "Silny ból, który może być leczony jedynie z zastosowaniem opioidowych leków przeciwbólowych.\nObecność naloksonu – antagonisty receptora opioidowego – przeciwdziała występowaniu zaparć wywołanych przez opioidy poprzez hamowanie działania oksykodonu na receptory opioidowe zlokalizowane w ścianie jelita.\nOxylaxon jest wskazany do stosowania u dorosłych.",
                 "tytul": "Silny ból (opioid + nalokson)"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -2928,6 +3356,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/21841/characteristic",
                 "tekst": "Silny ból, który może być właściwie leczony jedynie przy zastosowaniu opioidowych leków przeciwbólowych.\nLeczenie objawowe drugiego rzutu pacjentów z idiopatycznym zespołem niespokojnych nóg o nasileniu od ciężkiego do bardzo ciężkiego po wykazaniu nieskuteczności leczenia dopaminergicznego.\nObecność antagonisty receptora opioidowego - naloksonu - przeciwdziała występowaniu zaparć wywołanych przez opioidy poprzez hamowanie odziaływania oksykodonu na receptory opioidowe zlokalizowane w ścianie jelita.\nTargin jest wskazany do stosowania u dorosłych.",
                 "tytul": "Silny ból; zespół niespokojnych nóg (II rzut)"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             }
           ]

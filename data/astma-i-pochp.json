@@ -69,6 +69,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/33453/characteristic",
                 "tekst": "Produkt leczniczy Benodil jest stosowany w leczeniu:\n- astmy, gdy stosowanie inhalatora ciśnieniowego lub inhalatora proszkowego jest niewłaściwe.\n- zespołu krupu – ostrego zapalenia krtani, tchawicy i oskrzeli, niezależnie od etiologii, wiążącego się z istotnym zwężeniem górnych dróg oddechowych, dusznością lub „szczekającym” kaszlem i prowadzącego do zaburzeń oddychania.\n- zaostrzenia przewlekłej obturacyjnej choroby płuc (POChP), w przypadku gdy stosowanie budezonidu w postaci zawiesiny do nebulizacji jest uzasadnione.\nProdukt leczniczy Benodil NIE jest wskazany do łagodzenia ostrego napadu astmy lub stanów astmatycznych i bezdechu.",
                 "tytul": "Astma (gdy inhalatory nieodpowiednie); zespół krupu; zaostrzenia POChP"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -97,6 +101,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/33453/characteristic",
                 "tekst": "Produkt leczniczy Benodil jest stosowany w leczeniu:\n- astmy, gdy stosowanie inhalatora ciśnieniowego lub inhalatora proszkowego jest niewłaściwe.\n- zespołu krupu – ostrego zapalenia krtani, tchawicy i oskrzeli, niezależnie od etiologii, wiążącego się z istotnym zwężeniem górnych dróg oddechowych, dusznością lub „szczekającym” kaszlem i prowadzącego do zaburzeń oddychania.\n- zaostrzenia przewlekłej obturacyjnej choroby płuc (POChP), w przypadku gdy stosowanie budezonidu w postaci zawiesiny do nebulizacji jest uzasadnione.\nProdukt leczniczy Benodil NIE jest wskazany do łagodzenia ostrego napadu astmy lub stanów astmatycznych i bezdechu.",
                 "tytul": "Astma (gdy inhalatory nieodpowiednie); zespół krupu; zaostrzenia POChP"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -130,6 +138,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/14506/characteristic",
                 "tekst": "Leczenie łagodnej, umiarkowanej i ciężkiej przewlekłej astmy. (Uwaga: Nie należy stosować produktu leczniczego Budesonide Easyhaler w ostrym napadzie astmy.)",
                 "tytul": "Astma oskrzelowa"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -162,6 +174,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/33328/characteristic",
                 "tekst": "Astma oskrzelowa.\nPrzewlekła obturacyjna choroba płuc (POChP).",
                 "tytul": "Astma oskrzelowa; POChP"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -189,6 +205,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/28575/characteristic",
                 "tekst": "Nebbud w postaci zawiesiny do nebulizacji wskazany jest do stosowania:\n- u pacjentów z astmą oskrzelową, u których stosowanie inhalatorów ciśnieniowych z dozownikiem lub inhalatorów proszkowych nie powoduje wystarczającego działania bądź jest niewskazane\n- u niemowląt i dzieci z pseudokrupem czyli ostrym zapaleniem krtani (laryngitis acuta),\n- w leczeniu zaostrzenia przewlekłej obturacyjnej choroby płuc (POChP), w przypadku gdy stosowanie budezonidu w postaci zawiesiny do nebulizacji jest uzasadnione.",
                 "tytul": "Astma (gdy inhalatory nieodpowiednie); zespół krupu; zaostrzenia POChP"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -217,6 +237,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/28575/characteristic",
                 "tekst": "Nebbud w postaci zawiesiny do nebulizacji wskazany jest do stosowania:\n- u pacjentów z astmą oskrzelową, u których stosowanie inhalatorów ciśnieniowych z dozownikiem lub inhalatorów proszkowych nie powoduje wystarczającego działania bądź jest niewskazane\n- u niemowląt i dzieci z pseudokrupem czyli ostrym zapaleniem krtani (laryngitis acuta),\n- w leczeniu zaostrzenia przewlekłej obturacyjnej choroby płuc (POChP), w przypadku gdy stosowanie budezonidu w postaci zawiesiny do nebulizacji jest uzasadnione.",
                 "tytul": "Astma (gdy inhalatory nieodpowiednie); zespół krupu; zaostrzenia POChP"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -303,6 +327,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8972/characteristic",
                 "tekst": "Produkt Pulmicort w postaci zawiesiny do nebulizacji jest wskazany:\n- u pacjentów z astmą oskrzelową, u których konieczne jest długotrwałe podawanie glikokortykosteroidów w celu kontrolowania procesu zapalnego toczącego się w układzie oddechowym, gdy stosowanie inhalatorów ciśnieniowych (pMDI) lub inhalatorów proszkowych (DPI) jest niezadowalające lub nieuzasadnione.\n- u pacjentów z zespołem krupu – ostrym zapaleniem krtani, tchawicy i oskrzeli – niezależnie od etiologii, wiążącym się z istotnym zwężeniem górnych dróg oddechowych, dusznością lub „szczekającym” kaszlem i prowadzącym do zaburzeń oddychania.\n- w leczeniu zaostrzenia przewlekłej obturacyjnej choroby płuc (POChP), w przypadku gdy stosowanie budezonidu w postaci zawiesiny do nebulizacji jest uzasadnione.",
                 "tytul": "Astma (gdy inhalatory nieodpowiednie); zespół krupu; zaostrzenia POChP"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -331,6 +359,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8972/characteristic",
                 "tekst": "Produkt Pulmicort w postaci zawiesiny do nebulizacji jest wskazany:\n- u pacjentów z astmą oskrzelową, u których konieczne jest długotrwałe podawanie glikokortykosteroidów w celu kontrolowania procesu zapalnego toczącego się w układzie oddechowym, gdy stosowanie inhalatorów ciśnieniowych (pMDI) lub inhalatorów proszkowych (DPI) jest niezadowalające lub nieuzasadnione.\n- u pacjentów z zespołem krupu – ostrym zapaleniem krtani, tchawicy i oskrzeli – niezależnie od etiologii, wiążącym się z istotnym zwężeniem górnych dróg oddechowych, dusznością lub „szczekającym” kaszlem i prowadzącym do zaburzeń oddychania.\n- w leczeniu zaostrzenia przewlekłej obturacyjnej choroby płuc (POChP), w przypadku gdy stosowanie budezonidu w postaci zawiesiny do nebulizacji jest uzasadnione.",
                 "tytul": "Astma (gdy inhalatory nieodpowiednie); zespół krupu; zaostrzenia POChP"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -360,6 +392,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/5665/characteristic",
                 "tekst": "Astma oskrzelowa. Przewlekła obturacyjna choroba płuc (POChP).",
                 "tytul": "Astma oskrzelowa; POChP"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -558,6 +594,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/5948/characteristic",
                 "tekst": "Produkt leczniczy stosowany jest w stanach skurczowych oskrzeli w przebiegu astmy oskrzelowej i w odwracalnej obturacji dróg oddechowych.",
                 "tytul": "Skurcz oskrzeli, odwracalna obturacja dróg oddechowych; astma wysiłkowa"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -577,6 +617,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/5950/characteristic",
                 "tekst": "Salbutamol WZF stosuje się w leczeniu astmy, skurczu oskrzeli i (lub) odwracalnych stanów skurczowych dróg oddechowych.\nSalbutamol WZF jest wskazany do stosowania u dorosłych i dzieci w wieku 6 lat i powyżej.",
                 "tytul": "Skurcz oskrzeli, odwracalna obturacja dróg oddechowych; astma wysiłkowa"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -598,6 +642,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8935/characteristic",
                 "tekst": "Ventolin w postaci aerozolu inhalacyjnego, zawiesiny wskazany jest do stosowania u dorosłych, młodzieży oraz u dzieci w wieku od 4 do 11 lat. U niemowląt i dzieci w wieku poniżej 4 lat, patrz punkty 4.2 i 5.1.\nVentolin, aerozol inhalacyjny zaleca się w leczeniu skurczu oskrzeli lub w przypadku odwracalnej obturacji dróg oddechowych.\nLek może być przyjmowany zapobiegawczo przed wysiłkiem przez pacjentów z astmą wysiłkową, a także przed przewidywanym kontaktem z alergenami powodującymi zwykle napad duszności.\nVentolin, aerozol inhalacyjny jest szczególnie zalecanym lekiem w leczeniu astmy o łagodnym, umiarkowanym lub ciężkim przebiegu pod warunkiem, że jego zastosowanie nie opóźnia rozpoczęcia podawania wziewnych glikokortykosteroidów.",
                 "tytul": "Skurcz oskrzeli, odwracalna obturacja dróg oddechowych; astma wysiłkowa"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -686,6 +734,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8432/characteristic",
                 "tekst": "- Zapobieganie i leczenie zwężenia oskrzeli u pacjentów z astmą oskrzelową, jako uzupełnienie terapii kortykosteroidami podawanymi wziewnie (patrz punkt 4.4).\n- Zapobieganie skurczowi oskrzeli wywołanemu przez alergeny wziewne, zimne powietrze lub wysiłek fizyczny.\n- Zapobieganie i leczenie zwężenia oskrzeli u pacjentów z odwracalną lub nieodwracalną przewlekłą obturacyjną chorobą płuc (POChP), w tym z przewlekłym zapaleniem oskrzeli i rozedmą płuc. Wykazano, że Foradil poprawia jakość życia u pacjentów z POChP.",
                 "tytul": "Astma (dodatek do GKS wziewnych; zapobieganie objawom wysiłkowym); obturacja w POChP"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -711,6 +763,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/16259/characteristic",
                 "tekst": "Formoterol jest wskazany jako lek dodatkowy w leczeniu podtrzymującym kortykosteroidami wziewnymi, w leczeniu objawów obturacji oskrzeli oraz w zapobieganiu objawom wywołanym wysiłkiem u pacjentów z astmą, jeżeli leczenie kortykosteroidami jest niewystarczające.\nFormoterol jest również wskazany w leczeniu objawów obturacji oskrzeli u pacjentów z przewlekłą obturacyjną chorobą płuc (POChP).\nZaleca się, aby leczenie produktem Forastmin rozpoczynał lekarz pulmonolog lub pediatra.",
                 "tytul": "Astma (dodatek do GKS wziewnych; zapobieganie objawom wysiłkowym); obturacja w POChP"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -733,6 +789,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/14511/characteristic",
                 "tekst": "Formoterol Easyhaler 12 mikrogramów/dawkę odmierzoną proszek do inhalacji jest wskazany do stosowania w leczeniu astmy u pacjentów leczonych wziewnymi kortykosteroidami, którzy wymagają również stosowania długo działającego beta2-mimetyku zgodnie z obecnie obowiązującymi wytycznymi dotyczącymi leczenia.\nFormoterol Easyhaler 12 mikrogramów/dawkę odmierzoną, proszek do inhalacji jest również wskazany w celu zmniejszenia obturacji dróg oddechowych u pacjentów z przewlekłą obturacyjną chorobą płuc (POChP), którzy wymagają długotrwałego leczenia produktem rozszerzającym oskrzela.",
                 "tytul": "Astma (dodatek do GKS wziewnych; zapobieganie objawom wysiłkowym); obturacja w POChP"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -759,6 +819,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8960/characteristic",
                 "tekst": "Produkt Oxis Turbuhaler jest wskazany w leczeniu podtrzymującym, w skojarzeniu z wziewnymi glikokortykosteroidami, objawów obturacji dróg oddechowych i w zapobieganiu objawom wywołanym przez wysiłek u pacjentów z astmą, jeżeli leczenie glikokortykosteroidami nie jest wystarczające.\nProdukt Oxis Turbuhaler jest również wskazany w leczeniu objawów obturacji dróg oddechowych u dorosłych pacjentów z przewlekłą obturacyjną chorobą płuc (POChP).",
                 "tytul": "Astma (dodatek do GKS wziewnych; zapobieganie objawom wysiłkowym); obturacja w POChP"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -848,6 +912,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/20340/characteristic",
                 "tekst": "Pulmoterol jest wskazany do regularnego, długotrwałego objawowego leczenia odwracalnej obturacji dróg oddechowych u pacjentów z astmą oskrzelową i przewlekłą obturacyjną chorobą płuc (POChP).\nPulmoterol jest wskazany szczególnie u pacjentów z dusznościami nocnymi i (lub) objawami występującymi w ciągu dnia, związanymi z odwracalną obturacją oskrzeli (np. duszność powysiłkowa, trudny do uniknięcia kontakt z alergenami).\nU pacjentów wymagających stosowania więcej niż dwa razy na dobę krótko działających leków rozszerzających oskrzela (np. salbutamol) lub doustnego regularnego stosowania teofiliny, można zastąpić wymienione leki salmeterolem.\nU pacjentów leczonych optymalnymi dawkami steroidów wziewnych, dołączenie salmeterolu może spowodować dodatkowe zmniejszenie objawów choroby.",
                 "tytul": "Astma (w skojarzeniu z GKS wziewnym); POChP – odwracalna obturacja"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -932,6 +1000,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/32397/characteristic",
                 "tekst": "Atrodil jest wskazany jako produkt rozszerzający oskrzela w leczeniu podtrzymującym stanów skurczowych oskrzeli w przewlekłej obturacyjnej chorobie płuc - POChP (obejmującej przewlekłe zapalenie oskrzeli i rozedmę płuc) oraz w astmie oskrzelowej.",
                 "tytul": "POChP i astma – leczenie podtrzymujące skurczu oskrzeli"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -956,6 +1028,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/11413/characteristic",
                 "tekst": "Atrovent N, aerozol inhalacyjny, roztwór jest wskazany jako środek rozszerzający oskrzela w leczeniu podtrzymującym stanów skurczowych oskrzeli w przewlekłej obturacyjnej chorobie płuc (POChP), obejmującej przewlekłe zapalenie oskrzeli i rozedmę płuc oraz w astmie oskrzelowej.",
                 "tytul": "POChP i astma – leczenie podtrzymujące skurczu oskrzeli"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -1020,6 +1096,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/32962/characteristic",
                 "tekst": "Braltus jest wskazany jako lek rozszerzający oskrzela w leczeniu podtrzymującym w celu złagodzenia objawów u pacjentów z przewlekłą obturacyjną chorobą płuc (POChP).\nBraltus jest przeznaczony do stosowania u osób dorosłych.",
                 "tytul": "POChP – leczenie podtrzymujące"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1174,6 +1254,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/20065/characteristic",
                 "tekst": "Milukante jest wskazany:\n- pomocniczo w leczeniu astmy u pacjentów z astmą przewlekłą o łagodnym lub umiarkowanym nasileniu, u których leczenie za pomocą wziewnych glikokortykosteroidów i stosowanych doraźnie krótko działających β-agonistów nie daje odpowiedniej klinicznej kontroli objawów astmy,\n- w leczeniu objawów sezonowego alergicznego zapalenia błony śluzowej nosa.",
                 "tytul": "Astma (leczenie pomocnicze); sezonowy alergiczny nieżyt nosa"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1201,6 +1285,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/20140/characteristic",
                 "tekst": "Monkasta jest wskazany:\n- pomocniczo w leczeniu astmy u pacjentów z astmą przewlekłą łagodną lub umiarkowaną, u których leczenie za pomocą wziewnych glikokortykosteroidów i doraźnie stosowanych krótko działających β-agonistów nie daje odpowiedniej klinicznej kontroli objawów astmy,\n- zapobieganiu astmie, w której dominującym objawem jest skurcz oskrzeli wywołany wysiłkiem fizycznym.\nU pacjentów z astmą łagodzi jednocześnie objawy sezonowego alergicznego zapalenia błony śluzowej nosa.",
                 "tytul": "Astma (leczenie pomocnicze, wysiłkowa); sezonowy alergiczny nieżyt nosa"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1228,6 +1316,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/20147/characteristic",
                 "tekst": "Promonta jest wskazany:\n- pomocniczo w leczeniu astmy u pacjentów z astmą przewlekłą łagodną lub umiarkowaną, u których leczenie za pomocą wziewnych glikokortykosteroidów i doraźnie stosowanych krótko działających β-agonistów nie daje odpowiedniej klinicznej kontroli objawów astmy,\n- zapobieganiu astmie, w której dominującym objawem jest skurcz oskrzeli wywołany wysiłkiem fizycznym.\nU pacjentów z astmą łagodzi jednocześnie objawy sezonowego alergicznego zapalenia błony śluzowej nosa.",
                 "tytul": "Astma (leczenie pomocnicze, wysiłkowa); sezonowy alergiczny nieżyt nosa"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1255,6 +1347,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/28607/characteristic",
                 "tekst": "Romilast jest wskazany:\n- pomocniczo w leczeniu astmy u pacjentów z astmą przewlekłą łagodną lub umiarkowaną, u których leczenie za pomocą wziewnych glikokortykosteroidów i doraźnie stosowanych krótko działających β-agonistów nie daje odpowiedniej klinicznej kontroli objawów astmy,\n- zapobieganiu astmie, w której dominującym objawem jest skurcz oskrzeli wywołany wysiłkiem fizycznym.\nU pacjentów z astmą łagodzi jednocześnie objawy sezonowego alergicznego zapalenia błony śluzowej nosa.",
                 "tytul": "Astma (leczenie pomocnicze, wysiłkowa); sezonowy alergiczny nieżyt nosa"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1275,6 +1371,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8262/characteristic",
                 "tekst": "Singulair jest wskazany:\n- pomocniczo w leczeniu astmy u pacjentów z astmą przewlekłą łagodną lub umiarkowaną, u których leczenie za pomocą wziewnych glikokortykosteroidów i doraźnie stosowanych krótko działających β-agonistów nie daje odpowiedniej klinicznej kontroli objawów astmy,\n- zapobieganiu astmie, w której dominującym objawem jest skurcz oskrzeli wywołany wysiłkiem fizycznym.\nU pacjentów z astmą łagodzi jednocześnie objawy sezonowego alergicznego zapalenia błony śluzowej nosa.",
                 "tytul": "Astma (leczenie pomocnicze, wysiłkowa); sezonowy alergiczny nieżyt nosa"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -1372,6 +1472,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/31565/characteristic",
                 "tekst": "Produkt leczniczy Bufomix Easyhaler wskazany jest u dorosłych i młodzieży (w wieku od 12 lat i starszej) w regularnym leczeniu astmy w przypadkach, kiedy wskazane jest zastosowanie leczenia skojarzonego (wziewny kortykosteroid i długo działający β2-mimetyk):\n- u pacjentów, u których wziewne kortykosteroidy wraz ze stosowanymi doraźnie β2-mimetykami nie zapewniają wystarczającej kontroli lub\n- u pacjentów, u których wystarczającą kontrolę zapewniają zarówno wziewne kortykosteroidy, jak i długo działające β2-mimetyki.\nPOChP (przewlekła obturacyjna choroba płuc)\nBufomix Easyhaler jest wskazany do stosowania u dorosłych pacjentów w wieku 18 lat i starszych w objawowym leczeniu przewlekłej obturacyjnej choroby płuc (POChP) z natężoną objętością wydechową pierwszosekundową (FEV1) < 70% wartości należnej (po podaniu leku rozszerzającego oskrzela) i zaostrzeniami choroby w wywiadzie, pomimo regularnego leczenia lekami rozszerzającymi oskrzela (patrz również punkt 4.4 ).",
                 "tytul": "Astma (GKS + LABA); POChP"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1428,6 +1532,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45202/characteristic",
                 "tekst": "Astma\nOxodil Combo jest wskazany w regularnym leczeniu astmy u dorosłych i młodzieży (w wieku 12 lat i starszych), u których właściwe jest stosowanie leczenia skojarzonego (wziewnego kortykosteroidu i długo działającego agonisty receptora β2-adrenergicznego):\n- u pacjentów, u których wziewne kortykosteroidy wraz ze stosowanymi doraźnie krótko działającymi wziewnymi agonistami receptora β2-adrenergicznego nie zapewniają wystarczającej kontroli objawów choroby lub\n- u pacjentów, u których wystarczającą kontrolę objawów choroby zapewniają zarówno wziewne kortykosteroidy, jak i długo działający agoniści receptora β2-adrenergicznego.\nPrzewlekła obturacyjna choroba płuc (POChP)\nOxodil Combo jest wskazany w objawowym leczeniu dorosłych w wieku 18 lat i starszych, z POChP z natężoną objętością wydechową pierwszosekundową (FEV1) <70% wartości należnej (po podaniu leku rozszerzającego oskrzela) i zaostrzeniem choroby w wywiadzie mimo systematycznej terapii lekami rozszerzającymi oskrzela (patrz także punkt 4.4).",
                 "tytul": "Astma (GKS + LABA); POChP"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1525,6 +1633,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/26375/characteristic",
                 "tekst": "Astma oskrzelowa\nAsaris jest wskazany do systematycznego leczenia astmy oskrzelowej, gdy zalecane jest jednoczesne stosowanie długo działającego β2-mimetyku i wziewnego kortykosteroidu:\n- u pacjentów, u których objawów astmy nie można opanować mimo stosowania kortykosteroidu wziewnego oraz krótko działającego β2-mimetyku, stosowanego doraźnie, lub\n- u pacjentów, u których objawy astmy można opanować kortykosteroidem wziewnym i długo działającym β2-mimetykiem.\nUwaga: Produkt leczniczy Asaris w dawce: 100 μg + 50 μg, nie jest przeznaczony do stosowania w przypadku ciężkiej astmy u dorosłych i u dzieci.\nPrzewlekła obturacyjna choroba płuc (POChP)\nAsaris w dawce: 500 μg + 50 μg, jest wskazany w objawowym leczeniu pacjentów z POChP z FEV1 <60% wartości należnej (przed podaniem leku rozszerzającego oskrzela), z powtarzającymi się zaostrzeniami w wywiadzie, u których utrzymują się istotne objawy choroby pomimo regularnego leczenia lekami rozszerzającymi oskrzela.",
                 "tytul": "Astma (GKS + LABA); POChP"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1552,6 +1664,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45346/characteristic",
                 "tekst": "ASARIS pMDI jest wskazany do systematycznego leczenia astmy oskrzelowej, gdy zalecane jest jednoczesne stosowanie długo działającego β2-mimetyku i wziewnego kortykosteroidu:\n- u pacjentów, u których objawów astmy nie można opanować mimo stosowania kortykosteroidu wziewnego oraz krótko działającego β2-mimetyku stosowanego doraźnie lub\n- u pacjentów, u których objawy astmy można opanować kortykosteroidem wziewnym i długo działającym β2-mimetykiem.",
                 "tytul": "Astma (GKS + LABA)"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1640,6 +1756,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/37916/characteristic",
                 "tekst": "Comboterol jest wskazany do systematycznego leczenia astmy oskrzelowej, gdy zalecane jest jednoczesne stosowanie długo działającego β2-mimetyku i wziewnego kortykosteroidu:\n- u pacjentów, u których objawów astmy nie można opanować mimo stosowania kortykosteroidu wziewnego oraz krótko działającego β2-mimetyku, stosowanego doraźnie, lub\n- u pacjentów, u których objawy astmy można opanować kortykosteroidem wziewnym i długo działającym β2-mimetykiem.",
                 "tytul": "Astma (GKS + LABA)"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1667,6 +1787,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/36476/characteristic",
                 "tekst": "Produkt leczniczy Duexon wskazany jest do systematycznego leczenia astmy oskrzelowej, gdy wskazane jest jednoczesne stosowanie długo działającego beta2-mimetyku i kortykosteroidu wziewnego:\n u pacjentów, u których objawów astmy nie udaje się odpowiednio kontrolować mimo stosowania kortykosteroidu wziewnego oraz stosowanego doraźnie krótko działającego beta2mimetyku lub  u pacjentów, u których objawy astmy udaje się skutecznie kontrolować stosując kortykosteroid wziewny i długo działający beta2-mimetyk.",
                 "tytul": "Astma (GKS + LABA)"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1694,6 +1818,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42187/characteristic",
                 "tekst": "Produkt leczniczy Duexon Pro jest wskazany do stosowania u dorosłych i młodzieży w wieku od 12 lat.\nAstma oskrzelowa\nDuexon Pro jest wskazany do systematycznego leczenia astmy oskrzelowej, gdy zalecane jest jednoczesne stosowanie długo działającego β2-mimetyku i wziewnego kortykosteroidu:\n- u pacjentów, u których objawów astmy nie można opanować mimo stosowania kortykosteroidu wziewnego oraz krótko działającego β2-mimetyku stosowanego doraźnie lub\n- u pacjentów, u których objawy astmy można opanować kortykosteroidem wziewnym i długo działającym β2-mimetykiem.\nUwaga: Duexon Pro (50 mikrogramów + 100 mikrogramów/dawkę nie jest przeznaczony do stosowania w przypadku ciężkiej astmy u dorosłych i u dzieci.\nPrzewlekła obturacyjna choroba płuc (POChP)\nDuexon Pro jest wskazany w objawowym leczeniu pacjentów z POChP z FEV1 < 60 % wartości należnej (przed podaniem leku rozszerzającego oskrzela), z powtarzającymi się zaostrzeniami w wywiadzie, u których utrzymują się istotne objawy choroby pomimo regularnego leczenia lekami rozszerzającymi oskrzela.",
                 "tytul": "Astma (GKS + LABA); POChP"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1752,6 +1880,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/29125/characteristic",
                 "tekst": "Astma oskrzelowa\nSalmex jest wskazany do systematycznego leczenia astmy oskrzelowej, gdy zalecane jest jednoczesne stosowanie długo działającego β2-mimetyku i wziewnego kortykosteroidu:\n- u pacjentów, u których objawów astmy nie można opanować mimo stosowania kortykosteroidu wziewnego oraz krótko działającego β2-mimetyku, stosowanego doraźnie, lub\n- u pacjentów, u których objawy astmy można opanować kortykosteroidem wziewnym i długo działającym β2-mimetykiem.\nUwaga: Produkt leczniczy Salmex w dawce: 100 μg + 50 μg, nie jest przeznaczony do stosowania w przypadku ciężkiej astmy u dorosłych i u dzieci.\nPrzewlekła obturacyjna choroba płuc (POChP)\nSalmex w dawce: 500 μg + 50 μg, jest wskazany w objawowym leczeniu pacjentów z POChP z FEV1 <60% wartości należnej (przed podaniem leku rozszerzającego oskrzela), z powtarzającymi się zaostrzeniami w wywiadzie, u których utrzymują się istotne objawy choroby pomimo regularnego leczenia lekami rozszerzającymi oskrzela.",
                 "tytul": "Astma (GKS + LABA); POChP"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1825,6 +1957,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47292/characteristic",
                 "tekst": "Aerox jest wskazany do stosowania u dorosłych.\nAstma\nAerox jest wskazany w regularnym leczeniu astmy, wymagającym zastosowania produktu złożonego (wziewnego kortykosteroidu i długo działającego beta2-agonisty):\n- u pacjentów z niewystarczającą kontrolą objawów choroby za pomocą kortykosteroidów wziewnych oraz stosowanego doraźnie szybko działającego, wziewnego beta2-agonisty lub\n- u pacjentów, u których uzyskano odpowiednią kontrolę objawów choroby za pomocą zarówno kortykosteroidów wziewnych, jak i długo działających beta2-agonistów.\nPOChP\nLeczenie objawowe pacjentów z ciężką postacią przewlekłej obturacyjnej choroby płuc (POChP) (wartość FEV1 < 50% wartości należnej) oraz nawracającymi w przeszłości zaostrzeniami, u których występują wyraźne objawy choroby pomimo regularnego leczenia długo działającymi lekami rozszerzającymi oskrzela.",
                 "tytul": "Astma (GKS + LABA); POChP"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1848,6 +1984,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12892/characteristic",
                 "tekst": "Astma\nFormodual jest wskazany w regularnym leczeniu astmy, wymagającym zastosowania produktu złożonego (wziewnego kortykosteroidu i długo działającego beta2-agonisty):\n- u pacjentów z niewystarczającą kontrolą objawów choroby za pomocą kortykosteroidów wziewnych oraz stosowanego doraźnie szybko działającego, wziewnego beta2-agonisty lub\n- u pacjentów, u których uzyskano odpowiednią kontrolę objawów choroby za pomocą zarówno kortykosteroidów wziewnych, jak i długo działających beta2-agonistów.\nPOChP\nLeczenie objawowe pacjentów z ciężką postacią przewlekłej obturacyjnej choroby płuc (POChP) (wartość FEV1 < 50% wartości należnej) oraz nawracającymi w przeszłości zaostrzeniami, u których występują wyraźne objawy choroby pomimo regularnego leczenia długo działającymi lekami rozszerzającymi oskrzela.",
                 "tytul": "Astma (GKS + LABA); POChP"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             },
             {
@@ -1980,6 +2120,10 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/ultibro-breezhaler-epar-product-information_pl.pdf",
                 "tekst": "Produkt leczniczy Ultibro Breezhaler jest wskazany do stosowania w podtrzymującym leczeniu rozszerzającym oskrzela, w celu złagodzenia objawów choroby u dorosłych pacjentów z przewlekłą obturacyjną chorobą płuc (POChP).",
                 "tytul": "POChP – leczenie podtrzymujące"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -2041,6 +2185,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/41926/characteristic",
                 "tekst": "Produkt leczniczy jest wskazany jako środek rozszerzający oskrzela w zapobieganiu i leczeniu objawów przewlekłych schorzeń obturacyjnych dróg oddechowych z odwracalnym skurczem oskrzeli, takich jak astma oskrzelowa oraz, w szczególności, przewlekłe zapalenie oskrzeli z rozedmą lub bez rozedmy płuc. U pacjentów z astmą oskrzelową lub przewlekłą obturacyjną chorobą płuc (POChP) należy rozważyć jednoczesne leczenie przeciwzapalne kierując się obowiązującymi standardami leczenia tych chorób.",
                 "tytul": "Astma i przewlekłe choroby obturacyjne dróg oddechowych – rozszerzenie oskrzeli"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
               }
             },
             {
@@ -2064,6 +2212,10 @@
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10612/characteristic",
                 "tekst": "Produkt leczniczy jest wskazany jako środek rozszerzający oskrzela w zapobieganiu i leczeniu objawów przewlekłych schorzeń obturacyjnych dróg oddechowych z odwracalnym skurczem oskrzeli takich jak: astma oskrzelowa oraz w szczególności przewlekłe zapalenie oskrzeli z rozedmą lub bez rozedmy płuc. U pacjentów z astmą oskrzelową lub przewlekłą obturacyjną chorobą płuc (POChP) należy rozważyć jednoczesne leczenie przeciwzapalne kierując się obowiązującymi standardami leczenia tych chorób.",
                 "tytul": "Astma i przewlekłe choroby obturacyjne dróg oddechowych – rozszerzenie oskrzeli"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
               }
             },
             {
@@ -2198,7 +2350,7 @@
                 "tytul": "POChP (umiarkowana – ciężka); astma (po LABA + GKS)"
               },
               "dostepnosc": {
-                "poziom": 1,
+                "poziom": 2,
                 "data": "2026-12-23"
               }
             }
@@ -2232,6 +2384,10 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/trixeo-aerosphere-epar-product-information_pl.pdf",
                 "tekst": "Produkt leczniczy Trixeo Aerosphere jest wskazany w leczeniu podtrzymującym u dorosłych pacjentów z przewlekłą obturacyjną chorobą płuc (POChP) o nasileniu umiarkowanym do ciężkiego, którzy nie są odpowiednio leczeni skojarzeniem kortykosteroidu wziewnego z długo działającym lekiem z grupy agonistów receptora 2 lub skojarzeniem leku z grupy agonistów receptora 2 z długo działającym antagonistą receptora muskarynowego (wpływ na kontrolę objawów i zapobieganie zaostrzeniom, patrz punkt 5.1).",
                 "tytul": "POChP (umiarkowana – ciężka)"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
               }
             }
           ]
@@ -2263,6 +2419,10 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/trelegy-ellipta-epar-product-information_pl.pdf",
                 "tekst": "Trelegy Ellipta jest wskazany do podtrzymującego leczenia u dorosłych pacjentów z przewlekłą obturacyjną chorobą płuc (POChP) stopnia umiarkowanego do ciężkiego, u których stosowanie leczenia wziewnym kortykosteroidem w skojarzeniu z długo działającym β2-agonistą lub długo działającym β2-agonistą w skojarzeniu z długo działającym antagonistą receptora muskarynowego jest niewystarczające (w celu uzyskania informacji o skuteczności w kontrolowaniu objawów i zapobieganiu zaostrzeniom, patrz punkt 5.1).",
                 "tytul": "POChP (umiarkowana – ciężka)"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
               }
             }
           ]
