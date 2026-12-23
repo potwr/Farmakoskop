@@ -644,8 +644,8 @@ DB.buildSearch = function () {
       var also = DB.kategorie.filter(function (x) {
         return ((DB.kat[x.id] || {}).narzedzia || []).some(function (y) { return y.id === t.id && y.odnosnik === k.id; });
       }).map(function (x) { return x.nazwa; });
-      idx.push({ type: 'Narzędzie', label: t.tytul, sub: [k.nazwa].concat(also).join(', '), key: norm(t.tytul + ' ' + (t.opis || '') + ' narzedzie kalkulator'),
-        href: '#/narzedzia?narzedzie=' + encodeURIComponent(t.id), rank: 2 });
+      idx.push({ type: 'Narzędzie', label: t.tytul, sub: [k.nazwa].concat(also).join(', '), key: norm([t.tytul, t.opis || '', 'narzedzie kalkulator'].concat(t.szukaj || []).join(' ')),
+        hasla: (t.szukaj || []).map(norm), href: '#/narzedzia?narzedzie=' + encodeURIComponent(t.id), rank: 2 });
     });
     idx.push({ type: 'Kategoria', label: k.nazwa, sub: '', key: norm(k.nazwa + ' ' + k.skrot), href: '#/k/' + k.id, rank: 3 });
     ((DB.kat[k.id] || {}).grupy || []).forEach(function (g) {

@@ -2303,3 +2303,7 @@ textarea:focus, textarea:focus-visible, select:focus-visible,
 ul.ct-adv { padding-left: 1.2em; display: grid; gap: 6px; }
 @media (pointer: coarse), (max-width: 760px) { .ct-row { min-height: 44px; } .ct-clear { min-height: 44px; } }
 @media (max-width: 760px) { .ct .sc2-grid { grid-template-columns: minmax(0, 1fr); } }
+.ct-h.ct-met { color: var(--k-nie); }
+.ct-h.ct-unmet { color: var(--k-tak); }
+.ct-icd { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; }
+@media (pointer: coarse), (max-width: 760px) { .ct-icd .icd-code { min-height: 44px; } }

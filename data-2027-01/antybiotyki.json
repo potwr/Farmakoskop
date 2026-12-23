@@ -2530,6 +2530,12 @@
       "tytul": "Skala Centora w modyfikacji McIsaaca",
       "opis": "Punktacja przy ostrym zapaleniu gardła i zalecane postępowanie",
       "zrodlo": "McIsaac i wsp., CMAJ 1998; postępowanie wg: Interna Szczeklika, tabela 3.3-1, grudzień 2026 r."
+    },
+    {
+      "id": "zatoki",
+      "tytul": "Kryteria rozpoznania ostrego bakteryjnego zapalenia zatok",
+      "opis": "Kliniczne rozpoznanie bakteryjnego OZNZP: co najmniej 3 z 5 objawów",
+      "szukaj": ["zapalenie zatok", "oznzp", "zatoki", "bakteryjne"]
     }
   ]
 }
