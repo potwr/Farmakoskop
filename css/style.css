@@ -2308,6 +2308,17 @@ ul.ct-adv { padding-left: 1.2em; display: grid; gap: 6px; }
 .ct-icd { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; }
 @media (pointer: coarse), (max-width: 760px) { .ct-icd .icd-code { min-height: 44px; } }
 
+/* start: pole szukania widoczne zanim wczyta się baza (na telefonie, gdzie układ jest przypięty do góry) */
+.boot-home { display: none; }
+@media (max-width: 860px) {
+  body.route-home .boot-home { display: block; }
+  body.route-home .boot-home ~ .loading { padding: 16px 0; text-align: center; }
+}
+/* iOS powiększa stronę po wejściu w pole z czcionką < 16px i już jej nie pomniejsza */
+@media (pointer: coarse) {
+  input:not(#home-search), select, textarea { font-size: 16px !important; }
+}
+
 /* ---------- strona startowa: zmienne wideo w tle (js/tlo.js) ---------- */
 body.route-home .view { position: relative; isolation: isolate; }
 .tlo-wideo, .tlo-wzor { display: none; }

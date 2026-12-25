@@ -23,6 +23,9 @@
   <link rel="stylesheet" href="css/style.css?v=274">
 </head>
 <body>
+  <script>/* klasa strony startowej przed pierwszym malowaniem – pole szukania nie przeskakuje z nagłówka */
+    if (!location.hash.replace(/^#\/?/, '').split('?')[0].replace(/\//g, '')) document.body.className = 'route-home';
+  </script>
   <header class="topbar">
     <button class="icon-btn only-mobile" id="btn-menu" aria-label="Menu"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
     <a href="#/" class="brand" aria-label="Farmakoskop – strona startowa">
@@ -56,6 +59,11 @@
   <div class="layout">
     <nav class="sidebar" id="sidebar"></nav>
     <main id="view" class="view" tabindex="-1">
+      <div class="boot-home">
+        <div class="home"><div class="home-search"><span class="hs-ico"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></span>
+          <input id="home-search" class="js-search" data-results="#home-search-results" type="search" placeholder="Szukaj leku, kodu ICD-10, substancji, producenta, wskazania, ściągi…" aria-label="Szukaj w bazie" autocomplete="off" spellcheck="false">
+          <div id="home-search-results" class="search-results" hidden></div></div></div>
+      </div>
       <div class="loading">Wczytywanie bazy…</div>
     </main>
   </div>
@@ -80,7 +88,7 @@
   <script src="js/powiadomienia.js?v=3"></script>
   <script src="js/statystyki.js?v=3"></script>
   <script src="js/dokumenty.js?v=5"></script>
-  <script src="js/app.js?v=86"></script>
+  <script src="js/app.js?v=87"></script>
   <script src="js/tlo.js?v=3"></script>
 
 </body>

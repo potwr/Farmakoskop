@@ -87,6 +87,18 @@ App.footer = '<footer class="page-foot" role="contentinfo">' +
     '</nav>' +
   '</div></footer>';
 
+/* przerysowanie startowe nie gubi tego, co już wpisano w polu szukania, ani kursora w nim */
+App.keepTyped = function (draw) {
+  var old = document.getElementById('home-search');
+  var val = old ? old.value : '', focused = old && document.activeElement === old;
+  draw();
+  var el = document.getElementById('home-search');
+  if (!el) return;
+  if (val) el.value = val;
+  if (focused) el.focus();
+  if (focused && val) App.renderSearch($(el));
+};
+
 App.render = function (keepScroll) {
   App.route = App.parseHash();
   var r = App.route, html;
@@ -296,9 +308,9 @@ App.viewHome = function () {
     '<span class="hs-ico">' + icn('search') + '</span>' +
     '<input id="home-search" class="js-search" data-results="#home-search-results" type="search" placeholder="Szukaj leku, kodu ICD-10, substancji, producenta, wskazania, ściągi…" autocomplete="off" spellcheck="false">' +
     App.kbdHint() + '<div id="home-search-results" class="search-results" hidden></div></div>' +
-    '<div class="home-stats">W bazie: ' + plural(DB.leki.length, 'lek') + ' · ' + plural(DB.subst.length, 'substancja') + ' · ' + plural(DB.producenci.length, 'producent') + '</div>';
+    '<div class="home-stats">' + (App.ready ? 'W bazie: ' + plural(DB.leki.length, 'lek') + ' · ' + plural(DB.subst.length, 'substancja') + ' · ' + plural(DB.producenci.length, 'producent') : '&nbsp;') + '</div>';
   // 2. ostatnio otwierane (localStorage); pusta historia = sama wyszukiwarka
-  var recent = DB.recent();
+  var recent = App.ready ? DB.recent() : [];
   App.recentRes = recent;
   if (recent.length) {
     h += '<nav class="recent" aria-label="Ostatnio otwierane"><div class="recent-head"><span class="recent-label">Ostatnio otwierane</span>' +
@@ -313,7 +325,7 @@ App.viewHome = function () {
   var nByKat = {};
   DB.leki.forEach(function (e) { nByKat[e.kat.id] = (nByKat[e.kat.id] || 0) + 1; });
   var shown = App.editing ? DB.kategorie : DB.kategorie.filter(function (k) { return nByKat[k.id]; });
-  h += '<div class="home-cats"><div class="section-title"><h2>Kategorie</h2><span class="line"></span></div><ul class="cat-list">' +
+  if (App.ready) h += '<div class="home-cats"><div class="section-title"><h2>Kategorie</h2><span class="line"></span></div><ul class="cat-list">' +
     shown.map(function (k) {
       var n = nByKat[k.id] || 0;
       return '<li><a class="cat-row' + (n ? '' : ' is-empty') + '" href="#/k/' + k.id + '"><span class="nm">' + esc(k.nazwa) + '</span>' +
@@ -990,6 +1002,7 @@ App.renderSearch = function ($in) {
   $in = $in && $in.jquery ? $in : $(this);
   var q = $in.val();
   var $r = App.resultsOf($in);
+  if (!App.ready) return; // baza jeszcze się wczytuje – wyniki po wczytaniu
   if (!q.trim()) { $r.prop('hidden', true); return; }
   var res = DB.search(q, 40), note = '';
   if (!res.length) {
@@ -1068,8 +1081,14 @@ $(function () {
   Dokumenty.init();
   $(document).on('focus', '.js-search', function () { $(this).attr('aria-keyshortcuts', '/ ' + (IS_MAC ? 'Meta' : 'Control') + '+K'); });
 
+  // strona startowa: pole szukania od razu, zanim wczyta się baza
+  if (App.parseHash().name === 'home') {
+    App.keepTyped(function () { $('#view').html('<div class="view-body">' + App.viewHome() + '</div>' + App.footerHtml()); });
+  }
+
   DB.load().then(function () {
-    App.render();
+    App.ready = true;
+    App.keepTyped(function () { App.render(); });
     App.updateDirty();
     if (App.isDev && DB.dirtyFiles().length) App.toast('Masz niewyeksportowane zmiany (' + plural(DB.dirtyFiles().length, 'plik') + ') – przycisk Eksport.');
   }, function (err) {
