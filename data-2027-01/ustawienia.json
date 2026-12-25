@@ -34,9 +34,11 @@
     "Choroby reumatyczne",
     "Choroba zwyrodnieniowa stawów",
     "Ból ostry",
-    "Ból nowotworowy"
+    "Ból nowotworowy",
+    "Przerost prostaty"
   ],
   "tagiSkroty": {
+    "Przerost prostaty": "BPH",
     "Nadciśnienie tętnicze": "NT",
     "Niewydolność serca": "HF",
     "Choroba niedokrwienna serca": "ChNS",

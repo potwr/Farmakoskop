@@ -1,0 +1,1847 @@
+{
+  "id": "leki-urologiczne",
+  "nazwa": "Urologiczne",
+  "skrot": "Urologia",
+  "grupy": [
+    {
+      "id": "alfa1-adrenolityki",
+      "nazwa": "α1-adrenolityki",
+      "skrot": "α1-bloker",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Przerost prostaty",
+          "tekst": "Przerost gruczołu krokowego",
+          "tagi": [
+            "Przerost prostaty"
+          ],
+          "pozaChPL": false
+        },
+        {
+          "nr": 2,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Przerost prostaty",
+            "Nadciśnienie tętnicze"
+          ],
+          "pozaChPL": false
+        },
+        {
+          "nr": 3,
+          "etykieta": "Objawy BPH",
+          "tekst": "Leczenie objawów przedmiotowych i podmiotowych łagodnego rozrostu gruczołu krokowego u dorosłych mężczyzn",
+          "tagi": [
+            "Przerost prostaty"
+          ],
+          "pozaChPL": false
+        }
+      ],
+      "substancje": [
+        {
+          "id": "tamsulozyna",
+          "nazwa": "Tamsulozyna",
+          "dawkowanie": "",
+          "nerki": {
+            "korekta": null,
+            "opis": ""
+          },
+          "leki": [
+            {
+              "nazwa": "Adatam",
+              "producent": "adamed",
+              "dawki": [
+                "0,4 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 24,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/16443/characteristic",
+                "tekst": "Objawy z dolnych dróg moczowych (ang. lower urinary tract symptoms - LUTS) związane z łagodnym rozrostem gruczołu krokowego (ang. benign prostatic hyperplasia - BPH).",
+                "tytul": "Objawy ze strony dróg moczowych w BPH"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Adatam XR",
+              "producent": "adamed",
+              "dawki": [
+                "0,4 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 24,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42752/characteristic",
+                "tekst": "Objawy z dolnych dróg moczowych (ang. Lower Urinary Tract Symptoms, LUTS) związane z łagodnym rozrostem gruczołu krokowego (ang. Benign Prostatic Hyperplasia, BPH).",
+                "tytul": "Objawy ze strony dróg moczowych w BPH"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Apo-Tamis",
+              "producent": "aurovitas",
+              "dawki": [
+                "0,4 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 24,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/17539/characteristic",
+                "tekst": "Objawy z dolnych dróg moczowych (ang. lower urinary tract symptoms – LUTS) związane z łagodnym rozrostem gruczołu krokowego (ang. benign prostatic hyperplasia – BPH).",
+                "tytul": "Objawy ze strony dróg moczowych w BPH"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Bazetham Retard",
+              "producent": "teva",
+              "dawki": [
+                "0,4 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 24,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/25368/characteristic",
+                "tekst": "Objawy dotyczące dróg moczowych (ang. lower urinary tract symptoms - LUTS) związane z łagodnym rozrostem gruczołu krokowego (ang. benign prostatic hyperplasia - BPH).",
+                "tytul": "Objawy ze strony dróg moczowych w BPH"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Fokusin",
+              "producent": "zentiva",
+              "dawki": [
+                "0,4 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 22,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/16034/characteristic",
+                "tekst": "Objawy z dolnych dróg moczowych (ang. lower urinary tract symptoms, LUTS) związane z łagodnym rozrostem gruczołu krokowego (ang. benign prostatic hyperplasia, BPH).",
+                "tytul": "Objawy ze strony dróg moczowych w BPH"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Omnic 0,4",
+              "producent": "astellas",
+              "dawki": [
+                "0,4 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 24,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/7585/characteristic",
+                "tekst": "Objawy z dolnych dróg moczowych (ang. Lower Urinary Tract Symptoms, LUTS) związane z łagodnym rozrostem gruczołu krokowego (ang. Benign Prostatic Hyperplasia, BPH).",
+                "tytul": "Objawy ze strony dróg moczowych w BPH"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Omnic Ocas 0,4",
+              "producent": "astellas",
+              "dawki": [
+                "0,4 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 24,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/13634/characteristic",
+                "tekst": "Objawy z dolnych dróg moczowych (ang. Lower Urinary Tract Symptoms, LUTS) związane z łagodnym rozrostem gruczołu krokowego (ang. Benign Prostatic Hyperplasia, BPH).",
+                "tytul": "Objawy ze strony dróg moczowych w BPH"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Omsal",
+              "producent": "gedeon-richter",
+              "dawki": [
+                "0,4 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 23,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/16063/characteristic",
+                "tekst": "Leczenie objawów występujących w dolnym odcinku dróg moczowych (ang. lower urinary tract symptoms, LUTS) związanych z łagodnym rozrostem gruczołu krokowego (ang. benign prostatic hyperplasia, BPH).",
+                "tytul": "Objawy ze strony dróg moczowych w BPH"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Prostamnic",
+              "producent": "pharma",
+              "dawki": [
+                "0,4 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 24,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/16020/characteristic",
+                "tekst": "Objawy z dolnych dróg moczowych (LUTS, ang. lower urinary tract symptoms) związane z łagodnym rozrostem gruczołu krokowego (BPH, ang. benign prostatic hyperplasia).",
+                "tytul": "Objawy ze strony dróg moczowych w BPH"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Ranlosin",
+              "producent": "lek-am",
+              "dawki": [
+                "0,4 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 24,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/17628/characteristic",
+                "tekst": "Leczenie objawów dotyczących dolnych dróg moczowych (ang. Lower Urinary Tract Symptoms – LUTS) związanych z łagodnym rozrostem gruczołu krokowego (ang. Benign Prostatic Hyperplasia – BPH).",
+                "tytul": "Objawy ze strony dróg moczowych w BPH"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Symlosin SR",
+              "producent": "farmak",
+              "dawki": [
+                "0,4 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 24,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/17522/characteristic",
+                "tekst": "Objawy z dolnych dróg moczowych (ang. Lower Urinary Tract Syndroms, LUTS) związane z łagodnym rozrostem gruczołu krokowego (ang. Benign Prostatic Hyperplasia, BPH).",
+                "tytul": "Objawy ze strony dróg moczowych w BPH"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "TamisPRAS",
+              "producent": "aurovitas",
+              "dawki": [
+                "0,4 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 24,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/28053/characteristic",
+                "tekst": "Objawy z dolnych dróg moczowych (ang. lower urinary tract symptoms – LUTS) związane z łagodnym rozrostem gruczołu krokowego (ang. benign prostatic hyperplasia – BPH).",
+                "tytul": "Objawy ze strony dróg moczowych w BPH"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Uprox",
+              "producent": "recordati",
+              "dawki": [
+                "0,4 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 24,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/15852/characteristic",
+                "tekst": "Objawy z dolnych dróg moczowych (ang. Lower Urinary Tract Symptoms, LUTS) związane z łagodnym rozrostem gruczołu krokowego (ang. Benign Prostatic Hyperplasia, BPH).",
+                "tytul": "Objawy ze strony dróg moczowych w BPH"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Uprox XR",
+              "producent": "recordati",
+              "dawki": [
+                "0,4 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 24,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/32620/characteristic",
+                "tekst": "Objawy z dolnych dróg moczowych (ang. Lower Urinary Tract Symptoms, LUTS) związane z łagodnym rozrostem gruczołu krokowego (ang. Benign Prostatic Hyperplasia, BPH).",
+                "tytul": "Objawy ze strony dróg moczowych w BPH"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
+              }
+            }
+          ]
+        },
+        {
+          "id": "alfuzosyna",
+          "nazwa": "Alfuzosyna",
+          "dawkowanie": "",
+          "nerki": {
+            "korekta": null,
+            "opis": ""
+          },
+          "leki": [
+            {
+              "nazwa": "Alfabax",
+              "producent": "ranbaxy",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 27,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/21946/characteristic",
+                "tekst": "Leczenie czynnościowych objawów łagodnego rozrostu gruczołu krokowego (ang. benign prostatic hyperplasia, BPH)) o nasileniu umiarkowanym do ciężkiego.\nLeczenie wspomagające ostrego zatrzymania moczu (ang. Acute urinary retention, AUR) związanego z łagodnym rozrostem gruczołu krokowego w połączeniu z założeniem cewnika.",
+                "tytul": "BPH; wspomagająco w ostrym zatrzymaniu moczu"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Alfurion",
+              "producent": "orion",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 21,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/37129/characteristic",
+                "tekst": "Leczenie umiarkowanych do ciężkich objawów czynnościowych łagodnego rozrostu gruczołu krokowego (ang. benign prostatic hyperplasia, BPH).",
+                "tytul": "Objawy ze strony dróg moczowych w BPH"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Dalfaz SR 5",
+              "producent": "sanofi",
+              "dawki": [
+                "5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 12,
+              "uwagi": "cena za 20 szt.",
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Dalfaz Uno",
+              "producent": "sanofi",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 32,
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
+              }
+            }
+          ]
+        },
+        {
+          "id": "sylodosyna",
+          "nazwa": "Sylodosyna",
+          "dawkowanie": "",
+          "nerki": {
+            "korekta": null,
+            "opis": ""
+          },
+          "leki": [
+            {
+              "nazwa": "Silodosin Aurovitas",
+              "producent": "aurovitas",
+              "dawki": [
+                "4 mg",
+                "8 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    3
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 13,
+                "max": 19
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/40436/characteristic",
+                "tekst": "Leczenie objawów przedmiotowych i podmiotowych łagodnego rozrostu gruczołu krokowego (ang. benign prostatic hyperplasia, BPH) u dorosłych mężczyzn.",
+                "tytul": "Objawy ze strony dróg moczowych w BPH"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Silodosin Recordati",
+              "producent": "recordati",
+              "dawki": [
+                "4 mg",
+                "8 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    3
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 17,
+                "max": 24
+              },
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/silodosin-recordati-epar-product-information_pl.pdf",
+                "tekst": "Leczenie objawów przedmiotowych i podmiotowych łagodnego rozrostu gruczołu krokowego (ang.\nBenign Prostatic Hyperplasia, BPH) u dorosłych mężczyzn.",
+                "tytul": "Objawy ze strony dróg moczowych w BPH"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Urorec",
+              "producent": "recordati",
+              "dawki": [
+                "4 mg",
+                "8 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 64,
+                "max": 66
+              },
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/urorec-epar-product-information_pl.pdf",
+                "tekst": "Leczenie objawów przedmiotowych i podmiotowych łagodnego rozrostu gruczołu krokowego (ang.\nBenign Prostatic Hyperplasia, BPH) u dorosłych mężczyzn.",
+                "tytul": "Objawy ze strony dróg moczowych w BPH"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
+              }
+            }
+          ]
+        },
+        {
+          "id": "doksazosyna",
+          "nazwa": "Doksazosyna",
+          "dawkowanie": "",
+          "nerki": {
+            "korekta": null,
+            "opis": ""
+          },
+          "leki": [
+            {
+              "nazwa": "Adadox",
+              "producent": "adamed",
+              "dawki": [
+                "2 mg",
+                "4 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                },
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 9,
+                "max": 17
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/25404/characteristic",
+                "tekst": "- Pierwotne nadciśnienie tętnicze. Produktu leczniczego Adadox nie należy stosować w leczeniu pierwszego rzutu. Można go stosować w monoterapii u pacjentów, którzy nie reagują na inne produkty lecznicze lub występują u nich przeciwwskazania do ich stosowania.\nStosowanie powinno być ewentualnie ograniczone do leczenia drugiego lub trzeciego rzutu w skojarzeniu z innymi lekami przeciwnadciśnieniowymi.\n- Leczenie objawowe łagodnego rozrostu gruczołu krokowego (ang. benign prostate hyperplasia\n- BPH).",
+                "tytul": "Nadciśnienie tętnicze; BPH"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Apo-Doxan",
+              "producent": "aurovitas",
+              "dawki": [
+                "1 mg",
+                "2 mg",
+                "4 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                },
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 13,
+                "max": 27
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/11121/characteristic",
+                "tekst": "Produkt leczniczy Apo-Doxan 1, Apo-Doxan 2 i Apo-Doxan 4 jest wskazany w leczeniu:\n- samoistnego nadciśnienia tętniczego\n- objawów klinicznych łagodnego rozrostu gruczołu krokowego (BPH).",
+                "tytul": "Nadciśnienie tętnicze; BPH"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Cardura XL",
+              "producent": "viatris",
+              "dawki": [
+                "4 mg",
+                "8 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                },
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 25,
+                "max": 51
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8820/characteristic",
+                "tekst": "Produkt CARDURA XL jest wskazany w leczeniu:\n- samoistnego nadciśnienia tętniczego,\n- objawów klinicznych łagodnego rozrostu gruczołu krokowego (BPH).",
+                "tytul": "Nadciśnienie tętnicze; BPH"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Doxanorm",
+              "producent": "bausch",
+              "dawki": [
+                "1 mg",
+                "2 mg",
+                "4 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                },
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 13,
+                "max": 24
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/9936/characteristic",
+                "tekst": "Produkt Doxanorm jest wskazany w leczeniu:\n- samoistnego nadciśnienia tętniczego\n- objawów klinicznych łagodnego rozrostu gruczołu krokowego (ang. benign prostatic hyperplasia, BHP).",
+                "tytul": "Nadciśnienie tętnicze; BPH"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Doxar",
+              "producent": "teva",
+              "dawki": [
+                "1 mg",
+                "2 mg",
+                "4 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                },
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 13,
+                "max": 24
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/1481/characteristic",
+                "tekst": "- Samoistne nadciśnienie tętnicze.\n- Leczenie klinicznych objawów łagodnego rozrostu gruczołu krokowego (BHP).",
+                "tytul": "Nadciśnienie tętnicze; BPH"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Doxar XL",
+              "producent": "actavis",
+              "dawki": [
+                "4 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                },
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 24,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22955/characteristic",
+                "tekst": "- Samoistne nadciśnienie tętnicze.\n- Leczenie objawowe łagodnego rozrostu gruczołu krokowego.",
+                "tytul": "Nadciśnienie tętnicze; BPH"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Kamiren",
+              "producent": "krka",
+              "dawki": [
+                "2 mg",
+                "4 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                },
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 17,
+                "max": 24
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/9465/characteristic",
+                "tekst": "Kamiren jest wskazany w leczeniu:\n- samoistnego nadciśnienia tętniczego,\n- objawów klinicznych łagodnego rozrostu gruczołu krokowego (BPH).",
+                "tytul": "Nadciśnienie tętnicze; BPH"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Kamiren XL",
+              "producent": "krka",
+              "dawki": [
+                "4 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                },
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 25,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12084/characteristic",
+                "tekst": "Nadciśnienie tętnicze Kamiren XL jest wskazany w leczeniu nadciśnienia tętniczego. Może być stosowany w monoterapii lub w skojarzeniu z innymi lekami przeciwnadciśnieniowymi, takimi jak diuretyki tiazydowe, leki blokujące receptory beta-adrenergiczne, antagoniści wapnia lub inhibitory konwertazy angiotensyny.\nŁagodny rozrost gruczołu krokowego Kamiren XL wskazany jest w leczeniu objawów klinicznych spowodowanych łagodnym rozrostem gruczołu krokowego. Może być stosowany zarówno u pacjentów z nadciśnieniem tętniczym, jak i pacjentów z prawidłowym ciśnieniem tętniczym. U pacjentów z nadciśnieniem tętniczym może jednocześnie obniżać ciśnienie tętnicze. U pacjentów z prawidłowym ciśnieniem tętniczym, wpływ na ciśnienie tętnicze krwi jest zazwyczaj klinicznie nieistotny.",
+                "tytul": "Nadciśnienie tętnicze; BPH"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Zoxon",
+              "producent": "zentiva",
+              "dawki": [
+                "1 mg",
+                "2 mg",
+                "4 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                },
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 13,
+                "max": 23
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/10462/characteristic",
+                "tekst": "Produkt leczniczy Zoxon jest wskazany w leczeniu:\n- samoistnego nadciśnienia tętniczego,\n- objawów klinicznych łagodnego rozrostu gruczołu krokowego (BPH).",
+                "tytul": "Nadciśnienie tętnicze; BPH"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
+              }
+            }
+          ]
+        },
+        {
+          "id": "terazosyna",
+          "nazwa": "Terazosyna",
+          "dawkowanie": "",
+          "nerki": {
+            "korekta": null,
+            "opis": ""
+          },
+          "leki": [
+            {
+              "nazwa": "Hytrin",
+              "producent": "amdipharm",
+              "dawki": [
+                "2 mg",
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": null,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8114/characteristic",
+                "tekst": "- Zmniejszenie nasilenia objawów przedmiotowych i podmiotowych łagodnego rozrostu gruczołu krokowego w monoterapii.\n- Leczenie nadciśnienia tętniczego w monoterapii lub w skojarzeniu z innymi lekami o działaniu hipotensyjnym.\nProdukt leczniczy Hytrin jest przeznaczony do stosowania u osób w wieku od 18 do 64 lat.",
+                "tytul": "Nadciśnienie tętnicze; BPH"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Kornam",
+              "producent": "sandoz",
+              "dawki": [
+                "2 mg",
+                "5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                },
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": null,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/9393/characteristic",
+                "tekst": "- Nadciśnienie tętnicze.\n- Łagodny rozrost gruczołu krokowego.\n- Objawowe leczenie zaburzeń oddawania moczu na skutek zwężenia dróg moczowych w wyniku łagodnego rozrostu gruczołu krokowego.",
+                "tytul": "Nadciśnienie tętnicze; BPH"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inhibitory-5-alfa-reduktazy",
+      "nazwa": "Inhibitory 5α-reduktazy",
+      "skrot": "5-ARI",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Przerost prostaty",
+          "tekst": "Przerost gruczołu krokowego",
+          "tagi": [
+            "Przerost prostaty"
+          ],
+          "pozaChPL": false
+        },
+        {
+          "nr": 2,
+          "etykieta": "BPH umiarkowany i ciężki",
+          "tekst": "Leczenie umiarkowanych do ciężkich objawów łagodnego rozrostu gruczołu krokowego",
+          "tagi": [
+            "Przerost prostaty"
+          ],
+          "pozaChPL": false
+        }
+      ],
+      "substancje": [
+        {
+          "id": "finasteryd",
+          "nazwa": "Finasteryd",
+          "dawkowanie": "",
+          "nerki": {
+            "korekta": null,
+            "opis": ""
+          },
+          "leki": [
+            {
+              "nazwa": "Adaster",
+              "producent": "adamed",
+              "dawki": [
+                "5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 30,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/21181/characteristic",
+                "tekst": "ADASTER 5 mg stosuje się w leczeniu i kontroli łagodnego rozrostu gruczołu krokowego (ang.\nBenign Prostatic Hyperplasia, BPH) w celu:\n- zmniejszenia powiększonego gruczołu krokowego, polepszenia przepływu moczu oraz złagodzenia objawów związanych z BPH,\n- zmniejszenia występowania ostrego zatrzymania moczu i zmniejszenia konieczności interwencji chirurgicznej, w tym przezcewkowej resekcji gruczołu krokowego (TURP) oraz prostatektomii.\nADASTER podaje się pacjentom z powiększonym gruczołem krokowym (objętość gruczołu powyżej około 40 ml).",
+                "tytul": "BPH"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Apo-Fina",
+              "producent": "aurovitas",
+              "dawki": [
+                "5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 30,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/17653/characteristic",
+                "tekst": "Produkt Apo-Fina jest wskazany w leczeniu i kontroli łagodnego rozrostu gruczołu krokowego (ang. benign prostatic hyperplasia - BPH), aby:\n- wywołać regresję powiększonego gruczołu krokowego, poprawić przepływ moczu oraz złagodzić objawy towarzyszące BPH,\n- zmniejszyć ryzyko wystąpienia ostrego zatrzymania moczu oraz konieczności leczenia chirurgicznego, włączając przezcewkową resekcję gruczołu krokowego (ang. transurethral resection of the prostate - TURP) i prostatektomię.\nProdukt Apo-Fina należy stosować u pacjentów z powiększonym gruczołem krokowym.",
+                "tytul": "BPH"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Finamef",
+              "producent": "teva",
+              "dawki": [
+                "5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 30,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/21204/characteristic",
+                "tekst": "Finasteryd jest wskazany w leczeniu i kontroli łagodnego rozrostu gruczołu krokowego (ang. Benign Prostatic Hyperplasia, BPH) w celu:\n- zmniejszenia powiększonego gruczołu krokowego, poprawy przepływu moczu i złagodzenia objawów związanych z BPH.\n- zmniejszenia częstości występowania ostrego zatrzymania moczu i konieczności interwencji chirurgicznej, w tym przezcewkowej resekcji gruczołu krokowego (ang. TURP) i prostatektomii.\nFinasteryd powinien być stosowany u pacjentów z powiększonym gruczołem krokowym (objętość gruczołu krokowego powyżej 40 ml).",
+                "tytul": "BPH"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Finaster",
+              "producent": "lek-am",
+              "dawki": [
+                "5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 30,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19960/characteristic",
+                "tekst": "Finaster jest wskazany w leczeniu łagodnego rozrostu gruczołu krokowego, w celu:\n- złagodzenia objawów;\n- zmniejszenia ryzyka wystąpienia ostrego zatrzymania moczu;\n- zmniejszenia ryzyka konieczności przeprowadzenia leczenia operacyjnego, w tym przezcewkowej resekcji gruczołu krokowego (TURP) i prostatektomii.\nFinaster powoduje zmniejszenie powiększonego gruczołu krokowego, usprawnia przepływu moczu oraz zmniejsza objawy związane z rozrostem gruczołu krokowego.\nProdukt leczniczy należy stosować u mężczyzn z powiększonym gruczołem krokowym.",
+                "tytul": "BPH"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Finpros",
+              "producent": "krka",
+              "dawki": [
+                "5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 29,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/17332/characteristic",
+                "tekst": "Finpros jest wskazany do leczenia i hamowania postępu łagodnego rozrostu gruczołu krokowego (ang.\nBPH) u pacjentów z powiększonym gruczołem krokowym w celu:\n- uzyskania regresji powiększonego gruczołu krokowego, poprawy przepływu moczu oraz objawów związanych z BPH,\n- zmniejszenia częstości ostrego zatrzymania moczu oraz konieczności zabiegu operacyjnego, w tym przezcewkowej resekcji gruczołu krokowego (ang. TURP) i prostatektomii.\nProdukt leczniczy Finpros należy podawać jedynie pacjentom z powiększonym gruczołem krokowym (objętość gruczołu krokowego powyżej ok. 40 ml).",
+                "tytul": "BPH"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Finxta",
+              "producent": "recordati",
+              "dawki": [
+                "5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 28,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/17697/characteristic",
+                "tekst": "Finxta jest wskazana w leczeniu łagodnego rozrostu gruczołu krokowego (ang. benign prostatic hyperplasia, BPH) w celu:\n- złagodzenia objawów,\n- zmniejszenia ryzyka wystąpienia ostrego zatrzymania moczu,\n- zmniejszenia ryzyka konieczności przeprowadzenia leczenia operacyjnego, w tym przezcewkowej resekcji gruczołu krokowego (ang. transurethral resection of the prostate, TURP) i prostatektomii.\nFinxta powoduje zmniejszenie powiększonego gruczołu krokowego, poprawia przepływ moczu i zmniejsza objawy związane z rozrostem gruczołu krokowego.\nProdukt leczniczy Finxta należy stosować u mężczyzn z powiększonym gruczołem krokowym.",
+                "tytul": "BPH"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Hyplafin",
+              "producent": "pharma",
+              "dawki": [
+                "5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 30,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/17333/characteristic",
+                "tekst": "Hyplafin wskazany jest do leczenia i kontroli łagodnego rozrostu gruczołu krokowego (BPH, ang. benign prostatic hyperplasia) u pacjentów z powiększonym gruczołem krokowym w celu:\n- zmniejszenia powiększonego gruczołu krokowego, poprawy przepływu moczu i złagodzenia objawów związanych z BPH;\n- zmniejszenia częstości występowania ostrego zatrzymania moczu oraz konieczności interwencji chirurgicznej, z przezcewkową resekcją gruczołu krokowego (TURP, ang. transurethral resection of the prostate) i prostatektomią włącznie.\nProdukt leczniczy Hyplafin powinien być podawany tylko pacjentom z powiększonym gruczołem krokowym (objętość gruczołu krokowego w przybliżeniu powyżej 40 mL).",
+                "tytul": "BPH"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Symasteride",
+              "producent": "farmak",
+              "dawki": [
+                "5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 27,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/18019/characteristic",
+                "tekst": "Produkt leczniczy Symasteride jest wskazany w leczeniu łagodnego rozrostu gruczołu krokowego w celu:\n- złagodzenia objawów,\n- zmniejszenia ryzyka wystąpienia ostrego zatrzymania moczu,\n- zmniejszenia ryzyka konieczności przeprowadzenia leczenia operacyjnego, w tym przezcewkowej resekcji gruczołu krokowego (TURP) i prostatektomii.\nSymasteride powoduje zmniejszenie powiększonego gruczołu krokowego, usprawnia przepływ moczu oraz zmniejsza objawy związane z rozrostem gruczołu krokowego.\nProdukt leczniczy należy stosować u mężczyzn z powiększonym gruczołem krokowym.",
+                "tytul": "BPH"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
+              }
+            }
+          ]
+        },
+        {
+          "id": "dutasteryd",
+          "nazwa": "Dutasteryd",
+          "dawkowanie": "",
+          "nerki": {
+            "korekta": null,
+            "opis": ""
+          },
+          "leki": [
+            {
+              "nazwa": "Adadut",
+              "producent": "adamed",
+              "dawki": [
+                "0,5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 30,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/37812/characteristic",
+                "tekst": "Leczenie umiarkowanych do ciężkich objawów łagodnego rozrostu gruczołu krokowego (ang. benign prostatic hyperplasia, BPH).\nZmniejszenie ryzyka ostrego zatrzymania moczu i konieczności leczenia zabiegowego u pacjentów z umiarkowanymi do ciężkich objawami łagodnego rozrostu gruczołu krokowego.\nInformacje dotyczące wyników leczenia i populacji pacjentów biorących udział w badaniach klinicznych, patrz punkt 5.1.",
+                "tytul": "BPH o nasileniu umiarkowanym i ciężkim"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Avodart",
+              "producent": "gsk",
+              "dawki": [
+                "0,5 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 142,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/13173/characteristic",
+                "tekst": "Leczenie umiarkowanych i ciężkich objawów łagodnego rozrostu gruczołu krokowego (ang. benign prostatic hyperplasia – BPH).\nZmniejszenie ryzyka ostrego zatrzymania moczu i konieczności leczenia zabiegowego u pacjentów z umiarkowanymi i ciężkimi objawami łagodnego rozrostu gruczołu krokowego.\nInformacje dotyczące wyników leczenia i populacji pacjentów biorących udział w badaniach klinicznych, patrz punkt 5.1.",
+                "tytul": "BPH o nasileniu umiarkowanym i ciężkim"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Davoster",
+              "producent": "vitamed",
+              "dawki": [
+                "0,5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 24,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/34028/characteristic",
+                "tekst": "Leczenie umiarkowanych do ciężkich objawów łagodnego rozrostu gruczołu krokowego (ang. benign prostatic hyperplasia, BPH).\nZmniejszenie ryzyka ostrego zatrzymania moczu i konieczności leczenia zabiegowego u pacjentów z umiarkowanymi do ciężkich objawami łagodnego rozrostu gruczołu krokowego.\nInformacje dotyczące wyników leczenia i populacji pacjentów biorących udział w badaniach klinicznych, patrz punkt 5.1.",
+                "tytul": "BPH o nasileniu umiarkowanym i ciężkim"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Dutafin",
+              "producent": "pharma",
+              "dawki": [
+                "0,5 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 32,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/39018/characteristic",
+                "tekst": "Leczenie umiarkowanych do ciężkich objawów łagodnego rozrostu gruczołu krokowego (ang. benign prostatic hyperplasia, BPH).\nZmniejszenie ryzyka ostrego zatrzymania moczu (ang. acute urinary retention, AUR) i konieczności leczenia zabiegowego u pacjentów z umiarkowanymi do ciężkich objawami łagodnego rozrostu gruczołu krokowego.\nInformacje dotyczące wyników leczenia i populacji pacjentów biorących udział w badaniach klinicznych, patrz punkt 5.1.",
+                "tytul": "BPH o nasileniu umiarkowanym i ciężkim"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Dutazyr",
+              "producent": "aristo-pharma",
+              "dawki": [
+                "0,5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": null,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43848/characteristic",
+                "tekst": "Leczenie umiarkowanych do ciężkich objawów łagodnego rozrostu gruczołu krokowego (ang. benign prostatic hyperplasia – BPH).\nZmniejszenie ryzyka ostrego zatrzymania moczu i konieczności leczenia zabiegowego u pacjentów z umiarkowanymi do ciężkich objawów łagodnego rozrostu gruczołu krokowego.\nW celu uzyskania informacji dotyczących wyników leczenia i populacji pacjentów biorących udział w badaniach klinicznych, patrz punkt 5.1.",
+                "tytul": "BPH o nasileniu umiarkowanym i ciężkim"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Findarts",
+              "producent": "aurovitas",
+              "dawki": [
+                "0,5 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 24,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42578/characteristic",
+                "tekst": "Leczenie umiarkowanych do ciężkich objawów łagodnego rozrostu gruczołu krokowego (ang. benign prostatic hyperplasia - BPH).\nZmniejszenie ryzyka ostrego zatrzymania moczu (AUR) i konieczności leczenia zabiegowego u pacjentów z umiarkowanymi do ciężkich objawami BPH.\nInformacje na temat skutków leczenia i populacji pacjentów badanych w badaniach klinicznych, patrz punkt 5.1.",
+                "tytul": "BPH o nasileniu umiarkowanym i ciężkim"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inhibitory-pde5",
+      "nazwa": "Inhibitory PDE5",
+      "skrot": "PDE5",
+      "typ": "mono",
+      "wskazania": [],
+      "substancje": [
+        {
+          "id": "tadalafil",
+          "nazwa": "Tadalafil",
+          "dawkowanie": "",
+          "nerki": {
+            "korekta": null,
+            "opis": ""
+          },
+          "leki": [
+            {
+              "nazwa": "Adalift",
+              "producent": "adamed",
+              "dawki": [
+                "2,5 mg",
+                "5 mg",
+                "20 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 81,
+              "uwagi": "cena za 4 szt.; 5 mg, 28 szt.: ok. 115 zł",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/38354/characteristic",
+                "tekst": "Leczenie zaburzeń erekcji u dorosłych mężczyzn.\nAby tadalafil działał skutecznie w leczeniu zaburzeń erekcji, konieczna jest stymulacja seksualna.\nLeczenie objawów łagodnego rozrostu gruczołu krokowego u dorosłych mężczyzn.\nAdalift nie jest przeznaczony do stosowania u kobiet.",
+                "tytul": "Zaburzenia erekcji; BPH"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Cialis",
+              "producent": "eli-lilly",
+              "dawki": [
+                "2,5 mg",
+                "5 mg",
+                "10 mg",
+                "20 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 286,
+                "max": 290
+              },
+              "uwagi": "cena za 4 szt.; 5 mg, 28 szt.: ok. 490 zł",
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "EGILL",
+              "producent": "stada",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": null,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/48759/characteristic",
+                "tekst": "Leczenie zaburzeń erekcji u dorosłych mężczyzn.\nAby tadalafil działał skutecznie, konieczna jest stymulacja seksualna.\nProdukt leczniczy Egill nie jest przeznaczony do stosowania u kobiet.",
+                "tytul": "Zaburzenia erekcji"
+              }
+            },
+            {
+              "nazwa": "Erlis",
+              "producent": "polpharma",
+              "dawki": [
+                "2,5 mg",
+                "5 mg",
+                "10 mg",
+                "20 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 45,
+                "max": 71
+              },
+              "uwagi": "cena za 4 szt.; 5 mg, 28 szt.: ok. 90 zł",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/36530/characteristic",
+                "tekst": "Leczenie zaburzeń erekcji u dorosłych mężczyzn.\nAby tadalafil działał skutecznie w leczeniu zaburzeń erekcji, konieczna jest stymulacja seksualna.\nLeczenie objawów łagodnego rozrostu gruczołu krokowego u dorosłych mężczyzn.\nProdukt Erlis nie jest przeznaczony do stosowania u kobiet.",
+                "tytul": "Zaburzenia erekcji; BPH"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Profitadal",
+              "producent": "aflofarm",
+              "dawki": [
+                "5 mg",
+                "20 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 45,
+              "uwagi": "cena za 4 szt.; 5 mg, 28 szt.: ok. 85 zł",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/39576/characteristic",
+                "tekst": "Leczenie zaburzeń erekcji u dorosłych mężczyzn.\nAby tadalafil działał skutecznie w leczeniu zaburzeń erekcji, konieczna jest stymulacja seksualna.\nLeczenie objawów łagodnego rozrostu gruczołu krokowego u dorosłych mężczyzn.\nProdukt leczniczy nie jest przeznaczony do stosowania u kobiet.",
+                "tytul": "Zaburzenia erekcji; BPH"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Tadalafil Adamed",
+              "producent": "adamed",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": null,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42451/characteristic",
+                "tekst": "Leczenie zaburzeń erekcji u dorosłych mężczyzn.\nAby tadalafil działał skutecznie, konieczna jest stymulacja seksualna.\nTadalafil Adamed nie jest przeznaczony do stosowania u kobiet.",
+                "tytul": "Zaburzenia erekcji"
+              }
+            },
+            {
+              "nazwa": "Tadalafil MENSIL",
+              "producent": "hasco",
+              "dawki": [
+                "10 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 27,
+              "uwagi": "cena za 4 szt.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42020/characteristic",
+                "tekst": "Leczenie zaburzeń erekcji u dorosłych mężczyzn.\nAby tadalafil działał skutecznie, konieczna jest stymulacja seksualna.\nTadalafil MENSIL, 10 mg, nie jest przeznaczony do stosowania u kobiet.",
+                "tytul": "Zaburzenia erekcji"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Tadalafil MENSIL MED",
+              "producent": "hasco",
+              "dawki": [
+                "5 mg",
+                "20 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": null,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42019/characteristic",
+                "tekst": "Leczenie zaburzeń erekcji u dorosłych mężczyzn.\nAby tadalafil działał skutecznie, konieczna jest stymulacja seksualna.\nLeczenie objawów łagodnego rozrostu gruczołu krokowego u dorosłych mężczyzn.\nTadalafil MENSIL MED, 5 mg, nie jest przeznaczony do stosowania u kobiet.",
+                "tytul": "Zaburzenia erekcji; BPH"
+              }
+            },
+            {
+              "nazwa": "Tadalafil Polpharma",
+              "producent": "polpharma",
+              "dawki": [
+                "5 mg",
+                "20 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": null,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/36517/characteristic",
+                "tekst": "Leczenie zaburzeń erekcji u dorosłych mężczyzn.\nAby tadalafil działał skutecznie w leczeniu zaburzeń erekcji, konieczna jest stymulacja seksualna.\nLeczenie objawów łagodnego rozrostu gruczołu krokowego u dorosłych mężczyzn.\nProdukt Tadalafil Polpharma nie jest przeznaczony do stosowania u kobiet.",
+                "tytul": "Zaburzenia erekcji; BPH"
+              }
+            }
+          ]
+        },
+        {
+          "id": "sildenafil",
+          "nazwa": "Sildenafil",
+          "dawkowanie": "",
+          "nerki": {
+            "korekta": null,
+            "opis": ""
+          },
+          "leki": [
+            {
+              "nazwa": "Inventum",
+              "producent": "aflofarm",
+              "dawki": [
+                "25 mg"
+              ],
+              "otc": true,
+              "refundacja": [],
+              "senior": false,
+              "cena": 14,
+              "uwagi": "cena za 4 szt.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/29601/characteristic",
+                "tekst": "Produkt leczniczy Inventum jest wskazany do stosowania u dorosłych mężczyzn z zaburzeniami erekcji, czyli niezdolnością uzyskania lub utrzymania erekcji prącia wystarczającej do odbycia stosunku płciowego.\nW celu skutecznego działania produktu leczniczego Inventum niezbędna jest stymulacja seksualna.",
+                "tytul": "Zaburzenia erekcji"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Inventum Max",
+              "producent": "aflofarm",
+              "dawki": [
+                "50 mg"
+              ],
+              "otc": true,
+              "refundacja": [],
+              "senior": false,
+              "cena": 18,
+              "uwagi": "cena za 4 szt.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/29602/characteristic",
+                "tekst": "Produkt leczniczy jest wskazany do stosowania u dorosłych mężczyzn z zaburzeniami erekcji, czyli niezdolnością uzyskania lub utrzymania erekcji prącia wystarczającej do odbycia stosunku płciowego.\nW celu skutecznego działania produktu leczniczego niezbędna jest stymulacja seksualna.",
+                "tytul": "Zaburzenia erekcji"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Maxigra",
+              "producent": "polpharma",
+              "dawki": [
+                "100 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 161,
+              "uwagi": "cena za 4 szt.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12030/characteristic",
+                "tekst": "Produkt leczniczy Maxigra jest wskazany do stosowania u dorosłych mężczyzn z zaburzeniami erekcji, czyli niezdolnością uzyskania lub utrzymania erekcji prącia wystarczającej do odbycia stosunku płciowego.\nW celu skutecznego działania produktu leczniczego Maxigra niezbędna jest stymulacja seksualna.",
+                "tytul": "Zaburzenia erekcji"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Maxigra Go",
+              "producent": "polpharma",
+              "dawki": [
+                "25 mg"
+              ],
+              "otc": true,
+              "refundacja": [],
+              "senior": false,
+              "cena": 17,
+              "uwagi": "cena za 4 szt.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42787/characteristic",
+                "tekst": "Produkt leczniczy Maxigra Go jest wskazany do stosowania u dorosłych mężczyzn z zaburzeniami erekcji, czyli niezdolnością uzyskania lub utrzymania erekcji prącia wystarczającej do odbycia stosunku płciowego.\nW celu skutecznego działania produktu leczniczego Maxigra Go niezbędna jest stymulacja seksualna.",
+                "tytul": "Zaburzenia erekcji"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Maxigra Max",
+              "producent": "polpharma",
+              "dawki": [
+                "50 mg"
+              ],
+              "otc": true,
+              "refundacja": [],
+              "senior": false,
+              "cena": 22,
+              "uwagi": "cena za 4 szt.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12033/characteristic",
+                "tekst": "Produkt leczniczy Maxigra Max jest wskazany do stosowania u dorosłych mężczyzn z zaburzeniami erekcji, czyli niezdolnością uzyskania lub utrzymania erekcji prącia wystarczającej do odbycia stosunku płciowego.\nW celu skutecznego działania produktu leczniczego Maxigra Max niezbędna jest stymulacja seksualna.",
+                "tytul": "Zaburzenia erekcji"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Maxon",
+              "producent": "adamed",
+              "dawki": [
+                "100 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 17,
+              "uwagi": "cena za 4 szt.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/24472/characteristic",
+                "tekst": "Produkt leczniczy MAXON jest wskazany do stosowania u dorosłych mężczyzn z zaburzeniami erekcji, czyli niezdolnością uzyskania lub utrzymania erekcji prącia wystarczającej do odbycia stosunku płciowego.\nW celu skutecznego działania produktu leczniczego MAXON niezbędna jest stymulacja seksualna.",
+                "tytul": "Zaburzenia erekcji"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Maxon Active",
+              "producent": "adamed",
+              "dawki": [
+                "25 mg"
+              ],
+              "otc": true,
+              "refundacja": [],
+              "senior": false,
+              "cena": 28,
+              "uwagi": "cena za 8 szt.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/24471/characteristic",
+                "tekst": "Produkt leczniczy MAXON ACTIVE jest wskazany do stosowania u dorosłych mężczyzn z zaburzeniami erekcji, czyli niezdolnością uzyskania lub utrzymania erekcji prącia wystarczającej do odbycia stosunku płciowego.\nW celu skutecznego działania produktu leczniczego MAXON ACTIVE niezbędna jest stymulacja seksualna.",
+                "tytul": "Zaburzenia erekcji"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Maxon Forte",
+              "producent": "adamed",
+              "dawki": [
+                "50 mg"
+              ],
+              "otc": true,
+              "refundacja": [],
+              "senior": false,
+              "cena": 17,
+              "uwagi": "cena za 4 szt.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/24470/characteristic",
+                "tekst": "Produkt leczniczy MAXON FORTE jest wskazany do stosowania u dorosłych mężczyzn z zaburzeniami erekcji, czyli niezdolnością uzyskania lub utrzymania erekcji prącia wystarczającej do odbycia stosunku płciowego.\nW celu skutecznego działania produktu leczniczego MAXON FORTE niezbędna jest stymulacja seksualna.",
+                "tytul": "Zaburzenia erekcji"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Silandyl",
+              "producent": "ibsa",
+              "dawki": [
+                "75 mg",
+                "100 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": null,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/33950/characteristic",
+                "tekst": "Produkt leczniczy Silandyl jest wskazany do stosowania u dorosłych mężczyzn z zaburzeniami erekcji, czyli niezdolnością uzyskania lub utrzymania erekcji prącia wystarczającej do odbycia satysfakcjonującego stosunku płciowego.\nSkuteczne działanie produktu leczniczego Silandyl wymaga stymulacji seksualnej.",
+                "tytul": "Zaburzenia erekcji"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Sildenafil PPH",
+              "producent": "polpharma",
+              "dawki": [
+                "50 mg",
+                "100 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": null,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22197/characteristic",
+                "tekst": "Produkt leczniczy Sildenafil PPH jest wskazany do stosowania u dorosłych mężczyzn z zaburzeniami erekcji, czyli niezdolnością uzyskania lub utrzymania erekcji prącia, wystarczającej do odbycia stosunku płciowego.\nW celu skutecznego działania produktu Sildenafil PPH niezbędna jest stymulacja seksualna.",
+                "tytul": "Zaburzenia erekcji"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Viagra",
+              "producent": "viatris",
+              "dawki": [
+                "25 mg",
+                "50 mg",
+                "100 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": null,
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/viagra-epar-product-information_pl.pdf",
+                "tekst": "Produkt leczniczy Viagra jest wskazany do stosowania u dorosłych mężczyzn z zaburzeniami erekcji, czyli niezdolnością uzyskania lub utrzymania erekcji prącia wystarczającej do odbycia stosunku płciowego.\nW celu skutecznego działania produktu leczniczego VIAGRA niezbędna jest stymulacja seksualna.",
+                "tytul": "Zaburzenia erekcji"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sciagi": []
+}

@@ -558,5 +558,30 @@
     "id": "lmp",
     "nazwa": "LMP",
     "kraj": "LV"
+  },
+  {
+    "id": "astellas",
+    "nazwa": "Astellas",
+    "kraj": "JP"
+  },
+  {
+    "id": "accord",
+    "nazwa": "Accord",
+    "kraj": "IN"
+  },
+  {
+    "id": "amdipharm",
+    "nazwa": "Amdipharm",
+    "kraj": "IE"
+  },
+  {
+    "id": "vitamed",
+    "nazwa": "Vitamed",
+    "kraj": "PL"
+  },
+  {
+    "id": "ibsa",
+    "nazwa": "IBSA",
+    "kraj": "CH"
   }
 ]

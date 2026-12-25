@@ -124,5 +124,12 @@
     "skrot": "Niedobory",
     "plik": "zelazo-b12-kwas-foliowy.json",
     "domyslnyTag": "Niedokrwistość"
+  },
+  {
+    "id": "leki-urologiczne",
+    "nazwa": "Urologiczne",
+    "skrot": "Urologia",
+    "plik": "leki-urologiczne.json",
+    "domyslnyTag": "Przerost prostaty"
   }
 ]
