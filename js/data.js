@@ -32,7 +32,7 @@ function esc(s) {
   });
 }
 function norm(s) {
-  return String(s || '').toLowerCase().replace(/ł/g, 'l').normalize('NFD').replace(/[̀-ͯ]/g, '');
+  return String(s || '').toLowerCase().replace(/ł/g, 'l').normalize('NFKD').replace(/[̀-ͯ]/g, '');
 }
 function slugify(s) {
   return norm(s).replace(/β/g, 'b').replace(/α/g, 'a').replace(/\+/g, ' ').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');

@@ -5,8 +5,8 @@
   "grupy": [
     {
       "id": "alfa1-adrenolityki",
-      "nazwa": "α1-adrenolityki",
-      "skrot": "α1-bloker",
+      "nazwa": "α₁-adrenolityki",
+      "skrot": "α₁-blokery",
       "typ": "mono",
       "wskazania": [
         {
@@ -1835,6 +1835,556 @@
               },
               "dostepnosc": {
                 "poziom": 0,
+                "data": "2026-12-23"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m-blokery",
+      "nazwa": "Antagoniści receptora muskarynowego",
+      "skrot": "M-blokery",
+      "typ": "mono",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Pęcherz nadreaktywny",
+          "tekst": "Zespół pęcherza nadreaktywnego",
+          "tagi": [],
+          "pozaChPL": false
+        },
+        {
+          "nr": 2,
+          "etykieta": "Pęcherz nadreaktywny (urodynamika)",
+          "tekst": "Zespół pęcherza nadreaktywnego potwierdzony badaniem urodynamicznym",
+          "tagi": [],
+          "pozaChPL": false
+        }
+      ],
+      "substancje": [
+        {
+          "id": "solifenacyna",
+          "nazwa": "Solifenacyna",
+          "dawkowanie": "",
+          "nerki": {
+            "korekta": null,
+            "opis": ""
+          },
+          "leki": [
+            {
+              "nazwa": "Adablok",
+              "producent": "adamed",
+              "dawki": [
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 22,
+                "max": 42
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/39781/characteristic",
+                "tekst": "Produkt Adablok jest wskazany do stosowania u dorosłych w leczeniu objawowym naglącego nietrzymania moczu i (lub) częstomoczu oraz parcia naglącego, które mogą występować u pacjentów z zespołem pęcherza nadreaktywnego.",
+                "tytul": "Zespół pęcherza nadreaktywnego"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Afenix",
+              "producent": "polpharma",
+              "dawki": [
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 21,
+                "max": 39
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/34982/characteristic",
+                "tekst": "Leczenie objawowe naglącego nietrzymania moczu i (lub) częstomoczu oraz parcia naglącego, które mogą występować u pacjentów z zespołem pęcherza nadreaktywnego.",
+                "tytul": "Zespół pęcherza nadreaktywnego"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Aurosolin",
+              "producent": "aurovitas",
+              "dawki": [
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 19,
+                "max": 35
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42164/characteristic",
+                "tekst": "Leczenie objawowe naglącego nietrzymania moczu i (lub) częstomoczu oraz parcia naglącego, które mogą występować u pacjentów z zespołem pęcherza nadreaktywnego.",
+                "tytul": "Zespół pęcherza nadreaktywnego"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Silamil",
+              "producent": "ranbaxy",
+              "dawki": [
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 16,
+                "max": 35
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/36785/characteristic",
+                "tekst": "Leczenie objawowe naglącego nietrzymania moczu i (lub) częstomoczu oraz parcia naglącego, które mogą występować u pacjentów z zespołem pęcherza nadreaktywnego.",
+                "tytul": "Zespół pęcherza nadreaktywnego"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Solinco",
+              "producent": "pharma",
+              "dawki": [
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 19,
+                "max": 36
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/38608/characteristic",
+                "tekst": "SOLINCO jest wskazany u dorosłych w leczeniu objawowym naglącego nietrzymania moczu i (lub) częstomoczu oraz parcia naglącego, które mogą występować u pacjentów z zespołem pęcherza nadreaktywnego.",
+                "tytul": "Zespół pęcherza nadreaktywnego"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Uronorm",
+              "producent": "orion",
+              "dawki": [
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 21,
+                "max": 40
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/35503/characteristic",
+                "tekst": "Leczenie objawowe naglącego nietrzymania moczu i (lub) częstomoczu oraz parcia naglącego, które mogą występować u pacjentów z zespołem pęcherza nadreaktywnego.",
+                "tytul": "Zespół pęcherza nadreaktywnego"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Vesicare",
+              "producent": "astellas",
+              "dawki": [
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 54,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/13487/characteristic",
+                "tekst": "Leczenie objawowe naglącego nietrzymania moczu i (lub) częstomoczu oraz parcia naglącego, które mogą występować u pacjentów z zespołem pęcherza nadreaktywnego.",
+                "tytul": "Zespół pęcherza nadreaktywnego"
+              }
+            },
+            {
+              "nazwa": "Vesoligo",
+              "producent": "lek-am",
+              "dawki": [
+                "5 mg",
+                "10 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 20,
+                "max": 37
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/40001/characteristic",
+                "tekst": "Leczenie objawowe naglącego nietrzymania moczu i (lub) częstomoczu oraz parcia naglącego, które mogą występować u pacjentów z zespołem pęcherza nadreaktywnego.",
+                "tytul": "Zespół pęcherza nadreaktywnego"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
+              }
+            }
+          ]
+        },
+        {
+          "id": "tolterodyna",
+          "nazwa": "Tolterodyna",
+          "dawkowanie": "",
+          "nerki": {
+            "korekta": null,
+            "opis": ""
+          },
+          "leki": [
+            {
+              "nazwa": "Defur",
+              "producent": "teva",
+              "dawki": [
+                "4 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 24,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/29673/characteristic",
+                "tekst": "Defur jest wskazany w objawowym leczeniu nietrzymania moczu z parcia naglącego i (lub) częstego oddawania moczu i parcia naglącego jakie mogą występować u osób z zespołem pęcherza nadreaktywnego.",
+                "tytul": "Zespół pęcherza nadreaktywnego"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Titlodine",
+              "producent": "farmak",
+              "dawki": [
+                "2 mg",
+                "4 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 13,
+                "max": 25
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/23817/characteristic",
+                "tekst": "Leczenie objawowe nietrzymania moczu z nagłym parciem i (lub) zwiększonej częstotliwości oddawania moczu oraz nagłych parć mogących wystąpić u pacjentów z zespołem pęcherza nadreaktywnego.",
+                "tytul": "Zespół pęcherza nadreaktywnego"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Urimper",
+              "producent": "holsten",
+              "dawki": [
+                "2 mg",
+                "4 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 25,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/28616/characteristic",
+                "tekst": "Urimper jest wskazany w leczeniu objawowym nadreaktywnego pęcherza moczowego z objawami naglącego nietrzymania moczu i (lub) częstego i naglącego oddawania moczu.",
+                "tytul": "Zespół pęcherza nadreaktywnego"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Uroflow",
+              "producent": "zentiva",
+              "dawki": [
+                "1 mg",
+                "2 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    2
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": {
+                "min": 14,
+                "max": 27
+              },
+              "uwagi": "Refundacja i S tylko dla 2 mg, 28 tabl.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/19445/characteristic",
+                "tekst": "Leczenie objawowe nadreaktywnego pęcherza moczowego z objawami parcia naglącego, częstego oddawania moczu lub nietrzymania moczu z parcia naglącego.",
+                "tytul": "Zespół pęcherza nadreaktywnego"
+              },
+              "dostepnosc": {
+                "poziom": 1,
+                "data": "2026-12-23"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alfa1-m-blokery",
+      "nazwa": "α₁-bloker + M-bloker",
+      "skrot": "α₁-bloker + M-bloker",
+      "typ": "zlozone",
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "BPH po monoterapii",
+          "tekst": "Leczenie umiarkowanych i ciężkich objawów w fazie napełnienia pęcherza i w fazie opróżniania pęcherza, związanych z łagodnym rozrostem gruczołu krokowego u mężczyzn, którzy niewystarczająco odpowiadają na leczenie w monoterapii",
+          "tagi": [
+            "Przerost prostaty"
+          ],
+          "pozaChPL": false
+        }
+      ],
+      "substancje": [
+        {
+          "id": "tamsulozyna-solifenacyna",
+          "nazwa": "Tamsulozyna + Solifenacyna",
+          "sklad": [
+            "tamsulozyna",
+            "solifenacyna"
+          ],
+          "dawkowanie": "",
+          "nerki": {
+            "korekta": null,
+            "opis": ""
+          },
+          "leki": [
+            {
+              "nazwa": "Beplasot",
+              "producent": "pharma",
+              "dawki": [
+                "6 + 0,4 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 30,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45283/characteristic",
+                "tekst": "Leczenie umiarkowanych i ciężkich objawów w fazie napełnienia pęcherza (parcie naglące, częstomocz) i w fazie opróżniania pęcherza, związanych z łagodnym rozrostem gruczołu krokowego (ang. Benign Prostatic Hyperplasia, BPH) u mężczyzn, którzy niewystarczająco odpowiadają na leczenie w monoterapii.",
+                "tytul": "Objawy napełniania i opróżniania pęcherza w BPH"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Ranlosin Duo",
+              "producent": "lek-am",
+              "dawki": [
+                "6 + 0,4 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 30,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45326/characteristic",
+                "tekst": "Leczenie umiarkowanych i ciężkich objawów w fazie napełnienia pęcherza (parcie naglące, częstomocz) i w fazie opróżniania pęcherza, związanych z łagodnym rozrostem gruczołu krokowego (ang.: Benign Prostatic Hyperplasia, BPH) u mężczyzn, którzy niewystarczająco odpowiadają na leczenie w monoterapii.",
+                "tytul": "Objawy napełniania i opróżniania pęcherza w BPH"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Solitombo",
+              "producent": "adamed",
+              "dawki": [
+                "6 + 0,4 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 39,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45323/characteristic",
+                "tekst": "Leczenie umiarkowanych i ciężkich objawów w fazie napełnienia pęcherza (parcie naglące, częstomocz) i w fazie opróżniania pęcherza, związanych z łagodnym rozrostem gruczołu krokowego (ang. Benign Prostatic Hyperplasia, BPH) u mężczyzn, którzy niewystarczająco odpowiadają na leczenie w monoterapii.",
+                "tytul": "Objawy napełniania i opróżniania pęcherza w BPH"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "TamisPras Duo",
+              "producent": "aurovitas",
+              "dawki": [
+                "6 + 0,4 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 30,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45284/characteristic",
+                "tekst": "Leczenie umiarkowanych do ciężkich objawów w fazie napełnienia pęcherza (parcie naglące, częstomocz) i w fazie opróżniania pęcherza, związanych z łagodnym rozrostem gruczołu krokowego (ang. benign prostatic hyperplasia, BPH) u mężczyzn, którzy niewystarczająco odpowiadają na leczenie w monoterapii.",
+                "tytul": "Objawy napełniania i opróżniania pęcherza w BPH"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Tamsunorm Combi",
+              "producent": "bausch",
+              "dawki": [
+                "6 + 0,4 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
+              "cena": 30,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45327/characteristic",
+                "tekst": "Leczenie umiarkowanych i ciężkich objawów w fazie napełnienia pęcherza (parcie naglące, częstomocz) i w fazie opróżniania pęcherza, związanych z łagodnym rozrostem gruczołu krokowego (ang.: Benign Prostatic Hyperplasia, BPH) u mężczyzn, którzy niewystarczająco odpowiadają na leczenie w monoterapii.",
+                "tytul": "Objawy napełniania i opróżniania pęcherza w BPH"
+              },
+              "dostepnosc": {
+                "poziom": 1,
                 "data": "2026-12-23"
               }
             }
