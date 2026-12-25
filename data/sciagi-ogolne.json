@@ -202,6 +202,13 @@
       "tytul": "Przeliczanie dawki zawiesiny",
       "opis": "Ta sama dawka w preparacie o innym stężeniu",
       "szukaj": ["zawiesina", "syrop", "stężenie", "przelicznik"]
+    },
+    {
+      "id": "przelicznik",
+      "tytul": "Przelicznik jednostek parametrów",
+      "opis": "Glukoza, HbA1c, białka, bilirubina i lipidy w dwóch jednostkach",
+      "szukaj": ["jednostki", "przelicznik", "glukoza", "HbA1c", "cholesterol", "triglicerydy", "bilirubina", "albumina", "lipoproteina"],
+      "zrodlo": "Masy molowe substancji (glukoza, bilirubina, cholesterol, triglicerydy); równanie IFCC–NGSP dla HbA1c (ngsp.org); Kronenberg i wsp., konsensus EAS dotyczący Lp(a) (Eur Heart J 2022), grudzień 2026 r."
     }
   ]
 }

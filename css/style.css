@@ -2444,3 +2444,29 @@ body.route-home .view-body:has(.search-results:not([hidden])) { z-index: 3; }
   .zw-presets { display: grid; grid-template-columns: 1fr 1fr; padding: 0; border: 0; }
   .zw-preset { padding: 4px 0; text-align: center; }
 }
+
+/* ---------- przelicznik jednostek (js/przelicznik.js) ---------- */
+.pj { container-type: inline-size; }
+.pj-cols { display: grid; gap: 20px 40px; padding-top: 6px; }
+.pj-col { display: flex; flex-direction: column; gap: 20px; min-width: 0; }
+.pj-row { display: grid; grid-template-columns: 11.5em 128px 14px 150px; align-items: center; column-gap: 8px; margin-bottom: 6px; }
+.pj-row .pj-in { width: auto; }
+.pj-row .sc2-u { width: 40px; flex: none; }
+.pj-row .pj-in:last-child .sc2-u { width: 64px; }
+.pj-eq { text-align: center; color: var(--muted); }
+.pj-note { max-width: 486px; }
+/* wynik odróżniony od wpisanej wartości; po skopiowaniu w miejscu jednostki rysuje się ptaszek */
+.pj .sc2-in input.pj-out { background: var(--accent-soft); font-weight: 700; cursor: pointer; }
+.pj .sc2-u { position: relative; }
+.pj-tick { display: none; position: absolute; left: 0; top: 50%; width: 18px; height: 18px; margin-top: -9px; fill: none; stroke: var(--s-full); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.pj .is-copied .sc2-u span { visibility: hidden; }
+.pj .is-copied .pj-tick { display: block; }
+.pj-clear { margin-top: 16px; }
+@container (min-width: 1020px) {
+  .pj-cols { grid-template-columns: max-content max-content; }
+}
+@container (max-width: 520px) {
+  .pj-row { grid-template-columns: minmax(0, 1fr) 14px minmax(0, 1fr); row-gap: 4px; margin-bottom: 12px; }
+  .pj-row > .sc2-l { grid-column: 1 / -1; }
+  .pj-row .pj-in { min-width: 0; }
+}

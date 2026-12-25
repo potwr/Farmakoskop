@@ -1,6 +1,16 @@
 [
   {
     "typ": "Nowość",
+    "tytul": "Przelicznik jednostek parametrów",
+    "data": "2026-12-26T00:28:35+01:00",
+    "opis": "W&nbsp;„Narzędziach” dodano przelicznik: glukoza, HbA1c, białka, bilirubina i&nbsp;lipidy w&nbsp;dwóch jednostkach.",
+    "link": {
+      "href": "#/narzedzia?narzedzie=przelicznik",
+      "tekst": "Otwórz narzędzie"
+    }
+  },
+  {
+    "typ": "Nowość",
     "tytul": "Przeliczanie dawki zawiesiny",
     "data": "2026-12-26T00:14:09+01:00",
     "opis": "W&nbsp;„Narzędziach” dodano przelicznik: podaje, ile ml preparatu o&nbsp;innym stężeniu odpowiada tej samej dawce w&nbsp;mg.",
