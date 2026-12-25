@@ -951,30 +951,9 @@
           "dawkowanie": "start 1 mg na noc, zwykle 5–10 mg 1 × dz.",
           "nerki": {
             "korekta": "ostroznie",
-            "opis": "Kornam: nie stosować przy skąpomoczu, bezmoczu i ciężkiej niewydolności nerek; Hytrin: bez zmiany dawki"
+            "opis": "Nie stosować przy skąpomoczu, bezmoczu i ciężkiej niewydolności nerek"
           },
           "leki": [
-            {
-              "nazwa": "Hytrin",
-              "producent": "amdipharm",
-              "dawki": [
-                "2 mg",
-                "5 mg",
-                "10 mg"
-              ],
-              "refundacja": [],
-              "senior": false,
-              "cena": null,
-              "chpl": {
-                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8114/characteristic",
-                "tekst": "- Zmniejszenie nasilenia objawów przedmiotowych i podmiotowych łagodnego rozrostu gruczołu krokowego w monoterapii.\n- Leczenie nadciśnienia tętniczego w monoterapii lub w skojarzeniu z innymi lekami o działaniu hipotensyjnym.\nProdukt leczniczy Hytrin jest przeznaczony do stosowania u osób w wieku od 18 do 64 lat.",
-                "tytul": "Nadciśnienie tętnicze; BPH"
-              },
-              "dostepnosc": {
-                "poziom": 0,
-                "data": "2026-12-23"
-              }
-            },
             {
               "nazwa": "Kornam",
               "producent": "sandoz",
