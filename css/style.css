@@ -2307,3 +2307,50 @@ ul.ct-adv { padding-left: 1.2em; display: grid; gap: 6px; }
 .ct-h.ct-unmet { color: var(--k-tak); }
 .ct-icd { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; }
 @media (pointer: coarse), (max-width: 760px) { .ct-icd .icd-code { min-height: 44px; } }
+
+/* ---------- strona startowa: zmienne wideo w tle (js/tlo.js) ---------- */
+body.route-home .view { position: relative; isolation: isolate; }
+.tlo-wideo, .tlo-wzor { display: none; }
+body.route-home .tlo-wideo, body.route-home .tlo-wzor { display: block; position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+body.route-home .tlo-wideo { object-fit: cover; z-index: -2; opacity: 0; transition: opacity .8s ease; }
+body.route-home .tlo-wideo.widac { opacity: var(--tlo-krycie); }
+
+/* filtr zależy od motywu i od filmu; jasny: więcej kontrastu i ciemniej, ciemny: jaśniej */
+:root { --tlo-krycie: .7; --tlo-bg: #fbf9f2; --f-witaminy: contrast(1.3) brightness(.9) saturate(1.2); --f-maska: contrast(1.5) brightness(.85); --f-kroplowka: brightness(2.4) contrast(1.1); --f-blistry: contrast(1.35) brightness(.72) saturate(1.1); --f-kapsulki: contrast(1.15) brightness(.74); --f-organizer: contrast(1.35) brightness(.75); --f-cukrzyca: contrast(1.35) brightness(.79) saturate(1.2); --f-wizyta: contrast(1.4) brightness(.62); --f-otoskop: contrast(1.35) brightness(.62); }
+:root[data-theme="dark"] { --tlo-krycie: .7; --tlo-bg: var(--bg); --f-witaminy: brightness(1.05) contrast(1.15); --f-maska: brightness(.95) contrast(1.3); --f-kroplowka: brightness(2.6) contrast(1.05) saturate(1.2); --f-blistry: brightness(.95) contrast(1.2); --f-kapsulki: brightness(1.2) contrast(1.05); --f-organizer: brightness(.95) contrast(1.2); --f-cukrzyca: brightness(.85) contrast(1.2) saturate(1.2); --f-wizyta: brightness(.85) contrast(1.2); --f-otoskop: brightness(.9) contrast(1.2); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --tlo-krycie: .7; --tlo-bg: var(--bg); --f-witaminy: brightness(1.05) contrast(1.15); --f-maska: brightness(.95) contrast(1.3); --f-kroplowka: brightness(2.6) contrast(1.05) saturate(1.2); --f-blistry: brightness(.95) contrast(1.2); --f-kapsulki: brightness(1.2) contrast(1.05); --f-organizer: brightness(.95) contrast(1.2); --f-cukrzyca: brightness(.85) contrast(1.2) saturate(1.2); --f-wizyta: brightness(.85) contrast(1.2); --f-otoskop: brightness(.9) contrast(1.2); }
+}
+.tlo-wideo[data-clip="witaminy"] { filter: var(--f-witaminy); }
+.tlo-wideo[data-clip="maska"] { filter: var(--f-maska); }
+.tlo-wideo[data-clip="kroplowka"] { filter: var(--f-kroplowka); }
+.tlo-wideo[data-clip="blistry"] { filter: var(--f-blistry); }
+.tlo-wideo[data-clip="kapsulki"] { filter: var(--f-kapsulki); }
+.tlo-wideo[data-clip="organizer"] { filter: var(--f-organizer); }
+.tlo-wideo[data-clip="cukrzyca"] { filter: var(--f-cukrzyca); }
+.tlo-wideo[data-clip="wizyta"] { filter: var(--f-wizyta); }
+.tlo-wideo[data-clip="otoskop"] { filter: var(--f-otoskop); }
+body.route-home .tlo-wzor { z-index: -1; background: radial-gradient(circle, transparent 1.6px, var(--tlo-bg) 2.3px) 0 0 / 5px 5px; }
+/* liczniki pod wyszukiwarką: pełny kolor tekstu i poświata w kolorze tła */
+body.route-home .home-stats { color: var(--text); text-shadow: 0 0 4px var(--tlo-bg), 0 0 8px var(--tlo-bg), 0 0 12px var(--tlo-bg); }
+/* spokojna plama tła pod logo, tytułem, wyszukiwarką i licznikami */
+.tlo-wzor::after { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse 64% 62% at 50% 36%, color-mix(in srgb, var(--tlo-bg) 92%, transparent) 0%, color-mix(in srgb, var(--tlo-bg) 90%, transparent) 20%, color-mix(in srgb, var(--tlo-bg) 85%, transparent) 30%, color-mix(in srgb, var(--tlo-bg) 76%, transparent) 40%, color-mix(in srgb, var(--tlo-bg) 63%, transparent) 50%, color-mix(in srgb, var(--tlo-bg) 47%, transparent) 60%, color-mix(in srgb, var(--tlo-bg) 31%, transparent) 70%, color-mix(in srgb, var(--tlo-bg) 18%, transparent) 80%, color-mix(in srgb, var(--tlo-bg) 9%, transparent) 88%, color-mix(in srgb, var(--tlo-bg) 3%, transparent) 95%, color-mix(in srgb, var(--tlo-bg) 0%, transparent) 100%); }
+/* stopka na własnej, prawie kryjącej karcie, pełny kolor tekstu */
+body.route-home .page-foot { background: color-mix(in srgb, var(--tlo-bg) 92%, transparent); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px 18px; color: var(--text); }
+/* ostatnio otwierane: ta sama karta co stopka, nagłówek i „Wyczyść” w pełnym kolorze */
+body.route-home .recent { background: color-mix(in srgb, var(--tlo-bg) 74%, transparent); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px 14px 14px; }
+body.route-home .recent-label, body.route-home .recent-clear, body.route-home .recent-item .ri-type { color: var(--text); }
+body.route-home .recent-label { font-size: 12px; }
+/* logo, wyszukiwarka i ostatnio otwierane stoją w miejscu, stopka przewija się na nie */
+@media (min-width: 861px) {
+  body.route-home .view-body { position: sticky; z-index: 1; padding-bottom: 16px; }
+  body.route-home .page-foot { position: relative; z-index: 2; }
+  /* kolor pod filmem: w jasnym motywie kremowy */
+  body.route-home .view::before { content: ""; position: fixed; inset: var(--top-h) 0 0 var(--sidebar-w); z-index: -3; background: var(--tlo-bg); pointer-events: none; }
+  /* film i raster stoją w oknie, przewija się tylko treść */
+  body.route-home .tlo-wideo, body.route-home .tlo-wzor { position: fixed; inset: var(--top-h) 0 0 var(--sidebar-w); width: calc(100% - var(--sidebar-w)); height: calc(100% - var(--top-h)); }
+  /* podpowiedzi wyszukiwarki muszą być nad stopką */
+  body.route-home .view-body:has(.search-results:not([hidden])) { z-index: 3; }
+}
+@media (max-width: 860px) { body.route-home .tlo-wideo, body.route-home .tlo-wzor { display: none; } }
+@media print { .tlo-wideo, .tlo-wzor, body.route-home .view::before { display: none !important; } }
