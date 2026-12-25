@@ -196,6 +196,12 @@
       "tytul": "Kalkulator eGFR (CKD-EPI, MDRD, Cockroft-Gault)",
       "opis": "Szacowanie przesączania kłębuszkowego i kategoria G",
       "zrodlo": "Inker i wsp., CKD-EPI 2021 (N Engl J Med); Cockroft i Gault, 1976 (Nephron); klasyfikacja G wg KDIGO 2024, grudzień 2026 r."
+    },
+    {
+      "id": "zawiesina",
+      "tytul": "Przeliczanie dawki zawiesiny",
+      "opis": "Ta sama dawka w preparacie o innym stężeniu",
+      "szukaj": ["zawiesina", "syrop", "stężenie", "przelicznik"]
     }
   ]
 }

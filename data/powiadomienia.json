@@ -1,6 +1,16 @@
 [
   {
     "typ": "Nowość",
+    "tytul": "Przeliczanie dawki zawiesiny",
+    "data": "2026-12-26T00:14:09+01:00",
+    "opis": "W&nbsp;„Narzędziach” dodano przelicznik: podaje, ile ml preparatu o&nbsp;innym stężeniu odpowiada tej samej dawce w&nbsp;mg.",
+    "link": {
+      "href": "#/narzedzia?narzedzie=zawiesina",
+      "tekst": "Otwórz narzędzie"
+    }
+  },
+  {
+    "typ": "Nowość",
     "tytul": "Kryteria ostrego bakteryjnego zapalenia zatok",
     "data": "2026-12-23T12:08:56+01:00",
     "opis": "W&nbsp;kategorii „Antybiotyki” dodano narzędzie: po zaznaczeniu objawów pokazuje, czy spełnione są kryteria rozpoznania.",
