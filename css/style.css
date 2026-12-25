@@ -1096,7 +1096,6 @@ body.route-home .view-body { display: flex; flex-direction: column; }
 .recent-item .ri-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .recent-item:hover { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
 .recent-item:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
-.home-cats { display: none; }
 .home-stats .sep { margin: 0 2px; }
 
 /* wskazówka skrótu klawiszowego w polu wyszukiwania */
@@ -1227,10 +1226,8 @@ body.route-home .view-body { display: flex; flex-direction: column; }
   .dl { grid-template-columns: 1fr; gap: 2px; }
   .dl dt { margin-top: 6px; }
   .cat-list { grid-template-columns: 1fr; }
-  .home { justify-content: flex-start; padding: 8px 0 0; min-height: 0; flex: none; }
-  .home-title, .home-logo { display: none; }
+  .home { padding: 16px 0 24px; }
   .recent { margin-top: 20px; }
-  .home-cats { display: block; }
   .home-search input { font-size: 1rem; padding: 12px 12px 12px 42px; }
   .home-search .hs-ico { left: 14px; }
   .kbd-hint { display: none; }
@@ -2308,10 +2305,11 @@ ul.ct-adv { padding-left: 1.2em; display: grid; gap: 6px; }
 .ct-icd { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; }
 @media (pointer: coarse), (max-width: 760px) { .ct-icd .icd-code { min-height: 44px; } }
 
-/* start: pole szukania widoczne zanim wczyta się baza (na telefonie, gdzie układ jest przypięty do góry) */
+/* start: pole szukania widoczne zanim wczyta się baza (na telefonie) */
 .boot-home { display: none; }
 @media (max-width: 860px) {
   body.route-home .boot-home { display: block; }
+  body.route-home .boot-home .home { min-height: 0; }
   body.route-home .boot-home ~ .loading { padding: 16px 0; text-align: center; }
 }
 /* iOS powiększa stronę po wejściu w pole z czcionką < 16px i już jej nie pomniejsza */
@@ -2353,15 +2351,17 @@ body.route-home .recent { background: color-mix(in srgb, var(--tlo-bg) 74%, tran
 body.route-home .recent-label, body.route-home .recent-clear, body.route-home .recent-item .ri-type { color: var(--text); }
 body.route-home .recent-label { font-size: 12px; }
 /* logo, wyszukiwarka i ostatnio otwierane stoją w miejscu, stopka przewija się na nie */
-@media (min-width: 861px) {
-  body.route-home .view-body { position: sticky; z-index: 1; padding-bottom: 16px; }
-  body.route-home .page-foot { position: relative; z-index: 2; }
-  /* kolor pod filmem: w jasnym motywie kremowy */
-  body.route-home .view::before { content: ""; position: fixed; inset: var(--top-h) 0 0 var(--sidebar-w); z-index: -3; background: var(--tlo-bg); pointer-events: none; }
-  /* film i raster stoją w oknie, przewija się tylko treść */
-  body.route-home .tlo-wideo, body.route-home .tlo-wzor { position: fixed; inset: var(--top-h) 0 0 var(--sidebar-w); width: calc(100% - var(--sidebar-w)); height: calc(100% - var(--top-h)); }
-  /* podpowiedzi wyszukiwarki muszą być nad stopką */
-  body.route-home .view-body:has(.search-results:not([hidden])) { z-index: 3; }
+body.route-home .view-body { position: sticky; z-index: 1; padding-bottom: 16px; }
+body.route-home .page-foot { position: relative; z-index: 2; }
+/* kolor pod filmem: w jasnym motywie kremowy */
+body.route-home .view::before { content: ""; position: fixed; inset: var(--top-h) 0 0 var(--sidebar-w); z-index: -3; background: var(--tlo-bg); pointer-events: none; }
+/* film i raster stoją w oknie, przewija się tylko treść */
+body.route-home .tlo-wideo, body.route-home .tlo-wzor { position: fixed; inset: var(--top-h) 0 0 var(--sidebar-w); width: calc(100% - var(--sidebar-w)); height: calc(100% - var(--top-h)); }
+/* podpowiedzi wyszukiwarki muszą być nad stopką */
+body.route-home .view-body:has(.search-results:not([hidden])) { z-index: 3; }
+/* na telefonie pasek boczny jest w menu, więc tło zajmuje całą szerokość */
+@media (max-width: 860px) {
+  body.route-home .view::before, body.route-home .tlo-wideo, body.route-home .tlo-wzor { left: 0; }
+  body.route-home .tlo-wideo, body.route-home .tlo-wzor { width: 100%; }
 }
-@media (max-width: 860px) { body.route-home .tlo-wideo, body.route-home .tlo-wzor { display: none; } }
 @media print { .tlo-wideo, .tlo-wzor, body.route-home .view::before { display: none !important; } }

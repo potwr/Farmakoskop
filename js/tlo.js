@@ -19,15 +19,13 @@
     v.classList.remove('widac');
     setTimeout(function () { i = (i + 1) % clips.length; load(); }, 800);
   });
-  /* filmy są pobierane tylko tam, gdzie je widać: strona startowa na szerokim ekranie */
-  var wide = window.matchMedia('(min-width: 861px)');
+  /* filmy są pobierane tylko na stronie startowej */
   function put() {
-    if (!wide.matches || !document.body.classList.contains('route-home')) { v.pause(); return; }
+    if (!document.body.classList.contains('route-home')) { v.pause(); return; }
     if (!v.getAttribute('src')) load();
     if (v.parentNode !== view) { view.appendChild(v); view.appendChild(wzor); }
     play();
   }
-  wide.addEventListener('change', put);
   /* punkt przypięcia: tam, gdzie blok stoi przed przewinięciem; wyższy niż okno najpierw się dosuwa */
   var pinned = null;
   function pin() {

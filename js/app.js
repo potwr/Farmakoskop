@@ -321,16 +321,6 @@ App.viewHome = function () {
       }).join('') + '</div></nav>';
   }
   h += '</div>';
-  // 3. kategorie – tylko na telefonie, gdzie pasek boczny jest schowany w menu
-  var nByKat = {};
-  DB.leki.forEach(function (e) { nByKat[e.kat.id] = (nByKat[e.kat.id] || 0) + 1; });
-  var shown = App.editing ? DB.kategorie : DB.kategorie.filter(function (k) { return nByKat[k.id]; });
-  if (App.ready) h += '<div class="home-cats"><div class="section-title"><h2>Kategorie</h2><span class="line"></span></div><ul class="cat-list">' +
-    shown.map(function (k) {
-      var n = nByKat[k.id] || 0;
-      return '<li><a class="cat-row' + (n ? '' : ' is-empty') + '" href="#/k/' + k.id + '"><span class="nm">' + esc(k.nazwa) + '</span>' +
-        '<span class="n">' + (n || '—') + '</span></a></li>';
-    }).join('') + '</ul></div>';
   return h;
 };
 
