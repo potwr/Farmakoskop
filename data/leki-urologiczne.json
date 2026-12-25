@@ -1831,10 +1831,10 @@
         {
           "id": "dapoksetyna",
           "nazwa": "Dapoksetyna",
-          "dawkowanie": "",
+          "dawkowanie": "30 mg doraźnie 1–3 h przed stosunkiem, ew. 60 mg; maks. 1 × na 24 h (18–64 lat)",
           "nerki": {
-            "korekta": null,
-            "opis": ""
+            "korekta": "ostroznie",
+            "opis": "Łagodna i umiarkowana niewydolność nerek: ostrożnie; ciężka: niezalecana"
           },
           "leki": [
             {
@@ -1890,10 +1890,10 @@
         {
           "id": "solifenacyna",
           "nazwa": "Solifenacyna",
-          "dawkowanie": "",
+          "dawkowanie": "5 mg 1 × dz., ew. 10 mg",
           "nerki": {
-            "korekta": null,
-            "opis": ""
+            "korekta": "tak",
+            "opis": "CrCl <30 ml/min: maks. 5 mg 1 × dz."
           },
           "leki": [
             {
@@ -2127,10 +2127,10 @@
         {
           "id": "tolterodyna",
           "nazwa": "Tolterodyna",
-          "dawkowanie": "",
+          "dawkowanie": "O przedłużonym uwalnianiu: 4 mg 1 × dz.\nUroflow: 2 mg 2 × dz.",
           "nerki": {
-            "korekta": null,
-            "opis": ""
+            "korekta": "tak",
+            "opis": "GFR ≤30 ml/min: o przedłużonym uwalnianiu 2 mg 1 × dz.; Uroflow 1 mg 2 × dz."
           },
           "leki": [
             {
@@ -2275,10 +2275,10 @@
             "tamsulozyna",
             "solifenacyna"
           ],
-          "dawkowanie": "",
+          "dawkowanie": "1 tabl. (6 + 0,4 mg) 1 × dz.",
           "nerki": {
-            "korekta": null,
-            "opis": ""
+            "korekta": "ostroznie",
+            "opis": "CrCl ≤30 ml/min: ostrożnie, maks. 1 tabl. dziennie"
           },
           "leki": [
             {
