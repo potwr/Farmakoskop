@@ -47,7 +47,7 @@ App.parseHash = function () {
   return { name: parts[0] || 'home', params: parts.slice(1), query: query };
 };
 /* stopka z zastrzeżeniem – widoczna na każdej stronie */
-App.version = '1.1';
+App.version = '1.2';
 /* obwieszczenie, na którym opiera się wczytana baza (data/ustawienia.json → „obwieszczenie”) */
 App.OBWIESZCZENIE_DOMYSLNE = { od: '01/10/2026', href: 'https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-16-wrzesnia-2026-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-pazdziernika-2026-r' };
 App.footerHtml = function () {

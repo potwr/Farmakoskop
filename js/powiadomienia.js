@@ -51,7 +51,12 @@ var Powiadomienia = (function () {
     var cls = 'notif-item' + (p._t > seenAt ? ' is-new' : '');
     var h = '<li class="' + cls + '">';
     if (p.typ) h += '<span class="notif-type notif-type-' + (TYPY[p.typ] || 'inny') + '">' + esc(p.typ) + '</span>';
-    var title = esc(p.tytul);
+    // bez sierotek: twarda spacja po krótkich słowach oraz przed „stycznia”, „r.” itp.
+    var title = esc(p.tytul)
+      .replace(/(^|\s)([aiouwz]|do|od|na|po|za|ku|we|ze|dla) (?=\S)/gi, '$1$2\u00a0')
+      .replace(/(\d) (?=r\.|stycznia|lutego|marca|kwietnia|maja|czerwca|lipca|sierpnia|września|października|listopada|grudnia)/g, '$1\u00a0');
+    // „PHQ-9”, „SCORE2-2” nie łamią się na łączniku
+    title = title.replace(/[^\s\u00a0]+-\d+/g, '<span class="nowrap">$&</span>');
     // kropka „nowe” sklejona z ostatnim słowem – nie zostaje sama w nowej linii
     if (p._t > seenAt) title = title.replace(/(\S+)\s*$/, '<span class="nowrap">$1<span class="notif-new-dot" aria-hidden="true"></span></span>');
     h += '<h3 class="notif-title">' + title + '</h3>';

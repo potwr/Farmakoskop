@@ -794,7 +794,7 @@
               "senior": false,
               "dzieci": false,
               "ciaza": false,
-              "cena": 190,
+              "cena": 150,
               "cenaPoRefundacji": null,
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/16072/characteristic",
