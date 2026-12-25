@@ -42,10 +42,10 @@
         {
           "id": "tamsulozyna",
           "nazwa": "Tamsulozyna",
-          "dawkowanie": "",
+          "dawkowanie": "0,4 mg 1 × dz.",
           "nerki": {
-            "korekta": null,
-            "opis": ""
+            "korekta": "nie",
+            "opis": "Bez zmiany dawki; ostrożnie przy CrCl <10 ml/min"
           },
           "leki": [
             {
@@ -417,10 +417,10 @@
         {
           "id": "alfuzosyna",
           "nazwa": "Alfuzosyna",
-          "dawkowanie": "",
+          "dawkowanie": "10 mg 1 × dz. po kolacji lub SR 5 mg 2 × dz.",
           "nerki": {
-            "korekta": null,
-            "opis": ""
+            "korekta": "ostroznie",
+            "opis": "10 mg: przeciwwskazana przy CrCl <30 ml/min. SR 5 mg: start 5 mg na noc, potem ew. 2 × dz."
           },
           "leki": [
             {
@@ -523,10 +523,10 @@
         {
           "id": "sylodosyna",
           "nazwa": "Sylodosyna",
-          "dawkowanie": "",
+          "dawkowanie": "8 mg 1 × dz. z posiłkiem",
           "nerki": {
-            "korekta": null,
-            "opis": ""
+            "korekta": "tak",
+            "opis": "CrCl 30–49 ml/min: start 4 mg, po tygodniu ew. 8 mg; CrCl <30: niezalecana"
           },
           "leki": [
             {
@@ -617,10 +617,10 @@
         {
           "id": "doksazosyna",
           "nazwa": "Doksazosyna",
-          "dawkowanie": "",
+          "dawkowanie": "BPH: start 1 mg 1 × dz., do 8 mg\nXL: 4–8 mg 1 × dz.",
           "nerki": {
-            "korekta": null,
-            "opis": ""
+            "korekta": "nie",
+            "opis": "Standardowe dawki"
           },
           "leki": [
             {
@@ -948,10 +948,10 @@
         {
           "id": "terazosyna",
           "nazwa": "Terazosyna",
-          "dawkowanie": "",
+          "dawkowanie": "start 1 mg na noc, zwykle 5–10 mg 1 × dz.",
           "nerki": {
-            "korekta": null,
-            "opis": ""
+            "korekta": "ostroznie",
+            "opis": "Kornam: nie stosować przy skąpomoczu, bezmoczu i ciężkiej niewydolności nerek; Hytrin: bez zmiany dawki"
           },
           "leki": [
             {
@@ -1041,10 +1041,10 @@
         {
           "id": "finasteryd",
           "nazwa": "Finasteryd",
-          "dawkowanie": "",
+          "dawkowanie": "5 mg 1 × dz.",
           "nerki": {
-            "korekta": null,
-            "opis": ""
+            "korekta": "nie",
+            "opis": "Bez zmiany dawki (badane do CrCl 9 ml/min); brak danych przy hemodializie"
           },
           "leki": [
             {
@@ -1260,10 +1260,10 @@
         {
           "id": "dutasteryd",
           "nazwa": "Dutasteryd",
-          "dawkowanie": "",
+          "dawkowanie": "0,5 mg 1 × dz.",
           "nerki": {
-            "korekta": null,
-            "opis": ""
+            "korekta": "nie",
+            "opis": "Brak badań; nie przewiduje się zmiany dawki"
           },
           "leki": [
             {
@@ -1422,10 +1422,10 @@
         {
           "id": "tadalafil",
           "nazwa": "Tadalafil",
-          "dawkowanie": "",
+          "dawkowanie": "BPH: 5 mg 1 × dz.\nZaburzenia erekcji: 10–20 mg doraźnie, maks. 1 × dz.\nlub 2,5–5 mg 1 × dz.",
           "nerki": {
-            "korekta": null,
-            "opis": ""
+            "korekta": "tak",
+            "opis": "Ciężka niewydolność nerek: doraźnie maks. 10 mg; codzienne 2,5/5 mg niezalecane"
           },
           "leki": [
             {
@@ -1605,10 +1605,10 @@
         {
           "id": "sildenafil",
           "nazwa": "Sildenafil",
-          "dawkowanie": "",
+          "dawkowanie": "50 mg ok. 1 h przed aktywnością seksualną (25–100 mg), maks. 1 × dz.",
           "nerki": {
-            "korekta": null,
-            "opis": ""
+            "korekta": "tak",
+            "opis": "CrCl <30 ml/min: rozważyć start 25 mg"
           },
           "leki": [
             {
@@ -1832,6 +1832,50 @@
                 "url": "https://www.ema.europa.eu/pl/documents/product-information/viagra-epar-product-information_pl.pdf",
                 "tekst": "Produkt leczniczy Viagra jest wskazany do stosowania u dorosłych mężczyzn z zaburzeniami erekcji, czyli niezdolnością uzyskania lub utrzymania erekcji prącia wystarczającej do odbycia stosunku płciowego.\nW celu skutecznego działania produktu leczniczego VIAGRA niezbędna jest stymulacja seksualna.",
                 "tytul": "Zaburzenia erekcji"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ssri",
+      "nazwa": "Selektywne inhibitory wychwytu zwrotnego serotoniny",
+      "skrot": "SSRI",
+      "typ": "mono",
+      "wskazania": [],
+      "substancje": [
+        {
+          "id": "dapoksetyna",
+          "nazwa": "Dapoksetyna",
+          "dawkowanie": "",
+          "nerki": {
+            "korekta": null,
+            "opis": ""
+          },
+          "leki": [
+            {
+              "nazwa": "Priligy",
+              "producent": "berlin-chemie",
+              "dawki": [
+                "30 mg",
+                "60 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 97,
+                "max": 126
+              },
+              "uwagi": "cena za 3 szt.",
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/28274/characteristic",
+                "tekst": "Leczenie przedwczesnej ejakulacji (ang. Premature Ejaculation, PE) u dorosłych mężczyzn w wieku od 18 do 64 lat.\nPriligy powinien być przepisywany wyłącznie pacjentom spełniającym wszystkie poniższe kryteria:\n- czas wewnątrzpochwowego opóźnienia ejakulacji (ang. Intravaginal Ejaculatory Latency Time, IELT) krótszy niż dwie minuty;\n- chroniczna lub nawracająca ejakulacja przy minimalnej stymulacji seksualnej lub krótko po penetracji oraz niezależnie od kontroli mężczyzny;\n- znaczny niepokój osobisty lub interpersonalny jako konsekwencja przedwczesnej ejakulacji;\n- słaba kontrola nad ejakulacją;\n- przedwczesne ejakulacje podczas większości stosunków seksualnych w czasie ostatnich 6 miesięcy w wywiadzie.\nPriligy powinien być stosowany wyłącznie jako terapia na żądanie przed rozpoczęciem stosunku seksualnego. Nie powinno się przepisywać produktu Priligy w celu opóźnienia ejakulacji u pacjentów, u których nie zdiagnozowano przedwczesnej ejakulacji.",
+                "tytul": "Przedwczesna ejakulacja"
               },
               "dostepnosc": {
                 "poziom": 0,
