@@ -618,6 +618,9 @@ R.cheat = function (c, i, open) {
   var body = c.etapy ? R.cheatStages(c) : c.drabina ? R.cheatLadder(c) : c.tabele
     ? '<div class="cheat-multi">' + c.tabele.map(R.cheatTable).join('') + '</div>'
     : c.panel ? '<div class="cheat-with-side">' + R.cheatTable(c) + R.cheatSide(c.panel) + '</div>' : R.cheatTable(c);
+  // "szukajka": "podpowiedź" – pole nad tabelą filtrujące wiersze po pierwszej kolumnie
+  if (c.szukajka) body = '<div class="icd-filter cheat-filter"><span class="hs-ico">' + icn('search') + '</span><input type="search" class="cheat-find" placeholder="' + esc(c.szukajka) + '" aria-label="' + esc(c.szukajka) + '" autocomplete="off" spellcheck="false"></div>' +
+    body + '<div class="cheat-none small muted" hidden>Brak wyników.</div>';
   return '<details class="card cheat-card" id="sciaga-' + i + '" data-tytul="' + esc(c.tytul) + '"' + (open ? ' open' : '') + '>' +
     '<summary class="cheat-sum">' + icn('chevron') + '<span class="cheat-title">' + esc(c.tytul) + '</span>' +
     (c.podtytul ? '<span class="cheat-meta">' + esc(c.podtytul) + '</span>' : '') + '</summary>' +

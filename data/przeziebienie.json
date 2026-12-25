@@ -346,6 +346,275 @@
       ],
       "uwagi": "Preparat znajduje się w wierszu wieku, od którego jest zarejestrowany. Dawkę liczyć na masę ciała, nie na wiek; najedź na komórkę, aby zobaczyć dawkowanie.",
       "zrodlo": "ulotki i ChPL (rejestr URPL, mp.pl, doz.pl), grudzień 2026 r."
+    },
+    {
+      "tytul": "Okresy izolacji w chorobach zakaźnych",
+      "podtytul": "Okresy izolacji zalecane w wybranych chorobach zakaźnych",
+      "kolumny": [
+        "Choroba zakaźna",
+        "Droga zakażenia",
+        "Wymagany okres izolacji dotyczący zajęć szkolnych",
+        "Wymagany okres izolacji dotyczący zajęć WF",
+        "Uwagi"
+      ],
+      "szerokosci": [
+        "17%",
+        "13%",
+        "23%",
+        "25%",
+        "22%"
+      ],
+      "klasa": "cheat-sticky",
+      "szukajka": "Szukaj choroby, np. ospa",
+      "paski": true,
+      "wiersze": [
+        [
+          "Grypa",
+          "inhalacyjna",
+          "2 dni po ustąpieniu objawów",
+          "2 dni po ustąpieniu objawów i co najmniej 72 h od powrotu dobrego samopoczucia",
+          "aktualne szczepienie zmniejsza ryzyko zakażenia o 30–70%"
+        ],
+        [
+          "Świnka",
+          "kropelkowa",
+          "9 dni od wystąpienia objawów zapalenia ślinianki przyusznej",
+          "9 dni od wystąpienia objawów zapalenia ślinianki przyusznej, o ile nie rozwinęły się powikłania",
+          "osoby, które przechorowały świnkę lub otrzymały dwie dawki szczepionki, lub mają swoiste przeciwciała, uważa się za uodpornione"
+        ],
+        [
+          "Różyczka",
+          "inhalacyjna",
+          "6 dni od wystąpienia osutki",
+          "6 dni od wystąpienia osutki, o ile nie rozwinęły się powikłania",
+          "osoby, które otrzymały jedną dawkę szczepionki lub mają swoiste przeciwciała, uważa się za uodpornione"
+        ],
+        [
+          "Ospa wietrzna",
+          "inhalacyjna lub bezpośredni kontakt",
+          "do momentu przyschnięcia i pokrycia strupem wszystkich wykwitów – minimum 5 dni",
+          "do momentu przyschnięcia i pokrycia strupem wszystkich wykwitów oraz powrotu dobrego samopoczucia przez co najmniej 72 h",
+          "osoby, które przechorowały ospę wietrzną lub otrzymały dwie dawki szczepionki, lub mają swoiste przeciwciała, uważa się za uodpornione. Nie notowano zakażeń po 5 dniach trwania osutki"
+        ],
+        [
+          "Półpasiec",
+          "inhalacyjna lub bezpośredni kontakt",
+          "do momentu przyschnięcia i pokrycia strupem wszystkich wykwitów i niewystępowania nowych przez 72 h",
+          "do momentu przyschnięcia i pokrycia strupem wszystkich wykwitów i powrotu dobrego samopoczucia przez co najmniej 72 h",
+          ""
+        ],
+        [
+          "WZW A (Wirusowe zapalenie wątroby typu A)",
+          "fekalno-oralna",
+          "przez 7 dni od wystąpienia objawów np. żółtaczki",
+          "",
+          "1 dawka szczepionki chroni po około 2 tygodniach od podania, można stosować poekspozycyjnie"
+        ],
+        [
+          "Zakażenie HIV",
+          "krwiopochodna, seksualna",
+          "nie wymaga izolacji, o ile nie występują sączące zmiany skórne",
+          "",
+          ""
+        ],
+        [
+          "Liszajec zakaźny",
+          "bezpośredni kontakt",
+          "do przyschnięcia zmian skórnych lub 1 doba skutecznej antybiotykoterapii",
+          "brak wysięku, leczenie skutecznym antybiotykiem przez 48–72 h",
+          ""
+        ],
+        [
+          "Zakażenie i nosicielstwo MRSA",
+          "bezpośredni kontakt",
+          "do przyschnięcia wszystkich zmian skórnych lub 1 doba skutecznej antybiotykoterapii",
+          "brak wysięku, leczenie skutecznym antybiotykiem przez 48–72 h",
+          "nosicielstwo nie wymaga izolacji"
+        ],
+        [
+          "Błonica",
+          "inhalacyjna lub bezpośredni kontakt",
+          "do czasu uzyskania 2 ujemnych posiewów z gardła pobranych przynajmniej w 24-godzinnym odstępie",
+          "do czasu uzyskania 2 ujemnych posiewów z gardła pobranych przynajmniej w 24-godzinnym odstępie oraz po wykluczeniu uszkodzenia mięśnia sercowego",
+          ""
+        ],
+        [
+          "Krztusiec",
+          "drogą kropelkową lub bezpośredni kontakt",
+          "21 dni lub 5 dni skutecznej antybiotykoterapii (makrolidy lub kotrimoksazol)",
+          "21 dni lub 5 dni skutecznej antybiotykoterapii oraz dobre samopoczucie, brak kaszlu i duszności prowokowanych przez wysiłek",
+          "odporność poszczepienna utrzymuje się przez około 5 lat po dawce przypominającej"
+        ],
+        [
+          "Gruźlica płuc",
+          "inhalacyjna",
+          "brak prątków w preparacie bezpośrednim, co najmniej 2–3 tygodnie skutecznego leczenia",
+          "według zaleceń lekarza prowadzącego leczenie",
+          "dzieci <12 lat zwykle nie są zaraźliwe; o powrocie do szkoły decyduje lekarz leczący"
+        ],
+        [
+          "Borelioza z Lyme",
+          "przez kleszcze",
+          "nie wymaga izolacji",
+          "w zależności od postaci klinicznej",
+          "niezaraźliwa"
+        ],
+        [
+          "Angina paciorkowcowa, płonica, sepsa i {{inne choroby bakteryjne|Z wyjątkiem krztuśca i gruźlicy}}",
+          "zwykle kropelkowa i kontakt bezpośredni",
+          "1 doba skutecznej antybiotykoterapii",
+          "pod warunkiem powrotu dobrego samopoczucia przez co najmniej 72 h",
+          "po 1. dobie chory przestaje być zaraźliwy dla otoczenia, warunkiem powrotu do szkoły jest dobre samopoczucie"
+        ],
+        [
+          "Odra",
+          "inhalacyjna",
+          "minimum 4 dni od pojawienia się osutki oraz po ustąpieniu gorączki",
+          "pod warunkiem powrotu dobrego samopoczucia przez co najmniej 72 h",
+          "osoby, które przechorowały odrę lub otrzymały dwie dawki szczepionki, uważa się za uodpornione"
+        ],
+        [
+          "Rumień zakaźny",
+          "inhalacyjna",
+          "nie wymaga izolacji",
+          "do czasu powrotu dobrego samopoczucia",
+          "w chwili wystąpienia osutki nie jest już zaraźliwy"
+        ],
+        [
+          "Mononukleoza zakaźna",
+          "kontakt ze śliną chorego",
+          "do czasu, gdy powróci dobre samopoczucie",
+          "do czasu powrotu dobrego samopoczucia oraz zmniejszenia wątroby i śledziony, po minimum 4 tygodniach",
+          "zaraźliwość jest największa przez kilka miesięcy po chorobie; wirus EBV jest okresowo wydalany w ślinie do końca życia"
+        ],
+        [
+          "Grzybica skóry gładkiej",
+          "kontakt bezpośredni",
+          "przykryte zmiany nie wymagają izolacji, odkryte zwykle są mało zaraźliwe",
+          "co najmniej 72 h skutecznej terapii przeciwgrzybiczej",
+          "dotyczy sportów kontaktowych"
+        ],
+        [
+          "Grzybica skóry owłosionej głowy",
+          "kontakt bezpośredni",
+          "po 72 h skutecznej terapii",
+          "co najmniej 14 dni skutecznej terapii przeciwgrzybiczej",
+          "dotyczy sportów kontaktowych"
+        ],
+        [
+          "Opryszczka pierwotna",
+          "kontakt bezpośredni",
+          "do czasu przyschnięcia i pokrycia strupem wszystkich zmian odkrytych",
+          "do czasu przyschnięcia i pokrycia strupem wszystkich zmian odkrytych oraz braku nowych zmian i dobrego samopoczucia przez 72 h",
+          "bardzo zaraźliwy jest płyn z pęcherzyków, zmiany zakryte odzieżą lub opatrunkiem nie muszą być zagojone"
+        ],
+        [
+          "Opryszczka nawrotowa",
+          "kontakt bezpośredni",
+          "nie wymaga izolacji, o ile nie występuje nadmierne ślinienie",
+          "do czasu przyschnięcia i pokrycia strupem wszystkich zmian",
+          ""
+        ],
+        [
+          "Świerzb",
+          "kontakt bezpośredni",
+          "24 h po zakończeniu pierwszej skutecznej terapii",
+          "24 h po zakończeniu pierwszej skutecznej terapii",
+          ""
+        ],
+        [
+          "Wszawica",
+          "kontakt bezpośredni",
+          "do czasu wyleczenia",
+          "do czasu wyleczenia",
+          ""
+        ],
+        [
+          "Glistnica",
+          "fekalno-oralna",
+          "nie wymaga izolacji",
+          "nie wymaga izolacji",
+          ""
+        ],
+        [
+          "Biegunka ostra",
+          "fekalno-oralna",
+          "do ustąpienia ostrej biegunki",
+          "do ustąpienia ostrej biegunki oraz powrotu dobrego samopoczucia",
+          "jeżeli znany jest czynnik etiologiczny, można dokładniej określić okres zaraźliwości: np. *Campylobacter* 3 doby leczenia makrolidem"
+        ],
+        [
+          "Biegunka salmonellowa",
+          "fekalno-oralna",
+          "do ustąpienia ostrej biegunki",
+          "do ustąpienia ostrej biegunki oraz powrotu dobrego samopoczucia przez 72 h",
+          "podstawą zapobiegania jest higiena – mycie rąk po korzystaniu z toalety i przed jedzeniem"
+        ],
+        [
+          "Nosicielstwo *Salmonella spp.*",
+          "fekalno-oralna",
+          "",
+          "",
+          "podstawą zapobiegania jest higiena – mycie rąk po korzystaniu z toalety i przed jedzeniem"
+        ],
+        [
+          "Lamblioza",
+          "fekalno-oralna",
+          "do ustąpienia ostrej biegunki",
+          "do ustąpienia ostrej biegunki oraz powrotu dobrego samopoczucia",
+          "podstawą zapobiegania jest higiena – mycie rąk po korzystaniu z toalety i przed jedzeniem"
+        ],
+        [
+          "Przeziębienie",
+          "inhalacyjna, kropelkowa lub kontakt bezpośredni",
+          "do czasu, gdy powróci dobre samopoczucie",
+          "do czasu, gdy powróci dobre samopoczucie",
+          "przeziębienia są bardzo częste, trudno izolować wszystkich przeziębionych"
+        ],
+        [
+          "Zapalenie oskrzeli",
+          "inhalacyjna, kropelkowa lub kontakt bezpośredni",
+          "generalnie nie wymaga izolacji",
+          "do powrotu dobrego samopoczucia",
+          "intensywny kaszel jest wskazaniem do zwolnienia z zajęć, ponieważ przeszkadza w lekcjach"
+        ],
+        [
+          "Wymioty",
+          "w zależności od czynnika etiologicznego, zwykle kropelkowa lub fekalno-oralna",
+          "jeżeli w przeddzień wystąpiło ≥2 epizodów wymiotów, aż do ich ustąpienia",
+          "ustąpienie wymiotów i powrót dobrego samopoczucia",
+          "jeżeli znana jest niezakaźna przyczyna wymiotów, dziecko nie wymaga izolacji"
+        ],
+        [
+          "Gorączka",
+          "w zależności od czynnika etiologicznego",
+          "do czasu ustąpienia",
+          "ustąpienie gorączki i powrót dobrego samopoczucia",
+          "gorączka jako objaw izolowany nie wymaga izolacji (może być niezakaźna)"
+        ],
+        [
+          "OZUŚ (zapalenie ucha środkowego)",
+          "zwykle kropelkowa",
+          "nie wymaga izolacji",
+          "",
+          "jeżeli występuje silny ból, dziecko powinno pozostać w domu"
+        ],
+        [
+          "Choroba dłoni, stóp i jamy ustnej (HFMD)",
+          "kropelkowa, fekalno-oralna i kontakt bezpośredni",
+          "do czasu, gdy powróci dobre samopoczucie, pod warunkiem że nie występują wykwity w jamie ustnej z towarzyszącym nadmiernym ślinieniem się",
+          "do czasu, gdy powróci dobre samopoczucie, pod warunkiem że nie występują wykwity w jamie ustnej z towarzyszącym nadmiernym ślinieniem się",
+          "podstawą profilaktyki jest higiena; zaraźliwy jest kał, bardzo zaraźliwy płyn pęcherzyków na błonach śluzowych"
+        ],
+        [
+          "Zapalenie spojówek ostre",
+          "kontakt bezpośredni",
+          "nie wymaga izolacji",
+          "do ustąpienia ostrych objawów",
+          "bakteryjne zapalenie spojówek – 24 h właściwej antybiotykoterapii"
+        ]
+      ],
+      "zrodlo": "mp.pl, grudzień 2026 r."
     }
   ],
   "postaci": [

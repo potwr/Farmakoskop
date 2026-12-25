@@ -1866,7 +1866,15 @@ textarea:focus, textarea:focus-visible, select:focus-visible,
 
 
 /* ściąga z "paski": true – co drugi wiersz z lekkim tłem, żeby długie listy tekstu się nie zlewały */
-.cheat-striped tbody tr:nth-child(even) td:not([class*="c-"]) { background: color-mix(in srgb, var(--surface-2) 50%, var(--surface)); }
+.cheat-striped tbody tr:nth-child(even of :not([hidden])) th, .cheat-striped tbody tr:nth-child(even of :not([hidden])) td:not([class*="c-"]) { background: color-mix(in srgb, var(--surface-2) 50%, var(--surface)); }
+/* "klasa": "cheat-sticky" – nagłówek długiej tabeli zostaje na ekranie; na wąskim ekranie tabela przewija się we własnej ramce */
+.table-wrap:has(> .cheat-sticky) { max-height: calc(100vh - var(--top-h) - 24px); overflow: auto; }
+.cheat-filter { max-width: 360px; margin: 0 0 12px; }  /* wygląd z .icd-filter */
+.cheat-sticky thead th { text-wrap: balance; z-index: 3; box-shadow: inset 0 -1px 0 var(--border); }
+@media (min-width: 1000px) {
+  .table-wrap:has(> .cheat-sticky) { max-height: none; overflow: clip; }  /* clip, nie visible: przycina rogi, a sticky dalej działa */
+  .cheat-sticky thead th { top: var(--top-h); }
+}
 
 /* =========================================================
    Materiały dla pacjentów (karty jak ściągi + druk jednego materiału)

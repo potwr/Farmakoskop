@@ -1323,6 +1323,17 @@ $(function () {
     // w spisie (#/sciagi) list jest kilka – przycisk patrzy na wszystkie
     $('[data-act="cheat-all"]').text($('.cheat-list .cheat-card').not('[open]').length ? 'Rozwiń wszystkie' : 'Zwiń wszystkie');
   }, true);
+  // szukajka w ściądze: zostają wiersze, których pierwsza komórka zawiera wpisany tekst (bez polskich znaków)
+  $(document).on('input', '.cheat-find', function () {
+    var q = norm(this.value.trim()), $body = $(this).closest('.cheat-body'), n = 0;
+    $body.find('tbody tr').each(function () {
+      var hit = norm(this.cells[0].textContent.replace(/\u00a0/g, ' ')).indexOf(q) >= 0;
+      this.hidden = !hit;
+      if (hit) n++;
+    });
+    $body.find('.table-wrap').prop('hidden', !n);
+    $body.find('.cheat-none').prop('hidden', !!n);
+  });
   $(document).on('click', '[data-act="cheat-all"]', function () {
     var $cards = $('.cheat-list .cheat-card');
     $cards.prop('open', $cards.not('[open]').length > 0);
