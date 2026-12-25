@@ -6,12 +6,76 @@
   "narzedzia": [
     {
       "id": "przeziebienie-dzieci",
-      "tytul": "Dobór leczenia przeziębienia u dzieci",
-      "opis": "Preparaty na katar, kaszel i gorączkę dobrane do wieku, masy ciała i postaci",
+      "tytul": "Dobór leczenia infekcji GDO u dzieci",
+      "szukaj": ["przeziębienie", "gdo", "katar", "kaszel", "infekcja", "dzieci", "ból gardła"],
+      "opis": "Preparaty na ból gardła, katar, kaszel i gorączkę dobrane do wieku, masy ciała i postaci",
       "zrodlo": "ulotki i ChPL (rejestr URPL, mp.pl, doz.pl), grudzień 2026 r."
     }
   ],
   "preparaty": {
+    "gardlo": {
+      "Benzydamina": {
+        "aerozol": {
+          "od urodzenia": ["**Tantum Verde** aerozol 1,5 mg/ml", "**Hascosept** aerozol 1,5 mg/ml"]
+        },
+        "plukanka": {
+          "od 6 lat": [{"t": "**Tantum Verde** płyn 1,5 mg/ml", "uwaga": "płyn do płukania: ChPL nie podaje wieku; od 6 lat – dziecko musi umieć płukać gardło"}, {"t": "**Hascosept** płyn 1,5 mg/ml", "uwaga": "płyn do płukania: ChPL nie podaje wieku; od 6 lat – dziecko musi umieć płukać gardło"}]
+        },
+        "pastylki": {
+          "od 6 lat": ["**Tantum Verde** pastylki 3 mg", "**Hascosept** pastylki 3 mg"]
+        }
+      },
+      "Benzydamina + cetylopirydyna": {
+        "aerozol": {
+          "od 6 lat": ["**Tantum Verde Duo** aerozol", "**Septolete ultra** aerozol"]
+        },
+        "pastylki": {
+          "od 6 lat": ["**Septolete ultra** pastylki"]
+        }
+      },
+      "Odkażające": {
+        "pastylki": {
+          "od 4 lat": ["**Septolete Junior** pastylki 1,2 mg"],
+          "od 12 lat": ["**Octeangin** pastylki 2,6 mg"],
+          "od 6 lat": ["**Strepsils Junior** pastylki", "**Strepsils** z mentolem i eukaliptusem", "**Neo-Angin** tabletki do ssania"]
+        },
+        "aerozol": {
+          "od 6 lat": ["**Neo-Angin** spray"]
+        }
+      },
+      "Odkażające + znieczulające": {
+        "pastylki": {
+          "od 6 lat": ["**Orofar Junior** tabletki do ssania", "**Orofar Max** pastylki"]
+        },
+        "aerozol": {
+          "od 6 lat": ["**Orofar Total Action** aerozol"]
+        }
+      },
+      "Flurbiprofen": {
+        "pastylki": {
+          "od 12 lat": ["**Orofar Ultra** pastylki 8,75 mg", "**Strepsils Intensive** pastylki 8,75 mg", "**Cholinex Direct** pastylki 8,75 mg"]
+        },
+        "aerozol": {
+          "od 12 lat": ["**Strepsils Intensive Direct** aerozol"]
+        }
+      },
+      "Salicylan choliny": {
+        "pastylki": {
+          "od 12 lat": ["**Cholinex** pastylki 150 mg"]
+        }
+      },
+      "Heksylorezorcynol + benzalkonium": {
+        "pastylki": {
+          "od 7 lat": ["**Cholinex Intense** pastylki"]
+        }
+      },
+      "Nawilżające i osłaniające": {
+        "pastylki": {
+          "od 6 lat": ["**Tabletki emskie** z Wadowic"],
+          "od 4 lat": ["**Isla Moos** pastylki", "**Isla Mint** pastylki", "**Isla Junior** pastylki"]
+        }
+      }
+    },
     "katar": {
       "Ksylometazolina": {
         "krople": {
@@ -254,6 +318,7 @@
     }
   },
   "sciagi": [
+    {"tytul": "Preparaty na ból gardła dla dzieci", "zRekordow": {"objaw": ["gardlo"]}, "kolumny": [{"tekst": "Wiek"}, {"tekst": "Aerozol", "postac": "aerozol"}, {"tekst": "Pastylki / tabletki do ssania", "postac": "pastylki"}, {"tekst": "Płyn do płukania", "postac": "plukanka"}], "szerokosci": ["14%", "28%", "38%", "20%"], "szukaj": ["ból gardła", "gardło"], "uwagi": "Preparat znajduje się w wierszu wieku, od którego można go stosować, także u starszych dzieci.", "zrodlo": "ulotki i ChPL (rejestr URPL, mp.pl, doz.pl), grudzień 2026 r."},
     {
       "tytul": "Preparaty na katar dla dzieci",
       "zRekordow": {"objaw": ["katar"]},
@@ -624,7 +689,8 @@
     ["tabletki", "Tabletki / kapsułki", ["tabletki", "kapsulki"]],
     ["saszetki", "Saszetki", ["saszetki"]],
     ["pastylki", "Pastylki", ["pastylki"]],
-    ["czopki", "Czopki", ["czopki"]]
+    ["czopki", "Czopki", ["czopki"]],
+    ["plukanka", "Płyn do płukania", ["plukanka"]]
   ],
   "ostrzezenia": [
     {
@@ -676,6 +742,34 @@
     "katar": "2–3 razy dziennie 1 dawka do każdego otworu nosowego; kierować na boczną ścianę nosa. Nie stosować dłużej niż 7 dni."
   },
   "dawkowanieKaszlu": {
+    "Tantum Verde aerozol 1,5 mg/ml|aerozol": {"nazwa": "Tantum Verde aerozol 1,5 mg/ml", "pasma": [{"wiekDo": 6, "naKg": 4, "maksNaRaz": 4, "odstep": "2–6 × dz.", "t": "< 6 lat: 1 rozpylenie na 4 kg masy ciała (maks. 4), 2–6 × dz."}, {"wiekOd": 6, "wiekDo": 12, "odstep": "4 rozpylenia 2–6 × dz.", "t": "6–12 lat: 4 rozpylenia 2–6 × dz."}, {"wiekOd": 12, "odstep": "4–8 rozpyleń 2–6 × dz.", "t": "> 12 lat: 4–8 rozpyleń 2–6 × dz."}], "czas": "maks. 7 dni"},
+    "Tantum Verde płyn 1,5 mg/ml|plukanka": {"nazwa": "Tantum Verde płyn 1,5 mg/ml", "pasma": [{"wiekOd": 6, "odstep": "płukać 15 ml 2–3 × dz., nie połykać", "t": "od 6 lat: płukać 15 ml 2–3 × dz., nie połykać"}], "czas": "maks. 7 dni"},
+    "Tantum Verde pastylki 3 mg|pastylki": {"nazwa": "Tantum Verde pastylki 3 mg", "pasma": [{"wiekOd": 6, "odstep": "1 pastylka 3 × dz.", "t": "od 6 lat: 1 pastylka 3 × dz."}], "czas": "maks. 7 dni"},
+    "Hascosept aerozol 1,5 mg/ml|aerozol": {"nazwa": "Hascosept aerozol 1,5 mg/ml", "pasma": [{"wiekDo": 6, "naKg": 4, "maksNaRaz": 4, "odstep": "2–6 × dz.", "t": "< 6 lat: 1 rozpylenie na 4 kg masy ciała (maks. 4), 2–6 × dz."}, {"wiekOd": 6, "wiekDo": 12, "odstep": "4 rozpylenia 2–6 × dz.", "t": "6–12 lat: 4 rozpylenia 2–6 × dz."}, {"wiekOd": 12, "odstep": "4–8 rozpyleń 2–6 × dz.", "t": "> 12 lat: 4–8 rozpyleń 2–6 × dz."}], "czas": "maks. 7 dni"},
+    "Hascosept płyn 1,5 mg/ml|plukanka": {"nazwa": "Hascosept płyn 1,5 mg/ml", "pasma": [{"wiekOd": 6, "odstep": "płukać 15 ml 2–3 × dz., nie połykać", "t": "od 6 lat: płukać 15 ml 2–3 × dz., nie połykać"}], "czas": "maks. 7 dni"},
+    "Hascosept pastylki 3 mg|pastylki": {"nazwa": "Hascosept pastylki 3 mg", "pasma": [{"wiekOd": 6, "odstep": "1 pastylka 3 × dz.", "t": "od 6 lat: 1 pastylka 3 × dz."}], "czas": "maks. 7 dni"},
+    "Tantum Verde Duo aerozol|aerozol": {"nazwa": "Tantum Verde Duo aerozol", "pasma": [{"wiekOd": 6, "wiekDo": 12, "odstep": "1 rozpylenie 3–5 × dz., odstęp ≥ 2 h", "t": "6–12 lat: 1 rozpylenie 3–5 × dz., co ≥ 2 h"}, {"wiekOd": 12, "odstep": "1–2 rozpylenia 3–5 × dz., odstęp ≥ 2 h", "t": "> 12 lat: 1–2 rozpylenia 3–5 × dz., co ≥ 2 h"}], "czas": "maks. 7 dni"},
+    "Septolete ultra aerozol|aerozol": {"nazwa": "Septolete ultra aerozol", "pasma": [{"wiekOd": 6, "wiekDo": 12, "odstep": "1 rozpylenie 3–5 × dz., odstęp ≥ 2 h", "t": "6–12 lat: 1 rozpylenie 3–5 × dz., co ≥ 2 h"}, {"wiekOd": 12, "odstep": "1–2 rozpylenia 3–5 × dz., odstęp ≥ 2 h", "t": "> 12 lat: 1–2 rozpylenia 3–5 × dz., co ≥ 2 h"}], "czas": "maks. 7 dni"},
+    "Septolete ultra pastylki|pastylki": {"nazwa": "Septolete ultra pastylki", "pasma": [{"wiekOd": 6, "wiekDo": 12, "odstep": "1 pastylka 3 × dz.", "t": "6–12 lat: 1 pastylka 3 × dz."}, {"wiekOd": 12, "odstep": "1 pastylka 3–4 × dz.", "t": "> 12 lat: 1 pastylka 3–4 × dz."}], "czas": "maks. 7 dni"},
+    "Septolete Junior pastylki 1,2 mg|pastylki": {"nazwa": "Septolete Junior pastylki 1,2 mg", "pasma": [{"wiekOd": 4, "wiekDo": 10, "odstep": "1 pastylka co 3–4 h", "maksDoba": "4 pastylki", "t": "4–10 lat: co 3–4 h, maks. 4 na dobę"}, {"wiekOd": 10, "wiekDo": 12, "odstep": "1 pastylka co 3–4 h", "maksDoba": "6 pastylek", "t": "10–12 lat: co 3–4 h, maks. 6 na dobę"}, {"wiekOd": 12, "odstep": "1 pastylka co 2–3 h", "maksDoba": "8 pastylek", "t": "> 12 lat: co 2–3 h, maks. 8 na dobę"}]},
+    "Octeangin pastylki 2,6 mg|pastylki": {"nazwa": "Octeangin pastylki 2,6 mg", "pasma": [{"wiekOd": 12, "odstep": "1 pastylka co 2–3 h", "maksDoba": "6 pastylek", "t": "od 12 lat: 1 pastylka co 2–3 h, maks. 6 pastylek na dobę"}], "czas": "maks. 4 dni"},
+    "Strepsils Junior pastylki|pastylki": {"nazwa": "Strepsils Junior pastylki", "pasma": [{"wiekOd": 6, "odstep": "1 pastylka co 2–3 h", "maksDoba": "8 pastylek", "t": "od 6 lat: 1 pastylka co 2–3 h, maks. 8 pastylek na dobę"}], "czas": "maks. 3 dni"},
+    "Strepsils z mentolem i eukaliptusem|pastylki": {"nazwa": "Strepsils z mentolem i eukaliptusem", "pasma": [{"wiekOd": 6, "odstep": "1 pastylka co 2–3 h", "maksDoba": "8 pastylek", "t": "od 6 lat: 1 pastylka co 2–3 h, maks. 8 pastylek na dobę"}], "czas": "maks. 3 dni"},
+    "Neo-Angin tabletki do ssania|pastylki": {"nazwa": "Neo-Angin tabletki do ssania", "pasma": [{"wiekOd": 6, "odstep": "1 tabletka co 2–3 h", "maksDoba": "6 tabletek", "t": "od 6 lat: 1 tabletka co 2–3 h, maks. 6 tabletek na dobę"}], "czas": "maks. 3–4 dni"},
+    "Neo-Angin spray|aerozol": {"nazwa": "Neo-Angin spray", "pasma": [{"wiekOd": 6, "odstep": "1 dawka (2 naciśnięcia) do 6 × dz.", "t": "od 6 lat: 1 dawka (2 naciśnięcia) do 6 × dz."}], "czas": "maks. 3–4 dni"},
+    "Orofar Junior tabletki do ssania|pastylki": {"nazwa": "Orofar Junior tabletki do ssania", "pasma": [{"wiekOd": 6, "wiekDo": 12, "odstep": "1 tabletka co 2–3 h", "maksDoba": "6 tabletek", "t": "6–12 lat: co 2–3 h, maks. 6 na dobę"}, {"wiekOd": 12, "odstep": "1 tabletka co 2–3 h", "maksDoba": "10 tabletek", "t": "> 12 lat: co 2–3 h, maks. 10 na dobę"}], "czas": "maks. 7 dni"},
+    "Orofar Max pastylki|pastylki": {"nazwa": "Orofar Max pastylki", "pasma": [{"wiekOd": 6, "wiekDo": 12, "odstep": "1 pastylka co 3–4 h", "maksDoba": "3 pastylki", "t": "6–12 lat: co 3–4 h, maks. 3 na dobę"}, {"wiekOd": 12, "odstep": "1 pastylka co 1–3 h", "maksDoba": "6 pastylek", "t": "> 12 lat: co 1–3 h, maks. 6 na dobę"}], "czas": "maks. 5 dni"},
+    "Orofar Total Action aerozol|aerozol": {"nazwa": "Orofar Total Action aerozol", "pasma": [{"wiekOd": 6, "odstep": "2–3 rozpylenia 3–6 × dz., odstęp ≥ 2–3 h", "t": "od 6 lat: 2–3 rozpylenia 3–6 × dz., odstęp ≥ 2–3 h"}], "czas": "maks. 7 dni"},
+    "Orofar Ultra pastylki 8,75 mg|pastylki": {"nazwa": "Orofar Ultra pastylki 8,75 mg", "pasma": [{"wiekOd": 12, "odstep": "1 pastylka co 3–6 h", "maksDoba": "5 pastylek", "t": "od 12 lat: 1 pastylka co 3–6 h, maks. 5 pastylek na dobę"}], "czas": "maks. 3 dni"},
+    "Strepsils Intensive pastylki 8,75 mg|pastylki": {"nazwa": "Strepsils Intensive pastylki 8,75 mg", "pasma": [{"wiekOd": 12, "odstep": "1 pastylka co 3–6 h", "maksDoba": "5 pastylek", "t": "od 12 lat: 1 pastylka co 3–6 h, maks. 5 pastylek na dobę"}], "czas": "maks. 3 dni"},
+    "Strepsils Intensive Direct aerozol|aerozol": {"nazwa": "Strepsils Intensive Direct aerozol", "pasma": [{"wiekOd": 12, "odstep": "1 dawka (3 rozpylenia) co 3–6 h", "maksDoba": "5 dawek", "t": "od 12 lat: 1 dawka (3 rozpylenia) co 3–6 h, maks. 5 dawek na dobę"}], "czas": "maks. 3 dni"},
+    "Cholinex Direct pastylki 8,75 mg|pastylki": {"nazwa": "Cholinex Direct pastylki 8,75 mg", "pasma": [{"wiekOd": 12, "odstep": "1 pastylka co 3–6 h", "maksDoba": "5 pastylek", "t": "od 12 lat: 1 pastylka co 3–6 h, maks. 5 pastylek na dobę"}], "czas": "maks. 3 dni"},
+    "Cholinex pastylki 150 mg|pastylki": {"nazwa": "Cholinex pastylki 150 mg", "pasma": [{"wiekOd": 12, "odstep": "1 pastylka 4–6 × dz.", "t": "od 12 lat: 1 pastylka 4–6 × dz."}]},
+    "Cholinex Intense pastylki|pastylki": {"nazwa": "Cholinex Intense pastylki", "pasma": [{"wiekOd": 7, "wiekDo": 12, "odstep": "1 pastylka co 3 h", "maksDoba": "4 pastylki", "t": "7–12 lat: co 3 h, maks. 4 na dobę"}, {"wiekOd": 12, "odstep": "1 pastylka co 3 h", "maksDoba": "8 pastylek", "t": "> 12 lat: co 3 h, maks. 8 na dobę"}]},
+    "Tabletki emskie z Wadowic|pastylki": {"nazwa": "Tabletki emskie z Wadowic", "pasma": [{"wiekOd": 6, "odstep": "1 pastylka 3–5 × dz.", "t": "od 6 lat: 1 pastylka 3–5 × dz."}], "czas": "maks. 3 tygodnie"},
+    "Isla Moos pastylki|pastylki": {"nazwa": "Isla Moos pastylki", "pasma": [{"wiekOd": 4, "odstep": "1–2 pastylki kilka razy na dobę", "t": "od 4 lat: 1–2 pastylki kilka razy na dobę"}], "czas": "brak poprawy po 10 dniach – do lekarza"},
+    "Isla Mint pastylki|pastylki": {"nazwa": "Isla Mint pastylki", "pasma": [{"wiekOd": 4, "odstep": "1–2 pastylki kilka razy na dobę", "t": "od 4 lat: 1–2 pastylki kilka razy na dobę"}], "czas": "brak poprawy po 10 dniach – do lekarza"},
+    "Isla Junior pastylki|pastylki": {"nazwa": "Isla Junior pastylki", "pasma": [{"wiekOd": 4, "odstep": "1 pastylka w razie potrzeby", "maksDoba": "6 pastylek", "t": "od 4 lat: 1 pastylka w razie potrzeby, maks. 6 pastylek na dobę"}], "czas": "brak poprawy po 10 dniach – do lekarza"},
     "Sinecod krople|krople": {"nazwa": "Sinecod krople 5 mg/ml", "pasma": [{"wiekOd": 0.1667, "wiekDo": 1, "krople": [10, 10], "razy": [4, 4], "t": "od 2 mies. do ukończenia 1. r.ż.: 10 kropli (2,5 mg) 4 razy na dobę"}, {"wiekOd": 1, "wiekDo": 3, "krople": [15, 15], "razy": [4, 4], "t": "po ukończeniu 1. r.ż. do 3 lat: 15 kropli (3,75 mg) 4 razy na dobę"}, {"wiekOd": 3, "krople": [25, 25], "razy": [4, 4], "t": "powyżej 3 lat: 25 kropli (6,25 mg) 4 razy na dobę"}], "uw": ["< 2. mies. ż.: nie stosować"], "czas": "maks. 7 dni bez konsultacji z lekarzem"},
     "Supremin|syrop": {"nazwa": "Supremin 4 mg/5 ml", "pasma": [{"wiekOd": 2, "wiekDo": 6, "ml": [5, 5], "razy": [3, 3], "miarka": "1 łyżeczka miarowa", "t": "2–6 lat: 4 mg (1 łyżeczka miarowa) 3 razy na dobę"}, {"wiekOd": 6, "wiekDo": 12, "ml": [10, 10], "razy": [3, 3], "miarka": "2 łyżeczki miarowe", "t": "6–12 lat: 8 mg (2 łyżeczki) 3 razy na dobę"}, {"wiekOd": 12, "wiekDo": 18, "ml": [15, 15], "razy": [3, 3], "miarka": "3 łyżeczki miarowe", "t": "> 12 lat: 12 mg (3 łyżeczki) 3 razy na dobę"}, {"wiekOd": 18, "ml": [15, 15], "razy": [4, 4], "miarka": "3 łyżeczki miarowe", "t": "dorośli: 12 mg (3 łyżeczki) 4 razy na dobę"}], "uw": ["przed posiłkami"]},
     "Sinecod syrop|syrop": {"nazwa": "Sinecod syrop 1,5 mg/ml", "pasma": [{"wiekOd": 3, "wiekDo": 6, "ml": [5, 5], "razy": [3, 3], "t": "3–6 lat: 5 ml (7,5 mg) 3 razy na dobę"}, {"wiekOd": 6, "wiekDo": 12, "ml": [10, 10], "razy": [3, 3], "t": "6–12 lat: 10 ml (15 mg) 3 razy na dobę"}, {"wiekOd": 12, "wiekDo": 18, "ml": [15, 15], "razy": [3, 3], "t": "młodzież > 12 lat: 15 ml (22,5 mg) 3 razy na dobę"}, {"wiekOd": 18, "ml": [15, 15], "razy": [4, 4], "t": "dorośli: 15 ml 4 razy na dobę"}], "uw": ["< 3 lat: nie stosować"], "czas": "maks. 7 dni bez konsultacji z lekarzem"},

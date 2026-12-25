@@ -339,7 +339,7 @@ App.viewCategory = function (katId, q) {
     (DB.narzedzia(k.id).length ? '<div tabindex="0" role="button" class="tab' + (tab === 'narzedzia' ? ' active' : '') + '" data-tab="narzedzia">Narzędzia (' + DB.narzedzia(k.id).length + ')</div>' : '') +
     (mats.length ? '<div tabindex="0" role="button" class="tab' + (tab === 'materialy' ? ' active' : '') + '" data-tab="materialy">Materiały dla pacjentów (' + mats.length + ')</div>' : '') + '</div>';
   if (tab === 'materialy' && mats.length) {
-    h += '<ul class="mat-list">' + mats.map(function (m, i) { return R.material(m, matKey(m, i), matMatch(q.material, m, i)); }).join('') + '</ul>';
+    return h + '<ul class="mat-list">' + mats.map(function (m, i) { return R.material(m, matKey(m, i), matMatch(q.material, m, i)); }).join('') + '</ul>';
   }
   if (tab === 'narzedzia' && DB.narzedzia(k.id).length) {
     var tl = DB.narzedzia(k.id);

@@ -124,11 +124,11 @@ Tekst bloków to prosty Markdown jak w ściągach (`**pogrubienie**`, `*kursywa*
 
 ### Przeziębienie: ściągi z rekordów i narzędzie doboru
 
-Kategoria `przeziebienie` (`data/przeziebienie.json`) nie ma grup leków. Jedynym źródłem prawdy o preparatach jest drzewo `"preparaty"` (na górze pliku); z niego składają się trzy ściągi (katar, kaszel, przeciwgorączkowe) i działa narzędzie „Dobór leczenia przeziębienia u dzieci” (`js/przeziebienie.js`). Zmieniasz preparat w jednym miejscu, a ściąga i narzędzie zmieniają się razem.
+Kategoria `przeziebienie` (`data/przeziebienie.json`) nie ma grup leków. Jedynym źródłem prawdy o preparatach jest drzewo `"preparaty"` (na górze pliku); z niego składają się cztery ściągi (ból gardła, katar, kaszel, przeciwgorączkowe) i działa narzędzie „Dobór leczenia infekcji GDO u dzieci” (`js/przeziebienie.js`). Zmieniasz preparat w jednym miejscu, a ściąga i narzędzie zmieniają się razem.
 
 ```jsonc
 "preparaty": {
-  "kaszel-suchy": {                       // objaw: katar | kaszel-suchy | kaszel-mokry | goraczka
+  "kaszel-suchy": {                       // objaw: gardlo | katar | kaszel-suchy | kaszel-mokry | goraczka
     "Dekstrometorfan": {                  // substancja (kolumna ściągi)
       "syrop": {                          // postać (z listy "postaci"); „postać · grupa” łączy pozycje w jedną linię komórki
         "od 2 lat": [                     // etykieta wiersza ściągi; z niej liczony zakres wieku

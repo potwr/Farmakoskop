@@ -203,12 +203,13 @@
      ========================================================= */
   /* name = pole formularza, id = objaw w danych; kolejność = kolejność sekcji wyniku */
   var OBJAWY = [
+    { name: 'gardlo', id: 'gardlo', nazwa: 'Ból gardła', btn: 'Ból gardła' },
     { name: 'katar', id: 'katar', nazwa: 'Katar', btn: 'Katar' },
     { name: 'suchy', id: 'kaszel-suchy', nazwa: 'Kaszel suchy', btn: 'Kaszel suchy' },
     { name: 'mokry', id: 'kaszel-mokry', nazwa: 'Kaszel produktywny', btn: 'Kaszel produktywny' },
     { name: 'goraczka', id: 'goraczka', nazwa: 'Gorączka lub leczenie przeciwzapalne', btn: 'Gorączka / przeciwzapalne' }
   ];
-  var DEF = { lat: '', mies: '', kg: '', katar: false, suchy: false, mokry: false, goraczka: false, postaci: [] };
+  var DEF = { lat: '', mies: '', kg: '', gardlo: false, katar: false, suchy: false, mokry: false, goraczka: false, postaci: [] };
 
   function num(v) {
     var n = parseFloat(String(v).replace(',', '.'));
@@ -245,7 +246,7 @@
         row('Postać', '<div class="pz-togs">' + post + '</div>', 'postac') +
       '</section>' +
       '<section class="pz-res" aria-label="Propozycje preparatów" aria-live="polite"></section>' +
-      '<p class="pz-foot">' + nb('Propozycje pochodzą z tych samych rekordów co trzy ściągi kategorii Przeziębienie; wiek i masę ciała zestawiono z zakresami z ulotek i ChPL. Narzędzie nie zastępuje oceny klinicznej.') + '</p>' +
+      '<p class="pz-foot">' + nb('Propozycje pochodzą z tych samych rekordów co cztery ściągi kategorii Przeziębienie; wiek i masę ciała zestawiono z zakresami z ulotek i ChPL. Narzędzie nie zastępuje oceny klinicznej.') + '</p>' +
       '</div>';
   }
 
@@ -450,8 +451,10 @@
      ========================================================= */
   var LSTYLE = 'num';
   try { var ls0 = localStorage.getItem('fk-pz-lstyle'); if (ls0 === 'num' || ls0 === 'dash' || ls0 === 'dot') LSTYLE = ls0; } catch (e) {}   // styl listy zaleceń: num (1. ), dash (– ), dot (. ) – bez numeracji, do doklejenia do własnej listy
-  var LST = { num: ['1.', 'numerowana'], dash: ['–', 'myślniki'], dot: ['.', 'kropki'] };
-  function mark(n) { return LSTYLE === 'num' ? (n + 1) + '. ' : LSTYLE === 'dash' ? '– ' : '. '; }
+  var LST = { num: ['1.', 'numerowana'], dash: ['-', 'myślniki'], dot: ['.', 'kropki'] };
+  var INDENT = false;   // wcięcie: 4 spacje przed każdą linią kopiowanej listy
+  try { INDENT = localStorage.getItem('fk-pz-indent') === '1'; } catch (e) {}
+  function mark(n) { return LSTYLE === 'num' ? (n + 1) + '. ' : LSTYLE === 'dash' ? '- ' : '. '; }
   var SEL = [];   // [{ id, d, r }] – d: wybrana dawka jednorazowa, r: wybrana liczba dawek na dobę
   function recId(r) { return [r.objaw, r.nazwa, r.opis || '', r.postac, r.wiek].join('|'); }
   function recById(id) { return recs().filter(function (r) { return recId(r) === id; })[0] || null; }
@@ -462,8 +465,10 @@
     var c = rule.kolumny.filter(function (k) { return k.klucz === keyOf(r); })[0];
     return c ? { rule: rule, col: c } : null;
   }
+  /* kaszel i ból gardła: dawkowanie osobne dla każdego preparatu ("dawkowanieKaszlu") */
+  function zBazyDawek(r) { return r.objaw === 'kaszel-suchy' || r.objaw === 'kaszel-mokry' || r.objaw === 'gardlo'; }
   function canAdd(r) {
-    if (r.objaw === 'kaszel-suchy' || r.objaw === 'kaszel-mokry') return !!dosEntry(r);
+    if (zBazyDawek(r)) return !!dosEntry(r);
     if (r.objaw === 'goraczka') return !!feverCol(r);
     return !!(data().dawkowanieObjawu || {})[r.objaw];
   }
@@ -508,7 +513,7 @@
   function lineFor(r, p, sel) {
     var out = { name: (r.nazwa + (r.opis ? ' ' + r.opis : '')).replace(/[\s\u00a0]+/g, ' '), opts: [], text: '', why: '' };
     var e, d, rz, t;
-    if (r.objaw === 'kaszel-suchy' || r.objaw === 'kaszel-mokry') {
+    if (zBazyDawek(r)) {
       e = dosEntry(r); out.name = e.nazwa;
       var pb = pickBand(e, p);
       if (!pb.b) { out.why = pb.why; return out; }
@@ -519,6 +524,13 @@
         tail = ', nie częściej niż co ' + b.odstepMin + ' h' + (b.maksMgKgDoba ? ', maks. ' + fnum(b.maksMgKgDoba * p.kg) + ' mg na dobę' : '');
         rz = b.razy; t = rz[0] === 1 ? 'do ' + rz[1] + ' × dz.' : rz[1] + ' × dz.';
         out.text = out.name + ' – ' + dose + ', ' + t + tail + (e.czas ? ', ' + e.czas : '');
+        return out;
+      }
+      if (b.naKg) {   // aerozol na gardło u małych dzieci: 1 rozpylenie na naKg kg masy ciała
+        if (p.kg === null) { out.why = 'podaj masę ciała'; return out; }
+        var n = Math.min(b.maksNaRaz, Math.floor(p.kg / b.naKg));
+        if (!n) { out.why = 'masa ciała poniżej ' + b.naKg + ' kg'; return out; }
+        out.text = out.name + ' – ' + n + ' ' + (n === 1 ? 'rozpylenie' : 'rozpylenia') + ' ' + b.odstep + (e.czas ? ', ' + e.czas : '');
         return out;
       }
       var rg = b[unit === 'tabl' ? 'tabl' : unit];
@@ -579,8 +591,9 @@
     $box.addClass('is-on');
     h += '<div class="pz-rec-h"><b>Zalecenia</b><span class="pz-rec-act"><span class="pz-rec-st" role="group" aria-label="Styl listy">' +
       Object.keys(LST).map(function (k) { return '<button type="button" class="pz-tog pz-rec-s' + (k === LSTYLE ? ' on' : '') + '" data-s="' + k + '" aria-pressed="' + (k === LSTYLE) + '" title="Styl listy: ' + LST[k][1] + '">' + LST[k][0] + ' ' + LST[k][1] + '</button>'; }).join('') + '</span>' +
+      '<button type="button" class="pz-tog pz-rec-s pz-rec-in' + (INDENT ? ' on' : '') + '" aria-pressed="' + INDENT + '" title="4 spacje przed każdą linią kopiowanej listy">Wcięcie</button>' +
       '<button type="button" class="btn btn-sm btn-accent pz-rec-copy"' + (ok.length ? '' : ' disabled') + '>' + icn('copy') + 'Kopiuj listę</button>' +
-      '<button type="button" class="btn btn-sm pz-rec-clear">Wyczyść listę</button></span></div><ol class="pz-rec-list pz-st-' + LSTYLE + '">';
+      '<button type="button" class="btn btn-sm pz-rec-clear">Wyczyść listę</button></span></div><ol class="pz-rec-list pz-st-' + LSTYLE + (INDENT ? ' pz-indent' : '') + '">';
     lines.forEach(function (l) {
       h += '<li class="pz-rec-li" data-i="' + l.i + '">';
       if (l.text) h += copyBtn('pz-rec-txt', l.text, 'Zalecenie', '<span>' + esc(l.text) + '</span>');
@@ -598,7 +611,7 @@
       h += '<button type="button" class="pz-rec-rm" data-i="' + l.i + '" title="Usuń z zaleceń" aria-label="Usuń z zaleceń: ' + esc(l.name) + '">' + icn('close') + '</button></li>';
     });
     h += '</ol>';
-    $box.html(h).data('text', ok.map(function (l, n) { return mark(n) + l.text; }).join('\n'));
+    $box.html(h).data('text', ok.map(function (l, n) { return (INDENT ? '    ' : '') + mark(n) + l.text; }).join('\n'));
   }
 
   function compute($root, st) {
@@ -728,7 +741,8 @@
         .attr('title', on ? 'Usuń z zaleceń' : 'Dodaj do zaleceń').text(on ? '✓' : '+');
       renderRec($root);
     });
-    $root.on('click', '.pz-rec-s', function () { LSTYLE = $(this).attr('data-s'); try { localStorage.setItem('fk-pz-lstyle', LSTYLE); } catch (e) {} renderRec($root); });
+    $root.on('click', '.pz-rec-in', function () { INDENT = !INDENT; try { localStorage.setItem('fk-pz-indent', INDENT ? '1' : '0'); } catch (e) {} renderRec($root); });
+    $root.on('click', '.pz-rec-s:not(.pz-rec-in)', function () { LSTYLE = $(this).attr('data-s'); try { localStorage.setItem('fk-pz-lstyle', LSTYLE); } catch (e) {} renderRec($root); });
     /* kolejność zaleceń: przeciąganie uchwytu (mysz i dotyk) albo strzałki ↑ ↓ na uchwycie */
     function reorder($li, to) {
       var from = +$li.attr('data-i'); to = Math.max(0, Math.min(SEL.length - 1, to));
