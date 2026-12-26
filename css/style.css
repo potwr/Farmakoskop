@@ -457,6 +457,7 @@ a.chip:hover, .chip.click:hover { border-color: var(--accent); text-decoration: 
 
 /* ---------- legenda / banery ---------- */
 .legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: max(12px, .8em); color: var(--muted); align-items: center; }
+.legend + .filters { margin-top: 10px; }
 .legend .sw { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 4px; vertical-align: -1px; }
 .banner {
   display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: flex-start; padding: 10px 14px; border-radius: 9px; margin: 0 0 14px;
