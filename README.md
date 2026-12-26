@@ -147,10 +147,6 @@ Wyjątki wpisujesz tylko przy konkretnej pozycji (obiekt z `"t"`): `wiekOd`, `wi
 
 Tryb sortowania wybiera się w filtrach (domyślnie „Preferuj polskich producentów”, potem refundacja). Pozostałe: preferuj refundację, alfabetycznie wg leku lub producenta, cena rosnąco, najniższa dopłata pacjenta. Wyróżnienie tłem polskich producentów (kraj `PL`) włącza się checkboxem w filtrach. Filtr „Producent” to lista wielokrotnego wyboru z wyszukiwarką.
 
-## Publikacja zmian (lokalnie)
+## Publikacja zmian
 
-Strona to GitHub Pages repozytorium `potwr/Farmakoskop`, gałąź `main`: https://potwr.github.io/Farmakoskop/. Skrypt `tools/publikuj.sh` pokazuje listę zmian względem `origin/main` i po potwierdzeniu robi commit oraz push. Pliki robocze (`tools/`, `.impeccable/`, `.vscode/`) pomija `.gitignore`:
-
-```
-tools/publikuj.sh "kalkulator eGFR"
-```
+Strona to GitHub Pages repozytorium `potwr/Farmakoskop`, gałąź `main`: https://farmakoskop.pl. Publikacja to commit i `git push origin main`. Pliki robocze (`tools/`, `.impeccable/`, `.vscode/`) pomija `.gitignore`.
