@@ -52,9 +52,9 @@ R.chplNote = function (w) {
   if (!w || !w.pozaChPL) return '';
   return '<div class="chpl-note"><span class="ico">ⓘ</span><span>Obejmuje stosowanie poza wskazaniami rejestracyjnymi (ChPL).</span></div>';
 };
-R.wskTip = function (g, w) {
+R.wskTip = function (g, w, bezNr) {
   if (!w) return '<b>Brak opisu wskazania w tej grupie</b>';
-  return '<h4 class="wsk-head">' + R.wskNo(w.nr) + '<span>' + esc(w.etykieta) + '</span></h4>' +
+  return '<h4 class="wsk-head">' + (bezNr ? '' : R.wskNo(w.nr)) + '<span>' + esc(w.etykieta) + '</span></h4>' +
     R.wskMd(w.tekst) +
     ((w.tagi || []).length ? '<div class="tagchips">' + w.tagi.map(function (t) { return '<span class="tagchip">' + esc(t) + '</span>'; }).join('') + '</div>' : '') +
     '<div class="muted small" style="margin-top:6px">Kliknij, aby otworzyć szczegóły i checklistę kryteriów.</div>' +
@@ -81,7 +81,7 @@ R.refunds = function (e, hlNr) {
       '<span class="rf rf-lv"' + tipAttr('<b>' + esc(LEVEL_NAME[r.poziom] || r.poziom) + '</b>' + list) + '>' + esc(r.poziom) + '</span>' +
       nrs.map(function (n) {
         return '<span tabindex="0" role="button" class="rf-n' + (hlNr === n ? ' on' : '') + '" data-kat="' + e.kat.id + '" data-g="' + e.g.id + '" data-nr="' + n + '"' +
-          tipAttr(R.wskTip(e.g, DB.wskOf(e.g, n))) + '>' + n + '</span>';
+          tipAttr(R.wskTip(e.g, DB.wskOf(e.g, n), true)) + '>' + n + '</span>';
       }).join('') + '</span>';
   }).join('');
 };
@@ -566,10 +566,9 @@ R.wskPanel = function (kat, g, hlNr) {
   if (!list.length) h += '<div class="empty small">Brak wskazań w tej grupie</div>';
   list.forEach(function (w) {
     var cnt = DB.leki.filter(function (e) { return e.g === g && DB.levelFor(e.l, w.nr); });
-    var sCnt = cnt.filter(function (e) { return DB.seniorFor(e.l, w.nr); }).length;
     h += '<div class="wsk-item' + (hlNr === w.nr ? ' on' : '') + '" data-nr="' + w.nr + '">' +
       '<div class="lbl" tabindex="0" role="button"><span class="nr">' + w.nr + '</span><span>' + esc(w.etykieta) + '</span>' +
-      '<span class="cnt">' + cnt.length + ' lek. · S: ' + sCnt + '</span></div>' +
+      '<span class="cnt">' + plural(cnt.length, 'preparat') + '</span></div>' +
       R.wskRozpoznania(K.legacy(w.tekst)) +
       ((w.tagi || []).length ? '<div class="tagchips">' + w.tagi.map(function (t) { return '<a class="tagchip" href="#/refundacja?tagi=' + encodeURIComponent(t) + '">' + esc(t) + '</a>'; }).join('') + '</div>' : '') +
       '<div class="acts"><button class="btn btn-sm" data-act="wsk-open" data-nr="' + w.nr + '">Szczegóły i checklista</button>' +
