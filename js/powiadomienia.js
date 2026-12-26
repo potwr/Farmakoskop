@@ -1,7 +1,16 @@
 /* =========================================================
    Powiadomienia „Co nowego” – dzwonek w topbarze i dymek z listą
    Dane: data/powiadomienia.json (edycja ręczna)
-   Wpis: { typ, tytul, data (ISO ze strefą), grafika?: { src, alt }, opis (ograniczony HTML), link?: { href, tekst? } }
+   Wpis: { typ, tytul, data (ISO ze strefą), grafika?: { src, alt }, opis (ograniczony HTML), link?: { href, tekst? }, przypiete? }
+   Planowanie: „data” z przyszłości – wpis jest ukryty do tej chwili, potem pojawia się sam.
+   Przypięcie: „przypiete” – wpis na górze panelu, w zwartym układzie (bez typu, daty i grafiki), poza limitem MAX:
+     true                         – do ręcznego usunięcia pola,
+     "2027-01-15"                 – do końca tego dnia (czas lokalny),
+     "2027-01-15T12:00:00+01:00"  – do podanej chwili.
+   Po terminie wpis wraca do zwykłej listy. Inne wartości są pomijane (wpis zwykły).
+   Przykład – pojawi się 1 stycznia, przypięty do końca 15 stycznia:
+     { "typ": "Aktualizacja danych", "tytul": "Nowa lista refundacyjna", "data": "2027-01-01T00:00:00+01:00",
+       "przypiete": "2027-01-15", "opis": "Obowiązuje od&nbsp;1&nbsp;stycznia.", "link": { "href": "#/", "tekst": "Zobacz" } }
    „Nowe” = wpisy nowsze niż ostatnie otwarcie panelu (localStorage).
    ========================================================= */
 var Powiadomienia = (function () {
@@ -11,7 +20,11 @@ var Powiadomienia = (function () {
   var TYPY = { 'Nowość': 'nowosc', 'Aktualizacja danych': 'aktualizacja', 'Korekta': 'korekta' };
   var LABEL = 'Co nowego';
 
-  var items = [];      // wpisy do pokazania (opublikowane, najnowsze MAX)
+  // pinezka przy tytule przypiętego wpisu
+  var PIN = '<span class="notif-pin" role="img" aria-label="Przypięte" title="Przypięte"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6l-1 7 4 4H6l4-4z"/><path d="M12 14v7"/></svg></span> ';
+
+  var raw = [];        // wszystkie wpisy z pliku
+  var items = [];      // wpisy do pokazania (opublikowane: przypięte + najnowsze MAX)
   var failed = false;  // błąd wczytania pliku
   var loaded = false;
   var seenAt = 0;      // znacznik czasu, względem którego liczymy „nowe” w bieżącym otwarciu
@@ -25,13 +38,28 @@ var Powiadomienia = (function () {
     return d.getDate() + '&nbsp;' + MIESIACE[d.getMonth()] + ' ' + d.getFullYear() + '&nbsp;r.';
   }
 
+  // Czy przypięcie obowiązuje w chwili „now”; wartości nieprawidłowe = brak przypięcia
+  function isPinned(v, now) {
+    if (v === true) return true;
+    var m = typeof v === 'string' && /^(\d{4})-(\d{2})-(\d{2})(T.+)?$/.exec(v);
+    if (!m) return false;
+    var y = +m[1], mies = +m[2] - 1, dzien = +m[3];
+    var d = new Date(y, mies, dzien);
+    if (d.getMonth() !== mies || d.getDate() !== dzien) return false; // np. 31 lutego
+    if (!m[4]) return now < new Date(y, mies, dzien + 1).getTime();    // do końca dnia, czas lokalny
+    var t = ts(v);
+    return t !== null && now < t;
+  }
+
   function prepare(list) {
     var now = Date.now();
-    return (Array.isArray(list) ? list : [])
-      .map(function (p) { return $.extend({}, p, { _t: ts(p.data) }); })
+    var all = (Array.isArray(list) ? list : [])
+      .map(function (p) { return $.extend({}, p, { _t: ts(p.data), _pin: isPinned(p.przypiete, now) }); })
       .filter(function (p) { return p._t !== null && p._t <= now; }) // wpisy z przyszłą datą czekają na publikację
-      .sort(function (a, b) { return b._t - a._t; })
-      .slice(0, MAX);
+      .sort(function (a, b) { return b._t - a._t; });
+    // przypięte zawsze na górze i poza limitem
+    return all.filter(function (p) { return p._pin; })
+      .concat(all.filter(function (p) { return !p._pin; }).slice(0, MAX));
   }
 
   function hasNew() {
@@ -48,9 +76,9 @@ var Powiadomienia = (function () {
   function isInternal(href) { return /^#/.test(href || ''); }
 
   function renderItem(p) {
-    var cls = 'notif-item' + (p._t > seenAt ? ' is-new' : '');
+    var cls = 'notif-item' + (p._t > seenAt ? ' is-new' : '') + (p._pin ? ' is-pinned' : '');
     var h = '<li class="' + cls + '">';
-    if (p.typ) h += '<span class="notif-type notif-type-' + (TYPY[p.typ] || 'inny') + '">' + esc(p.typ) + '</span>';
+    if (p.typ && !p._pin) h += '<span class="notif-type notif-type-' + (TYPY[p.typ] || 'inny') + '">' + esc(p.typ) + '</span>';
     // bez sierotek: twarda spacja po krótkich słowach oraz przed „stycznia”, „r.” itp.
     var title = esc(p.tytul)
       .replace(/(^|\s)([aiouwz]|do|od|na|po|za|ku|we|ze|dla) (?=\S)/gi, '$1$2\u00a0')
@@ -59,9 +87,9 @@ var Powiadomienia = (function () {
     title = title.replace(/[^\s\u00a0]+-\d+/g, '<span class="nowrap">$&</span>');
     // kropka „nowe” sklejona z ostatnim słowem – nie zostaje sama w nowej linii
     if (p._t > seenAt) title = title.replace(/(\S+)\s*$/, '<span class="nowrap">$1<span class="notif-new-dot" aria-hidden="true"></span></span>');
-    h += '<h3 class="notif-title">' + title + '</h3>';
-    h += '<time class="notif-date" datetime="' + esc(p.data) + '">' + fmtDate(p._t) + '</time>';
-    if (p.grafika && p.grafika.src) {
+    h += '<h3 class="notif-title">' + (p._pin ? PIN : '') + title + '</h3>';
+    if (!p._pin) h += '<time class="notif-date" datetime="' + esc(p.data) + '">' + fmtDate(p._t) + '</time>';
+    if (!p._pin && p.grafika && p.grafika.src) {
       h += '<img class="notif-img" src="' + esc(p.grafika.src) + '" alt="' + esc(p.grafika.alt || '') + '" loading="lazy" decoding="async">';
     }
     if (p.opis) h += '<div class="notif-desc">' + p.opis + '</div>'; // ograniczony HTML: &nbsp; <b> <i> <u> <a>
@@ -84,6 +112,7 @@ var Powiadomienia = (function () {
 
   function open() {
     isOpen = true;
+    items = prepare(raw);                     // karta otwarta od dawna: przypięcia po terminie i wpisy zaplanowane
     seenAt = ts(load(SEEN_KEY, null)) || 0;   // poprzednia wartość – do wyróżnień w tym otwarciu
     if (!failed) store(SEEN_KEY, new Date().toISOString()); // zapis od razu, nie przy zamknięciu
     renderPanel();
@@ -121,7 +150,8 @@ var Powiadomienia = (function () {
     $(window).on('hashchange', close);
 
     DB.fetchText('powiadomienia.json').then(function (list) {
-      items = prepare(list);
+      raw = list;
+      items = prepare(raw);
       loaded = true;
       updateDot();
       if (isOpen) renderPanel();

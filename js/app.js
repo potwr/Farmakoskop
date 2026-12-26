@@ -71,11 +71,10 @@ App.podgladHtml = function () {
 App.footer = '<footer class="page-foot" role="contentinfo">' +
   '<div class="foot-cols">' +
     '<section class="foot-col" aria-labelledby="foot-h1"><h2 id="foot-h1">Zastrzeżenie</h2><p>' +
-      'Farmakoskop jest narzędziem pomocniczym, a&nbsp;nie źródłem urzędowym. ' +
+      '<b>Farmakoskop</b> to&nbsp;aplikacja pomagająca lekarzowi w&nbsp;codziennej pracy. ' +
       'Dane mogą nie odzwierciedlać aktualnego stanu prawnego. ' +
-      'Informacje dotyczące refundacji należy potwierdzić w&nbsp;obowiązującym obwieszczeniu Ministra Zdrowia, ' +
-      'a&nbsp;dawkowanie&nbsp;– w&nbsp;ChPL. ' +
-      'Serwis nie zastępuje indywidualnej oceny klinicznej.</p></section>' +
+      'Refundację należy potwierdzić w&nbsp;obowiązującym obwieszczeniu Ministra Zdrowia, a&nbsp;dawkowanie&nbsp;– w&nbsp;ChPL. ' +
+      'Serwis nie zastępuje indywidualnej oceny&nbsp;klinicznej.</p></section>' +
     '<section class="foot-col" aria-labelledby="foot-h2"><h2 id="foot-h2">Podstawa danych</h2><p>' +
       'Lista leków i&nbsp;refundacje na&nbsp;podstawie listy refundacyjnej obowiązującej od&nbsp;dnia <b>{{OD}}&nbsp;r.</b><br>' +
       '<a href="{{HREF}}" target="_blank" rel="noopener">Obwieszczenie Ministra Zdrowia&nbsp;↗</a></p></section>' +
@@ -199,8 +198,9 @@ App.setQuery = function (q) {
 /* ---------- pasek boczny ---------- */
 App.renderSidebar = function () {
   var r = App.route, activeKat = r.name === 'k' ? r.params[0] : null, activeG = r.params[1];
-  function link(href, label, active, count) {
-    return '<a class="nav-link' + (active ? ' active' : '') + (count === 0 ? ' is-empty' : '') + '" href="' + href + '">' + label + (count !== undefined ? '<span class="count">' + count + '</span>' : '') + '</a>';
+  // count: liczba do klasy is-empty (0); hide: bez wyświetlania liczby
+  function link(href, label, active, count, hide) {
+    return '<a class="nav-link' + (active ? ' active' : '') + (count === 0 ? ' is-empty' : '') + '" href="' + href + '">' + label + (count !== undefined && !hide ? '<span class="count">' + count + '</span>' : '') + '</a>';
   }
   // szybki dostęp: trzy małe kafelki, pod nimi Refundacja jako szeroki kafelek
   function tile(href, ico, label, active) {
@@ -237,7 +237,7 @@ App.renderSidebar = function () {
     h += link('#/k/' + k.id, '<span class="nav-name">' + esc(k.nazwa) + (nSciag ? ' <span class="nav-badge" data-kat="' + k.id + '" data-tab="sciagi" title="Kliknij, aby otworzyć ściągi tej kategorii" aria-label="Ściągi">' + icn('doc') + '</span>' : '') +
       (nNarz ? ' <span class="nav-badge" data-kat="' + k.id + '" data-tab="narzedzia" title="Kliknij, aby otworzyć narzędzia tej kategorii" aria-label="Narzędzia">' + icn('tool') + '</span>' : '') +
       (nMat ? ' <span class="nav-badge" data-kat="' + k.id + '" data-tab="materialy" title="Kliknij, aby otworzyć materiały dla pacjentów tej kategorii" aria-label="Materiały dla pacjentów">' + icn('patient') + '</span>' : '') + '</span>',
-      activeKat === k.id && !activeG, n || (nSciag || nNarz || nMat ? undefined : 0));
+      activeKat === k.id && !activeG, n || (nSciag || nNarz || nMat ? undefined : 0), true);
     if (activeKat === k.id && d.grupy.length) {
       h += '<div class="nav-sub">';
       var mono = d.grupy.filter(function (g) { return g.typ !== 'zlozone'; });
@@ -261,10 +261,10 @@ App.renderSidebar = function () {
       pending.map(function (k) { return link('#/k/' + k.id, sub(esc(k.nazwa)), activeKat === k.id); }).join('') + '</div></details>';
   }
   h += '<div class="nav-section">Baza</div>' +
-    (nCheats ? link('#/sciagi', icn('doc') + 'Ściągi', r.name === 'sciagi', nCheats) : '') +
-    (nTools ? link('#/narzedzia', icn('tool') + 'Narzędzia', r.name === 'narzedzia', nTools) : '') +
-    (nMats ? link('#/materialy', icn('patient') + 'Materiały dla pacjentów', r.name === 'materialy', nMats) : '') +
-    link('#/producenci', icn('factory') + 'Producenci', r.name === 'producenci' || r.name === 'producent', DB.producenci.length) +
+    (nCheats ? link('#/sciagi', icn('doc') + 'Ściągi', r.name === 'sciagi') : '') +
+    (nTools ? link('#/narzedzia', icn('tool') + 'Narzędzia', r.name === 'narzedzia') : '') +
+    (nMats ? link('#/materialy', icn('patient') + 'Materiały dla pacjentów', r.name === 'materialy') : '') +
+    link('#/producenci', icn('factory') + 'Producenci', r.name === 'producenci' || r.name === 'producent') +
     (App.isDev ? link('#/ustawienia', icn('sliders') + 'Ustawienia', r.name === 'ustawienia') +
       link('#/sprawdz', icn('check') + 'Sprawdź bazę', r.name === 'sprawdz') : '') +
     '<div class="nav-section">Kontakt</div>' +
@@ -357,24 +357,33 @@ App.viewCategory = function (katId, q) {
   }
   if (!d.grupy.length) return h + '<div class="empty">Ta kategoria jest jeszcze pusta. Włącz tryb Edycji, aby dodać grupę.</div>';
   // dwie kolumny: monoterapia zawsze po lewej, preparaty złożone zawsze po prawej (także gdy ich brak)
-  function counts(g) {
+  // bez refundacji: grupa ma leki, ale żaden nie jest refundowany
+  function noRefund(g) {
     var n = DB.leki.filter(function (e) { return e.g === g; });
-    return n.filter(function (e) { return DB.isRefunded(e.l); }).length + '/' + n.length;
+    return n.length > 0 && !n.some(function (e) { return DB.isRefunded(e.l); });
   }
   function substLinks(g) {
-    return DB.substOrder(g).map(function (s) { return '<a href="#/k/' + k.id + '/' + g.id + '/' + s.id + '">' + esc(s.nazwa) + '</a>'; }).join('');
+    var grpNo = noRefund(g);
+    return DB.substOrder(g).map(function (s) {
+      var ls = DB.leki.filter(function (e) { return e.g === g && e.s.id === s.id; });
+      var pct = !grpNo && ls.length && !ls.some(function (e) { return DB.isRefunded(e.l); });
+      return '<span class="subst-item"><a href="#/k/' + k.id + '/' + g.id + '/' + s.id + '">' + esc(s.nazwa) + '</a>' + (pct ? '<span class="subst-pct">100%</span>' : '') + '</span>';
+    }).join('');
   }
   var mono = d.grupy.filter(function (g) { return g.typ !== 'zlozone'; });
   var comb = d.grupy.filter(function (g) { return g.typ === 'zlozone'; });
   var left = mono.length ? mono.map(function (g) {
     var tk = g.odnosnik && DB.kategorie.find(function (x) { return x.id === g.odnosnik; });
     if (tk) return '<section class="card mono-card mono-ref"><div class="mono-head"><a href="#/k/' + tk.id + '"><h3>' + esc(g.nazwa) + ' <span class="mono-arrow" aria-hidden="true">↗</span></h3></a></div></section>';
+    var meta = [];
+    if (g.skrot !== g.nazwa) meta.push(esc(g.skrot));
+    if (noRefund(g)) meta.push('<span class="no-ref">bez refundacji</span>');
     return '<section class="card mono-card"><div class="mono-head"><a href="#/k/' + k.id + '/' + g.id + '"><h3>' + esc(g.nazwa) + '</h3></a>' +
-      '<span class="mono-meta"' + tipAttr('Leki z refundacją / wszystkie leki w grupie') + '>' + (g.skrot !== g.nazwa ? esc(g.skrot) + ' · ' : '') + counts(g) + ' z refundacją</span></div>' +
+      (meta.length ? '<span class="mono-meta">' + meta.join(' · ') + '</span>' : '') + '</div>' +
       '<div class="mono-subst">' + substLinks(g) + '</div></section>';
   }).join('') : '<div class="cat-none">Brak leków w monoterapii w bazie.</div>';
   var right = comb.length ? '<ul class="card comb-list">' + comb.map(function (g) {
-    return '<li><a class="comb-head" href="#/k/' + k.id + '/' + g.id + '"><b>' + esc(g.skrot) + '</b><span class="comb-n"' + tipAttr('Leki z refundacją / wszystkie leki w grupie') + '>' + counts(g) + '</span></a>' +
+    return '<li><a class="comb-head" href="#/k/' + k.id + '/' + g.id + '"><b>' + esc(g.skrot) + '</b>' + (noRefund(g) ? '<span class="no-ref">bez refundacji</span>' : '') + '</a>' +
       '<div class="comb-subst">' + substLinks(g) + '</div></li>';
   }).join('') + '</ul>' : '';
   h += '<div class="cat-cols' + (right ? '' : ' single') + '">' +
@@ -672,7 +681,7 @@ App.viewIcd = function (q) {
   var grupy = DB.icd.grupy || [];
   var n = 0;
   grupy.forEach(function (g) { n += (g.kody || []).length; });
-  var h = '<div class="page-head"><div class="grow"><h1>Kody ICD-10</h1><div class="sub">' + plural(n, 'kod') + ' · kliknij kod, aby go skopiować</div></div>' +
+  var h = '<div class="page-head"><div class="grow"><h1>Kody ICD-10</h1><div class="sub">Kliknij kod, aby go skopiować.</div></div>' +
     '<button class="btn edit-only" data-act="icd-grupa-add">+ Grupa</button></div>';
   if (!n && !App.editing) return h + '<div class="empty">Brak pliku <code>data/icd10.json</code> albo jest pusty.</div>';
   h += '<div class="icd-filter"><span class="hs-ico">' + icn('search') + '</span>' +
@@ -734,7 +743,10 @@ App.copied = function (el) {
 App.homeHints = function (on) {
   clearInterval(App._hintT);
   var $in = $('#home-search');
-  if (!on || !$in.length || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (!on || !$in.length) return;
+  // wąski ekran: długi opis się nie mieści, zaczynamy od samego „Szukaj”
+  if (window.matchMedia('(max-width: 860px)').matches) $in.attr('placeholder', 'Szukaj');
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   var base = $in.attr('placeholder'), last = -1,
     ex = ['amlodypina', 'I50', 'PChN', 'Co-Prestarium', 'metformina', 'N39', 'Adamed', 'eGFR', 'SCORE2', 'Eliquis', 'cukrzyca', 'kaszel', 'prednizolon', 'atorwastatyna'];
   // losowo, bez powtórzenia z rzędu; opis domyślny też w puli (3 z 17 miejsc)
@@ -763,8 +775,7 @@ App.viewCheats = function (q) {
     .filter(function (s) { return s.list.length; });
   var n = secs.reduce(function (s, x) { return s + x.list.length; }, 0);
   var h = '<div class="crumbs"><a href="#/">Start</a></div><div class="page-head"><div class="grow"><h1>Ściągi</h1>' +
-    '<div class="sub">' + plural(n, 'sciaga') + ' w ' + secs.length + (secs.length === 1 ? ' sekcji' : ' sekcjach') +
-    ' · zobacz też <a href="#/icd">ściągę kodów ICD-10</a></div></div></div>';
+    '<div class="sub">Zobacz też <a href="#/icd">ściągę kodów ICD-10</a></div></div></div>';
   if (!n) return h + '<div class="empty">Brak ściąg w bazie.</div>';
   var saved = load(CHEAT_KEY, {}), allOpen = true;
   var body = secs.map(function (s) {
@@ -789,7 +800,7 @@ App.viewMaterials = function (q) {
     .filter(function (s) { return s.list.length; });
   var n = secs.reduce(function (s, x) { return s + x.list.length; }, 0);
   var h = '<div class="crumbs"><a href="#/">Start</a></div><div class="page-head"><div class="grow"><h1>Materiały dla pacjentów</h1>' +
-    '<div class="sub">' + plural(n, 'material') + ' w ' + secs.length + (secs.length === 1 ? ' sekcji' : ' sekcjach') + ' · PDF do wydruku</div></div></div>';
+    '<div class="sub">PDF do wydruku.</div></div></div>';
   if (!n) return h + '<div class="empty">Brak materiałów w bazie.</div>';
   return h + secs.map(function (s) {
     return '<div class="section-title"><h2>' + (s.href ? '<a href="' + s.href + '">' + esc(s.nazwa) + '</a>' : esc(s.nazwa)) + '</h2><span class="line"></span></div>' +
@@ -841,7 +852,7 @@ App.viewTools = function (q) {
   var secs = App.toolSections();
   var n = secs.reduce(function (s, x) { return s + x.list.length; }, 0);
   var h = '<div class="crumbs"><a href="#/">Start</a></div><div class="page-head"><div class="grow"><h1>Narzędzia</h1>' +
-    '<div class="sub">' + plural(n, 'narzedzie') + ' w ' + secs.length + (secs.length === 1 ? ' sekcji' : ' sekcjach') + ' · kalkulatory i formularze</div></div></div>';
+    '<div class="sub">Kalkulatory i formularze.</div></div></div>';
   if (!n) return h + '<div class="empty">Brak narzędzi w bazie.</div>';
   return h + secs.map(function (s) {
     return '<div class="section-title"><h2>' + (s.href ? '<a href="' + s.href + '">' + esc(s.nazwa) + '</a>' : esc(s.nazwa)) + '</h2><span class="line"></span></div>' +
@@ -994,9 +1005,11 @@ App.renderSearch = function ($in) {
   var $r = App.resultsOf($in);
   if (!App.ready) return; // baza jeszcze się wczytuje – wyniki po wczytaniu
   if (!q.trim()) { $r.prop('hidden', true); return; }
-  var res = DB.search(q, 40), note = '';
+  var LIMIT = 40;
+  var res = DB.search(q, LIMIT + 1), note = '', more = res.length > LIMIT;
+  if (more) res = res.slice(0, LIMIT);
   if (!res.length) {
-    var fz = DB.fuzzySearch(q, 40);
+    var fz = DB.fuzzySearch(q, LIMIT);
     if (fz) { res = fz.res; note = '<div class="sr-note">Brak wyników dla „' + esc(q) + '”. Pokazuję wyniki dla „<b>' + esc(fz.text) + '</b>”.</div>'; }
   }
   App.searchRes = res;
@@ -1005,7 +1018,11 @@ App.renderSearch = function ($in) {
     return '<div class="sr-item' + (i === 0 ? ' active' : '') + '" data-i="' + i + '"><span class="sr-type">' + esc(it.type) + '</span>' +
       '<span class="sr-main"><span class="sr-label">' + (it.nr ? R.wskNo(it.nr) + ' ' : '') + esc(it.label) + '</span>' + (it.sub ? '<span class="sr-sub">' + (it.kraj ? DB.flag(it.kraj) : '') + esc(it.sub) + '</span>' : '') + '</span>' +
       R.searchBadges(it) + '</div>';
-  }).join('') : '<div class="sr-empty">Brak wyników dla „' + esc(q) + '”</div>').prop('hidden', false).each(window.fitList);
+  }).join('') + (more ? '<div class="sr-more">Pokazano ' + LIMIT + ' – doprecyzuj zapytanie.</div>' : '')
+    : '<div class="sr-empty"><div>Brak wyników dla „' + esc(q) + '”</div>' +
+      '<div class="sr-hint">Wpisz nazwę leku, substancję, producenta, kod ICD-10, wskazanie lub ściągę.</div>' +
+      '<div class="sr-links"><a href="#/refundacja">Refundacja wg rozpoznania</a> · <a href="#/icd">Kody ICD-10</a> · ' +
+      '<a href="' + R.tallyUrl('feedback') + '" data-tally="feedback" target="_blank" rel="noopener noreferrer">Zgłoś brakujący lek</a></div></div>').prop('hidden', false).each(window.fitList);
 };
 App.pickSearch = function (i, $in) {
   var it = (App.searchRes || [])[i];
@@ -1137,6 +1154,12 @@ $(function () {
     .on('mousedown', '.search-results .sr-item', function (ev) {
       ev.preventDefault();
       App.pickSearch(+$(this).data('i'), $(this).closest('.search, .home-search').find('.js-search'));
+    });
+  // linki w pustym wyniku: mousedown nie zabiera fokusu (lista nie znika przed kliknięciem), po kliknięciu lista się zamyka
+  $(document).on('mousedown', '.search-results .sr-empty a', function (ev) { ev.preventDefault(); })
+    .on('click', '.search-results .sr-empty a', function () {
+      $('.search-results').prop('hidden', true);
+      $('.js-search').blur();
     });
   // strona startowa: ostatnio otwierane
   $(document).on('click', '.recent-item', function () {

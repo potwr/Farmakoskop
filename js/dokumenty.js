@@ -156,7 +156,7 @@ window.Dokumenty = (function () {
     if (accepted) return window.Statystyki.start();
     $('body').append('<div id="gate" class="gate" hidden><div id="gate-box" class="gate-box" role="dialog" aria-modal="true" aria-labelledby="gate-title" tabindex="-1">' +
       '<h2 id="gate-title">Serwis tylko dla lekarzy</h2>' +
-      '<p>' + nb('Farmakoskop to pomocnicze notatki o lekach, także wydawanych na receptę. Nie jest źródłem urzędowym i nie zastępuje oceny klinicznej.') + '</p>' +
+      '<p>' + nb('Farmakoskop to pomocnicze notatki o lekach, także wydawanych na receptę. Nie jest źródłem urzędowym i nie zastępuje oceny&nbsp;klinicznej.') + '</p>' +
       '<p>' + nb('Zobacz: <a href="#/regulamin">regulamin</a> i <a href="#/prywatnosc">politykę prywatności</a>.') + '</p>' +
       '<p id="gate-no" class="gate-no" role="alert" hidden>' + nb('Ten serwis nie jest przeznaczony dla Ciebie. W sprawach leczenia skontaktuj się z lekarzem lub farmaceutą.') + '</p>' +
       '<div class="modal-actions"><button class="btn" id="gate-reject">Nie jestem lekarzem</button>' +

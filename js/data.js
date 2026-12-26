@@ -647,11 +647,11 @@ DB.buildSearch = function () {
       idx.push({ type: 'Narzędzie', label: t.tytul, sub: [k.nazwa].concat(also).join(', '), key: norm([t.tytul, t.opis || '', 'narzedzie kalkulator'].concat(t.szukaj || []).join(' ')),
         hasla: (t.szukaj || []).map(norm), href: '#/narzedzia?narzedzie=' + encodeURIComponent(t.id), rank: 2 });
     });
-    idx.push({ type: 'Kategoria', label: k.nazwa, sub: '', key: norm(k.nazwa + ' ' + k.skrot), href: '#/k/' + k.id, rank: 3 });
+    idx.push({ type: 'Kategoria', label: k.nazwa, sub: '', key: norm(k.nazwa + ' ' + k.skrot), href: '#/k/' + k.id, rank: 3, kat: k.id });
     ((DB.kat[k.id] || {}).grupy || []).forEach(function (g) {
       idx.push({ type: 'Grupa', label: g.nazwa, sub: k.nazwa, key: norm(g.nazwa + ' ' + g.skrot), href: '#/k/' + k.id + '/' + g.id, rank: 2 });
       (g.wskazania || []).forEach(function (w) {
-        idx.push({ type: 'Wskazanie', label: w.etykieta, nr: w.nr, sub: g.skrot + ' · ' + k.skrot,
+        idx.push({ type: 'Wskazanie', label: w.etykieta, nr: w.nr, sub: g.skrot + ' · ' + k.skrot, kat: k.id, tagi: w.tagi || [],
           key: norm(w.etykieta + ' ' + K.plain(w.tekst) + ' ' + (w.tagi || []).map(DB.tagKey).join(' ')),
           href: '#/k/' + k.id + '/' + g.id + '?wsk=' + w.nr, rank: 4 });
       });
@@ -752,18 +752,67 @@ DB.fuzzySearch = function (q, limit) {
   var res = DB.search(fixed.join(' '), limit);
   return res.length ? { text: shown.join(' '), res: res } : null;
 };
+/* dawka w zapytaniu („xarelto 20”, „10mg”): nie zawęża wyników, tylko wysuwa na górę preparaty w tej mocy */
+var DOSE_RE = /^(\d+(?:[.,]\d+)?)(mg|g|mcg|ug|µg|ml|j\.?m\.?|%)?$/;
+var UNIT_RE = /^(mg|mcg|ug|µg|ml|j\.m\.|tabl\.?|kaps\.?)$/;
+function hasDose(dawki, n) {
+  var re = new RegExp('(^|[^\\d.])' + n.replace('.', '\\.') + '($|[^\\d.])');
+  return (dawki || []).filter(function (d) { return re.test(String(d).replace(/,/g, '.')); })[0];
+}
+/* skrót rozpoznania wpisany w całości: najpierw kod ICD-10, potem wskazania refundacyjne, potem ich kategorie, dalej reszta */
+var SKROTY_ROZPOZNAN = {
+  AF: { tag: 'Migotanie przedsionków', icd: 'I48' },
+  HF: { tag: 'Niewydolność serca', icd: 'I50' },
+  NT: { tag: 'Nadciśnienie tętnicze', icd: 'I10' },
+  DM2: { tag: 'Cukrzyca', icd: 'E11' },
+  PChN: { tag: 'Niewydolność nerek', icd: 'N18' },
+  BPH: { tag: 'Przerost prostaty', icd: 'N40' },
+  ChNS: { tag: 'Choroba niedokrwienna serca', icd: 'I25' },
+  'ŻChZZ': { tag: 'Żylna choroba zakrzepowo-zatorowa', icd: ['I26', 'I80'] },
+  POChP: { tag: 'POChP', icd: 'J44.8' },
+  GERD: { tag: 'Choroba refluksowa', icd: 'K21' },
+  RZS: { tag: 'Choroby reumatyczne', icd: 'M05/M06' }
+};
+function rozpoznanie(q) {
+  var skrot = Object.keys(SKROTY_ROZPOZNAN).filter(function (s) { return norm(s) === q; })[0];
+  if (!skrot) return null;
+  var r = SKROTY_ROZPOZNAN[skrot], kat = {};
+  DB.searchIndex.forEach(function (it) { if (it.type === 'Wskazanie' && it.tagi.indexOf(r.tag) >= 0) kat[it.kat] = true; });
+  return function (it) {
+    if (it.icd) return [].concat(r.icd).indexOf(it.icd) >= 0 ? -300 : 0;
+    if (it.type === 'Wskazanie') return it.tagi.indexOf(r.tag) >= 0 ? -200 : 0;
+    return it.type === 'Kategoria' && kat[it.kat] ? -100 : 0;
+  };
+}
 DB.search = function (q, limit) {
   var terms = norm(q).split(/\s+/).filter(Boolean);
   if (!terms.length) return [];
-  var res = [];
+  var doses = [], words = [];
+  terms.forEach(function (t) {
+    var m = DOSE_RE.exec(t);
+    if (m) doses.push(m[1].replace(',', '.'));
+    else if (!UNIT_RE.test(t)) words.push(t);
+  });
+  if (doses.length && words.length) terms = words; else doses = [];
+  var res = [], first = rozpoznanie(terms.join(' '));
   DB.searchIndex.forEach(function (it) {
-    var ok = terms.every(function (t) { return it.key.indexOf(t) >= 0; });
-    if (!ok) return;
+    var has = function (key) { return terms.every(function (t) { return key.indexOf(t) >= 0; }); };
+    var ok = has(it.key), dose = 0;
+    if (doses.length) {
+      var e = it.uid && DB.lekByUid[it.uid], hit;
+      if (e) {
+        doses.some(function (n) { hit = hasDose(e.l.dawki, n); return hit; });
+        // z dawką preparat można znaleźć także po substancji („amlodypina 10”)
+        if (hit && (ok || has(it.key + ' ' + norm(e.s.nazwa)))) { ok = true; dose = e.s.sklad ? -14 : -15; it = $.extend({}, it, { sub: hit + ' · ' + it.sub }); }
+      } else if (doses.some(function (n) { return it.key.indexOf(n) >= 0; })) dose = -15;
+    }
+    var top = first ? first(it) : 0;
+    if (!ok && !top) return;
     var starts = it.key.indexOf(terms[0]) === 0 ? 0 : 1;
     var exact = norm(it.label) === terms.join(' ') ? -20 : 0;
     var q3 = terms.join(' ');
     var haslo = q3.length >= 3 && (it.hasla || []).some(function (h) { return h.indexOf(q3) === 0; }) ? -40 : 0;
-    res.push({ it: it, score: haslo + exact + starts * 10 + it.rank });
+    res.push({ it: it, score: top || haslo + exact + dose + starts * 10 + it.rank });
   });
   res.sort(function (a, b) { return a.score - b.score || a.it.label.localeCompare(b.it.label, 'pl'); });
   return res.slice(0, limit || 30).map(function (r) { return r.it; });

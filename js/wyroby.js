@@ -193,7 +193,7 @@ window.Wyroby = (function () {
     var spec = {};
     D.list.forEach(function (it) { it.w.uprawnieni.forEach(function (s) { spec[s] = 1; }); });
     var h = '<div class="page-head"><div class="grow"><h1>Wyroby medyczne</h1>' +
-      '<div class="sub">refundowane przez NFZ · ' + plural(D.list.length, 'pozycja') + ', wystawia się je na zlecenie</div></div></div>';
+      '<div class="sub">Refundowane przez NFZ, wystawia się je na zlecenie.</div></div></div>';
     h += '<div class="wm-top"><div class="icd-filter wm-search"><span class="hs-ico">' + icn('search') + '</span>' +
         '<input id="wm-q" type="search" value="' + esc(STAN.q) + '" placeholder="Szukaj wyrobu, kodu lub wskazania, np. stomia, pasek, R.05.01" autocomplete="off" spellcheck="false" aria-label="Szukaj w wykazie wyrobów medycznych"></div>' +
       '<div class="wm-seg" role="group" aria-label="Kto może wystawić zlecenie"><span class="wm-lab">Wystawia</span>' +

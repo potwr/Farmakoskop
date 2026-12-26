@@ -500,7 +500,7 @@ R.substCard = function (kat, g, s, f, hlNr) {
     if (skladLinks) h += '<div class="chips">Składniki: ' + skladLinks + '</div>';
     if (combos.length) {
       h += '<div class="chips">Preparaty złożone z tą substancją: ' + combos.map(function (c) {
-        return '<a class="chip" href="#/k/' + c.kat.id + '/' + c.g.id + '/' + c.s.id + '">' + esc(R.comboRest(c.s, s.id)) + ' <span class="muted">' + (c.s.leki || []).length + '</span></a>';
+        return '<a class="chip" href="#/k/' + c.kat.id + '/' + c.g.id + '/' + c.s.id + '">' + esc(R.comboRest(c.s, s.id)) + '</a>';
       }).join('') + '</div>';
     }
     h += '</div>';
