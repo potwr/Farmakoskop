@@ -447,6 +447,9 @@ App.tagPickerLayout = function () {
   $btn.prop('hidden', !over).html(App.tagsOpen ? 'Zwiń' : 'Pokaż wszystkie (' + $vis.length + ')');
 };
 
+/* klikalny przykład w pustym stanie */
+App.exLink = function (t) { return '<button type="button" class="ex-link" data-ex="' + esc(t) + '">' + esc(t) + '</button>'; };
+
 App.viewByTag = function (q) {
   var sel = (q.tagi || '').split(',').filter(Boolean);
   var onlyS = q.s === '1';
@@ -468,7 +471,7 @@ App.viewByTag = function (q) {
   h += '<div class="filters"><label><input type="checkbox" id="only-s"' + (onlyS ? ' checked' : '') + '> Tylko z S (pacjent 65+)</label>' +
     R.plCheck(App.filters) + R.sortSelect(App.filters) +
     (sel.length ? '<button class="btn btn-sm" data-act="clear-tags">Wyczyść wybór</button>' : '') + '</div>';
-  if (!sel.length) return h + '<div class="empty">Wybierz rozpoznanie powyżej, np. <b>Niewydolność serca</b>, <b>Migotanie przedsionków</b>, <b>Cukrzyca</b>.</div>';
+  if (!sel.length) return h + '<div class="empty">Wybierz rozpoznanie powyżej, np. ' + ['Niewydolność serca', 'Migotanie przedsionków', 'Cukrzyca'].map(App.exLink).join(', ') + '.</div>';
   var any = false;
   DB.kategorie.forEach(function (k) {
     ((DB.kat[k.id] || {}).grupy || []).forEach(function (g) {
@@ -522,11 +525,30 @@ App.viewCombos = function () {
 App.comboPlaceholder = function (sel) {
   return sel.length ? 'Dodaj kolejną substancję, grupę lub lek…' : 'Wpisz substancję, grupę lub lek, np. ACEI, amlodypina, Co-Prestarium…';
 };
+/* nazwy handlowe wybrane zamiast składników: ?n=Co-Prestarium~peryndopryl+amlodypina|…
+   Wyszukiwanie działa na składnikach z „s”, „n” zmienia tylko wygląd chipów. */
+App.comboNames = function (sel, list) {
+  var used = {};
+  list = list || String(App.route.query.n || '').split('|').map(function (p) {
+    var i = p.lastIndexOf('~');
+    return { name: p.slice(0, i), keys: i > 0 ? p.slice(i + 1).split('+') : [] };
+  });
+  return list.filter(function (x) {
+    var ok = x.name && x.keys.length && x.keys.every(function (k) { return sel.indexOf(k) >= 0 && !used[k]; });
+    if (ok) x.keys.forEach(function (k) { used[k] = 1; });
+    return ok;
+  });
+};
 App.comboChips = function (sel) {
+  var names = App.comboNames(sel);
   return sel.map(function (key) {
-    var t = DB.tokenOf(key), grp = t.typ === 'grupa';
-    return '<span class="chip on cb-chip' + (grp ? ' is-group' : '') + '" data-c="' + esc(key) + '"' + (grp ? ' title="Grupa: ' + esc(t.sub) + '"' : '') + '>' + esc(t.name) +
-      '<button type="button" data-act="cb-remove" aria-label="Usuń ' + esc(t.name) + '">' + icn('close') + '</button></span>';
+    var x = names.find(function (n) { return n.keys.indexOf(key) >= 0; });
+    var t = DB.tokenOf(key), grp = !x && t.typ === 'grupa', label = x ? x.name : t.name;
+    // preparat: jeden chip w miejscu pierwszego składnika
+    if (x && sel.filter(function (k) { return x.keys.indexOf(k) >= 0; })[0] !== key) return '';
+    var title = x ? x.keys.map(function (k) { return DB.tokenOf(k).name; }).join(' + ') : grp ? 'Grupa: ' + t.sub : '';
+    return '<span class="chip on cb-chip' + (grp ? ' is-group' : '') + (x ? ' is-trade' : '') + '" data-c="' + esc(x ? x.keys.join('+') : key) + '"' + (title ? ' title="' + esc(title) + '"' : '') + '>' + esc(label) +
+      '<button type="button" data-act="cb-remove" aria-label="Usuń ' + esc(label) + '">' + icn('close') + '</button></span>';
   }).join('');
 };
 /* nazwa połączenia z wyróżnionymi składnikami, które pokrywają wpisy */
@@ -579,7 +601,7 @@ App.comboSet = function (set, tokens, title) {
   return h + '</section>';
 };
 App.comboResults = function (sel) {
-  if (!sel.length) return '<div class="empty">Zacznij wpisywać nazwę substancji, grupy lub leku, np. <b>amlodypina</b>, <b>ACEI</b> albo <b>Co-Prestarium</b>, i zatwierdź Enterem.</div>';
+  if (!sel.length) return '<div class="empty">Zacznij wpisywać nazwę substancji, grupy lub leku, np. ' + App.exLink('amlodypina') + ', ' + App.exLink('ACEI') + ' albo ' + App.exLink('Co-Prestarium') + ', i zatwierdź Enterem.</div>';
   var tokens = sel.map(DB.tokenOf);
   var plan = DB.comboPlan(tokens);
   var clear = '<button class="btn btn-sm" data-act="cb-clear">Wyczyść wybór</button>';
@@ -612,9 +634,11 @@ App.comboResults = function (sel) {
   }
   return h;
 };
-App.comboApply = function (sel) {
+App.comboApply = function (sel, names) {
+  var n = App.comboNames(sel, names).map(function (x) { return x.name + '~' + x.keys.join('+'); }).join('|');
   App.route.query = sel.length ? { s: sel.join(',') } : {};
-  history.replaceState(null, '', '#/polaczenia' + (sel.length ? '?s=' + sel.map(encodeURIComponent).join(',') : ''));
+  if (n) App.route.query.n = n;
+  history.replaceState(null, '', '#/polaczenia' + (sel.length ? '?s=' + sel.map(encodeURIComponent).join(',') : '') + (n ? '&n=' + encodeURIComponent(n) : ''));
   $('#cb-chips').html(App.comboChips(sel));
   $('.cb-clear-btn').prop('hidden', !sel.length);
   $('#cb-results').html(App.comboResults(sel));
@@ -665,7 +689,13 @@ App.comboSuggest = function () {
 App.comboNoHit = function (q, selT, raw) {
   var hit = DB.comboTokens().find(function (t) { return t.search.indexOf(q) >= 0; });
   var owner = hit && selT.find(function (s) { return DB.tokensOverlap(s, hit); });
-  if (owner) return esc(hit.name) + ' – już objęte wybraną pozycją <b>' + esc(owner.name) + '</b>';
+  if (owner) {
+    // składnik schowany pod nazwą preparatu: wskazujemy preparat, nie substancję
+    var x = App.comboNames(App.comboSel()).find(function (n) { return n.keys.indexOf(owner.key) >= 0; });
+    if (x) return esc(hit.name) + ' – w składzie wybranego preparatu <b>' + esc(x.name) + '</b>';
+    if (owner.key === hit.key) return '<b>' + esc(hit.name) + '</b> – już na liście';
+    return esc(hit.name) + ' – już objęte wybraną pozycją <b>' + esc(owner.name) + '</b>';
+  }
   var lek = DB.comboTradeNames().find(function (l) { return l.search.indexOf(q) >= 0; });
   if (lek) return esc(lek.name) + ' (' + esc(lek.subst) + ') – wszystkie składniki już wybrane';
   return 'Brak substancji, grupy ani leku „' + esc(raw) + '”';
@@ -673,7 +703,9 @@ App.comboNoHit = function (q, selT, raw) {
 App.comboPick = function (i) {
   var t = (App.cbList || [])[i];
   if (!t) return;
-  App.comboApply(App.comboSel().concat(t.typ === 'lek' ? t.add : t.key));
+  var sel = App.comboSel(), names = App.comboNames(sel);
+  if (t.typ === 'lek') names.push({ name: t.name, keys: t.add });
+  App.comboApply(sel.concat(t.typ === 'lek' ? t.add : t.key), names);
 };
 
 /* ściąga kodów ICD-10: klik w kod kopiuje go do schowka */
@@ -1419,6 +1451,17 @@ $(function () {
     if (i >= 0) sel.splice(i, 1); else sel.push(t);
     App.setQuery($.extend({}, App.route.query, { tagi: sel.join(',') }));
   });
+  $(document).on('click', '.empty .ex-link', function () {
+    var ex = String($(this).data('ex'));
+    if (App.route.name === 'refundacja') {
+      $('.tag-picker .chip').filter(function () { return $(this).data('tag') === ex; }).trigger('click');
+    } else {
+      // jak wpisanie nazwy i Enter
+      $('#cb-input').val(ex).trigger('focus');
+      App.comboSuggest();
+      App.comboPick(0);
+    }
+  });
   $(document).on('input', '#tag-filter', function () { App.tagQ = this.value; App.tagPickerLayout(); });
   $(document).on('keydown', '#tag-filter', function (ev) {
     if (ev.key === 'Enter') {
@@ -1465,16 +1508,15 @@ $(function () {
         ev.preventDefault();
         if (this.value.trim() && $items.length) App.comboPick(App.cbSel);
       } else if (ev.key === 'Backspace' && !this.value) {
-        var sel = App.comboSel();
-        if (sel.length) { sel.pop(); App.comboApply(sel); }
+        $('#cb-chips [data-act="cb-remove"]').last().trigger('click');
       } else if (ev.key === 'Escape') { $('#cb-sugg').prop('hidden', true); }
     })
     .on('blur', '#cb-input', function () { setTimeout(function () { $('#cb-sugg').prop('hidden', true); }, 150); })
     .on('mousedown', '#cb-sugg .sr-item', function (ev) { ev.preventDefault(); App.comboPick(+$(this).data('i')); })
     .on('click', '#cb-field', function (ev) { if (!$(ev.target).closest('button').length) $('#cb-input').trigger('focus'); })
     .on('click', '[data-act="cb-remove"]', function () {
-      var c = $(this).closest('.cb-chip').data('c');
-      App.comboApply(App.comboSel().filter(function (x) { return x !== c; }));
+      var c = String($(this).closest('.cb-chip').data('c')).split('+');
+      App.comboApply(App.comboSel().filter(function (x) { return c.indexOf(x) < 0; }));
     })
     .on('click', '[data-act="cb-clear"]', function () { App.comboApply([]); });
 

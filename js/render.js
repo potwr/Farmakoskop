@@ -200,6 +200,14 @@ R.legend = function () {
         return '<span class="badge kidney ' + k.cls + '"' + tipAttr('<b>' + k.long + '</b><div>Przy leku dymek pokaże progi CrCl/eGFR, jeśli są w&nbsp;bazie.</div>') + '>' + k.label + '</span>';
       }).join('') +
     '</div></section>' +
+    '<section><h3>Wskazania refundacyjne</h3><dl class="legend-dl">' +
+      row(R.wskNo(1), 'numer wskazania w grupie – przy leku pokazuje, w których wskazaniach jest refundowany') +
+    '</dl></section>' +
+    '<section><h3>Ikony przy kategoriach w menu</h3><dl class="legend-dl">' +
+      row('<span class="legend-ico">' + icn('doc') + '</span>', 'ściągi') +
+      row('<span class="legend-ico">' + icn('tool') + '</span>', 'narzędzia i kalkulatory') +
+      row('<span class="legend-ico">' + icn('patient') + '</span>', 'materiały dla pacjentów') +
+    '</dl></section>' +
     '<section class="legend-wide"><h3>Producenci</h3>' + R.tierLegend() + '</section>' +
   '</div>';
 };

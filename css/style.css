@@ -744,6 +744,12 @@ a.chpl-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 1p
   margin-top: 1px; border-radius: 5px; font-size: 12px; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--accent); background: var(--accent-soft);
 }
 /* odznaka numeru wskazania: rozmiar w em i linia bazowa jak tekst obok, więc w każdym kontekście siedzi równo z wierszem */
+.ex-link {
+  font: inherit; font-weight: 600; color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer;
+  text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 3px;
+}
+.ex-link:hover { text-decoration-color: currentColor; }
+.ex-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
 .wsk-no {
   display: inline-flex; align-items: center; justify-content: center; flex: none; box-sizing: border-box;
   min-width: 1.75em; padding: 0 .45em; border-radius: .35em; vertical-align: baseline;
@@ -1145,6 +1151,8 @@ body.route-home .view-body { display: flex; flex-direction: column; }
 .legend-grid .legend { font-size: 13px; }
 .legend-grid .badge { font-size: 12px; }
 .legend-dl dt { justify-self: start; }
+.legend-ico { display: inline-flex; color: var(--rf-50); }
+.legend-ico .icn { width: 16px; height: 16px; }
 .legend-dl dd { margin: 0; color: var(--muted); }
 .modal-legend { max-width: 720px; }
 /* Zgłoś uwagę: osadzony formularz Tally – biała karta formularza w ramce, odstępy jak w pozostałych oknach */
@@ -1350,6 +1358,9 @@ body.route-home .view-body { display: flex; flex-direction: column; }
 /* leki złożone: chip grupy i zestawy */
 .cb-chip.is-group { background: var(--accent-soft); color: var(--accent); border-color: color-mix(in srgb, var(--accent) 45%, var(--border)); }
 .cb-chip.is-group button:hover { background: color-mix(in srgb, var(--accent) 15%, transparent); }
+/* preparat (nazwa handlowa): kapsułka w obrysie, żeby nie mylić z substancją (pełna) i grupą (błękitna) */
+.cb-chip.is-trade { background: var(--surface); color: var(--text); border-color: var(--text); font-weight: 700; }
+.cb-chip.is-trade button:hover { background: color-mix(in srgb, var(--text) 12%, transparent); }
 .cb-extra { display: inline-block; padding: 1px 8px; border-radius: 999px; background: var(--k-ostr-bg); color: var(--k-ostr); font-size: max(12px, .8em); font-weight: 600; white-space: nowrap; }
 .cb-set { border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg); padding: 12px 12px 2px; margin-bottom: 18px; }
 .cb-set.has-extra { border-style: dashed; }
