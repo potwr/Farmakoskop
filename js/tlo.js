@@ -1,7 +1,7 @@
 /* #view jest przerysowywany przez app.js, więc tło trzeba wstawiać po każdym renderze */
 (function () {
   var view = document.getElementById('view');
-  var clips = ['witaminy', 'maska', 'kroplowka', 'blistry', 'kapsulki', 'organizer', 'cukrzyca', 'wizyta', 'otoskop'];
+  var clips = ['witaminy', 'maska', 'kroplowka', 'blistry', 'kapsulki', 'organizer', 'cukrzyca', 'wizyta', 'otoskop', 'tabletki', 'stetoskop', 'ekg'];
   var i = Math.floor(Math.random() * clips.length);
   var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   /* dwa odtwarzacze: v gra, drugi czeka z następnym filmem, żeby jeden przenikał w drugi */
