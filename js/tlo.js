@@ -4,14 +4,21 @@
   var clips = ['witaminy', 'maska', 'kroplowka', 'blistry', 'kapsulki', 'organizer', 'cukrzyca', 'wizyta', 'otoskop'];
   var i = Math.floor(Math.random() * clips.length);
   var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var v = document.createElement('video');
-  v.className = 'tlo-wideo';
-  v.muted = v.playsInline = true;
-  v.setAttribute('aria-hidden', 'true');
+  /* dwa odtwarzacze: v gra, drugi czeka z następnym filmem, żeby jeden przenikał w drugi */
+  function player() {
+    var el = document.createElement('video');
+    el.className = 'tlo-wideo';
+    el.muted = el.playsInline = true;
+    el.preload = 'auto';
+    el.setAttribute('aria-hidden', 'true');
+    return el;
+  }
+  var v = player(), zapas = player();
+  var gotowy = false, rusza = false; /* następny film: zlecony, właśnie startuje */
   var wzor = document.createElement('div');
   wzor.className = 'tlo-wzor';
   wzor.setAttribute('aria-hidden', 'true');
-  function load() { v.dataset.clip = clips[i]; v.src = 'img/tlo-' + clips[i] + '.mp4'; }
+  function load(el) { el.dataset.clip = clips[i]; el.src = 'img/tlo-' + clips[i] + '.mp4'; }
   /* pauza i wyłączenie filmu, pamiętane między wizytami */
   var PAUZA = 'farmakologia.tlo-pauza', BEZ = 'farmakologia.tlo-wylaczone';
   function read(k) { try { return localStorage.getItem(k) === '1'; } catch (e) { return false; } }
@@ -30,7 +37,7 @@
     paused = !paused;
     save(PAUZA, paused);
     label();
-    if (paused) v.pause(); else play();
+    if (paused) { v.pause(); zapas.pause(); } else play();
   });
   var bFilm = button(function () {
     off = !off;
@@ -51,21 +58,55 @@
       : '<path d="M6 6l12 12M18 6L6 18"/>');
   }
   label();
-  function play() { if (!still && !paused) v.play().catch(function () {}); }
-  v.addEventListener('loadeddata', function () { v.classList.add('widac'); play(); });
-  /* wygaszenie, potem następny film */
-  v.addEventListener('ended', function () {
-    v.classList.remove('widac');
-    setTimeout(function () { i = (i + 1) % clips.length; load(); }, 800);
+  function play() {
+    if (still || paused) return;
+    /* po pauzie na ostatniej klatce nie zaczynamy tego samego filmu od nowa */
+    if (v.ended) { prepare(); swap(); } else v.play().catch(function () {});
+  }
+  var PRZEJSCIE = 1.5; /* sekundy, tyle samo co transition w style.css */
+  function prepare() {
+    if (gotowy) return;
+    gotowy = true;
+    i = (i + 1) % clips.length;
+    load(zapas);
+  }
+  /* stary film gra dalej, aż następny naprawdę ruszy */
+  function swap() {
+    if (rusza || !gotowy || paused || zapas.readyState < 3) return;
+    rusza = true;
+    zapas.play().then(function () {
+      rusza = false;
+      var stary = v;
+      v = zapas;
+      zapas = stary;
+      gotowy = false;
+      v.classList.add('widac');
+      stary.classList.remove('widac');
+      if (paused || !v.isConnected) v.pause();
+    }).catch(function () { rusza = false; });
+  }
+  [v, zapas].forEach(function (el) {
+    el.addEventListener('loadeddata', function () {
+      if (el === v) { el.classList.add('widac'); play(); }
+    });
+    el.addEventListener('timeupdate', function () {
+      if (el !== v) return;
+      var zostalo = el.duration - el.currentTime;
+      if (zostalo <= PRZEJSCIE + 2) prepare();
+      if (zostalo <= PRZEJSCIE) swap();
+    });
+    /* sieć nie zdążyła: ostatnia klatka zostaje, aż następny film będzie gotowy */
+    el.addEventListener('ended', function () { if (el === v) { prepare(); swap(); } });
+    el.addEventListener('canplay', function () { if (el === zapas && v.ended) swap(); });
   });
   /* filmy są pobierane tylko na stronie startowej */
   function put() {
-    if (!document.body.classList.contains('route-home')) { v.pause(); return; }
+    if (!document.body.classList.contains('route-home')) { v.pause(); zapas.pause(); return; }
     if (ster.parentNode !== view) view.appendChild(ster);
     /* wyłączony film nie jest pobierany ani pokazywany */
-    if (off) { v.pause(); if (v.parentNode) { v.remove(); wzor.remove(); } return; }
-    if (!v.getAttribute('src')) load();
-    if (v.parentNode !== view) { view.appendChild(v); view.appendChild(wzor); }
+    if (off) { v.pause(); zapas.pause(); if (v.parentNode) { v.remove(); zapas.remove(); wzor.remove(); } return; }
+    if (!v.getAttribute('src')) load(v);
+    if (v.parentNode !== view) { view.appendChild(v); view.appendChild(zapas); view.appendChild(wzor); }
     play();
   }
   /* punkt przypięcia: tam, gdzie blok stoi przed przewinięciem; wyższy niż okno najpierw się dosuwa */
