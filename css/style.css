@@ -810,6 +810,8 @@ table.tbl { border-collapse: collapse; width: 100%; font-size: max(12px, .9em); 
 .no-s { font-size: max(12px, .72em); color: var(--s-part); font-weight: 700; margin-left: 3px; }
 
 /* ściągi */
+/* "klasa": "cheat-rowne" – szerokości wprost z "szerokosci", niezależnie od treści komórek */
+.tbl.cheat-rowne { table-layout: fixed; min-width: 900px; }
 .cheat td.c-good { background: var(--k-nie-bg); }
 .cheat td.c-mid { background: var(--k-ostr-bg); }
 .cheat td.c-bad { background: var(--k-tak-bg); }
@@ -2112,6 +2114,8 @@ textarea:focus, textarea:focus-visible, select:focus-visible,
   #print-root .mat-h { font-size: 13pt; margin: 10pt 0 4pt; padding-bottom: 2pt; border-bottom: 1.5pt solid #000; break-after: avoid; }
   #print-root .tbl thead th { position: static; font-size: 10.5pt; font-weight: 700; }
   #print-root .tbl th, #print-root .tbl td { padding: 4pt 8pt; }
+  #print-root .tbl.cheat-rowne { min-width: 0; font-size: 8.5pt; }
+  #print-root .tbl.cheat-rowne th, #print-root .tbl.cheat-rowne td { padding: 4pt 3pt; }
   #print-root .table-wrap { border: 1px solid #999; border-radius: 0; }
   #print-root .mat-p, #print-root .mat-list-items { margin-bottom: 6pt; }
   #print-root .mat-box { margin: 6pt 0 8pt; padding: 6pt 10pt; }

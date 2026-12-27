@@ -1831,6 +1831,8 @@
   "sciagi": [
     {
       "tytul": "Strategie interwencji wg ryzyka S-N i stężenia LDL-C",
+      "klasa": "cheat-rowne",
+      "szerokosci": ["22%", "13%", "13%", "13%", "13%", "13%", "13%"],
       "kolumny": [
         "Ryzyko S-N",
         "Stężenie LDL-C\n<55 mg/dl",
@@ -1847,7 +1849,7 @@
           "zmiana stylu życia",
           "zmiana stylu życia",
           "zmiana stylu życia",
-          "ZSŻ + ew. leczenie farm.",
+          "ZSŻ + ew. leczenie farmakologiczne",
           {
             "tekst": "n/d",
             "info": "Nieleczona osoba ze stężeniem LDL-C ≥190 mg/dl jest obciążona co najmniej dużym ryzykiem"
@@ -1858,8 +1860,8 @@
           "zmiana stylu życia",
           "zmiana stylu życia",
           "zmiana stylu życia",
-          "ZSŻ + ew. leczenie farm.",
-          "ZSŻ + ew. leczenie farm.",
+          "ZSŻ + ew. leczenie farmakologiczne",
+          "ZSŻ + ew. leczenie farmakologiczne",
           {
             "tekst": "n/d",
             "info": "Nieleczona osoba ze stężeniem LDL-C ≥190 mg/dl jest obciążona co najmniej dużym ryzykiem"
@@ -1869,28 +1871,28 @@
           "DUŻE",
           "zmiana stylu życia",
           "zmiana stylu życia",
-          "ZSŻ + ew. leczenie farm.",
-          "leczenie farm.",
-          "leczenie farm.",
-          "leczenie farm."
+          "ZSŻ + ew. leczenie farmakologiczne",
+          "leczenie farmakologiczne",
+          "leczenie farmakologiczne",
+          "leczenie farmakologiczne"
         ],
         [
           "BARDZO DUŻE\nPREWENCJA PIERWOTNA",
-          "ZSŻ + ew. leczenie farm.",
-          "ZSŻ + ew. leczenie farm.",
-          "leczenie farm.",
-          "leczenie farm.",
-          "leczenie farm.",
-          "leczenie farm."
+          "ZSŻ + ew. leczenie farmakologiczne",
+          "ZSŻ + ew. leczenie farmakologiczne",
+          "leczenie farmakologiczne",
+          "leczenie farmakologiczne",
+          "leczenie farmakologiczne",
+          "leczenie farmakologiczne"
         ],
         [
           "BARDZO DUŻE\nPREWENCJA WTÓRNA",
-          "ZSŻ + ew. leczenie farm.",
-          "leczenie farm.",
-          "leczenie farm.",
-          "leczenie farm.",
-          "leczenie farm.",
-          "leczenie farm."
+          "ZSŻ + ew. leczenie farmakologiczne",
+          "leczenie farmakologiczne",
+          "leczenie farmakologiczne",
+          "leczenie farmakologiczne",
+          "leczenie farmakologiczne",
+          "leczenie farmakologiczne"
         ]
       ],
       "uwagi": "ZSŻ = zmiana stylu życia",
