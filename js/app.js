@@ -109,6 +109,7 @@ App.render = function (keepScroll) {
     else if (r.name === 'refundacja') html = App.viewByTag(r.query);
     else if (r.name === 'polaczenia') html = App.viewCombos(r.query);
     else if (r.name === 'wyroby') html = Wyroby.view(r.query);
+    else if (r.name === 'sanatorium') html = App.viewSpa();
     else if (r.name === 'icd') html = App.viewIcd(r.query);
     else if (r.name === 'sciagi') html = App.viewCheats(r.query);
     else if (r.name === 'narzedzia') html = App.viewTools(r.query);
@@ -202,10 +203,14 @@ App.renderSidebar = function () {
   function link(href, label, active, count, hide) {
     return '<a class="nav-link' + (active ? ' active' : '') + (count === 0 ? ' is-empty' : '') + '" href="' + href + '">' + label + (count !== undefined && !hide ? '<span class="count">' + count + '</span>' : '') + '</a>';
   }
-  // szybki dostęp: trzy małe kafelki, pod nimi Refundacja jako szeroki kafelek
+  // szybki dostęp: dwa małe kafelki, pod nimi wyszukiwarki w wierszach z dopiskiem zaraz po nazwie
   function tile(href, ico, label, active) {
     return '<a class="nav-tile' + (active ? ' active' : '') + '" href="' + href + '"' + (active ? ' aria-current="page"' : '') + '>' +
       icn(ico) + '<span>' + label + '</span>' + '</a>';
+  }
+  function mode(href, ico, label, hint, title, active) {
+    return '<a class="nav-link' + (active ? ' active' : '') + '" href="' + href + '" title="' + title + '"' + (active ? ' aria-current="page"' : '') + '>' +
+      icn(ico) + '<span>' + label + (hint ? ' <span class="hint">' + hint + '</span>' : '') + '</span></a>';
   }
   function sub(label) { return '<span class="nav-sub-txt">' + label + '</span>'; }
   var onRef = r.name === 'refundacja', onComb = r.name === 'polaczenia', onWyr = r.name === 'wyroby';
@@ -216,12 +221,12 @@ App.renderSidebar = function () {
       tile('#/', 'home', 'Start', r.name === 'home') +
       tile('#/icd', 'icd', 'ICD-10', r.name === 'icd') +
     '</div>' +
-    '<a class="nav-lead' + (onRef ? ' active' : '') + '" href="#/refundacja"' + (onRef ? ' aria-current="page"' : '') + '>' +
-      '<span class="nav-lead-ico">' + icn('refund') + '</span><span class="nav-lead-txt">Refundacja<small>wg rozpoznania</small></span>' + icn('chevron') + '</a>' +
-    '<a class="nav-lead' + (onComb ? ' active' : '') + '" href="#/polaczenia"' + (onComb ? ' aria-current="page"' : '') + '>' +
-      '<span class="nav-lead-ico">' + icn('combo') + '</span><span class="nav-lead-txt">Leki złożone<small>wg składników</small></span>' + icn('chevron') + '</a>' +
-    (DB.wyroby.wyroby.length ? '<a class="nav-lead' + (onWyr ? ' active' : '') + '" href="#/wyroby"' + (onWyr ? ' aria-current="page"' : '') + '>' +
-      '<span class="nav-lead-ico">' + icn('device') + '</span><span class="nav-lead-txt">Wyroby medyczne<small>refundowane przez NFZ</small></span>' + icn('chevron') + '</a>' : '') +
+    '<div class="nav-modes">' +
+      mode('#/refundacja', 'refund', 'Refundacja', 'wg rozpoznania', 'Refundacja wg rozpoznania', onRef) +
+      mode('#/polaczenia', 'combo', 'Leki złożone', 'wg składu', 'Leki złożone wg składników', onComb) +
+      (DB.wyroby.wyroby.length ? mode('#/wyroby', 'device', 'Wyroby medyczne', '', 'Wyroby medyczne refundowane przez NFZ', onWyr) : '') +
+      mode('#/sanatorium', 'spa', 'Sanatorium', 'wg wskazań', 'Leczenie uzdrowiskowe wg wskazań', r.name === 'sanatorium') +
+    '</div>' +
     '<div class="nav-section">Leki</div>';
   var nByKat = {};
   DB.leki.forEach(function (e) { nByKat[e.kat.id] = (nByKat[e.kat.id] || 0) + 1; });
@@ -892,6 +897,11 @@ App.viewTools = function (q) {
         return R.tool(t, i, n === 1 || q.narzedzie === t.id);
       }).join('') + '</div>';
   }).join('');
+};
+
+App.viewSpa = function () {
+  return '<div class="page-head"><div class="grow"><h1>Leczenie uzdrowiskowe</h1></div></div>' +
+    '<div class="empty">Ta strona jest w przygotowaniu.</div>';
 };
 
 App.viewProducers = function () {
