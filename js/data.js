@@ -171,6 +171,11 @@ DB.loadFiles = function () {
     DB.fetchText('wyroby-medyczne.json').then(function (d) { DB.wyroby = d; wyReq.resolve(); },
       function (err) { console.warn('Wykaz wyrobów medycznych niewczytany', err); wyReq.resolve(); });
     reqs.push(wyReq.promise());
+    // wskazania uzdrowiskowe – też opcjonalne
+    var uzReq = $.Deferred();
+    DB.fetchText('uzdrowiska.json').then(function (d) { DB.uzdrowiska = d; uzReq.resolve(); },
+      function (err) { console.warn('Wskazania uzdrowiskowe niewczytane', err); uzReq.resolve(); });
+    reqs.push(uzReq.promise());
     // ściągi ogólne (bez kategorii) – też opcjonalne
     var ogReq = $.Deferred();
     DB.fetchText('sciagi-ogolne.json').then(function (d) { DB.ogolne = d; ogReq.resolve(); },

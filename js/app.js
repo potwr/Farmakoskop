@@ -109,7 +109,7 @@ App.render = function (keepScroll) {
     else if (r.name === 'refundacja') html = App.viewByTag(r.query);
     else if (r.name === 'polaczenia') html = App.viewCombos(r.query);
     else if (r.name === 'wyroby') html = Wyroby.view(r.query);
-    else if (r.name === 'sanatorium') html = App.viewSpa();
+    else if (r.name === 'sanatorium') html = Sanatorium.view();
     else if (r.name === 'icd') html = App.viewIcd(r.query);
     else if (r.name === 'sciagi') html = App.viewCheats(r.query);
     else if (r.name === 'narzedzia') html = App.viewTools(r.query);
@@ -136,6 +136,7 @@ App.render = function (keepScroll) {
   Statystyki.hit();
   if (r.name === 'refundacja') App.tagPickerLayout();
   if (r.name === 'wyroby') Wyroby.layout();
+  if (r.name === 'sanatorium') Sanatorium.start(); else Sanatorium.reset();
   if (keepScroll) window.scrollTo(0, y);
   if (r.name === 'k') App.wskPanelScroll(keepScroll ? wskY : 0);
   if (keepScroll) { /* bez przewijania strony */ }
@@ -897,11 +898,6 @@ App.viewTools = function (q) {
         return R.tool(t, i, n === 1 || q.narzedzie === t.id);
       }).join('') + '</div>';
   }).join('');
-};
-
-App.viewSpa = function () {
-  return '<div class="page-head"><div class="grow"><h1>Leczenie uzdrowiskowe</h1></div></div>' +
-    '<div class="empty">Ta strona jest w przygotowaniu.</div>';
 };
 
 App.viewProducers = function () {

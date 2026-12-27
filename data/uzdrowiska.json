@@ -1,0 +1,3873 @@
+{
+ "zrodlo": "Dz.U. 2012 poz. 14",
+ "kierunki": [
+  {
+   "zal": 1,
+   "nr": "I",
+   "nazwa": "Choroby ortopedyczno-urazowe (ortopedia)",
+   "wskazania": {
+    "szpital": [
+     {
+      "kody": [
+       "S32",
+       "T92",
+       "T93"
+      ],
+      "tekst": "S32, T92, T93 - stany po urazach kończyn, kręgosłupa lub miednicy ze znacznym ograniczeniem sprawności lub znacznymi zanikami mięśniowymi, po zakończeniu leczenia szpitalnego, w okresie do 12 miesięcy od wystąpienia urazu,"
+     },
+     {
+      "kody": [
+       "T02"
+      ],
+      "tekst": "T02 - stany po licznych złamaniach kości z ograniczeniem sprawności, w okresie do 12 miesięcy od wystąpienia urazu,"
+     },
+     {
+      "kody": [
+       "T08",
+       "T09"
+      ],
+      "tekst": "T08, T09 - stany po urazach kręgosłupa z powikłaniami neurologicznymi,"
+     },
+     {
+      "kody": [
+       "T94"
+      ],
+      "tekst": "T94 - następstwa urazów obejmujących mnogie okolice ciała, leczonych zachowawczo lub operacyjnie,"
+     },
+     {
+      "kody": [
+       "T95"
+      ],
+      "tekst": "T95 - stany po oparzeniach termicznych lub chemicznych albo odmrożeniach z towarzyszącymi przykurczami i ograniczeniem ruchów, w okresie do 12 miesięcy od wystąpienia urazu,"
+     },
+     {
+      "kody": [
+       "Z89"
+      ],
+      "tekst": "Z89 - stany po amputacjach kończyn po tymczasowym zaprotezowaniu albo w okresie do 12 miesięcy od ostatecznego zaprotezowania,"
+     },
+     {
+      "kody": [
+       "Z96",
+       "Z98"
+      ],
+      "tekst": "Z96, Z98 - wczesne stany po operacjach alloplastycznych stawów biodrowych lub stawów kolanowych oraz po operacjach dysku, w okresie do 12 miesięcy od przebytej operacji,"
+     },
+     {
+      "kody": [
+       "Z98"
+      ],
+      "tekst": "Z98 - stany po operacjach kości lub stawów ze znacznym ograniczeniem zakresu ruchów,"
+     },
+     {
+      "kody": [
+       "Z98"
+      ],
+      "tekst": "Z98 - stany po operacjach wad wrodzonych, najlepiej po wczesnej rehabilitacji,"
+     },
+     {
+      "kody": [
+       "Q65",
+       "Q66",
+       "Q67",
+       "Q68",
+       "Q74",
+       "Q76",
+       "Q77",
+       "Q78",
+       "Q79"
+      ],
+      "tekst": "Q65-Q68, Q74, Q76-Q79 - wrodzone wady rozwojowe ze zniekształceniami układu mięśniowo-szkieletowego i ograniczeniem sprawności;"
+     },
+     {
+      "kody": [
+       "M40",
+       "M41",
+       "M42"
+      ],
+      "tekst": "M40 - M42 - wady postawy ograniczające sprawność w stopniu znacznym;"
+     }
+    ],
+    "sanatorium": [
+     {
+      "kody": [
+       "M23",
+       "M24",
+       "S33",
+       "T92",
+       "T93"
+      ],
+      "tekst": "M23, M24, S33, T92, T93 - następstwa urazów lub chorób stawów lub aparatu więzadłowego z ograniczeniem sprawności lub z ograniczeniem zakresu ruchów w stawach,"
+     },
+     {
+      "kody": [
+       "Z89"
+      ],
+      "tekst": "Z89 - stany po amputacjach kończyn po ostatecznym zaprotezowaniu,"
+     },
+     {
+      "kody": [
+       "M40",
+       "M41",
+       "M42"
+      ],
+      "tekst": "M40-M42 - nabyte wady postawy w stopniu nieznacznym (dotyczy dzieci),",
+      "dzieci": true
+     },
+     {
+      "kody": [
+       "Q74",
+       "Q76"
+      ],
+      "tekst": "Q74, Q76 - wrodzone wady rozwojowe z nieznacznym ograniczeniem sprawności,"
+     },
+     {
+      "kody": [],
+      "tekst": "rekonwalescencja w okresie do 12 miesięcy od zakończenia leczenia szpitalnego z powodu chorób ortopedyczno-urazowych;"
+     }
+    ],
+    "przychodnia": [
+     {
+      "kody": [
+       "S13",
+       "S23",
+       "S33",
+       "S39",
+       "S43",
+       "S46",
+       "S53",
+       "S56",
+       "S63",
+       "S66",
+       "S73",
+       "S76",
+       "S83",
+       "S86",
+       "S93",
+       "S96",
+       "S99"
+      ],
+      "tekst": "S13, S23, S33, S39, S43, S46, S53, S56, S63, S66, S73, S76, S83, S86, S93, S96, S99 -stany po urazach tkanek miękkich mięśni, więzadeł lub torebek stawowych z nieznacznym ograniczeniem ruchów lub z utrzymującym się zespołem bólowym,"
+     },
+     {
+      "kody": [
+       "M40",
+       "M41",
+       "M42"
+      ],
+      "tekst": "M40 - M42 - nabyte wady postawy w stopniu nieznacznym (dotyczy dzieci),",
+      "dzieci": true
+     },
+     {
+      "kody": [
+       "M93"
+      ],
+      "tekst": "M93 - pourazowa martwica kości w okresie zdrowienia,"
+     },
+     {
+      "kody": [
+       "T91",
+       "T92",
+       "T93"
+      ],
+      "tekst": "T91 - T93 - odległe następstwa urazów kończyn lub kręgosłupa z nieznacznym ograniczeniem sprawności,"
+     },
+     {
+      "kody": [],
+      "tekst": "rekonwalescencja po leczeniu szpitalnym z powodu chorób ortopedyczno-urazowych."
+     }
+    ]
+   },
+   "przeciw": [
+    {
+     "kody": [
+      "C40",
+      "C41"
+     ],
+     "tekst": "C40, C41 - nowotwory złośliwe kości lub chrząstki stawowej w okresie do 12 miesięcy od zakończenia leczenia operacyjnego, chemioterapii lub radioterapii;"
+    },
+    {
+     "kody": [
+      "M84",
+      "T10",
+      "T12"
+     ],
+     "tekst": "M84, T10, T12 - stany po złamaniach kości kończyn z opóźnionym zrostem, stawem rzekomym lub powikłane zapaleniem kości lub szpiku kostnego;"
+    },
+    {
+     "kody": [
+      "M86"
+     ],
+     "tekst": "M86 - zapalenie kości lub szpiku kostnego z odczynem ogólnym lub czynnymi przetokami;"
+    },
+    {
+     "kody": [
+      "M99"
+     ],
+     "tekst": "M99 - stany po zabiegach operacyjnych ortopedycznych z niezdolnością do samoobsługi;"
+    },
+    {
+     "kody": [
+      "T09"
+     ],
+     "tekst": "T09 - stany po urazach kręgosłupa z objawami tetraplegii, z odleżynami lub z niezdolnością do samoobsługi."
+    }
+   ]
+  },
+  {
+   "zal": 1,
+   "nr": "II",
+   "nazwa": "Choroby układu nerwowego (neurologia)",
+   "wskazania": {
+    "szpital": [
+     {
+      "kody": [
+       "D33"
+      ],
+      "tekst": "D33 - następstwa neurologiczne po operacji niezłośliwych nowotworów mózgu lub innych części centralnego systemu nerwowego,"
+     },
+     {
+      "kody": [
+       "G09"
+      ],
+      "tekst": "G09 - następstwa neurologiczne chorób zapalnych ośrodkowego układu nerwowego lub opon mózgowych, po upływie 3 miesięcy od zakończenia leczenia farmakologicznego,"
+     },
+     {
+      "kody": [
+       "G20",
+       "G21"
+      ],
+      "tekst": "G20, G21 - choroba Parkinsona lub parkinsonizm wtórny ze znacznym ograniczeniem chodu,"
+     },
+     {
+      "kody": [
+       "G35"
+      ],
+      "tekst": "G35 - stwardnienie rozsiane w okresie zaawansowanym lub po zakończeniu leczenia szpitalnego (bezpośrednio po incydencie zaostrzenia),"
+     },
+     {
+      "kody": [
+       "G54"
+      ],
+      "tekst": "G54 - zaburzenia korzeni rdzeniowych i splotów nerwowych w następstwie urazów czaszkowo-mózgowych lub urazów kręgosłupa, bezpośrednio po zakończeniu leczenia szpitalnego lub przebyciu wczesnej rehabilitacji,"
+     },
+     {
+      "kody": [
+       "G55"
+      ],
+      "tekst": "G55 - ucisk korzeni nerwów rdzeniowych i splotów nerwowych w chorobach sklasyfikowanych gdzie indziej, w tym ucisk korzeni nerwów rdzeniowych i splotów nerwowych w chorobach krążka międzykręgowego (M50, M51) lub zmianach zwyrodnieniowych kręgów (M47),",
+      "wzmianki": [
+       "M50",
+       "M51",
+       "M47"
+      ]
+     },
+     {
+      "kody": [
+       "G61"
+      ],
+      "tekst": "G61 - zespół Guillaina-Barrego bezpośrednio po zakończeniu leczenia w oddziale neurologicznym lub przebyciu wczesnej rehabilitacji neurologicznej,"
+     },
+     {
+      "kody": [
+       "G80"
+      ],
+      "tekst": "G80 - dziecięce porażenie mózgowe ze znaczną dysfunkcją ruchową (poruszanie się na wózku inwalidzkim) - dotyczy pacjentów do 18 roku życia,",
+      "dzieci": true
+     },
+     {
+      "kody": [
+       "G81"
+      ],
+      "tekst": "G81 - porażenie połowicze, następstwa neurologiczne po udarach mózgowych, bezpośrednio po zakończeniu leczenia szpitalnego lub przebyciu wczesnej rehabilitacji,"
+     },
+     {
+      "kody": [
+       "G82"
+      ],
+      "tekst": "G82 - porażenie kończyn dolnych albo porażenie czterokończynowe, będące następstwem udarów mózgowych, bezpośrednio po zakończeniu leczenia szpitalnego lub przebyciu wczesnej rehabilitacji,"
+     },
+     {
+      "kody": [
+       "I64"
+      ],
+      "tekst": "I64 - udar nieokreślony jako krwotoczny lub zawałowy, bezpośrednio po zakończeniu leczenia szpitalnego lub przebyciu wczesnej rehabilitacji neurologicznej;"
+     }
+    ],
+    "sanatorium": [
+     {
+      "kody": [
+       "G09"
+      ],
+      "tekst": "G09 - utrzymujące się następstwa neurologiczne chorób zapalnych ośrodkowego układu nerwowego,"
+     },
+     {
+      "kody": [
+       "G20",
+       "G21"
+      ],
+      "tekst": "G20, G21 - choroba Parkinsona lub parkinsonizm wtórny w początkowym stadium zaawansowania, z nieznacznym ograniczeniem sprawności ruchowej,"
+     },
+     {
+      "kody": [
+       "G35"
+      ],
+      "tekst": "G35 - stwardnienie rozsiane w okresie remisji lub o przebiegu łagodnym,"
+     },
+     {
+      "kody": [
+       "G54"
+      ],
+      "tekst": "G54 - zaburzenia korzeni rdzeniowych i splotów nerwowych w następstwie urazów czaszkowo-mózgowych lub urazów kręgosłupa,"
+     },
+     {
+      "kody": [
+       "G55"
+      ],
+      "tekst": "G55 - ucisk korzeni nerwów rdzeniowych i splotów nerwowych w chorobach sklasyfikowanych gdzie indziej, w tym ucisk korzeni nerwów rdzeniowych i splotów nerwowych w chorobach krążka międzykręgowego (M50, M51), oraz w zmianach zwyrodnieniowych kręgów (M47),",
+      "wzmianki": [
+       "M50",
+       "M51",
+       "M47"
+      ]
+     },
+     {
+      "kody": [
+       "G61",
+       "G62"
+      ],
+      "tekst": "G61, G62 - przewlekłe zapalenie nerwów obwodowych i splotów nerwowych (w tym następstwa przebytego zespołu Guillaina-Barrego), także okres bezobjawowy w nawracającej postaci zapalenia,"
+     },
+     {
+      "kody": [
+       "G64"
+      ],
+      "tekst": "G64 - następstwa neurologiczne urazów nerwów obwodowych,"
+     },
+     {
+      "kody": [
+       "G81",
+       "G82"
+      ],
+      "tekst": "G81, G82 - porażenie połowicze, porażenie kończyn dolnych z nieznacznym ograniczeniem sprawności ruchowej, będące następstwem uszkodzenia mózgu lub rdzenia kręgowego,"
+     },
+     {
+      "kody": [
+       "G80"
+      ],
+      "tekst": "G80 - dziecięce porażenie mózgowe z zachowaną zdolnością do samodzielnego poruszania się - dotyczy pacjentów do 18 roku życia,",
+      "dzieci": true
+     },
+     {
+      "kody": [
+       "G90"
+      ],
+      "tekst": "G90 - nasilone zaburzenia układu wegetatywnego;"
+     }
+    ],
+    "przychodnia": [
+     {
+      "kody": [
+       "G20"
+      ],
+      "tekst": "G20 - choroba Parkinsona z nieznacznym ograniczeniem chodu, z zachowaną samoobsługą,"
+     },
+     {
+      "kody": [
+       "G54"
+      ],
+      "tekst": "G54 - zaburzenia korzeni rdzeniowych i splotów nerwowych w następstwie urazów czaszkowo-mózgowych lub urazów kręgosłupa - okres przewlekły,"
+     },
+     {
+      "kody": [
+       "G55"
+      ],
+      "tekst": "G55 - ucisk korzeni nerwów rdzeniowych i splotów nerwowych w chorobach sklasyfikowanych gdzie indziej, w tym ucisk korzeni nerwów rdzeniowych i splotów nerwowych w chorobach krążka międzykręgowego (M50, M51), oraz w zmianach zwyrodnieniowych kręgosłupa (M47) - okres przewlekły,",
+      "wzmianki": [
+       "M50",
+       "M51",
+       "M47"
+      ]
+     },
+     {
+      "kody": [
+       "G61",
+       "G62"
+      ],
+      "tekst": "G61, G62 - przewlekłe zapalenie nerwów obwodowych i splotów nerwowych (w tym następstwa przebytego zespołu Guillaina-Barrego, także okres bezobjawowy w nawracającej postaci zapalenia,"
+     },
+     {
+      "kody": [
+       "G64"
+      ],
+      "tekst": "G64 - następstwa urazów nerwów obwodowych,"
+     },
+     {
+      "kody": [
+       "G90"
+      ],
+      "tekst": "G90 - zaburzenia układu wegetatywnego."
+     }
+    ]
+   },
+   "przeciw": [
+    {
+     "kody": [
+      "I64"
+     ],
+     "tekst": "I64 - stany po udarach mózgowych z utrwalonymi niedowładami, z afazją sensoryczna lub motoryczną lub zespołem psychoorganicznym oraz z całkowitą niepełnosprawnością;"
+    },
+    {
+     "kody": [
+      "G40"
+     ],
+     "tekst": "G40 - padaczka z częstymi napadami (co najmniej raz w miesiącu);"
+    },
+    {
+     "kody": [
+      "G35"
+     ],
+     "tekst": "G35 - stwardnienie rozsiane w okresie zaostrzenia;"
+    },
+    {
+     "kody": [
+      "G55"
+     ],
+     "tekst": "G55 - całkowite wypadnięcie jądra galaretowatego lub inne stany chorobowe ze wskazaniem do operacji;"
+    },
+    {
+     "kody": [
+      "T09"
+     ],
+     "tekst": "T09 - stany po urazach kręgosłupa z objawami tetraplegii, z odleżynami lub z niezdolnością do samoobsługi;"
+    },
+    {
+     "kody": [
+      "G09",
+      "T81",
+      "T90"
+     ],
+     "tekst": "G09, T81, T90 - stany pourazowe, stany pozapalne lub stany pooperacyjne mózgu lub rdzenia kręgowego, inne choroby neurologiczne z dysfunkcją ruchową uniemożliwiającą podstawową samoobsługę."
+    }
+   ]
+  },
+  {
+   "zal": 1,
+   "nr": "III",
+   "nazwa": "Choroby reumatologiczne (reumatologia)",
+   "wskazania": {
+    "szpital": [
+     {
+      "kody": [
+       "M05",
+       "M06"
+      ],
+      "tekst": "M05, M06 - reumatoidalne zapalenie stawów - okres I, II, III albo IV, w szczególności bezpośrednio po incydencie zaostrzenia procesu chorobowego,"
+     },
+     {
+      "kody": [
+       "M06"
+      ],
+      "tekst": "M06 - reumatoidalne zapalenie stawów - okres I, II, III albo IV, po zabiegach operacyjnych, najlepiej bezpośrednio po zakończeniu leczenia szpitalnego lub przebyciu wczesnej rehabilitacji,"
+     },
+     {
+      "kody": [
+       "M07"
+      ],
+      "tekst": "M07 - artropatie towarzyszące łuszczycy lub chorobom jelit w okresie podostrym albo w okresie remisji,"
+     },
+     {
+      "kody": [
+       "M08"
+      ],
+      "tekst": "M08 - młodzieńcze przewlekłe zapalenie stawów, postać wielostawowa albo skąpostawowa,"
+     },
+     {
+      "kody": [
+       "M15",
+       "M16",
+       "M17",
+       "M19"
+      ],
+      "tekst": "M15 - M17, M19 - choroba zwyrodnieniowa stawów obwodowych dużych lub małych ze znacznym ograniczeniem sprawności ruchowej,"
+     },
+     {
+      "kody": [
+       "M32",
+       "M33",
+       "M34",
+       "M35"
+      ],
+      "tekst": "M32 - M35 - układowe choroby tkanki łącznej w okresie remisji, z zachowaną zdolnością do samoobsługi,"
+     },
+     {
+      "kody": [
+       "M45",
+       "M46"
+      ],
+      "tekst": "M45, M46 - zesztywniające zapalenie stawów kręgosłupa, zespół Reitera ze znacznym ograniczeniem sprawności ruchowej, przy zachowanej zdolności do samoobsługi,"
+     },
+     {
+      "kody": [
+       "M47"
+      ],
+      "tekst": "M47 - choroba zwyrodnieniowa kręgosłupa ze znacznym ograniczeniem sprawności ruchowej lub z towarzyszącymi powikłaniami neurologicznymi,"
+     },
+     {
+      "kody": [],
+      "tekst": "stany po operacji z przyczyn reumatycznych, w okresie do 12 miesięcy od przebytej operacji, a w przypadku występowania powikłań neurologicznych lub zaników mięśniowych - także po upływie tego okresu;"
+     }
+    ],
+    "sanatorium": [
+     {
+      "kody": [
+       "M05",
+       "M06"
+      ],
+      "tekst": "M05, M06 - reumatoidalne zapalenie stawów - okres I, II albo III, w okresie remisji,"
+     },
+     {
+      "kody": [
+       "M07"
+      ],
+      "tekst": "M07 - artropatie towarzyszące łuszczycy lub chorobom jelit, w okresie remisji,"
+     },
+     {
+      "kody": [
+       "M10",
+       "M11"
+      ],
+      "tekst": "M10, M11 - choroby metaboliczne z zajęciem stawów (dna moczanowa, chondrokalcynoza i inne), w okresie przewlekłym z niewielkimi zmianami stawowymi,"
+     },
+     {
+      "kody": [
+       "M13"
+      ],
+      "tekst": "M13 - zespół Reitera z zajęciem kręgosłupa,"
+     },
+     {
+      "kody": [
+       "M15",
+       "M16",
+       "M17",
+       "M19"
+      ],
+      "tekst": "M15 - M17, M19 - choroba zwyrodnieniowa stawów obwodowych dużych lub małych, z częściowym ograniczeniem sprawności ruchowej,"
+     },
+     {
+      "kody": [
+       "M45",
+       "M46",
+       "M49"
+      ],
+      "tekst": "M45, M46, M49 - zesztywniające zapalenie stawów kręgosłupa lub inne zapalne choroby kręgosłupa, w okresie remisji, z nieznacznym ograniczeniem sprawności ruchowej i niewielką destrukcją stawów,"
+     },
+     {
+      "kody": [
+       "M47"
+      ],
+      "tekst": "M47 - choroba zwyrodnieniowa kręgosłupa z nieznacznym ograniczeniem sprawności ruchowej,"
+     },
+     {
+      "kody": [
+       "M62"
+      ],
+      "tekst": "M62 - polimialgia reumatyczna ze współistniejącymi zmianami zwyrodnieniowymi,"
+     },
+     {
+      "kody": [
+       "M70",
+       "M71",
+       "M72",
+       "M73",
+       "M74",
+       "M75",
+       "M76",
+       "M77",
+       "M78",
+       "M79"
+      ],
+      "tekst": "M70 - M79 - fibromialgia lub inne choroby tkanek miękkich z częściowym ograniczeniem sprawności lub o przebiegu nawracającym,"
+     },
+     {
+      "kody": [],
+      "tekst": "stany po zabiegach operacyjnych z przyczyn reumatycznych;"
+     }
+    ],
+    "przychodnia": [
+     {
+      "kody": [
+       "M05",
+       "M06"
+      ],
+      "tekst": "M05, M06 - reumatoidalne zapalenie stawów - okres I albo II, w okresie remisji,"
+     },
+     {
+      "kody": [
+       "M07"
+      ],
+      "tekst": "M07 - artropatie towarzyszące łuszczycy lub chorobom jelit, w okresie remisji,"
+     },
+     {
+      "kody": [
+       "M10",
+       "M11"
+      ],
+      "tekst": "M10, M11 - choroby metaboliczne z zajęciem stawów (dna moczanowa, chondrokalcynoza i inne), w okresie przewlekłym z niewielkimi zmianami stawowymi,"
+     },
+     {
+      "kody": [
+       "M13"
+      ],
+      "tekst": "M13 - zespół Reitera z zajęciem kręgosłupa,"
+     },
+     {
+      "kody": [
+       "M15",
+       "M16",
+       "M17",
+       "M18",
+       "M19"
+      ],
+      "tekst": "M15 - M19 - choroba zwyrodnieniowa stawów obwodowych dużych lub małych z nieznacznym lub średnim ograniczeniem sprawności ruchowej,"
+     },
+     {
+      "kody": [
+       "M45",
+       "M46",
+       "M49"
+      ],
+      "tekst": "M45, M46, M49 - zesztywniające zapalenie stawów kręgosłupa oraz inne zapalne choroby kręgosłupa, w okresie remisji, z nieznacznym ograniczeniem sprawności ruchowej i niewielką destrukcją stawów,"
+     },
+     {
+      "kody": [
+       "M47"
+      ],
+      "tekst": "M47 - choroba zwyrodnieniowa kręgosłupa z nieznacznym ograniczeniem sprawności ruchowej,"
+     },
+     {
+      "kody": [
+       "M62"
+      ],
+      "tekst": "M62 - polimialgia reumatyczna ze współistniejącymi zmianami zwyrodnieniowymi,"
+     },
+     {
+      "kody": [
+       "M70",
+       "M71",
+       "M72",
+       "M73",
+       "M74",
+       "M75",
+       "M76",
+       "M77",
+       "M78",
+       "M79"
+      ],
+      "tekst": "M70 - M79 - inne choroby tkanek miękkich."
+     }
+    ]
+   },
+   "przeciw": [
+    {
+     "kody": [
+      "M05",
+      "M06"
+     ],
+     "tekst": "M05, M06 - reumatoidalne zapalenie stawów w IV stopniu sprawności czynnościowej (unieruchomienie w łóżku);"
+    },
+    {
+     "kody": [
+      "M05",
+      "M06"
+     ],
+     "tekst": "M05, M06 - zaostrzenie stanu zapalnego w reumatoidalnym zapaleniu stawów z odczynem ogólnym (stany gorączkowe, świeże wysięki, duże obrzęki stawowe);"
+    },
+    {
+     "kody": [
+      "M05",
+      "M06",
+      "M14",
+      "M45"
+     ],
+     "tekst": "M05, M06, M14, M45 - ograniczenie funkcji ruchowych w przebiegu reumatoidalnego zapalenia stawów, zesztywniającego zapalenia stawów kręgosłupa i innych artropatii, z całkowitą niepełnosprawnością;"
+    },
+    {
+     "kody": [
+      "M05",
+      "M06",
+      "M14"
+     ],
+     "tekst": "M05, M06, M14 - zaawansowane zmiany narządowe w przebiegu schorzeń reumatoidalnych;"
+    },
+    {
+     "kody": [
+      "M30",
+      "M31",
+      "M32",
+      "M33",
+      "M34",
+      "M35",
+      "M36"
+     ],
+     "tekst": "M30 - M36 - układowe choroby tkanki łącznej w fazie ostrej;"
+    },
+    {
+     "kody": [
+      "M13",
+      "M89"
+     ],
+     "tekst": "M13, M89 - infekcyjne zapalenie kości lub stawów w fazie ostrej;"
+    },
+    {
+     "kody": [
+      "M96"
+     ],
+     "tekst": "M96 - stany w przebiegu chorób reumatycznych wymagające pilnej interwencji chirurgicznej lub ortopedycznej."
+    }
+   ]
+  },
+  {
+   "zal": 1,
+   "nr": "IV",
+   "nazwa": "Choroby kardiologiczne i nadciśnienie (kardiologia)",
+   "wskazania": {
+    "szpital": [
+     {
+      "kody": [
+       "I10",
+       "I11",
+       "I12",
+       "I13"
+      ],
+      "tekst": "I10 - I13- nadciśnienie tętnicze, stopień II albo III bez dodatkowych czynników ryzyka,"
+     },
+     {
+      "kody": [
+       "I21",
+       "I24"
+      ],
+      "tekst": "I21, I24 - stany po przebytym zawale serca, w okresie do 6 miesięcy od przebycia zawału serca,"
+     },
+     {
+      "kody": [
+       "I25"
+      ],
+      "tekst": "I25 - przewlekła choroba niedokrwienna serca wg klasyfikacji CCS - II okres,"
+     },
+     {
+      "kody": [
+       "I50"
+      ],
+      "tekst": "I50 - niewydolność serca w klasie niewydolności serca II według NYHA; w stanach z upośledzeniem frakcji wyrzutowej lewej komory (LVEF) < 35%, z zabezpieczeniem kardiowerterem-defibrylatorem (ICD),"
+     },
+     {
+      "kody": [
+       "I30",
+       "I33",
+       "I40"
+      ],
+      "tekst": "I30, I33, I40 - następstwa zapalenia mięśnia sercowego, wsierdzia lub osierdzia, w okresie do 6 miesięcy od zakończenia leczenia szpitalnego; w stanach z upośledzeniem frakcji wyrzutowej lewej komory (LVEF) < 35%, z zabezpieczeniem kardiowerterem-defibrylatorem (ICD),"
+     },
+     {
+      "kody": [
+       "I42",
+       "I43"
+      ],
+      "tekst": "I42, I43 - kardiomiopatie; w stanach z upośledzeniem frakcji wyrzutowej lewej komory (LVEF) < 35%, z zabezpieczeniem kardiowerterem-defibrylatorem (ICD),"
+     },
+     {
+      "kody": [
+       "I45"
+      ],
+      "tekst": "I45 - stan w okresie do 6 miesięcy od wszczepienia układu stymulującego serca;"
+     }
+    ],
+    "sanatorium": [
+     {
+      "kody": [
+       "I10",
+       "I11"
+      ],
+      "tekst": "I10, I11 - nadciśnienie tętnicze I stopnia z jednym albo dwoma czynnikami ryzyka albo II stopnia bez czynników ryzyka,"
+     },
+     {
+      "kody": [
+       "I21",
+       "I24"
+      ],
+      "tekst": "I21, I24 - stany po przebytym zawale serca bez powikłań, w okresie do 6 miesięcy od przebycia zawaha serca; w stanach po upływie 40 dni od przebycia zawaha serca i utrzymującym się upośledzeniu frakcji wyrzutowej lewej komory (LVEF) < 35%, z zabezpieczeniem kardiowerterem-defibrylatorem (ICD),"
+     },
+     {
+      "kody": [
+       "I25"
+      ],
+      "tekst": "I25 - przewlekła choroba niedokrwienna serca wg klasyfikacji CCS - I albo II okres,"
+     },
+     {
+      "kody": [
+       "I41",
+       "I42",
+       "I43"
+      ],
+      "tekst": "I41-I43 - zmiany zwyrodnieniowe i pozapalne mięśnia sercowego w klasie niewydolności serca II według NYHA; w stanach z upośledzeniem frakcji wyrzutowej lewej komory (LVEF) < 35%, z zabezpieczeniem kardiowerterem-defibrylatorem (ICD),"
+     },
+     {
+      "kody": [
+       "Q22",
+       "Q23",
+       "Z98"
+      ],
+      "tekst": "Q22, Q23, Z98 - stany po operacji zastawek serca po upływie co najmniej 12 miesięcy od przebytego zabiegu w okresie pełnej wydolności krążenia,"
+     },
+     {
+      "kody": [
+       "Q22",
+       "Q23",
+       "Q24",
+       "Q25"
+      ],
+      "tekst": "Q22 - Q25 - wady serca w klasie niewydolności serca I albo II według NYHA z zachowaną funkcją skurczową lewej komory;"
+     }
+    ],
+    "przychodnia": [
+     {
+      "kody": [
+       "I10",
+       "I11"
+      ],
+      "tekst": "I10, I11 - nadciśnienie tętnicze I stopnia z jednym albo dwoma czynnikami ryzyka albo II stopnia bez czynników ryzyka, unormowane farmakologicznie,"
+     },
+     {
+      "kody": [
+       "I25"
+      ],
+      "tekst": "I25 - przewlekła choroba niedokrwienia serca w okresie pełnej wydolności,"
+     },
+     {
+      "kody": [
+       "Q22",
+       "Q23",
+       "Z98"
+      ],
+      "tekst": "Q22, Q23, Z98 - stany po operacjach wad zastawkowych serca po upływie co najmniej 12 miesięcy od zabiegu w okresie pełnej wydolności krążenia."
+     }
+    ]
+   },
+   "przeciw": [
+    {
+     "kody": [
+      "I11"
+     ],
+     "tekst": "I11 - nadciśnienie tętnicze III stopnia nieunormowane farmakologicznie z chwiejnym przebiegiem oraz z co najmniej dwoma czynnikami ryzyka powikłań sercowonaczyniowych;"
+    },
+    {
+     "kody": [
+      "I11"
+     ],
+     "tekst": "I11 - nadciśnienie tętnicze złośliwe;"
+    },
+    {
+     "kody": [
+      "I21"
+     ],
+     "tekst": "I21 - ostry zawał serca, w tym stany po upływie 40 dni od przebycia zawału serca z upośledzoną frakcją wyrzutową lewej komory (LVEF) < 35%, bez zabezpieczenia kardiowerterem-defibrylatorem (ICD);"
+    },
+    {
+     "kody": [
+      "I24"
+     ],
+     "tekst": "I24 - niestabilna choroba wieńcowa;"
+    },
+    {
+     "kody": [
+      "I25"
+     ],
+     "tekst": "I25 - przewlekła choroba niedokrwienna serca wg klasyfikacji CCS - III albo IV okres;"
+    },
+    {
+     "kody": [
+      "I27"
+     ],
+     "tekst": "I27 - nadciśnienie płucne dużego stopnia;"
+    },
+    {
+     "kody": [
+      "I38",
+      "I30"
+     ],
+     "tekst": "I38, I30 - ostre zapalenie wsierdzia lub osierdzia;"
+    },
+    {
+     "kody": [
+      "I42"
+     ],
+     "tekst": "I42 - kardiomiopatia przerostowa albo roztrzeniowa w klasie niewydolności serca III albo IV według NYHA;"
+    },
+    {
+     "kody": [
+      "I44"
+     ],
+     "tekst": "I44 - zespół chorego węzła zatokowego, blok przedsionkowo-komorowy III stopnia, blok trójwiązkowy, blok przedsionkowo-komorowy II stopnia typu Mobitz, blok przedsionkowo-komorowy II stopnia 2:1 - w przypadku braku usuwalnej przyczyny bloku i bez zabezpieczenia układem stymulującym serca;"
+    },
+    {
+     "kody": [
+      "I47"
+     ],
+     "tekst": "I47 - częstoskurcze utrwalone lub częste napady częstoskurczu w wywiadzie;"
+    },
+    {
+     "kody": [
+      "I48"
+     ],
+     "tekst": "I48 - napadowe migotanie albo trzepotanie przedsionków z towarzyszącym zespołem WPW lub obecnością dodatkowej drogi przewodzącej (przy braku skutecznego leczenia ablacją);"
+    },
+    {
+     "kody": [
+      "I48"
+     ],
+     "tekst": "I48 - napadowe migotanie albo trzepotanie przedsionków (u chorych bez dodatkowej drogi przewodzenia) z nawrotami arytmii w ciągu ostatnich 6 miesięcy;"
+    },
+    {
+     "kody": [
+      "I49"
+     ],
+     "tekst": "I49 - złośliwe, komorowe zaburzenia rytmu serca w wywiadzie, przy braku usuwalnej ich przyczyny (zaburzenia elektrolitowe, tyreotoksykoza i inne), bez zabezpieczenia kardiowerterem-defibrylatorem (ICD);"
+    },
+    {
+     "kody": [
+      "I50"
+     ],
+     "tekst": "I50 - niewydolność serca w klasie niewydolności serca III albo IV według NYHA;"
+    },
+    {
+     "kody": [
+      "I71"
+     ],
+     "tekst": "I71 - tętniak rozwarstwiający aorty;"
+    },
+    {
+     "kody": [
+      "I72"
+     ],
+     "tekst": "I72 - tętniak serca;"
+    },
+    {
+     "kody": [
+      "I82"
+     ],
+     "tekst": "I82 - ostre powikłania zatorowo-zakrzepowe;"
+    },
+    {
+     "kody": [
+      "Q24"
+     ],
+     "tekst": "Q24 - wady serca w klasie niewydolności serca III albo IV według NYHA lub ze złośliwymi zaburzeniami rytmu serca."
+    }
+   ]
+  },
+  {
+   "zal": 1,
+   "nr": "V",
+   "nazwa": "Choroby naczyń obwodowych",
+   "wskazania": {
+    "szpital": [
+     {
+      "kody": [
+       "I70"
+      ],
+      "tekst": "I70 - miażdżyca tętnic kończyn dolnych w IIb albo III stopniu niedokrwienia według Fontaine'a,"
+     },
+     {
+      "kody": [
+       "I71",
+       "I97"
+      ],
+      "tekst": "I71, I97 - stany po operacjach tętniaka aorty brzusznej, w okresie do 12 miesięcy od zakończenia leczenia szpitalnego,"
+     },
+     {
+      "kody": [
+       "I73",
+       "I97"
+      ],
+      "tekst": "I73, I97 - stany po operacjach naczyń tętniczych kończyn dolnych, w okresie do 12 miesięcy od zakończenia leczenia szpitalnego,"
+     },
+     {
+      "kody": [
+       "I73"
+      ],
+      "tekst": "I73 - zakrzepowo-zarostowe zapalenie naczyń (choroba Buergera), poza okresem zaostrzenia choroby, przy braku nadkażonych owrzodzeń, zgorzeli,"
+     },
+     {
+      "kody": [
+       "I74"
+      ],
+      "tekst": "I74 - stany po leczeniu szpitalnym zatoru lub zakrzepu tętnic kończyn dolnych,"
+     },
+     {
+      "kody": [
+       "I80"
+      ],
+      "tekst": "I80 - stany po przebytym zakrzepowym zapaleniu żył kończyn dolnych bez innych powikłań, po upływie 6 miesięcy od zakończenia leczenia fazy ostrej;"
+     }
+    ],
+    "sanatorium": [
+     {
+      "kody": [
+       "I70"
+      ],
+      "tekst": "I70 - miażdżyca tętnic kończyn dolnych w II stopniu niedokrwienia według Fontaine'a (bez owrzodzeń),"
+     },
+     {
+      "kody": [
+       "I73"
+      ],
+      "tekst": "I73 - zakrzepowo-zarostowe zapalenie naczyń (choroba Buergera) - stadium początkowe,"
+     },
+     {
+      "kody": [
+       "I77"
+      ],
+      "tekst": "I77 - nerwice naczynioruchowe (choroba Raynauda oraz inne zaburzenia czynności tętnic i tętniczek),"
+     },
+     {
+      "kody": [
+       "I79"
+      ],
+      "tekst": "I79 - zespół stopy cukrzycowej bez owrzodzenia,"
+     },
+     {
+      "kody": [
+       "I83"
+      ],
+      "tekst": "I83 - żylaki kończyn dolnych w stopniu V albo VI niewydolności żylnej, zgodnie z klasyfikacją CEAP (obrzęki, zagojone owrzodzenie lub nieduże przewlekłe owrzodzenie),"
+     },
+     {
+      "kody": [
+       "I83"
+      ],
+      "tekst": "I83 - stany po operacjach żylaków kończyn dolnych bez powikłań, w okresie do 3 miesięcy od przebytej operacji,"
+     },
+     {
+      "kody": [
+       "I89"
+      ],
+      "tekst": "I89 - inne niezakaźne zaburzenia funkcji naczyń i węzłów chłonnych;"
+     }
+    ],
+    "przychodnia": [
+     {
+      "kody": [
+       "I70"
+      ],
+      "tekst": "I70 - miażdżyca tętnic kończyn dolnych w I albo IIa stopniu niedokrwienia według Fontaine'a,"
+     },
+     {
+      "kody": [
+       "I77"
+      ],
+      "tekst": "I77 - nerwice naczynioruchowe (choroba Raynauda oraz inne zaburzenia czynności tętnic i tętniczek),"
+     },
+     {
+      "kody": [
+       "I83"
+      ],
+      "tekst": "I83 - żylaki kończyn dolnych w 2 albo 3 stopniu niewydolności żylnej, zgodnie z klasyfikacją CEAP (bez dużych obrzęków i owrzodzeń),"
+     },
+     {
+      "kody": [
+       "I89"
+      ],
+      "tekst": "I89 - inne niezakaźne zaburzenia funkcji naczyń i węzłów chłonnych."
+     }
+    ]
+   },
+   "przeciw": [
+    {
+     "kody": [
+      "I70"
+     ],
+     "tekst": "I70 - miażdżyca naczyń kończyn dolnych w III albo IV stopniu niedokrwienia według Fontaine'a;"
+    },
+    {
+     "kody": [
+      "I74"
+     ],
+     "tekst": "I74 - zakrzepowo-zarostowe zapalenie tętnic kończyn dolnych w okresie ostrym oraz w III albo IV stadium według Fontaine'a;"
+    },
+    {
+     "kody": [
+      "I83"
+     ],
+     "tekst": "I83 - rozległe owrzodzenia żylakowe podudzia, w 6 stopniu niewydolności żylnej, zgodnie z klasyfikacją CEAP;"
+    },
+    {
+     "kody": [
+      "I97"
+     ],
+     "tekst": "I97 - stany po operacjach naczyniowych z powikłaniami pooperacyjnymi;"
+    },
+    {
+     "kody": [
+      "L97",
+      "L88"
+     ],
+     "tekst": "L97, L88 - zespół stopy cukrzycowej z rozległymi, nadkażonymi owrzodzeniami, zgorzel;"
+    },
+    {
+     "kody": [
+      "I80"
+     ],
+     "tekst": "I80 - zapalenie żył lub zakrzepowe zapalenie żył w ostrej fazie choroby."
+    }
+   ]
+  },
+  {
+   "zal": 1,
+   "nr": "VI",
+   "nazwa": "Choroby górnych dróg oddechowych (laryngologia)",
+   "wskazania": {
+    "szpital": [
+     {
+      "kody": [
+       "G53"
+      ],
+      "tekst": "G53 - stany porażenne (niedowłady) nerwów krtaniowych z ustalonych przyczyn, w tym stany porażenne nerwów krtaniowych w przebiegu zabiegów operacyjnych,"
+     },
+     {
+      "kody": [
+       "J38",
+       "J39"
+      ],
+      "tekst": "J38, J39 - stany po operacjach, w szczególności strun głosowych, kieszonek krtaniowych, nagłośni, w okresie do 12 miesięcy od przebytej operacji,"
+     },
+     {
+      "kody": [
+       "Z98"
+      ],
+      "tekst": "Z98 - stany po całkowitym albo częściowym usunięciu krtani z powodu zmian nowotworowych łagodnych lub po upływie 12 miesięcy od zakończenia leczenia operacyjnego, radioterapii lub chemioterapii w przypadku nowotworów złośliwych;"
+     }
+    ],
+    "sanatorium": [
+     {
+      "kody": [
+       "J31"
+      ],
+      "tekst": "J31 - przewlekłe zapalenie błony śluzowej jamy nosowej lub gardła o charakterze zanikowym, w różnym stopniu zaawansowania lub o charakterze przerostowym, niewymagające leczenia operacyjnego,"
+     },
+     {
+      "kody": [
+       "J32"
+      ],
+      "tekst": "J32 - przewlekłe zapalenie zatok przynosowych, niewymagające leczenia operacyjnego,"
+     },
+     {
+      "kody": [
+       "J32",
+       "J35",
+       "Z98"
+      ],
+      "tekst": "J32, J35, Z98 - stany po operacjach w zakresie górnych dróg oddechowych lub zatok przynosowych, w okresie do 24 miesięcy od przebytej operacji,"
+     },
+     {
+      "kody": [
+       "J35"
+      ],
+      "tekst": "J35 - przewlekłe choroby migdałków podniebiennych lub migdałka gardłowego,"
+     },
+     {
+      "kody": [
+       "J37",
+       "J38"
+      ],
+      "tekst": "J37, J38 - przewlekłe zapalenie krtani lub tchawicy;"
+     }
+    ],
+    "przychodnia": [
+     {
+      "kody": [
+       "J31"
+      ],
+      "tekst": "J31 - przewlekłe zapalenie błony śluzowej jamy nosowej lub gardła o charakterze zanikowym, w różnym stopniu zaawansowania lub o charakterze przerostowym, niewymagające leczenia operacyjnego,"
+     },
+     {
+      "kody": [
+       "J32"
+      ],
+      "tekst": "J32 - przewlekłe zapalenie zatok przynosowych niewymagające zabiegu operacyjnego,"
+     },
+     {
+      "kody": [
+       "J35"
+      ],
+      "tekst": "J35 - przewlekłe choroby migdałków podniebiennych lub migdałka gardłowego,"
+     },
+     {
+      "kody": [
+       "J32",
+       "J35",
+       "Z98"
+      ],
+      "tekst": "J32, J35, Z98 - stany po operacjach w zakresie górnych dróg oddechowych lub zatok przynosowych, w okresie do 24 miesięcy od przebytej operacji,"
+     },
+     {
+      "kody": [
+       "J37",
+       "J38"
+      ],
+      "tekst": "J37, J38 - przewlekłe zapalenie krtani lub tchawicy."
+     }
+    ]
+   },
+   "przeciw": [
+    {
+     "kody": [
+      "C09",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14"
+     ],
+     "tekst": "C09 - C14 - nowotwory złośliwe górnych dróg oddechowych przed upływem 12 miesięcy od zakończenia leczenia operacyjnego, chemioterapii lub radioterapii;"
+    },
+    {
+     "kody": [
+      "J00",
+      "J01",
+      "J02",
+      "J03",
+      "J04",
+      "J05",
+      "J06"
+     ],
+     "tekst": "J00 - J06 - ostre infekcje górnych dróg oddechowych, wymagające intensywnej farmakoterapii;"
+    },
+    {
+     "kody": [
+      "J39"
+     ],
+     "tekst": "J39 - choroby górnych dróg oddechowych z upośledzoną drożnością w wyniku znacznego przerostu adenoidalnego lub skrzywienia przegrody nosa, wymagające zabiegu operacyjnego;"
+    },
+    {
+     "kody": [
+      "H81",
+      "H82"
+     ],
+     "tekst": "H81, H82 - Zespół Meniera lub zespoły pseudomenierowskie."
+    }
+   ]
+  },
+  {
+   "zal": 1,
+   "nr": "VII",
+   "nazwa": "Choroby dolnych dróg oddechowych (pulmonologia)",
+   "wskazania": {
+    "szpital": [
+     {
+      "kody": [
+       "J43",
+       "I27"
+      ],
+      "tekst": "J43, I27 - rozedma płuc ze współistniejącym zespołem serca płucnego,"
+     },
+     {
+      "kody": [
+       "J44"
+      ],
+      "tekst": "J44 - przewlekła obturacyjną choroba płuc w II albo III stopniu zaawansowania (FEV1 ≥ 30%),"
+     },
+     {
+      "kody": [
+       "J45",
+       "J43",
+       "I27"
+      ],
+      "tekst": "J45, J43, I27 - dychawica oskrzelowa z rozedmą lub zespołem przewlekłego serca płucnego,"
+     },
+     {
+      "kody": [
+       "J95"
+      ],
+      "tekst": "J95 - stany po resekcji tkanki płucnej, w okresie do 12 miesięcy od zakończenia leczenia szpitalnego;"
+     }
+    ],
+    "sanatorium": [
+     {
+      "kody": [
+       "I27",
+       "I64"
+      ],
+      "tekst": "I27, I64 - pylice płuc z rozpoczynającym się zespołem serca płucnego,"
+     },
+     {
+      "kody": [
+       "J13",
+       "J14",
+       "J15",
+       "J16",
+       "J17",
+       "J18",
+       "J94"
+      ],
+      "tekst": "J13 - J18, J94 - stany po zapaleniu płuc lub opłucnej, w okresie do 12 miesięcy od zakończenia leczenia szpitalnego,"
+     },
+     {
+      "kody": [
+       "J41"
+      ],
+      "tekst": "J41 - przewlekłe zapalenie oskrzeli z częstymi zaostrzeniami,"
+     },
+     {
+      "kody": [
+       "J43",
+       "I27"
+      ],
+      "tekst": "J43, I27 - rozedma płuc z rozpoczynającym się zespołem serca płucnego,"
+     },
+     {
+      "kody": [
+       "J44"
+      ],
+      "tekst": "J44 - przewlekła obturacyjną choroba płuc w I albo II stopniu zaawansowania (FEV1 ≥ 50%),"
+     },
+     {
+      "kody": [
+       "J45"
+      ],
+      "tekst": "J45 - dychawica oskrzelowa;"
+     }
+    ],
+    "przychodnia": [
+     {
+      "kody": [
+       "J41"
+      ],
+      "tekst": "J41 - przewlekła obturacyjną choroba płuc w I stopniu zaawansowania,"
+     },
+     {
+      "kody": [
+       "J13",
+       "J14",
+       "J15",
+       "J16",
+       "J17",
+       "J18",
+       "J94"
+      ],
+      "tekst": "J13 - J18, J94 - stany po zapaleniu płuc lub opłucnej, w okresie do 12 miesięcy od zakończenia leczenia szpitalnego."
+     }
+    ]
+   },
+   "przeciw": [
+    {
+     "kody": [
+      "A15"
+     ],
+     "tekst": "A15 - gruźlica płuc lub opłucnej w okresie aktywnym;"
+    },
+    {
+     "kody": [
+      "C34",
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C39"
+     ],
+     "tekst": "C34 - C39 - nowotwory złośliwe dolnych dróg oddechowych przed upływem 12 miesięcy od zakończenia leczenia operacyjnego, chemioterapii lub radioterapii;"
+    },
+    {
+     "kody": [
+      "I27"
+     ],
+     "tekst": "I27 - pełnoobjawowa niewydolność oddechowa lub oddechowo-krążeniową;"
+    },
+    {
+     "kody": [
+      "J12",
+      "J13",
+      "J14",
+      "J15",
+      "J16",
+      "J17",
+      "J18",
+      "J20",
+      "J21",
+      "J22"
+     ],
+     "tekst": "J12 - J18, J20 - J22 - ostre zapalenie oskrzeli, płuc lub opłucnej;"
+    },
+    {
+     "kody": [
+      "J45"
+     ],
+     "tekst": "J45 - dychawica oskrzelowa o ciężkim przebiegu, ze stanami astmatycznymi w wywiadzie;"
+    },
+    {
+     "kody": [
+      "J47",
+      "A15"
+     ],
+     "tekst": "J47, A15 - rozstrzenie oskrzeli na tle gruźliczym;"
+    },
+    {
+     "kody": [
+      "R04"
+     ],
+     "tekst": "R04 - krwawienie lub krwotoki z górnych dróg oddechowych oraz stany po krwotokach płucnych."
+    }
+   ]
+  },
+  {
+   "zal": 1,
+   "nr": "VIII",
+   "nazwa": "Choroby układu trawienia (gastroenterologia, hepatologia)",
+   "wskazania": {
+    "szpital": [
+     {
+      "kody": [
+       "B15",
+       "B19"
+      ],
+      "tekst": "B15, B19- stany po przebytym ostrym wirusowym zapaleniu wątroby, w okresie do 12 miesięcy od zakończenia leczenia fazy ostrej choroby,"
+     },
+     {
+      "kody": [
+       "K25",
+       "Z98"
+      ],
+      "tekst": "K25, Z98 - stany po resekcji żołądka z powodu choroby wrzodowej, w okresie do 12 miesięcy od zakończenia leczenia szpitalnego,"
+     },
+     {
+      "kody": [
+       "K50"
+      ],
+      "tekst": "K50 - choroba Leśniowskiego-Crohna o lekkim przebiegu,"
+     },
+     {
+      "kody": [
+       "K51"
+      ],
+      "tekst": "K51 - wrzodziejące zapalenie jelita grubego o lekkim przebiegu,"
+     },
+     {
+      "kody": [
+       "K74"
+      ],
+      "tekst": "K74 - marskość wątroby w okresie wydolności (bez encefalopatii wątrobowej, wodobrzusza, żółtaczki, żylaków przełyku);"
+     }
+    ],
+    "sanatorium": [
+     {
+      "kody": [
+       "B15",
+       "B16",
+       "B17",
+       "B18",
+       "B19"
+      ],
+      "tekst": "B15-B19 - stany po przebytym ostrym wirusowym zapaleniu wątroby, w okresie do 12 miesięcy od zakończenia leczenia fazy ostrej choroby,"
+     },
+     {
+      "kody": [
+       "K20",
+       "K21",
+       "K22",
+       "K23"
+      ],
+      "tekst": "K20 - K23 - przewlekłe choroby przełyku (rozstrzeń, uchyłek, kurcz wpustu),"
+     },
+     {
+      "kody": [
+       "K25",
+       "K26"
+      ],
+      "tekst": "K25, K26 - choroba wrzodowa żołądka, choroba wrzodowa dwunastnicy,"
+     },
+     {
+      "kody": [
+       "K73"
+      ],
+      "tekst": "K73 - przewlekłe zapalenie wątroby w okresie wydolności wątroby,"
+     },
+     {
+      "kody": [
+       "K86"
+      ],
+      "tekst": "K86 - przewlekłe zapalenie trzustki;"
+     }
+    ],
+    "przychodnia": [
+     {
+      "kody": [
+       "K20",
+       "K21",
+       "K22",
+       "K23"
+      ],
+      "tekst": "K20 - K23 - przewlekłe choroby przełyku (rozstrzeń, uchyłek, kurcz wpustu),"
+     },
+     {
+      "kody": [
+       "K21"
+      ],
+      "tekst": "K21 - choroba refluksowa - I, II albo III stopień,"
+     },
+     {
+      "kody": [
+       "K25",
+       "K26"
+      ],
+      "tekst": "K25, K26 - choroba wrzodowa żołądka, choroba wrzodowa dwunastnicy w okresie remisji,"
+     },
+     {
+      "kody": [
+       "K30"
+      ],
+      "tekst": "K30 - dyspepsja niewrzodowa,"
+     },
+     {
+      "kody": [
+       "K31",
+       "K82"
+      ],
+      "tekst": "K31, K82 - zaburzenia czynnościowe żołądka, jelit lub pęcherzyka żółciowego,"
+     },
+     {
+      "kody": [
+       "K86"
+      ],
+      "tekst": "K86 - przewlekłe zapalenie trzustki."
+     }
+    ]
+   },
+   "przeciw": [
+    {
+     "kody": [
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C25",
+      "C26"
+     ],
+     "tekst": "C15 - C26 - nowotwory złośliwe układu trawienia przed upływem 12 miesięcy od zakończenia leczenia operacyjnego, chemioterapii lub radioterapii;"
+    },
+    {
+     "kody": [
+      "B15",
+      "B16",
+      "B17"
+     ],
+     "tekst": "B15-B17 - ostre wirusowe zapalenia wątroby;"
+    },
+    {
+     "kody": [
+      "K74"
+     ],
+     "tekst": "K74 - pełnoobjawowa marskość wątroby;"
+    },
+    {
+     "kody": [
+      "K72"
+     ],
+     "tekst": "K72 - niewydolność wątroby niesklasyfikowana gdzie indziej;"
+    },
+    {
+     "kody": [
+      "K22"
+     ],
+     "tekst": "K22 - zwężenie odźwiernika z owrzodzeniem i krwawieniem;"
+    },
+    {
+     "kody": [
+      "K31",
+      "K63"
+     ],
+     "tekst": "K31, K63 - choroby żołądka lub jelit przebiegające z krwawieniem z przewodu pokarmowego;"
+    },
+    {
+     "kody": [
+      "K28",
+      "K81",
+      "K82"
+     ],
+     "tekst": "K28, K81, K82 - choroby żołądka, jelit, pęcherzyka żółciowego wymagające leczenia operacyjnego;"
+    },
+    {
+     "kody": [
+      "K50"
+     ],
+     "tekst": "K50 - choroba Leśniowskiego-Crohna o ciężkim przebiegu;"
+    },
+    {
+     "kody": [
+      "K51"
+     ],
+     "tekst": "K51 - wrzodziejące zapalenie jelita grubego o ciężkim przebiegu;"
+    },
+    {
+     "kody": [
+      "K85"
+     ],
+     "tekst": "K85 - ostre zapalenie trzustki;"
+    },
+    {
+     "kody": [
+      "K92"
+     ],
+     "tekst": "K92 - nawracające, niezdiagnozowane zaburzenia żołądkowo-jelitowe (biegunki, zaparcia, bóle brzucha, krwawienia z przewodu pokarmowego)."
+    }
+   ]
+  },
+  {
+   "zal": 1,
+   "nr": "IX",
+   "nazwa": "Cukrzyca (diabetologia)",
+   "wskazania": {
+    "szpital": [
+     {
+      "kody": [
+       "E10"
+      ],
+      "tekst": "E10 - świeżo rozpoznana cukrzyca typu 1,"
+     },
+     {
+      "kody": [
+       "E10",
+       "E11"
+      ],
+      "tekst": "E10, E11 - cukrzyca typu 1 albo typu 2 leczona insuliną o szczególnie chwiejnym przebiegu,"
+     },
+     {
+      "kody": [
+       "E10",
+       "E11"
+      ],
+      "tekst": "E10, El1 - cukrzyca typu 1 albo typu 2 w okresie dekompensacji znacznego stopnia,"
+     },
+     {
+      "kody": [
+       "E10",
+       "E11",
+       "I25",
+       "I68",
+       "I73"
+      ],
+      "tekst": "E10, E11, I25, I68, I73 - cukrzyca typu 1 albo typu 2 z zaawansowaną makroangiopatią,"
+     },
+     {
+      "kody": [
+       "E10",
+       "E11",
+       "N08",
+       "G63",
+       "H36"
+      ],
+      "tekst": "E10, E11, N08, G63, H36 - cukrzyca typu 1 albo typu 2 z zaawansowaną mikroangiopatią (nefropatią lub neuropatia, lub retinopatią),"
+     },
+     {
+      "kody": [
+       "E10",
+       "E11",
+       "H53"
+      ],
+      "tekst": "E10, E11, H53 - cukrzyca typu 1 albo typu 2 ze znacznym upośledzeniem wzroku,"
+     },
+     {
+      "kody": [
+       "E10",
+       "E11",
+       "N18"
+      ],
+      "tekst": "E10, E11, N18- cukrzyca z niewydolnością nerek (dializoterapia),"
+     },
+     {
+      "kody": [
+       "E13"
+      ],
+      "tekst": "E13 - cukrzyca po przeszczepie nerki lub trzustki;"
+     }
+    ],
+    "sanatorium": [
+     {
+      "kody": [
+       "E11"
+      ],
+      "tekst": "E11 - świeżo rozpoznana cukrzyca typu 2,"
+     },
+     {
+      "kody": [
+       "E11"
+      ],
+      "tekst": "E11 - cukrzyca typu 2 z wtórną niewrażliwością na pochodne sulfonylomocznika (celem zastosowania insuliny),"
+     },
+     {
+      "kody": [
+       "E10",
+       "E11",
+       "I25",
+       "I68",
+       "I73"
+      ],
+      "tekst": "El0, El1, I25, I68, I73 - cukrzyca typu 1 albo typu 2 z makroangiopatią (z wyłączeniem przypadków o znacznym zaawansowaniu powikłań),"
+     },
+     {
+      "kody": [
+       "E10",
+       "E11",
+       "N08",
+       "G63",
+       "H36"
+      ],
+      "tekst": "E10, E11, N08, G63, H36 - cukrzyca typu 1 albo typu 2 z mikroangiopatią: nefropatią, neuropatia, retinopatią (z wyłączeniem przypadków o znacznym zaawansowaniu powikłań),"
+     },
+     {
+      "kody": [
+       "E10",
+       "E11",
+       "I15"
+      ],
+      "tekst": "E10, E11, I15- wyrównana cukrzyca typu 1 albo typu 2 z nadciśnieniem tętniczym,"
+     },
+     {
+      "kody": [
+       "E10",
+       "E11",
+       "E66"
+      ],
+      "tekst": "E10, E11, E66 - cukrzyca typu 1 albo typu 2 z otyłością olbrzymią (BMI ≥ 40),"
+     },
+     {
+      "kody": [
+       "E13"
+      ],
+      "tekst": "E13 - cukrzyca z otyłością lub powikłaniami naczyniowymi;"
+     }
+    ],
+    "przychodnia": [
+     {
+      "kody": [
+       "E10",
+       "E11",
+       "I25",
+       "I68",
+       "I73"
+      ],
+      "tekst": "E10, E11, I25, I68, I73 - wyrównana cukrzyca typu 1 albo typu 2 z makroangiopatią (z wyłączeniem przypadków o znacznym zaawansowaniu powikłań),"
+     },
+     {
+      "kody": [
+       "E10",
+       "E11",
+       "N08",
+       "G63",
+       "H36"
+      ],
+      "tekst": "E10, E11, N08, G63, H36 - wyrównana cukrzyca typu 1 albo typu 2 z mikroangiopatią, nefropatią, neuropatia, retinopatią (z wyłączeniem przypadków o znacznym zaawansowaniu powikłań),"
+     },
+     {
+      "kody": [
+       "E88"
+      ],
+      "tekst": "E88 - zespół metaboliczny,"
+     },
+     {
+      "kody": [
+       "E74"
+      ],
+      "tekst": "E74 - zaburzenia tolerancji węglowodanowej (IGT)."
+     }
+    ]
+   },
+   "przeciw": [
+    {
+     "kody": [
+      "E10",
+      "E11"
+     ],
+     "tekst": "E10, E11 - cukrzyca typu 1 albo typu 2 w okresie kwasicy, stan przedśpiączkowy;"
+    },
+    {
+     "kody": [
+      "R02"
+     ],
+     "tekst": "R02 - zespół stopy cukrzycowej ze zgorzelą wymagający interwencji chirurgicznej;"
+    },
+    {
+     "kody": [
+      "Z89"
+     ],
+     "tekst": "Z89 - stany po amputacji kończyn z niezagojoną raną operacyjną;"
+    },
+    {
+     "kody": [
+      "E10",
+      "E11",
+      "N18"
+     ],
+     "tekst": "E10, E11, N18- cukrzyca z nefropatią w okresie mocznicy;"
+    },
+    {
+     "kody": [
+      "I79",
+      "I70"
+     ],
+     "tekst": "I79, I70 - cukrzyca z makroangiopatią kończyn dolnych w okresie III albo IV choroby naczyniowej;"
+    },
+    {
+     "kody": [
+      "E10",
+      "E11",
+      "I50"
+     ],
+     "tekst": "E10, E11, I50 - cukrzyca z niewydolnością krążenia w klasie niewydolności serca III albo IV według NYHA;"
+    },
+    {
+     "kody": [
+      "E10",
+      "Z74"
+     ],
+     "tekst": "E10, E, Z74 - pełna niezdolność do samoobsługi z powodu powikłań cukrzycy lub chorób towarzyszących."
+    }
+   ]
+  },
+  {
+   "zal": 1,
+   "nr": "X",
+   "nazwa": "Otyłość",
+   "wskazania": {
+    "szpital": [
+     {
+      "kody": [
+       "E66",
+       "I15",
+       "I25"
+      ],
+      "tekst": "E66, I15, I25 - otyłość (BMI > 30) z nadciśnieniem tętniczym lub przewlekłą chorobą niedokrwienną serca w I albo II okresie według CCS,"
+     },
+     {
+      "kody": [
+       "E66",
+       "I50"
+      ],
+      "tekst": "E66, I50 - otyłość (BMI > 30) z niewydolnością serca w klasie niewydolności serca I albo II według NYHA,"
+     },
+     {
+      "kody": [
+       "E66",
+       "M15"
+      ],
+      "tekst": "E66, M15 - otyłość (BMI > 30) z zaawansowaną chorobą zwyrodnieniową dużych stawów, przy zachowanej zdolności do samoobsługi,"
+     },
+     {
+      "kody": [
+       "E66",
+       "M16",
+       "M17"
+      ],
+      "tekst": "E66, M16, M17 - otyłość (BMI > 30) z chorobą zwyrodnieniową z ustalonymi wskazaniami do zabiegu operacyjnego stawów biodrowych lub kolanowych,"
+     },
+     {
+      "kody": [
+       "E66"
+      ],
+      "tekst": "E66 - otyłość olbrzymia po operacji zmniejszenia żołądka;"
+     }
+    ],
+    "sanatorium": [
+     {
+      "kody": [
+       "E68"
+      ],
+      "tekst": "E68 - otyłość brzuszna (trzewna) z innymi metabolicznymi czynnikami ryzyka miażdżycy,"
+     },
+     {
+      "kody": [
+       "E66",
+       "E67",
+       "E88"
+      ],
+      "tekst": "E66, E67, E88 - otyłość z zaburzeniami tolerancji węglowodanowej,"
+     },
+     {
+      "kody": [
+       "E66",
+       "R73"
+      ],
+      "tekst": "E66, R73 - otyłość z nieprawidłową glikemią na czczo,"
+     },
+     {
+      "kody": [
+       "E66",
+       "E73"
+      ],
+      "tekst": "E66, E73 - otyłość z cukrzycą postprandialną,"
+     },
+     {
+      "kody": [
+       "E66",
+       "I15"
+      ],
+      "tekst": "E66, I15 - otyłość z nadciśnieniem tętniczym I albo II stopnia,"
+     },
+     {
+      "kody": [
+       "E66",
+       "M15"
+      ],
+      "tekst": "E66, M15 - otyłość z chorobą zwyrodnieniową stawów,"
+     },
+     {
+      "kody": [
+       "E66",
+       "E00",
+       "E01",
+       "E02",
+       "E03"
+      ],
+      "tekst": "E66, E00 - E03 - otyłość z endokrynopatiami (niedoczynność tarczycy);"
+     }
+    ],
+    "przychodnia": [
+     {
+      "kody": [
+       "E68"
+      ],
+      "tekst": "E68 - otyłość brzuszna (trzewna małego i średniego stopnia),"
+     },
+     {
+      "kody": [
+       "E66",
+       "E68"
+      ],
+      "tekst": "E66, E68 - otyłość z zaburzeniami tolerancji węglowodanowej,"
+     },
+     {
+      "kody": [
+       "E66",
+       "R73"
+      ],
+      "tekst": "E66, R73 - otyłość z nieprawidłową glikemią na czczo,"
+     },
+     {
+      "kody": [
+       "E66",
+       "E73"
+      ],
+      "tekst": "E66, E73 - otyłość z cukrzycą postprandialną,"
+     },
+     {
+      "kody": [
+       "E66",
+       "I15"
+      ],
+      "tekst": "E66, I15 - otyłość z nadciśnieniem I stopnia,"
+     },
+     {
+      "kody": [
+       "E66",
+       "E00",
+       "E01",
+       "E02",
+       "E03"
+      ],
+      "tekst": "E66, E00 - E03 - otyłość z endokrynopatiami (niedoczynność tarczycy)."
+     }
+    ]
+   },
+   "przeciw": [
+    {
+     "kody": [
+      "E66",
+      "I73"
+     ],
+     "tekst": "E66, I73 - otyłość z cukrzycą powikłaną zmianami naczyniowymi;"
+    },
+    {
+     "kody": [
+      "I98",
+      "E66"
+     ],
+     "tekst": "I98, E66 - otyłość z pełnoobjawową niewydolnością krążenia;"
+    },
+    {
+     "kody": [
+      "E66",
+      "F72",
+      "F73"
+     ],
+     "tekst": "E66, F72, F73 - otyłość u osób ze znacznym ograniczeniem umysłowym."
+    }
+   ]
+  },
+  {
+   "zal": 1,
+   "nr": "XI",
+   "nazwa": "Choroby endokrynologiczne",
+   "wskazania": {
+    "szpital": [
+     {
+      "kody": [
+       "E05"
+      ],
+      "tekst": "E05 - nadczynność tarczycy pierwotna, w tym choroba Gravesa-Basedowa w okresie niepełnej eutyreozy,"
+     },
+     {
+      "kody": [
+       "E05"
+      ],
+      "tekst": "E05 - stany po operacjach przeprowadzonych z powodu chorób przebiegających pierwotnie z nadczynnością tarczycy, w okresie od 3 do 12 miesięcy od przebytego zabiegu,"
+     },
+     {
+      "kody": [
+       "E22"
+      ],
+      "tekst": "E22 - akromegalia w okresie nieaktywnym, po upływie 12 miesięcy od zakończenia leczenia operacyjnego lub radioterapii z chorobami towarzyszącymi, takimi jak choroba zwyrodnieniowa stawów, nadciśnienie tętnicze,"
+     },
+     {
+      "kody": [
+       "E24"
+      ],
+      "tekst": "E24 - zespół Cushinga - po częściowym lub całkowitym usunięciu nadnercza lub nadnerczy lub choroba Cuschinga - po operacyjnym wycięciu gruczolaka przysadki, z chorobami współistniejącymi - w okresie do 12 miesięcy od zakończenia leczenia operacyjnego,"
+     },
+     {
+      "kody": [
+       "E27"
+      ],
+      "tekst": "E27 - niedoczynność kory nadnerczy w okresie wyrównania z chorobami współistniejącymi;"
+     }
+    ],
+    "sanatorium": [
+     {
+      "kody": [
+       "E05"
+      ],
+      "tekst": "E05 - nadczynność tarczycy pierwotna, w tym choroba Gravesa-Basedowa w stadium eutyreozy,"
+     },
+     {
+      "kody": [
+       "E05"
+      ],
+      "tekst": "E05 - stany po operacjach przeprowadzonych z powodu chorób przebiegających pierwotnie z nadczynnością tarczycy, w okresie od 3 do 12 miesięcy od przebytego zabiegu,"
+     },
+     {
+      "kody": [
+       "E06"
+      ],
+      "tekst": "E06 - stany po zapaleniu tarczycy w okresie do 6 miesięcy po ustąpieniu ostrego albo podostrego stanu zapalnego, także przewlekłe zapalenia tarczycy,"
+     },
+     {
+      "kody": [
+       "E22"
+      ],
+      "tekst": "E22 - akromegalia w okresie nieaktywnym, po upływie 12 miesięcy od zakończenia leczenia operacyjnego lub radioterapii z chorobami towarzyszącymi w nieznacznym stopniu zaawansowania, takimi jak choroba zwyrodnieniowa stawów, nadciśnienie tętnicze,"
+     },
+     {
+      "kody": [
+       "E24"
+      ],
+      "tekst": "E24 - zespół Cushinga - po częściowym lub całkowitym wycięciu nadnercza lub choroba Cuschinga - po operacyjnym wycięciu gruczolaka przysadki, z chorobami współistniejącymi w nieznacznym stopniu zaawansowania - w okresie do 12 miesięcy od zakończenia leczenia operacyjnego,"
+     },
+     {
+      "kody": [
+       "E27"
+      ],
+      "tekst": "E27 - niedoczynność kory nadnerczy w okresie wyrównania z chorobami współistniejącymi o nieznacznym stopniu zaawansowania,"
+     },
+     {
+      "kody": [
+       "E20"
+      ],
+      "tekst": "E20 - niedoczynność przytarczyc (poza ciężkimi postaciami, z tężyczką);"
+     }
+    ],
+    "przychodnia": [
+     {
+      "kody": [
+       "E05"
+      ],
+      "tekst": "E05 - nadczynność tarczycy pierwotna, w tym choroba Gravesa-Basedowa w stadium eutyreozy,"
+     },
+     {
+      "kody": [
+       "E05"
+      ],
+      "tekst": "E05 - stany po operacjach przeprowadzonych z powodu chorób przebiegających pierwotnie z nadczynnością tarczycy, w okresie do 12 miesięcy od przebytego zabiegu."
+     }
+    ]
+   },
+   "przeciw": [
+    {
+     "kody": [
+      "C73"
+     ],
+     "tekst": "C73 - nowotwory złośliwe tarczycy przed upływem 12 miesięcy od zakończenia leczenia operacyjnego, chemioterapii lub radioterapii;"
+    },
+    {
+     "kody": [
+      "E05"
+     ],
+     "tekst": "E05 - nadczynność tarczycy w okresie całkowitego niewyrównania;"
+    },
+    {
+     "kody": [
+      "E06"
+     ],
+     "tekst": "E06 - ostry stan zapalny tarczycy;"
+    },
+    {
+     "kody": [
+      "E04"
+     ],
+     "tekst": "E04 - wole z bezwzględnymi wskazaniami do operacji;"
+    },
+    {
+     "kody": [
+      "E22"
+     ],
+     "tekst": "E22 - akromegalia w okresie: czynnego procesu chorobowego, z guzem zlokalizowanym w siodle tureckim znacznych rozmiarów oraz z objawami ocznymi, które wymagają stałej kontroli neurochirurgicznej;"
+    },
+    {
+     "kody": [
+      "E23",
+      "I95"
+     ],
+     "tekst": "E23, I95 - niedoczynność przysadki - niewyrównana z niskim ciśnieniem tętniczym;"
+    },
+    {
+     "kody": [
+      "E24"
+     ],
+     "tekst": "E24 - zespół Cushinga: z czynną chorobą, po leczeniu operacyjnym nadnerczy lub przysadki, z utrzymującym się nadal czynnym procesem, z niewydolnością krążenia, skazą krwotoczną, wysokim ciśnieniem tętniczym krwi opornym na leczenie farmakologiczne;"
+    },
+    {
+     "kody": [
+      "E27"
+     ],
+     "tekst": "E27 - niedoczynność kory nadnerczy w okresie niewyrównania;"
+    },
+    {
+     "kody": [
+      "E20"
+     ],
+     "tekst": "E20 - niedoczynność przytarczyc: ciężkie postacie tężyczki, postacie tężyczki wymagające częstego dożylnego podawania preparatów wapnia."
+    }
+   ]
+  },
+  {
+   "zal": 1,
+   "nr": "XII",
+   "nazwa": "Osteoporoza",
+   "wskazania": {
+    "szpital": [
+     {
+      "kody": [
+       "M80",
+       "M81"
+      ],
+      "tekst": "M80, M81 - osteoporoza uogólniona, pomenopauzalna i starcza rozpoznana według kryteriów WHO (T-score poniżej -2,5 odchylenia standardowego) z przebytymi złamaniami lub bez złamań z więcej niż 2 czynnikami ryzyka,"
+     },
+     {
+      "kody": [
+       "M80"
+      ],
+      "tekst": "M80 - stany po złamaniach z powodu osteoporozy, kompresyjne złamanie kręgosłupa, kości nadgarstka typu Collesa oraz żeber,"
+     },
+     {
+      "kody": [
+       "M82",
+       "M85"
+      ],
+      "tekst": "M82, M85 - osteoporoza i osteopenia z chorobami towarzyszącymi (reumatoidalne zapalenie stawów, zesztywniające zapalenie stawów kręgosłupa, cukrzyca, po sterydoterapii systemowej);"
+     }
+    ],
+    "sanatorium": [
+     {
+      "kody": [
+       "M85"
+      ],
+      "tekst": "M85 - osteopenia rozpoznana według kryteriów WHO (T-score do -2,5 odchylenia standardowego) z czynnikami ryzyka,"
+     },
+     {
+      "kody": [
+       "M82",
+       "M85"
+      ],
+      "tekst": "M82, M85 - osteoporoza albo osteopenia z chorobami towarzyszącymi (reumatoidalne zapalenie stawów, zesztywniające zapalenie stawów kręgosłupa, cukrzyca, po sterydoterapii systemowej);"
+     }
+    ],
+    "przychodnia": [
+     {
+      "kody": [
+       "M85"
+      ],
+      "tekst": "M85 - osteopenia rozpoznana według kryteriów WHO (T-score do -2,5 odchylenia standardowego) z czynnikami ryzyka,"
+     },
+     {
+      "kody": [
+       "M82",
+       "M85"
+      ],
+      "tekst": "M82, M85 - osteoporoza i osteopenia z chorobami towarzyszącymi (reumatoidalne zapalenie stawów, zesztywniające zapalenie stawów kręgosłupa, cukrzyca, po sterydoterapii systemowej)."
+     }
+    ]
+   },
+   "przeciw": [
+    {
+     "kody": [
+      "M82"
+     ],
+     "tekst": "M82 - osteoporozy wtórne w przebiegu przewlekłej niewydolności nerek, szpiczaka mnogiego, nadczynności tarczycy, nadczynności przytarczyc, nadczynności kory nadnerczy;"
+    },
+    {
+     "kody": [
+      "M80"
+     ],
+     "tekst": "M80 - osteoporoza ze świeżym złamaniem;"
+    },
+    {
+     "kody": [
+      "M80",
+      "Z74"
+     ],
+     "tekst": "M80, Z74 - osteoporoza późna z ograniczeniem zdolności podstawowej samoobsługi lub powikłana niewydolnością układu krążenia i oddechowego."
+    }
+   ]
+  },
+  {
+   "zal": 1,
+   "nr": "XIII",
+   "nazwa": "Choroby skóry (dermatologia)",
+   "wskazania": {
+    "sanatorium": [
+     {
+      "kody": [
+       "L20",
+       "L28",
+       "L24"
+      ],
+      "tekst": "choroby alergiczne skóry: - L20 - atopowe zapalenie skóry, - L28 - świerzbiączka guzowata (prurigo nodularis Hyde), - L24 - wyprysk przewlekły,"
+     },
+     {
+      "kody": [
+       "D77",
+       "I78",
+       "I77"
+      ],
+      "tekst": "choroby naczyniowe w małym albo średnim stopniu zaawansowania: - D77, I78 - plamica i zapalenie naczyń włosowatych, - I77 - choroba Raynauda,"
+     },
+     {
+      "kody": [
+       "L40"
+      ],
+      "tekst": "L40 - łuszczyca zwykła lub jej odmiany,"
+     },
+     {
+      "kody": [
+       "L41"
+      ],
+      "tekst": "L41 - przyłuszczyca grudkowa,"
+     },
+     {
+      "kody": [
+       "M34",
+       "L94"
+      ],
+      "tekst": "M34, L94 - zmiany skórne w przebiegu kologenoz: twardzina uogólniona, twardzina ogniskowa,"
+     },
+     {
+      "kody": [
+       "L97"
+      ],
+      "tekst": "L97 - żylaki podudzi z wypryskiem przewlekłym,"
+     },
+     {
+      "kody": [
+       "L43"
+      ],
+      "tekst": "L43 - liszaj płaski - wszystkie odmiany,"
+     },
+     {
+      "kody": [
+       "L45"
+      ],
+      "tekst": "L45 - liszaj zanikowy twardzinowy,"
+     },
+     {
+      "kody": [
+       "L24",
+       "L58"
+      ],
+      "tekst": "choroby zawodowe skóry o przebiegu przewlekłym: - L24 - wyprysk zawodowy, - L24 - trądzik zawodowy, - L58 - zmiany skórne wywołane ekspozycją na promieniowanie jonizujące,"
+     },
+     {
+      "kody": [
+       "T33"
+      ],
+      "tekst": "T33 - powierzchowne odmrożenie,"
+     },
+     {
+      "kody": [
+       "L90"
+      ],
+      "tekst": "L90 - zanikowe schorzenia choroby skóry: zanikowe zapalenie skóry, marskość sromu i żołędzi,"
+     },
+     {
+      "kody": [
+       "Q80",
+       "L85"
+      ],
+      "tekst": "zaburzenia rogowacenia naskórka: - Q80 - rybia łuska, - L85 - rogowacenie dłoni i stóp,"
+     },
+     {
+      "kody": [
+       "L21",
+       "L26"
+      ],
+      "tekst": "schorzenia łojotokowe skóry: - L21 - łojotokowe zapalenie skóry, - L26 - złuszczające zapalenie skóry,"
+     },
+     {
+      "kody": [
+       "L80"
+      ],
+      "tekst": "L80 - bielactwo;"
+     }
+    ],
+    "przychodnia": [
+     {
+      "kody": [
+       "L40"
+      ],
+      "tekst": "L40 - łuszczyca zwykła ze zmianami lokalnymi i jej odmiany,"
+     },
+     {
+      "kody": [
+       "L41"
+      ],
+      "tekst": "L41 - przyłuszczyca grudkowa,"
+     },
+     {
+      "kody": [
+       "L97"
+      ],
+      "tekst": "L97 - żylaki podudzi z wypryskiem przewlekłym,"
+     },
+     {
+      "kody": [
+       "T33"
+      ],
+      "tekst": "T33 - powierzchowne odmrożenie,"
+     },
+     {
+      "kody": [
+       "Q80",
+       "L85"
+      ],
+      "tekst": "zaburzenia rogowacenia naskórka o małym stopniu zaawansowania: - Q80 - rybia łuska, - L85 - rogowacenie dłoni i stóp,"
+     },
+     {
+      "kody": [
+       "L21",
+       "L26"
+      ],
+      "tekst": "schorzenia łojotokowe skóry o małym stopniu zaawansowania: - L21 - łojotokowe zapalenie skóry, - L26 - złuszczające zapalenie skóry,"
+     },
+     {
+      "kody": [
+       "L80"
+      ],
+      "tekst": "L80 - bielactwo."
+     }
+    ]
+   },
+   "przeciw": [
+    {
+     "kody": [
+      "C43",
+      "C44"
+     ],
+     "tekst": "C43, C44 - nowotwory złośliwe skóry, w przypadku czerniaka - w okresie do 5 lat, a w pozostałych przypadkach nowotworów złośliwych skóry - w okresie do 12 miesięcy, od zakończenia leczenia operacyjnego, chemioterapii lub radioterapii;"
+    },
+    {
+     "kody": [
+      "M34",
+      "L93"
+     ],
+     "tekst": "M34, L93 - kolagenozy - twardzina uogólniona i liszaj rumieniowaty z zaawansowanymi zmianami narządowymi;"
+    },
+    {
+     "kody": [
+      "L56",
+      "L57"
+     ],
+     "tekst": "L56, L57 - fotodermatozy;"
+    },
+    {
+     "kody": [
+      "L40"
+     ],
+     "tekst": "L40 - łuszczyca uogólniona w okresie zaostrzenia wymagająca leczenia szpitalnego;"
+    },
+    {
+     "kody": [
+      "L23"
+     ],
+     "tekst": "L23 - ostre alergiczne choroby skóry;"
+    },
+    {
+     "kody": [
+      "L97"
+     ],
+     "tekst": "L97 - rozległe owrzodzenia żylakowe podudzi z cechami zakażenia bakteryjnego, grzybiczego;"
+    },
+    {
+     "kody": [
+      "L08",
+      "L99"
+     ],
+     "tekst": "L08, L99 - ropne zapalenie skóry oraz choroby grzybicze, pasożytnicze i wirusowe;"
+    },
+    {
+     "kody": [
+      "L30"
+     ],
+     "tekst": "L30 - erytrodermia;"
+    },
+    {
+     "kody": [
+      "L98"
+     ],
+     "tekst": "L98 - dermatozy zawodowe w okresie ostrym."
+    }
+   ]
+  },
+  {
+   "zal": 1,
+   "nr": "XIV",
+   "nazwa": "Choroby kobiece (ginekologia)",
+   "wskazania": {
+    "szpital": [
+     {
+      "kody": [
+       "N99"
+      ],
+      "tekst": "N99 - stany po operacjach w obrębie narządu rodnego w okresie do 12 miesięcy od przebytej operacji z wyłączeniem stanów po operacjach z powodu nowotworu złośliwego,"
+     },
+     {
+      "kody": [
+       "N83"
+      ],
+      "tekst": "N83 - stany po operacjach jajnika w zespołach androgennych w okresie do 12 miesięcy od przebytej operacji;"
+     }
+    ],
+    "sanatorium": [
+     {
+      "kody": [
+       "N70",
+       "N71",
+       "N72",
+       "N73"
+      ],
+      "tekst": "N70 - N73 - przewlekłe stany zapalne narządu rodnego, w tym przewlekłe zapalenie ulegające zaostrzeniom,"
+     },
+     {
+      "kody": [
+       "N70",
+       "N71",
+       "N72",
+       "N73",
+       "N74",
+       "N75",
+       "N76"
+      ],
+      "tekst": "N70 - N76 - następstwa pozapalne w obrębie przydatków, przymacicz, pochwy i sromu, okres wczesny,"
+     },
+     {
+      "kody": [
+       "N95"
+      ],
+      "tekst": "N95 - zaburzenia menopauzalne ze współistniejącymi chorobami: osteoporozą, chorobą zwyrodnieniową, nadciśnieniem,"
+     },
+     {
+      "kody": [
+       "N91",
+       "N97"
+      ],
+      "tekst": "N91, N97 - opóźnione dojrzewanie płciowe: opóźnione pokwitanie wskutek przyczyn ogólnoustrojowych, niedorozwój pierwotny jajników, niedoczynność wtórna jajników,"
+     },
+     {
+      "kody": [
+       "N91",
+       "N92",
+       "N97"
+      ],
+      "tekst": "N91, N92, N97 - niepłodność u kobiet lub zaburzenia cyklu miesiączkowego: - zaburzenia miesiączkowania w wyniku zmian pozapalnych jajników, zwyrodnienia jajników, cyklu bezowulacyjnego, - brak miesiączki wtórny pochodzenia jajnikowego,"
+     },
+     {
+      "kody": [
+       "N99"
+      ],
+      "tekst": "N99 - stany po operacjach w obrębie narządu rodnego, przebiegające bez powikłań pooperacyjnych, z wyłączeniem stanów po operacjach z powodu nowotworu złośliwego -w okresie do 12 miesięcy od przebytej operacji;"
+     }
+    ],
+    "przychodnia": [
+     {
+      "kody": [
+       "N70",
+       "N71",
+       "N72",
+       "N73"
+      ],
+      "tekst": "N70 - N73 - przewlekłe stany zapalne narządu rodnego,"
+     },
+     {
+      "kody": [
+       "N70",
+       "N71",
+       "N72",
+       "N73",
+       "N74",
+       "N75",
+       "N76"
+      ],
+      "tekst": "N70 - N76 - następstwa pozapalne narządu rodnego w obrębie przydatków, przymacicz, pochwy i sromu, okres wczesny,"
+     },
+     {
+      "kody": [
+       "N95"
+      ],
+      "tekst": "N95 - zaburzenia menopauzalne ze współistniejącymi chorobami: osteoporozą, chorobą zwyrodnieniową, nadciśnieniem,"
+     },
+     {
+      "kody": [
+       "N91",
+       "N97"
+      ],
+      "tekst": "N91, N97 - opóźnione dojrzewanie płciowe: opóźnione pokwitanie wskutek przyczyn ogólnoustrojowych, niedorozwój pierwotny jajników, niedoczynność jajników wtórna,"
+     },
+     {
+      "kody": [
+       "N91",
+       "N92",
+       "N97"
+      ],
+      "tekst": "N91, N92, N97 - niepłodność u kobiet lub zaburzenia cyklu miesiączkowego: - zaburzenia miesiączkowania w wyniku zmian pozapalnych jajników, zwyrodnienia jajników, cyklu bezowulacyjnego, - brak miesiączki wtórny pochodzenia jajnikowego,"
+     },
+     {
+      "kody": [
+       "N99"
+      ],
+      "tekst": "N99 - stany po operacjach w obrębie narządu rodnego, przebiegające bez powikłań pooperacyjnych, w okresie od 6 do 24 miesięcy od przebytej operacji."
+     }
+    ]
+   },
+   "przeciw": [
+    {
+     "kody": [
+      "C51",
+      "C52",
+      "C53",
+      "C54",
+      "C55",
+      "C56",
+      "C57",
+      "C58"
+     ],
+     "tekst": "C51-C58 - nowotwory złośliwe narządu rodnego przed upływem 12 miesięcy od zakończonej terapii chirurgicznej, radioterapii lub chemioterapii, z wyłączeniem terapii hormonalnej;"
+    },
+    {
+     "kody": [
+      "N70",
+      "N71",
+      "N72",
+      "N73",
+      "N74",
+      "N75",
+      "N76"
+     ],
+     "tekst": "N70-N76 - ostre stany zapalne w obrębie narządów rodnych, ostre zakażenia na tle gruźlicy, rzeżączka, rzęsistkowica, grzybice;"
+    },
+    {
+     "kody": [
+      "D25",
+      "D26"
+     ],
+     "tekst": "D25, D26 - mięśniaki macicy dużego stopnia, kwalifikujące się do zabiegu operacyjnego;"
+    },
+    {
+     "kody": [
+      "N93"
+     ],
+     "tekst": "N93 - niewyjaśnione krwawienia z dróg rodnych;"
+    },
+    {
+     "kody": [
+      "N82"
+     ],
+     "tekst": "N82 - przetoki pochwowo-pęcherzowe lub pochwowo-odbytnicze."
+    }
+   ]
+  },
+  {
+   "zal": 1,
+   "nr": "XV",
+   "nazwa": "Choroby nerek i dróg moczowych (nefrologia i urologia)",
+   "wskazania": {
+    "szpital": [
+     {
+      "kody": [
+       "Q61",
+       "Q62",
+       "Q63"
+      ],
+      "tekst": "Q61-Q63 - stany po operacjach wad wrodzonych nerek oraz po usunięciu nerki, w okresie do 12 miesięcy od przebytej operacji,"
+     },
+     {
+      "kody": [
+       "Z94"
+      ],
+      "tekst": "Z94 - stany po przeszczepie nerek, ze stabilną czynnością przeszczepu, bez powikłań ogólnoustrojowych,"
+     },
+     {
+      "kody": [
+       "N30",
+       "N31",
+       "N32",
+       "N33",
+       "N34",
+       "N39"
+      ],
+      "tekst": "N30 - N34, N39 - stany po przebytych ostrych cewkowo-śródmiąższowych zapaleniach nerek leczonych szpitalnie, w okresie do 12 miesięcy od przebytego zapalenia,"
+     },
+     {
+      "kody": [
+       "N11"
+      ],
+      "tekst": "N11 - przewlekłe kłębuszkowe zapalenie nerek w okresie początkowym, mało zaawansowanym, w okresie remisji,"
+     },
+     {
+      "kody": [
+       "Q61"
+      ],
+      "tekst": "Q61 - zwyrodnienie torbielowate nerek,"
+     },
+     {
+      "kody": [
+       "T52",
+       "T53",
+       "T54",
+       "T55",
+       "T56",
+       "T57",
+       "T58",
+       "T59",
+       "T60"
+      ],
+      "tekst": "T52 - T60 - stany po zatruciach z objawami uszkodzenia nerek,"
+     },
+     {
+      "kody": [
+       "N04",
+       "N05"
+      ],
+      "tekst": "N04, N05 - zespół nerczycowy w początkowym okresie bez obrzęków, nadciśnienia,"
+     },
+     {
+      "kody": [
+       "N18"
+      ],
+      "tekst": "N18 - przewlekła niewydolność nerek,"
+     },
+     {
+      "kody": [
+       "Z98"
+      ],
+      "tekst": "Z98 - stany po operacjach na drogach moczowych w okresie do 12 miesięcy od przebytej operacji;"
+     }
+    ],
+    "sanatorium": [
+     {
+      "kody": [
+       "N03"
+      ],
+      "tekst": "N03 - przewlekłe nieswoiste zapalenie nerek i dróg moczowych,"
+     },
+     {
+      "kody": [
+       "N20",
+       "N21",
+       "N22"
+      ],
+      "tekst": "N20 - N22 - kamica nerkowa lub moczowodowa nawrotowa (niewymagająca interwencji chirurgicznej),"
+     },
+     {
+      "kody": [
+       "Z98",
+       "N20"
+      ],
+      "tekst": "Z98, N20 - stany po operacyjnym usunięciu złogów w drogach moczowych oraz po zabiegach rozkruszania kamieni, w okresie do 12 miesięcy od przebytego zabiegu,"
+     },
+     {
+      "kody": [
+       "E79"
+      ],
+      "tekst": "E79 - skaza moczanowa,"
+     },
+     {
+      "kody": [
+       "T52",
+       "T53",
+       "T54",
+       "T55",
+       "T56",
+       "T57",
+       "T58",
+       "T59",
+       "T60",
+       "T61",
+       "T62",
+       "T63",
+       "T64",
+       "T65"
+      ],
+      "tekst": "T52 - T65 - stany po zatruciach z objawami uszkodzenia nerek,"
+     },
+     {
+      "kody": [
+       "N32"
+      ],
+      "tekst": "N32 - wysiłkowe nietrzymanie moczu,"
+     },
+     {
+      "kody": [
+       "N41"
+      ],
+      "tekst": "N41 - przewlekły nieswoisty stan zapalny gruczołu krokowego o charakterze nawrotowym,"
+     },
+     {
+      "kody": [
+       "D29"
+      ],
+      "tekst": "D29 - gruczolak sterczą, początkowe stadium (bez zalegania moczu w pęcherzu),"
+     },
+     {
+      "kody": [
+       "N33",
+       "F52"
+      ],
+      "tekst": "N33, F52 - nerwice płciowe, zaburzenia neurogenne pęcherza moczowego;"
+     }
+    ],
+    "przychodnia": [
+     {
+      "kody": [
+       "N03"
+      ],
+      "tekst": "N03 - przewlekłe nieswoiste zapalenie nerek lub dróg moczowych (okres mało zaawansowany),"
+     },
+     {
+      "kody": [
+       "N20",
+       "N21",
+       "N22"
+      ],
+      "tekst": "N20-N22 - kamica nerki lub moczowodu (niewymagająca interwencji chirurgicznej),"
+     },
+     {
+      "kody": [
+       "N20",
+       "N21"
+      ],
+      "tekst": "N20, N21 - stany po samoistnym wydaleniu kamienia,"
+     },
+     {
+      "kody": [
+       "Z98",
+       "N20"
+      ],
+      "tekst": "Z98, N20 - stany po operacyjnym usunięciu złogów w drogach moczowych,"
+     },
+     {
+      "kody": [
+       "E79"
+      ],
+      "tekst": "E79 - skaza moczanowa,"
+     },
+     {
+      "kody": [
+       "N32"
+      ],
+      "tekst": "N32 - wysiłkowe nietrzymanie moczu,"
+     },
+     {
+      "kody": [
+       "D29"
+      ],
+      "tekst": "D29 - gruczolak sterczą, początkowe stadium (bez zalegania moczu w pęcherzu),"
+     },
+     {
+      "kody": [
+       "N33",
+       "F52"
+      ],
+      "tekst": "N33, F52 - nerwice płciowe, zaburzenia neurogenne pęcherza moczowego."
+     }
+    ]
+   },
+   "przeciw": [
+    {
+     "kody": [
+      "C64",
+      "C65"
+     ],
+     "tekst": "C64, C65 - nowotwór złośliwy nerki przed upływem 5 lat od zakończenia leczenia operacyjnego, chemioterapii, radioterapii;"
+    },
+    {
+     "kody": [
+      "C66",
+      "C67",
+      "C68"
+     ],
+     "tekst": "C66 - C68 - nowotwór złośliwy moczowodu, pęcherza moczowego, nieokreślonych narządów moczowych przed upływem 12 miesięcy od zakończenia leczenia operacyjnego, chemioterapii lub radioterapii;"
+    },
+    {
+     "kody": [
+      "N00",
+      "N01",
+      "N10",
+      "N30",
+      "N34"
+     ],
+     "tekst": "N00, N01, N10, N30, N34 - ostre stany zapalne nerek i dróg moczowych;"
+    },
+    {
+     "kody": [
+      "I12",
+      "I15"
+     ],
+     "tekst": "I12, I15- choroby nerek z utrwalonym wysokim nadciśnieniem tętniczym;"
+    },
+    {
+     "kody": [
+      "N18"
+     ],
+     "tekst": "N18 - schyłkowa niewydolność nerek w stadium V - z objawami mocznicy; dotyczy pacjentów, którzy nie rozpoczęli leczenia nerkozastępczego;"
+    },
+    {
+     "kody": [
+      "N20",
+      "N21",
+      "N22"
+     ],
+     "tekst": "N20 - N22 - kamica nerkowa zagrażająca powstaniem wodonercza lub roponercza, wymagająca leczenia operacyjnego;"
+    },
+    {
+     "kody": [
+      "N00",
+      "N01",
+      "N03"
+     ],
+     "tekst": "N00, N01, N03 - ostre kłębuszkowe zapalenie nerek lub zaostrzenie przewlekłego zapalenia nerek;"
+    },
+    {
+     "kody": [
+      "K60"
+     ],
+     "tekst": "K60 - przetoki pochwowo-pęcherzowe lub pochwowo-odbytnicze;"
+    },
+    {
+     "kody": [
+      "N04",
+      "N17",
+      "N18",
+      "N19"
+     ],
+     "tekst": "N04, N17-N19- zespół nerczycowy z niewydolnością nerek;"
+    },
+    {
+     "kody": [
+      "N02"
+     ],
+     "tekst": "N02 - krwiomocz nawracający o nieustalonej etiologii."
+    }
+   ]
+  },
+  {
+   "zal": 1,
+   "nr": "XVI",
+   "nazwa": "Choroby krwi i układu krwiotwórczego (hematologia)",
+   "wskazania": {
+    "sanatorium": [
+     {
+      "kody": [
+       "D50",
+       "D51",
+       "D52",
+       "D53"
+      ],
+      "tekst": "D50 - D53 - niedokrwistości niedoborowe, po uzyskaniu leczeniem farmakologicznym normalizacji parametrów morfologii krwi obwodowej: - D50 - niedokrwistość z niedoboru żelaza, - D51 - niedokrwistość z niedoboru witaminy B12, - D52 - niedokrwistość z niedoboru kwasu foliowego, - D53 - inne niedokrwistości z niedoborów pokarmowych,"
+     },
+     {
+      "kody": [
+       "D64"
+      ],
+      "tekst": "D64 - przewlekłe niedokrwistości pokrwotoczne,"
+     },
+     {
+      "kody": [
+       "D64"
+      ],
+      "tekst": "D64 - niedokrwistości poinfekcyjne,"
+     },
+     {
+      "kody": [
+       "D83"
+      ],
+      "tekst": "D83 - pospolity zmienny niedobór odporności;"
+     }
+    ],
+    "przychodnia": [
+     {
+      "kody": [
+       "D50",
+       "D51",
+       "D52",
+       "D53"
+      ],
+      "tekst": "D50 - D53 niedokrwistości niedoborowe, po uzyskaniu leczeniem farmakologicznym normalizacji parametrów morfologii krwi obwodowej: - D50 - niedokrwistość z niedoboru żelaza, - D51 - niedokrwistość z niedoboru witaminy B12 (w okresie remisji), - D52 - niedokrwistość z niedoboru kwasu foliowego, - D53 - inne niedokrwistości z niedoborów pokarmowych,"
+     },
+     {
+      "kody": [
+       "D83"
+      ],
+      "tekst": "D83 - pospolity zmienny niedobór odporności."
+     }
+    ]
+   },
+   "przeciw": [
+    {
+     "kody": [
+      "C81",
+      "C82",
+      "C83",
+      "C84",
+      "C85",
+      "C86",
+      "C87",
+      "C88",
+      "C89",
+      "C90",
+      "C91",
+      "C92",
+      "C93",
+      "C94",
+      "C95",
+      "C96"
+     ],
+     "tekst": "C81 - C96 - nowotwory złośliwe tkanki limfatycznej, krwiotwórczej i tkanek pokrewnych przed upływem 5 lat od zakończenia leczenia operacyjnego, chemioterapii lub radioterapii;"
+    },
+    {
+     "kody": [
+      "D45"
+     ],
+     "tekst": "D45 - czerwienica prawdziwa;"
+    },
+    {
+     "kody": [
+      "D46"
+     ],
+     "tekst": "D46 - inne zespoły mielodysplastyczne;"
+    },
+    {
+     "kody": [
+      "D62"
+     ],
+     "tekst": "D62 - ostra niedokrwistość pokrwotoczna;"
+    },
+    {
+     "kody": [
+      "D63"
+     ],
+     "tekst": "D63 - niedokrwistości w przebiegu chorób nowotworowych;"
+    },
+    {
+     "kody": [
+      "D65"
+     ],
+     "tekst": "D65 - rozsiane wykrzepianie wewnątrznaczyniowe (zespół odwłóknienia);"
+    },
+    {
+     "kody": [],
+     "tekst": "inne zaburzenia krzepnięcia:"
+    },
+    {
+     "kody": [
+      "D66"
+     ],
+     "tekst": "D66 - dziedziczny niedobór czynnika VIII,"
+    },
+    {
+     "kody": [
+      "D68.1"
+     ],
+     "tekst": "D68.1 - dziedziczny niedobór czynnika IX,"
+    },
+    {
+     "kody": [
+      "D68.2"
+     ],
+     "tekst": "D68.2 - dziedziczny niedobór innych czynników krzepnięcia,"
+    },
+    {
+     "kody": [
+      "D68.3"
+     ],
+     "tekst": "D68.3 - skazy krwotoczne zależne od obecności krążących antykoagulantów,"
+    },
+    {
+     "kody": [
+      "D68.4"
+     ],
+     "tekst": "D68.4 - nabyty niedobór czynników krzepnięcia (w przebiegu chorób wątroby lub niedoboru witaminy K);"
+    },
+    {
+     "kody": [
+      "D70"
+     ],
+     "tekst": "D70 - agranulocytoza (neutropenia) poniżej 1,5 G/l (1500/μl);"
+    },
+    {
+     "kody": [
+      "D72.8"
+     ],
+     "tekst": "D72.8 - limfopenia poniżej 1,0 G/l (1000/μl);"
+    },
+    {
+     "kody": [],
+     "tekst": "ciężkie niedokrwistości z objawami ogólnoustrojowymi (tachykardią, bólami zamostkowymi, niskim ciśnieniem tętniczym krwi)."
+    }
+   ],
+   "uwaga": "Przeciwwskazaniem do leczenia uzdrowiskowego są wymienione choroby do czasu opanowania zaburzeń krzepnięcia i ustalenia leczenia zapewniającego homeostazę."
+  },
+  {
+   "zal": 1,
+   "nr": "XVII",
+   "nazwa": "Choroby oka i przydatków oka",
+   "wskazania": {
+    "sanatorium": [
+     {
+      "kody": [
+       "H49"
+      ],
+      "tekst": "H49 - zez porażenny, po urazach, bez innych powikłań pourazowych;"
+     },
+     {
+      "kody": [
+       "H50"
+      ],
+      "tekst": "H50 - stany po operacji korygującej zeza u dzieci.",
+      "dzieci": true
+     }
+    ]
+   },
+   "przeciw": []
+  },
+  {
+   "zal": 2,
+   "nr": "I",
+   "nazwa": "Choroby ortopedyczno-urazowe",
+   "wskazania": {
+    "szpital": [
+     {
+      "kody": [
+       "S12"
+      ],
+      "tekst": "S12 - następstwa złamań w obrębie szyi,"
+     },
+     {
+      "kody": [
+       "S14"
+      ],
+      "tekst": "S14 - stany po urazach nerwów lub rdzenia kręgowego odcinka szyjnego kręgosłupa, w okresie do 12 miesięcy od zakończenia leczenia szpitalnego lub w przypadku utrzymujących się deficytów neurologicznych,"
+     },
+     {
+      "kody": [
+       "S22"
+      ],
+      "tekst": "S22 - stany po załamaniu żeber, mostka lub odcinka piersiowego kręgosłupa, w okresie do 12 miesięcy od zakończenia leczenia zachowawczego lub operacyjnego,"
+     },
+     {
+      "kody": [
+       "S24"
+      ],
+      "tekst": "S24 - stany po urazie nerwów i rdzenia kręgowego odcinka piersiowego kręgosłupa, w okresie do 12 miesięcy od zakończenia leczenia szpitalnego lub w przypadku utrzymujących się deficytów neurologicznych,"
+     },
+     {
+      "kody": [
+       "S32"
+      ],
+      "tekst": "S32 - stany po złamaniu odcinka lędźwiowego kręgosłupa lub miednicy, w okresie do 12 miesięcy od zakończenia leczenia szpitalnego lub w przypadku utrzymujących się deficytów neurologicznych,"
+     },
+     {
+      "kody": [
+       "S72"
+      ],
+      "tekst": "S72 - stany po złamaniu kości udowej, w okresie do 12 miesięcy od zakończenia leczenia szpitalnego,"
+     },
+     {
+      "kody": [
+       "S82"
+      ],
+      "tekst": "S82 - stany po złamaniu podudzia łącznie ze stawem skokowym, w okresie do 12 miesięcy od zakończenia leczenia szpitalnego,"
+     },
+     {
+      "kody": [
+       "T02"
+      ],
+      "tekst": "T02 - stany po przebytych złamaniach obejmujących liczne okolice ciała, w okresie do 12 miesięcy od zakończenia leczenia szpitalnego,"
+     },
+     {
+      "kody": [
+       "T08"
+      ],
+      "tekst": "T08 - stany po złamaniu kręgosłupa, poziom nieokreślony, w okresie do 12 miesięcy od zakończenia leczenia szpitalnego,"
+     },
+     {
+      "kody": [
+       "T09"
+      ],
+      "tekst": "T09 - następstwa innych urazów kręgosłupa lub tułowia, poziom nieokreślony, w okresie do 12 miesięcy od zakończenia leczenia szpitalnego,"
+     },
+     {
+      "kody": [
+       "T91"
+      ],
+      "tekst": "T91 - następstwa urazów szyi lub tułowia, w okresie do 12 miesięcy od zakończenia leczenia szpitalnego lub przy utrzymujących się deficytach neurologicznych ograniczających sprawność ruchową pacjenta,"
+     },
+     {
+      "kody": [
+       "T93"
+      ],
+      "tekst": "T93 - następstwa urazów kończyny dolnej (znacznie utrudniające poruszanie się);"
+     }
+    ],
+    "sanatorium": [
+     {
+      "kody": [
+       "S13"
+      ],
+      "tekst": "S13 - stany po zwichnięciu, skręceniu lub naderwaniu stawów, więzadeł na poziomie szyi, z utrzymującymi się lub nawracającymi dolegliwościami bólowymi lub deficytami neurologicznymi,"
+     },
+     {
+      "kody": [
+       "S23"
+      ],
+      "tekst": "S23 - stany po zwichnięciu, skręceniu lub naderwaniu stawów i więzadeł klatki piersiowej,"
+     },
+     {
+      "kody": [
+       "S33"
+      ],
+      "tekst": "S33 - stany po zwichnięciu, skręceniu lub naderwaniu stawów i więzadeł odcinka lędźwiowego kręgosłupa lub miednicy,"
+     },
+     {
+      "kody": [
+       "S42"
+      ],
+      "tekst": "S42 - stany po złamaniu barku lub ramienia, w okresie do 12 miesięcy od zakończenia leczenia lub w przypadku utrzymujących się dolegliwości bólowych lub deficytów neurologicznych,"
+     },
+     {
+      "kody": [
+       "S43"
+      ],
+      "tekst": "S43 - stany po zwichnięciu, skręceniu i naderwaniu stawów i więzadeł obręczy barkowej, w okresie do 12 miesięcy od zakończenia leczenia lub w przypadku utrzymujących się dolegliwości bólowych lub deficytów neurologicznych,"
+     },
+     {
+      "kody": [
+       "S44"
+      ],
+      "tekst": "S44 - stany po urazie nerwów barku lub ramienia,"
+     },
+     {
+      "kody": [
+       "S46"
+      ],
+      "tekst": "S46 - stany po urazie mięśnia, ścięgna na poziomie barku lub ramienia,"
+     },
+     {
+      "kody": [
+       "S52"
+      ],
+      "tekst": "S52 - stany po złamaniu przedramienia,"
+     },
+     {
+      "kody": [
+       "S53"
+      ],
+      "tekst": "S53 - stany po zwichnięciu, skręceniu lub naderwaniu stawów i więzadeł stawu łokciowego,"
+     },
+     {
+      "kody": [
+       "S54"
+      ],
+      "tekst": "S54 - stany po urazie nerwów na poziomie przedramienia,"
+     },
+     {
+      "kody": [
+       "S62"
+      ],
+      "tekst": "S62 - stany po złamaniu na poziomie nadgarstka lub ręki,"
+     },
+     {
+      "kody": [
+       "S63"
+      ],
+      "tekst": "S63 - stany po zwichnięciu, skręceniu lub naderwaniu stawów i więzadeł na poziomie nadgarstka i ręki,"
+     },
+     {
+      "kody": [
+       "S64"
+      ],
+      "tekst": "S64 - stany po urazie nerwów na poziomie nadgarstka lub ręki,"
+     },
+     {
+      "kody": [
+       "S73"
+      ],
+      "tekst": "S73 - stany po zwichnięciu, skręceniu lub naderwaniu stawów i więzadeł biodra,"
+     },
+     {
+      "kody": [
+       "S74"
+      ],
+      "tekst": "S74 - stany po urazie nerwów na poziomie biodra lub uda,"
+     },
+     {
+      "kody": [
+       "S83"
+      ],
+      "tekst": "S83 - stany po zwichnięciu, skręceniu lub naderwaniu stawów i więzadeł kolana,"
+     },
+     {
+      "kody": [
+       "S84"
+      ],
+      "tekst": "S84 - stany po urazie nerwów na poziomie podudzia,"
+     },
+     {
+      "kody": [
+       "S86"
+      ],
+      "tekst": "S86 - stany po urazie mięśnia i ścięgna na poziomie podudzia,"
+     },
+     {
+      "kody": [
+       "S92"
+      ],
+      "tekst": "S92 - stany po złamaniu stopy bez stawu skokowego,"
+     },
+     {
+      "kody": [
+       "S93"
+      ],
+      "tekst": "S93 - stany po zwichnięciu, skręceniu i naderwaniu stawów i więzadeł stawu skokowego lub stopy,"
+     },
+     {
+      "kody": [
+       "S94"
+      ],
+      "tekst": "S94 - stany po urazie nerwów na poziomie kostki lub stopy,"
+     },
+     {
+      "kody": [
+       "T92"
+      ],
+      "tekst": "T92 - następstwa urazów kończyny górnej."
+     }
+    ]
+   },
+   "przeciw": [
+    {
+     "kody": [
+      "C40",
+      "C41"
+     ],
+     "tekst": "C40, C41 - nowotwory złośliwe kości i chrząstki stawowej, w okresie do 12 miesięcy od zakończenia leczenia operacyjnego, chemioterapii lub radioterapii wymienionych nowotworów;"
+    },
+    {
+     "kody": [
+      "M84",
+      "T10",
+      "T12"
+     ],
+     "tekst": "M84, T10, T12 - stany po złamaniach kości kończyn z opóźnionym zrostem, stawem rzekomym lub powikłane zapaleniem kości i szpiku;"
+    },
+    {
+     "kody": [
+      "M86"
+     ],
+     "tekst": "M86 - zapalenie kości i szpiku kostnego z odczynem ogólnym i czynnymi przetokami;"
+    },
+    {
+     "kody": [
+      "M99"
+     ],
+     "tekst": "M99 - stany po zabiegach operacyjnych ortopedycznych z całkowicie upośledzoną zdolnością do samoobsługi;"
+    },
+    {
+     "kody": [
+      "T09"
+     ],
+     "tekst": "T09 - stany po urazach kręgosłupa z objawami tetraplegii lub powikłane z odleżynami lub niezdolnością do samoobsługi."
+    }
+   ]
+  },
+  {
+   "zal": 2,
+   "nr": "II",
+   "nazwa": "Choroby układu nerwowego (neurologia)",
+   "wskazania": {
+    "szpital": [
+     {
+      "kody": [
+       "G35"
+      ],
+      "tekst": "G35 - stwardnienie rozsiane w okresie zaawansowanym, z zachowaną podstawową samoobsługą;"
+     },
+     {
+      "kody": [
+       "G37"
+      ],
+      "tekst": "G37 - choroby demielinizacyjne ośrodkowego układu nerwowego, inne niż wskazana w pkt 1;"
+     },
+     {
+      "kody": [
+       "G54"
+      ],
+      "tekst": "G54 - zaburzenia korzeni rdzeniowych i splotów nerwowych;"
+     },
+     {
+      "kody": [
+       "G55"
+      ],
+      "tekst": "G55 - ucisk korzeni nerwów rdzeniowych i splotów nerwowych w chorobach sklasyfikowanych gdzie indziej;"
+     },
+     {
+      "kody": [
+       "G70"
+      ],
+      "tekst": "G70 - miastenia ciężka rzekomoporaźna i inne zaburzenia nerwowo-mięśniowe;"
+     },
+     {
+      "kody": [
+       "G81"
+      ],
+      "tekst": "G81 - porażenie połowicze;"
+     },
+     {
+      "kody": [
+       "G82"
+      ],
+      "tekst": "G82 - porażenie kończyn dolnych i porażenie czterokończynowe;"
+     },
+     {
+      "kody": [
+       "G83"
+      ],
+      "tekst": "G83 - inne zespoły porażenne."
+     }
+    ]
+   },
+   "przeciw": [
+    {
+     "kody": [
+      "I64"
+     ],
+     "tekst": "I64 - stany po udarach mózgowych z utrwalonymi niedowładami, z afazją sensoryczna lub motoryczną, zespołem psychoorganicznym oraz z pełną niepełnosprawnością;"
+    },
+    {
+     "kody": [
+      "G40"
+     ],
+     "tekst": "G40 - padaczka z często powtarzającymi się napadami (jeden raz w miesiącu lub częściej);"
+    },
+    {
+     "kody": [
+      "G35"
+     ],
+     "tekst": "G35 - stwardnienie rozsiane w okresie ostrego rzutu lub z często powtarzającymi się rzutami;"
+    },
+    {
+     "kody": [
+      "G55"
+     ],
+     "tekst": "G55 - całkowite wypadnięcie jądra galaretowatego i inne stany chorobowe ze wskazaniem do operacji;"
+    },
+    {
+     "kody": [
+      "I64"
+     ],
+     "tekst": "I64 - stany po udarach mózgowych z utrwalonymi niedowładami, z afazją sensoryczna lub motoryczną, zespołem psychoorganicznym oraz z pełną niepełnosprawnością;"
+    },
+    {
+     "kody": [
+      "T09"
+     ],
+     "tekst": "T09 - stany po urazach kręgosłupa z objawami tetraplegii, powikłane z odleżynami lub niezdolnością do samoobsługi;"
+    },
+    {
+     "kody": [
+      "T90",
+      "G09",
+      "T81"
+     ],
+     "tekst": "T90, G09, T81 - stany pourazowe, pozapalne lub pooperacyjne mózgu, rdzenia i inne choroby neurologiczne z dysfunkcją ruchową uniemożliwiającą podstawową samoobsługę."
+    }
+   ]
+  },
+  {
+   "zal": 2,
+   "nr": "III",
+   "nazwa": "Choroby reumatologiczne (reumatologia)",
+   "wskazania": {
+    "szpital": [
+     {
+      "kody": [
+       "M05",
+       "M06"
+      ],
+      "tekst": "M05, M06 - reumatoidalne zapalenie stawów w stadium zaawansowanym,"
+     },
+     {
+      "kody": [
+       "M07"
+      ],
+      "tekst": "M07 - artropatie zaawansowane towarzyszące łuszczycy lub chorobom jelit,"
+     },
+     {
+      "kody": [
+       "M08"
+      ],
+      "tekst": "M08 - młodzieńcze zapalenie stawów,"
+     },
+     {
+      "kody": [
+       "M16"
+      ],
+      "tekst": "M16 - zaawansowana choroba zwyrodnieniowa stawów biodrowych,"
+     },
+     {
+      "kody": [
+       "M17"
+      ],
+      "tekst": "M17 - zaawansowana choroba zwyrodnieniowa stawów kolanowych,"
+     },
+     {
+      "kody": [
+       "M45"
+      ],
+      "tekst": "M45 - zesztywniające zapalenie stawów kręgosłupa;"
+     }
+    ],
+    "sanatorium": [
+     {
+      "kody": [
+       "M05",
+       "M06"
+      ],
+      "tekst": "M05, M06 - reumatoidalne zapalenie stawów,"
+     },
+     {
+      "kody": [
+       "M08"
+      ],
+      "tekst": "M08 - młodzieńcze zapalenie stawów,"
+     },
+     {
+      "kody": [
+       "M15"
+      ],
+      "tekst": "M15 - zwyrodnienia wielostanowe,"
+     },
+     {
+      "kody": [
+       "M16"
+      ],
+      "tekst": "M16 - choroba zwyrodnieniowa stawów biodrowych,"
+     },
+     {
+      "kody": [
+       "M17"
+      ],
+      "tekst": "M17 - choroba zwyrodnieniowa stawów kolanowych,"
+     },
+     {
+      "kody": [
+       "M23"
+      ],
+      "tekst": "M23 - wewnętrzne uszkodzenia stawu kolanowego,"
+     },
+     {
+      "kody": [
+       "M32"
+      ],
+      "tekst": "M32 - toczeń rumieniowaty układowy,"
+     },
+     {
+      "kody": [
+       "M34"
+      ],
+      "tekst": "M34 - twardzina układowa,"
+     },
+     {
+      "kody": [
+       "M41"
+      ],
+      "tekst": "M41 - boczne skrzywienie kręgosłupa, małego albo średniego stopnia (dotyczy dzieci do 18 roku życia),",
+      "dzieci": true
+     },
+     {
+      "kody": [
+       "M50"
+      ],
+      "tekst": "M50 - choroby kręgów szyjnych,"
+     },
+     {
+      "kody": [
+       "M51"
+      ],
+      "tekst": "M51 - inne choroby krążka międzykręgowego,"
+     },
+     {
+      "kody": [
+       "M75"
+      ],
+      "tekst": "M75 - uszkodzenia barku,"
+     },
+     {
+      "kody": [
+       "M80"
+      ],
+      "tekst": "M80 - osteoporoza ze złamaniem patologicznym,"
+     },
+     {
+      "kody": [
+       "M81"
+      ],
+      "tekst": "M81 - osteoporoza bez złamania patologicznego,"
+     },
+     {
+      "kody": [
+       "M95"
+      ],
+      "tekst": "M95 - inne nabyte zniekształcenia układu mięśniowo-kostnego niesklasyfikowane gdzie indziej."
+     }
+    ]
+   },
+   "przeciw": [
+    {
+     "kody": [
+      "M06",
+      "M05"
+     ],
+     "tekst": "M06, M05 - reumatoidalne zapalenie stawów w IV stopniu sprawności czynnościowej (unieruchomienie w łóżku);"
+    },
+    {
+     "kody": [
+      "M06",
+      "M05"
+     ],
+     "tekst": "M06, M05 - zaostrzenie stanu zapalnego w reumatoidalnym zapaleniu stawów z odczynem ogólnym (stany gorączkowe, świeże wysięki, duże obrzęki stawowe);"
+    },
+    {
+     "kody": [
+      "M06",
+      "M05",
+      "M14",
+      "M45"
+     ],
+     "tekst": "M06, M05, M14, M45 - ograniczenie funkcji ruchowych w przebiegu reumatoidalnego zapalenia stawów, zesztywniającego zapalenia stawów kręgosłupa i innych artropatii uniemożliwiające podstawową samoobsługę;"
+    },
+    {
+     "kody": [
+      "M06",
+      "M05",
+      "M14"
+     ],
+     "tekst": "M06, M05, M14 - zaawansowane zmiany narządowe w przebiegu schorzeń reumatoidalnych;"
+    },
+    {
+     "kody": [
+      "M30",
+      "M31",
+      "M32",
+      "M33",
+      "M34",
+      "M35",
+      "M36"
+     ],
+     "tekst": "M30 - M36 - układowe choroby tkanki łącznej w fazie ostrej choroby;"
+    },
+    {
+     "kody": [
+      "M13",
+      "M89"
+     ],
+     "tekst": "M13, M89 - infekcyjne zapalenie kości lub stawów w fazie ostrej choroby;"
+    },
+    {
+     "kody": [
+      "M96"
+     ],
+     "tekst": "M96 - stany w przebiegu chorób reumatycznych wymagające pilnej interwencji chirurgicznej lub ortopedycznej."
+    }
+   ]
+  },
+  {
+   "zal": 2,
+   "nr": "IV",
+   "nazwa": "Choroby kardiologiczne i nadciśnienie (kardiologia)",
+   "wskazania": {
+    "szpital": [
+     {
+      "kody": [
+       "I21"
+      ],
+      "tekst": "I21 - późna rehabilitacja po przebytym ostrym zawale serca,"
+     },
+     {
+      "kody": [
+       "I97"
+      ],
+      "tekst": "I97 - późna rehabilitacja po operacjach naczyń wieńcowych, tętniaka aorty, wad zastawkowych serca,"
+     },
+     {
+      "kody": [
+       "Z95"
+      ],
+      "tekst": "Z95 - późna rehabilitacja po przeszczepie serca;"
+     }
+    ],
+    "sanatorium": [
+     {
+      "kody": [
+       "I10"
+      ],
+      "tekst": "I10 - samoistne nadciśnienie tętnicze,"
+     },
+     {
+      "kody": [
+       "I11"
+      ],
+      "tekst": "I11 - choroba nadciśnieniowa z zajęciem serca,"
+     },
+     {
+      "kody": [
+       "I25"
+      ],
+      "tekst": "I25 - przewlekła choroba niedokrwienna serca (wg klasyfikacji CCS I albo II okres)."
+     }
+    ]
+   },
+   "przeciw": [
+    {
+     "kody": [
+      "I11"
+     ],
+     "tekst": "I11 - nadciśnienie tętnicze III stopnia nienormowane farmakologicznie z chwiejnym przebiegiem oraz co najmniej dwoma czynnikami ryzyka powikłań sercowo-naczyniowych;"
+    },
+    {
+     "kody": [
+      "I11"
+     ],
+     "tekst": "I11 - nadciśnienie tętnicze złośliwe;"
+    },
+    {
+     "kody": [
+      "I21"
+     ],
+     "tekst": "I21 - ostry zawał serca, w tym stany po upływie 40 dni od przebycia zawału z upośledzoną frakcją wyrzutową lewej komory (LVEF) < 35%, bez zabezpieczenia kardiowerterem-defibrylatorem (ICD);"
+    },
+    {
+     "kody": [
+      "I24"
+     ],
+     "tekst": "I24 - niestabilna choroba wieńcowa;"
+    },
+    {
+     "kody": [
+      "I25"
+     ],
+     "tekst": "I25 - przewlekła choroba niedokrwienna serca wg klasyfikacji CCS III albo IV okres;"
+    },
+    {
+     "kody": [
+      "I27"
+     ],
+     "tekst": "I27 - nadciśnienie płucne dużego stopnia;"
+    },
+    {
+     "kody": [
+      "I38",
+      "I30"
+     ],
+     "tekst": "I38, I30 - ostre zapalenie wsierdzia lub osierdzia;"
+    },
+    {
+     "kody": [
+      "I42"
+     ],
+     "tekst": "I42 - kardiomiopatia przerostowa albo roztrzeniowa w klasie niewydolności serca III albo IV według NYHA;"
+    },
+    {
+     "kody": [
+      "I44"
+     ],
+     "tekst": "I44 - zespół chorego węzła zatokowego, blok przedsionkowo-komorowy III stopnia, blok trójwiązkowy, blok przedsionkowo-komorowy II stopnia typu Mobitz, blok przedsionkowo-komorowy II stopnia 2:1 - w przypadku braku usuwalnej przyczyny bloku i bez zabezpieczenia układem stymulującym serca;"
+    },
+    {
+     "kody": [
+      "I47"
+     ],
+     "tekst": "I47 - częstoskurcze utrwalone lub częste napady częstoskurczu w wywiadzie;"
+    },
+    {
+     "kody": [
+      "I48"
+     ],
+     "tekst": "I48 - napadowe migotanie przedsionków z towarzyszącym zespołem WPW lub obecnością dodatkowej drogi przewodzącej (przy braku skutecznego leczenia ablacją);"
+    },
+    {
+     "kody": [
+      "I48"
+     ],
+     "tekst": "I48 - napadowe migotanie przedsionków (u chorych bez dodatkowej drogi przewodzenia) z nawrotami arytmii w ciągu ostatnich 6 miesięcy;"
+    },
+    {
+     "kody": [
+      "I49"
+     ],
+     "tekst": "I49 - złośliwe, komorowe zaburzenia rytmu serca w wywiadzie, przy braku usuwalnej ich przyczyny (zaburzenia elektrolitowe, tyreotoksykoza i inne), bez zabezpieczenia kardiowerterem-defibrylatorem (ICD);"
+    },
+    {
+     "kody": [
+      "I50"
+     ],
+     "tekst": "I50 - niewydolność serca w klasie niewydolności serca III alboIV według NYHA;"
+    },
+    {
+     "kody": [
+      "I71"
+     ],
+     "tekst": "I71 - tętniak rozwarstwiający aorty;"
+    },
+    {
+     "kody": [
+      "I72"
+     ],
+     "tekst": "I72 - tętniak serca;"
+    },
+    {
+     "kody": [
+      "I82"
+     ],
+     "tekst": "I82 - ostre powikłania zatorowo-zakrzepowe;"
+    },
+    {
+     "kody": [
+      "Q24"
+     ],
+     "tekst": "Q24 - wady serca w klasie niewydolności serca III albo IV według NYHA lub ze złośliwymi zaburzeniami rytmu serca."
+    }
+   ]
+  },
+  {
+   "zal": 2,
+   "nr": "V",
+   "nazwa": "Choroby dolnych dróg oddechowych (pulmonologia)",
+   "wskazania": {
+    "sanatorium": [
+     {
+      "kody": [
+       "J44"
+      ],
+      "tekst": "J44 - inna przewlekła zaporowa choroba płucna;"
+     },
+     {
+      "kody": [
+       "J45"
+      ],
+      "tekst": "J45 - dychawica oskrzelowa."
+     }
+    ]
+   },
+   "przeciw": [
+    {
+     "kody": [
+      "A15"
+     ],
+     "tekst": "A15 - gruźlica płuc lub opłucnej w okresie aktywnym;"
+    },
+    {
+     "kody": [
+      "C34",
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C39"
+     ],
+     "tekst": "C34 - C39 - nowotwory złośliwe w okresie do 12 miesięcy od zakończenia leczenia operacyjnego, chemioterapii lub radioterapii;"
+    },
+    {
+     "kody": [
+      "I27"
+     ],
+     "tekst": "I27 - pełnoobjawowa niewydolność oddechowa lub oddechowo-krążeniową;"
+    },
+    {
+     "kody": [
+      "J12",
+      "J13",
+      "J14",
+      "J15",
+      "J16",
+      "J17",
+      "J18",
+      "J20",
+      "J21",
+      "J22"
+     ],
+     "tekst": "J12 - J18, J20 - J22 - ostre zapalenie oskrzeli, płuc lub opłucnej;"
+    },
+    {
+     "kody": [
+      "J45"
+     ],
+     "tekst": "J45 - dychawica oskrzelowa o ciężkim przebiegu, ze stanami astmatycznymi w wywiadzie;"
+    },
+    {
+     "kody": [
+      "J47",
+      "A15"
+     ],
+     "tekst": "J47, A15 - rozstrzenie oskrzeli na tle gruźliczym;"
+    },
+    {
+     "kody": [
+      "R04"
+     ],
+     "tekst": "R04 - krwawienie lub krwotoki z górnych dróg oddechowych oraz stany po krwotokach płucnych."
+    }
+   ]
+  }
+ ]
+}
