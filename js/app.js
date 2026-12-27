@@ -204,11 +204,7 @@ App.renderSidebar = function () {
   function link(href, label, active, count, hide) {
     return '<a class="nav-link' + (active ? ' active' : '') + (count === 0 ? ' is-empty' : '') + '" href="' + href + '">' + label + (count !== undefined && !hide ? '<span class="count">' + count + '</span>' : '') + '</a>';
   }
-  // szybki dostęp: dwa małe kafelki, pod nimi wyszukiwarki w wierszach z dopiskiem zaraz po nazwie
-  function tile(href, ico, label, active) {
-    return '<a class="nav-tile' + (active ? ' active' : '') + '" href="' + href + '"' + (active ? ' aria-current="page"' : '') + '>' +
-      icn(ico) + '<span>' + label + '</span>' + '</a>';
-  }
+  // wyszukiwarki w wierszach z dopiskiem zaraz po nazwie; Start na górze, ściąga ICD-10 na końcu
   function mode(href, ico, label, hint, title, active) {
     return '<a class="nav-link' + (active ? ' active' : '') + '" href="' + href + '" title="' + title + '"' + (active ? ' aria-current="page"' : '') + '>' +
       icn(ico) + '<span>' + label + (hint ? ' <span class="hint">' + hint + '</span>' : '') + '</span></a>';
@@ -218,15 +214,14 @@ App.renderSidebar = function () {
   var nTools = App.toolSections().reduce(function (n, s) { return n + s.list.length; }, 0);
   var nCheats = DB.kategorie.reduce(function (n, k) { return n + ((DB.kat[k.id] || {}).sciagi || []).length; }, (DB.ogolne.sciagi || []).length);
   var nMats = DB.kategorie.reduce(function (n, k) { return n + ((DB.kat[k.id] || {}).materialy || []).length; }, (DB.ogolne.materialy || []).length);
-  var h = '<div class="nav-main"><div class="nav-tiles">' +
-      tile('#/', 'home', 'Start', r.name === 'home') +
-      tile('#/icd', 'icd', 'ICD-10', r.name === 'icd') +
-    '</div>' +
+  var h = '<div class="nav-main">' +
     '<div class="nav-modes">' +
-      mode('#/refundacja', 'refund', 'Refundacja', 'wg rozpoznania', 'Refundacja wg rozpoznania', onRef) +
+      mode('#/', 'home', 'Start', '', 'Strona startowa', r.name === 'home') +
       mode('#/polaczenia', 'combo', 'Leki złożone', 'wg składu', 'Leki złożone wg składników', onComb) +
-      (DB.wyroby.wyroby.length ? mode('#/wyroby', 'device', 'Wyroby medyczne', '', 'Wyroby medyczne refundowane przez NFZ', onWyr) : '') +
+      (DB.wyroby.wyroby.length ? mode('#/wyroby', 'device', 'Wyroby medyczne', 'kto wystawia', 'Wyroby medyczne refundowane przez NFZ', onWyr) : '') +
       mode('#/sanatorium', 'spa', 'Sanatorium', 'wg wskazań', 'Leczenie uzdrowiskowe wg wskazań', r.name === 'sanatorium') +
+      mode('#/refundacja', 'refund', 'Refundacja', 'wg rozpoznania', 'Refundacja wg rozpoznania', onRef) +
+      mode('#/icd', 'icd', 'Kody ICD-10', '', 'Ściąga kodów ICD-10', r.name === 'icd') +
     '</div>' +
     '<div class="nav-section">Leki</div>';
   var nByKat = {};
