@@ -2522,6 +2522,7 @@ body.route-home .tlo-ster { display: flex; gap: 6px; position: fixed; z-index: 5
 /* ---------- Sanatorium (js/sanatorium.js) ---------- */
 .san { container-type: inline-size; }
 .san-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; position: relative; }
+.san-wiek { display: flex; gap: 8px; }
 .san-bar [aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); }
 .san-field { position: relative; flex: 1; min-width: 240px; display: flex; flex-wrap: wrap; gap: 4px; align-items: center; padding: 5px 8px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); }
 .san-field:focus-within { border-color: var(--accent); box-shadow: 0 0 0 3px var(--field-ring); }
@@ -2539,7 +2540,16 @@ body.route-home .tlo-ster { display: flex; gap: 6px; position: fixed; z-index: 5
 .san-side { position: sticky; top: calc(var(--top-h) + 8px); max-height: calc(100vh - var(--top-h) - 16px); overflow: auto; }
 @container (max-width: 700px) {
   .san-cols { grid-template-columns: minmax(0, 1fr); }
-  .san-side { position: static; max-height: none; }
+  /* wynik do skopiowania nad listę, reszta prawej kolumny zostaje pod nią */
+  .san-side { display: contents; }
+  .san-res { order: -1; margin-bottom: 0; }
+  .san-res.is-blank { display: none; }
+  .san-field { flex-basis: 100%; }
+  .san-wiek { gap: 0; }
+  .san-wiek .btn[aria-pressed="true"] { position: relative; z-index: 1; }
+  .san-wiek .btn:first-child { border-radius: 8px 0 0 8px; }
+  .san-wiek .btn:last-child { margin-left: -1px; border-radius: 0 8px 8px 0; }
+  .san-bar > [data-san="clear"] { margin-left: auto; }
 }
 .san-card { padding: 10px 14px; margin-bottom: 10px; }
 .san-card > summary { cursor: pointer; }
@@ -2552,18 +2562,26 @@ button.san-row { cursor: pointer; }
 button.san-row:hover { background: var(--surface-2); }
 button.san-row[aria-pressed="true"] { background: var(--accent-soft); }
 /* nagłówek pod-listy (po wpisaniu rozpoznań) i zwijane ramki (przegląd) mają ten sam lewy odstęp */
-.san-sub { margin: 10px 0 0; padding: 6px 11px; border-radius: 8px; background: var(--surface-2); font-size: 13px; font-weight: 600; line-height: 1.5; }
+.san-sub { margin: 0; padding: 6px 11px; background: var(--surface-2); font-size: 13px; font-weight: 600; line-height: 1.5; }
 .san-row { padding-left: 11px; padding-right: 11px; }
-.san-card details.san-subd, .san details.san-warn { margin: 6px 0 0; padding: 0 10px; border: 1px solid var(--border); border-radius: 8px; }
+/* pod-lista: ramka z szarym nagłówkiem, tak samo w przeglądzie i po wpisaniu rozpoznań */
+.san .san-subd { margin: 6px 0 0; padding: 0; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+.san details.san-warn { margin: 6px 0 0; padding: 0 10px; border: 1px solid var(--border); border-radius: 8px; }
 .san details.san-warn { border-color: var(--danger); }
-.san-card details.san-subd > summary, .san details.san-warn > summary { margin: 0; padding: 6px 0; background: none; font-size: 13px; font-weight: 600; line-height: 1.5; }
-.san-card details.san-subd > summary { color: var(--text); }
+.san details.san-warn > summary { margin: 0; padding: 6px 0; cursor: pointer; background: none; font-size: 13px; font-weight: 600; line-height: 1.5; }
+.san .san-card details.san-subd > summary { padding: 6px 11px; color: var(--text); font-size: 13px; }
 .san details.san-warn > summary { color: var(--danger); }
-.san-subd > .san-row { width: calc(100% + 20px); margin: 0 -10px; padding-left: 10px; padding-right: 10px; }
-.san-subd > .san-row:last-child { border-radius: 0 0 7px 7px; }
+button.san-row:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+/* kółko wyboru rozpoznania zasadniczego – jedno zaznaczone, jak w polu radio */
+button.san-row[data-san="pick"] { grid-template-columns: 88px minmax(0, 1fr) 18px; }
+.san-pick { display: inline-block; width: 16px; height: 16px; border: 2px solid var(--muted); border-radius: 50%; }
+.san-row > .san-pick { margin-top: 2px; }
+button.san-row[aria-pressed="true"] > .san-pick { border: 5px solid var(--accent); }
+.san-hint { display: flex; gap: 8px; align-items: center; margin: 0 0 8px; padding-left: 27px; }
+.san-hint .san-pick { flex: none; }
 .san-warn > .san-ul { padding-bottom: 6px; }
 .san-kody { font-variant-numeric: tabular-nums; }
-h4.san-sub + .san-row { border-top: 0; }
+.san-sub + .san-row { border-top: 0; }
 summary.san-sub { cursor: pointer; }
 summary.san-sub:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
 .san-cal { margin: 6px 0; padding: 6px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); }
@@ -2586,8 +2604,14 @@ summary.san-sub:focus-visible { outline: 2px solid var(--accent); outline-offset
 .san-pz details { margin-top: 6px; border-top: 1px solid var(--border); }
 .san-ul { margin: 4px 0 0; padding-left: 18px; font-size: 13px; }
 .san-card details > summary { cursor: pointer; padding: 4px 0; color: var(--muted); font-size: 12px; }
+.san-pokrewne { margin-top: 4px; }
+#san-chips.is-sel .san-chip { background: var(--accent); color: var(--surface); }
+.san-stopka { text-wrap: pretty; }
+.san-stopka span { display: block; margin-top: 4px; }
 .san-miss { margin-bottom: 10px; padding: 8px 14px; border: 1px dashed var(--muted); border-radius: var(--radius); font-size: 13px; }
 .san-res { padding: 4px; margin-bottom: 10px; }
+.san-res > .san-h { margin: 0; padding: 6px 8px 0; }
+.san-opis { margin: 0 0 4px; }
 .san-copy { display: block; width: 100%; padding: 6px 8px; border: 0; border-radius: 8px; background: none; color: var(--text); font: inherit; font-size: 14px; text-align: left; }
 button.san-copy { cursor: pointer; }
 button.san-copy:hover { background: var(--surface-2); }
@@ -2598,3 +2622,14 @@ button.san-copy:hover { background: var(--surface-2); }
 .san-check.is-on span { color: var(--danger); }
 .san-nie { display: block; margin-top: 4px; text-wrap: balance; }
 .san-data { display: block; width: 110px; margin: 4px 0; padding: 4px 8px; border: 1px solid var(--border); border-radius: 6px; background: var(--surface); color: var(--text); font: inherit; }
+@media (pointer: coarse), (max-width: 760px) {
+  .san-bar .btn, .san-row, .san-sug button, #san-input { min-height: 44px; }
+  .san-chip { min-height: 44px; min-width: 44px; }
+  .san-check { min-height: 44px; align-items: center; }
+  .san-check input { flex: none; width: 20px; height: 20px; margin: 0; }
+  .san-data { height: 44px; }
+  details.san-card { padding-top: 0; padding-bottom: 0; }
+  details.san-card[open] { padding-bottom: 10px; }
+  .san details.san-card > summary { padding: 11px 0; }
+  .san .san-card details > summary, .san details.san-subd > summary, .san details.san-warn > summary { padding-top: 13px; padding-bottom: 13px; }
+}

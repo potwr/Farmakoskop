@@ -18,6 +18,10 @@ window.Sanatorium = (function () {
     ['nowotwor', 'Czynny nowotwór lub mniej niż 12&nbsp;miesięcy od leczenia (5&nbsp;lat: czerniak, białaczka, ziarnica, chłoniaki, nerka)']
   ];
   var DYMEK_REHAB = '<b>Rehabilitacja uzdrowiskowa</b><div>Wskazanie z&nbsp;załącznika nr&nbsp;2 rozporządzenia. Wiersze bez tej kapsułki dotyczą leczenia uzdrowiskowego (załącznik nr&nbsp;1).</div>';
+  var DYMKI = {
+    sanatorium: '<b>Sanatorium uzdrowiskowe</b><div>Wskazanie dotyczy leczenia w&nbsp;sanatorium uzdrowiskowym.</div>',
+    przychodnia: '<b>Przychodnia uzdrowiskowa</b><div>Wskazanie dotyczy leczenia ambulatoryjnego w&nbsp;przychodni uzdrowiskowej.</div>'
+  };
   var stan;
 
   function reset() { stan = { kody: [], dziecko: false, wybrany: null, zazn: {}, data: '' }; }
@@ -46,6 +50,13 @@ window.Sanatorium = (function () {
     return n ? k + ' – ' + n : k;
   }
 
+  /* kod pogrubiony i nazwa – HTML do panelu wyniku i dymków */
+  function opisHtml(k) {
+    var t = opis(k);
+    return '<b>' + esc(k) + '</b>' + esc(t.slice(k.length));
+  }
+  function dymek(k) { return ' data-tip="' + esc(opisHtml(k)) + '"'; }
+
   var KODY_NA_POCZATKU = /^([A-TZ][\dl]\d[\w.\s,-]*?)(\s*[-–]\s(?![A-TZ]\d\d))/;
   function zKodami(tekst) {
     return esc(tekst).replace(KODY_NA_POCZATKU, '<b>$1</b>$2');
@@ -55,7 +66,7 @@ window.Sanatorium = (function () {
   function komorki(w) {
     var t = w.wpis.tekst, m = t.match(KODY_NA_POCZATKU);
     return '<b class="san-kody">' + (m ? esc(m[1]) : '') + '</b><span>' + esc(m ? t.slice(m[0].length) : t) +
-      (w.typ !== 'szpital' && !w.oba ? ' <span class="san-tag">' + w.typ + '</span>' : '') +
+      (w.typ !== 'szpital' && !w.oba ? ' <span class="san-tag" title="" data-tip="' + esc(DYMKI[w.typ]) + '">' + w.typ + '</span>' : '') +
       (w.rehab ? ' <span class="san-tag" title="" data-tip="' + esc(DYMEK_REHAB) + '">rehabilitacja</span>' : '') + '</span>';
   }
 
@@ -69,7 +80,7 @@ window.Sanatorium = (function () {
       if (!l.length) return '';
       return klucz
         ? '<details class="san-subd" data-key="' + esc(klucz + '|' + typ) + '"><summary class="san-sub">' + nazwa + '</summary>' + l.map(rysuj).join('') + '</details>'
-        : '<h4 class="san-sub">' + nazwa + '</h4>' + l.map(rysuj).join('');
+        : '<div class="san-subd"><h4 class="san-sub">' + nazwa + '</h4>' + l.map(rysuj).join('') + '</div>';
     }).join('');
   }
 
@@ -78,7 +89,7 @@ window.Sanatorium = (function () {
     var id = w.typ + '|' + w.rehab + '|' + esc(w.wpis.tekst), on = stan.wybrany && stan.wybrany.id === id;
     return '<button type="button" class="san-row" data-san="pick" data-id="' + id + '" data-kod="' + esc(w.kody[0]) + '" aria-pressed="' + on + '"' +
       ' title="Kliknij, aby ustawić ' + esc(w.kody[0]) + ' jako rozpoznanie zasadnicze">' +
-      komorki(w) + '</button>';
+      komorki(w) + '<span class="san-pick" aria-hidden="true"></span></button>';
   }
 
   function listaPrzeciw(l) {
@@ -120,18 +131,28 @@ window.Sanatorium = (function () {
       }).join('');
   }
 
+  function brakujace(brak) {
+    if (!brak.length) return '';
+    var pokrewne = [];
+    brak.forEach(function (b) {
+      b.pokrewne.forEach(function (p) { if (pokrewne.indexOf(p) < 0) pokrewne.push(p); });
+    });
+    return '<div class="san-miss">Kody, które nie występują we wskazaniach: ' +
+      brak.map(function (b) { return '<b' + dymek(b.kod) + '>' + esc(b.kod) + '</b>'; }).join(', ') +
+      (pokrewne.length ? '<div class="san-pokrewne">Sprawdź pokrewne: ' + pokrewne.map(function (p) {
+        return '<button type="button" class="san-chip" data-san="add" data-kod="' + p + '"' + dymek(p) + '>' + p + '</button>';
+      }).join(' ') + '</div>' : '') + '</div>';
+  }
+
   function lewa() {
     if (!stan.kody.length) return przeglad();
     var r = L.wyniki(DB.uzdrowiska, stan.kody, { dziecko: stan.dziecko });
     var wg = {};
     L.kierunki(DB.uzdrowiska).forEach(function (k) { wg[k.nazwa] = k.przeciw; });
-    var h = r.kierunki.map(function (k) { return karta(k, wg[k.nazwa]); }).join('');
-    h += r.brak.map(function (b) {
-      return '<div class="san-miss"><b>' + esc(b.kod) + '</b> nie występuje we wskazaniach.' +
-        (b.pokrewne.length ? ' Sprawdź pokrewne: ' + b.pokrewne.map(function (p) {
-          return '<button type="button" class="san-chip" data-san="add" data-kod="' + p + '">' + p + '</button>';
-        }).join(' ') : '') + '</div>';
-    }).join('');
+    // kody spoza wykazu na samej górze – pod kartami łatwo je przeoczyć
+    var h = brakujace(r.brak);
+    if (r.kierunki.length) h += '<p class="san-m san-hint"><span class="san-pick" aria-hidden="true"></span>Kliknij wskazanie, aby ustawić je jako rozpoznanie zasadnicze.</p>';
+    h += r.kierunki.map(function (k) { return karta(k, wg[k.nazwa]); }).join('');
     if (r.inne.length) {
       h += ramka('inne', 'Przeciwwskazania w&nbsp;innych kierunkach', '<ul class="san-ul">' + r.inne.map(function (x) {
         return '<li>' + esc(x.kierunek) + ': ' + zKodami(x.wpis.tekst) + '</li>';
@@ -141,31 +162,35 @@ window.Sanatorium = (function () {
   }
 
   /* ---------- prawa kolumna ---------- */
-  function wynik(label, val, pusty) {
+  function wynik(label, val, pusty, html) {
     if (!val) return '<div class="san-copy is-empty"><span class="san-m">' + label + '</span>' + pusty + '</div>';
     return '<button type="button" class="san-copy" data-san="copy" title="Kliknij, aby skopiować" data-txt="' + esc(val) + '">' +
-      '<span class="san-m">' + label + icn('copy') + '</span>' + esc(val) + '</button>';
+      '<span class="san-m">' + label + icn('copy') + '</span>' + html + '</button>';
   }
 
   function prawa() {
     var glowny = stan.wybrany && stan.wybrany.kod;
-    var reszta = stan.kody.filter(function (k) { return k !== glowny; }).map(opis).join(', ');
+    var inne = stan.kody.filter(function (k) { return k !== glowny; });
+    var reszta = inne.map(opis).join(', ');
     var auto = L.ogolne(stan.kody);
     var t = L.terminy(stan.data);
-    return '<div class="card san-res">' + wynik('Rozpoznanie zasadnicze', glowny && opis(glowny), 'Kliknij wskazanie po lewej.') +
-      wynik('Choroby współistniejące', glowny ? reszta : '', glowny ? 'Brak.' : 'Pojawią się po wyborze zasadniczego.') + '</div>' +
+    // pusty wynik na wąskim ekranie stoi nad listą, więc tam go chowamy
+    return '<div class="card san-res' + (stan.kody.length || glowny ? '' : ' is-blank') + '"><div class="san-h"><h3>Rozpoznania</h3></div>' +
+      wynik('Rozpoznanie zasadnicze', glowny && opis(glowny), 'Kliknij wskazanie na liście.', glowny && opisHtml(glowny)) +
+      wynik('Choroby współistniejące', glowny ? reszta : '', glowny ? 'Brak.' : 'Pojawią się po wyborze zasadniczego.', inne.map(opisHtml).join(', ')) + '</div>' +
       '<div class="card san-card"><div class="san-h"><h3>Przeciwwskazania ogólne</h3></div>' + OGOLNE.map(function (o) {
         var jest = stan.zazn[o[0]] || auto[o[0]];
         return '<label class="san-check' + (jest ? ' is-on' : '') + '"><input type="checkbox" data-san="zazn" data-id="' + o[0] + '"' + (jest ? ' checked' : '') + '><span>' + o[1] +
           (auto[o[0]] ? ' <b>(wynika z&nbsp;kodu)</b>' : '') + '</span></label>';
       }).join('') + '</div>' +
-      (stan.dziecko ? '' : '<div class="card san-card"><label class="san-m" for="san-data">Koniec ostatniego leczenia (MM.RRRR)</label>' +
-        '<input id="san-data" class="san-data" inputmode="numeric" autocomplete="off" aria-haspopup="dialog" aria-controls="san-cal" placeholder="np. 06.2025" value="' + esc(stan.data) + '">' +
+      (stan.dziecko ? '' : '<div class="card san-card"><div class="san-h"><h3><label for="san-data">Koniec ostatniego leczenia</label></h3></div>' +
+        '<p id="san-data-opis" class="san-m san-opis">Wpisz datę ostatniego zakończonego leczenia uzdrowiskowego (MM.RRRR).</p>' +
+        '<input id="san-data" class="san-data" inputmode="numeric" autocomplete="off" aria-haspopup="dialog" aria-controls="san-cal" aria-describedby="san-data-opis" placeholder="np. 06.2025" value="' + esc(stan.data) + '">' +
         '<div id="san-cal" class="san-cal" role="dialog" aria-label="Wybierz miesiąc i rok" hidden></div>' +
         '<div id="san-termin" aria-live="polite">' + termin(t) + '</div></div>') +
-      '<p class="san-m">Lekarz zaznacza tylko tryb stacjonarny lub ambulatoryjny. Rodzaj zakładu i&nbsp;uzdrowisko określa lekarz specjalista w&nbsp;NFZ. ' +
-      'Źródło: <a href="' + ZRODLO_HREF + '" target="_blank" rel="noopener">Dz.U. 2012 poz. 14</a>. ' +
-      'Nazwy ICD-10: <a href="' + ICD_HREF + '" target="_blank" rel="noopener">Centrum e-Zdrowia</a>, CC BY 4.0.</p>';
+      '<p class="san-m san-stopka">Lekarz zaznacza tylko tryb stacjonarny lub ambulatoryjny. Rodzaj zakładu i&nbsp;uzdrowisko określa lekarz specjalista w&nbsp;NFZ.' +
+      '<span>Źródło: <a href="' + ZRODLO_HREF + '" target="_blank" rel="noopener">Dz.U.&nbsp;2012 poz.&nbsp;14</a>.</span>' +
+      '<span>Nazwy ICD-10: <a href="' + ICD_HREF + '" target="_blank" rel="noopener">Centrum e&#8209;Zdrowia</a>, CC&nbsp;BY&nbsp;4.0.</span></p>';
   }
 
   function termin(t) {
@@ -209,7 +234,7 @@ window.Sanatorium = (function () {
   /* ---------- całość ---------- */
   function chipy() {
     return stan.kody.map(function (k) {
-      return '<button type="button" class="san-chip" data-san="del" data-kod="' + esc(k) + '" data-tip="' + esc(esc(opis(k))) + '" aria-label="Usuń ' + esc(opis(k)) + '">' + esc(k) + ' ×</button>';
+      return '<button type="button" class="san-chip" data-san="del" data-kod="' + esc(k) + '"' + dymek(k) + ' aria-label="Usuń ' + esc(opis(k)) + '">' + esc(k) + ' ×</button>';
     }).join('');
   }
 
@@ -232,8 +257,9 @@ window.Sanatorium = (function () {
     return head + '<div class="san"><div class="san-bar"><div class="san-field"><span id="san-chips"></span>' +
       '<input id="san-input" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="san-sug" aria-autocomplete="list" aria-label="Dodaj rozpoznanie: kod ICD-10 lub nazwa" placeholder="Kod ICD-10 lub nazwa, Enter dodaje">' +
       '<div id="san-sug" class="san-sug" role="listbox" hidden></div></div>' +
+      '<div class="san-wiek" role="group" aria-label="Wiek pacjenta">' +
       '<button type="button" class="btn" data-san="wiek" data-id="dorosly">Dorosły</button>' +
-      '<button type="button" class="btn" data-san="wiek" data-id="dziecko">Dziecko</button>' +
+      '<button type="button" class="btn" data-san="wiek" data-id="dziecko">Dziecko</button></div>' +
       '<button type="button" class="btn btn-ghost" data-san="clear">Wyczyść</button></div>' +
       '<div class="san-cols"><div id="san-left"></div><aside id="san-right" class="san-side"></aside></div></div>';
   }
@@ -274,6 +300,16 @@ window.Sanatorium = (function () {
     });
     zWykazu(m, function (k) { return k.length > 3; });
     return out;
+  }
+
+  function odznacz() { $('#san-chips').removeClass('is-sel'); }
+
+  function usunWszystkie() {
+    stan.kody = [];
+    stan.wybrany = null;
+    maluj();
+    odznacz();
+    zamknij();
   }
 
   var strzalki = false; // czy podświetloną pozycję wybrano strzałkami
@@ -320,11 +356,33 @@ window.Sanatorium = (function () {
       }
       podpowiedz(this.value);
     })
+    .on('mousedown', '#san-left button.san-row', function (e) { e.preventDefault(); })
+    .on('beforeinput', '#san-input', function () {
+      if ($('#san-chips').hasClass('is-sel')) { this.value = ''; usunWszystkie(); }
+    })
+    .on('blur', '#san-input', odznacz)
+    .on('pointerdown', '#san-input', odznacz)
     .on('focus', '#san-input', function () { if (this.value) podpowiedz(this.value); })
     // kliknięcie lub dotknięcie poza polem i listą zamyka listę
     .on('pointerdown', function (e) { if (!$(e.target).closest('#san-input, #san-sug').length) zamknij(); })
     .on('keydown', '#san-input', function (e) {
       var otwarta = !$('#san-sug').prop('hidden');
+      var zaznaczone = $('#san-chips').hasClass('is-sel');
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'a') {
+        e.preventDefault(); // Ctrl+A na Macu domyślnie skacze na początek pola
+        this.select();
+        $('#san-chips').toggleClass('is-sel', stan.kody.length > 0);
+        return;
+      }
+      var kasuje = e.key === 'Backspace' || e.key === 'Delete';
+      if (zaznaczone && kasuje) {
+        e.preventDefault();
+        this.value = '';
+        usunWszystkie();
+        return;
+      }
+      // znaki pisane i wklejane zastępują zaznaczenie w „beforeinput”
+      if (e.key.length > 1 && ['Meta', 'Control', 'Shift', 'Alt', 'Dead', 'Process', 'Unidentified'].indexOf(e.key) < 0) odznacz();
       if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && otwarta) {
         e.preventDefault();
         strzalki = true;
@@ -385,7 +443,19 @@ window.Sanatorium = (function () {
       var el = this;
       if (co === 'add') { dodaj(k); if ($(el).closest('#san-sug').length) poDodaniu(); }
       else if (co === 'del') usun(k);
-      else if (co === 'pick') { stan.wybrany = { id: esc($(el).attr('data-id')), kod: k }; maluj(); }
+      else if (co === 'pick') {
+        stan.wybrany = { id: esc($(el).attr('data-id')), kod: k };
+        var y = el.getBoundingClientRect().top;
+        $('#san-left [data-san="pick"]').attr('aria-pressed', 'false');
+        $(el).attr('aria-pressed', 'true');
+        App.hideTip();
+        $('#san-right').html(prawa());
+        // na telefonie wynik stoi nad listą i rośnie – trzymamy kliknięty wiersz w miejscu
+        window.scrollBy(0, el.getBoundingClientRect().top - y);
+        // wynik poza ekranem (telefon, długa lista): potwierdzamy wybór dymkiem
+        var res = $('.san-res')[0].getBoundingClientRect();
+        if (res.bottom < 0 || res.top > window.innerHeight) App.toast('Rozpoznanie zasadnicze: ' + k);
+      }
       else if (co === 'wiek') { stan.dziecko = id === 'dziecko'; stan.wybrany = null; maluj(); }
       else if (co === 'clear') { reset(); maluj(); poDodaniu(); }
       else if (co === 'copy') {

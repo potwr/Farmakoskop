@@ -1651,7 +1651,7 @@
        "E10",
        "E11"
       ],
-      "tekst": "E10, El1 - cukrzyca typu 1 albo typu 2 w okresie dekompensacji znacznego stopnia,"
+      "tekst": "E10, E11 - cukrzyca typu 1 albo typu 2 w okresie dekompensacji znacznego stopnia,"
      },
      {
       "kody": [
@@ -1717,7 +1717,7 @@
        "I68",
        "I73"
       ],
-      "tekst": "El0, El1, I25, I68, I73 - cukrzyca typu 1 albo typu 2 z makroangiopatią (z wyłączeniem przypadków o znacznym zaawansowaniu powikłań),"
+      "tekst": "E10, E11, I25, I68, I73 - cukrzyca typu 1 albo typu 2 z makroangiopatią (z wyłączeniem przypadków o znacznym zaawansowaniu powikłań),"
      },
      {
       "kody": [
