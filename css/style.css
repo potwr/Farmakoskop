@@ -1151,7 +1151,7 @@ body.route-home .view-body { display: flex; flex-direction: column; }
 .legend-grid .legend { font-size: 13px; }
 .legend-grid .badge { font-size: 12px; }
 .legend-dl dt { justify-self: start; }
-.legend-ico { display: inline-flex; color: var(--rf-50); }
+.legend-ico { display: flex; color: var(--rf-50); }
 .legend-ico .icn { width: 16px; height: 16px; }
 .legend-dl dd { margin: 0; color: var(--muted); }
 .modal-legend { max-width: 720px; }
