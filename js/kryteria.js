@@ -169,6 +169,18 @@
     if (!touched) return '<div class="kr-verdict idle" role="status">' + who + 'Zaznacz kryteria, aby sprawdzić, czy wskazanie jest spełnione.</div>';
     return '<div class="kr-verdict no" role="status">' + who + '<b>Wskazanie niespełnione.</b> Brakuje: ' + esc(v.missing.join('; ')) + '</div>';
   }
+  /* osobne kryteria dla kilku leków: jedno wspólne pole z nazwą leku, dla którego spełniono refundację */
+  function verdictAll(ver, blocks, st) {
+    var lista = blocks.filter(function (b) { return b.units.length; });
+    var nazwa = function (b) { return b.label || 'Sekcja ' + (b.bi + 1); };
+    var wynik = function (b) { return ver[blocks.indexOf(b)]; };
+    var ok = lista.filter(function (b) { return wynik(b).ok; });
+    if (ok.length) return '<div class="kr-verdict ok" role="status"><span class="kr-vtext"><b>Refundacja spełniona: ' + esc(ok.map(nazwa).join(', ')) + '</b></span>' +
+      ok.map(function (b) { return '<button type="button" class="kr-copy" data-bi="' + b.bi + '" title="Skopiuj spełnione kryteria do dokumentacji">Kopiuj kryteria' + (ok.length > 1 ? ': ' + esc(nazwa(b)) : '') + '</button>'; }).join('') + '</div>';
+    var ruszone = lista.filter(function (b) { return b.nodes.some(function (n) { return n.id && st[n.id]; }); });
+    if (!ruszone.length) return '<div class="kr-verdict idle" role="status">Zaznacz kryteria, aby sprawdzić, dla którego leku przysługuje refundacja.</div>';
+    return '<div class="kr-verdict no" role="status"><span>' + ruszone.map(function (b) { return '<b>' + esc(nazwa(b)) + ': niespełnione.</b> Brakuje: ' + esc(wynik(b).missing.join('; ')); }).join('<br>') + '</span></div>';
+  }
   /* zmienne CSS licznika (do pasków postępu w wariantach wyglądu): --n spełnione, --m wszystkie, --t wymagane */
   function meter(n, c) {
     c = c || { n: 0, m: 0 };
@@ -195,7 +207,7 @@
           return '<li class="kr-auto' + (on ? ' done' : '') + '" data-id="' + n.id + '" style="--lvl:' + n.depth + ';' + meter(n, c) + '">' + no +
             '<span class="kr-ax" role="checkbox" aria-checked="' + !!on + '" aria-disabled="true" title="' + esc(condTitle(n.cond)) + '"></span>' +
             '<span class="kr-text">' + inline(n.text) + '</span>' +
-            '<span class="kr-rule" title="' + esc(condTitle(n.cond)) + '">auto · ' + esc(condLabel(n.cond)) + ' · <span class="kr-n">' + countHtml(n, c) + '</span></span></li>';
+            '<span class="kr-rule" title="' + esc(condTitle(n.cond)) + '"><span class="kr-n">' + countHtml(n, c) + '</span></span></li>';
         }
         var type = n.kind === 'radio' ? 'radio' : 'checkbox', eid = id + '-' + n.id;
         return '<li class="kr-' + n.kind + '" ' + st + '>' + no + '<input type="' + type + '" id="' + eid + '" data-id="' + n.id + '"' +
@@ -203,10 +215,11 @@
       }).join('');
       var extra = '';
       return '<div class="kr-block" data-bi="' + bi + '"><ul class="checklist">' + lis + extra + '</ul>' +
-        (b.units.length ? '<div class="kr-vslot">' + verdictHtml(cp.ver[bi], b, multi, false) + '</div>' : '') + '</div>';
+        (b.units.length && !multi ? '<div class="kr-vslot">' + verdictHtml(cp.ver[bi], b, multi, false) + '</div>' : '') + '</div>';
     }).join('');
     var any = blocks.some(function (b) { return b.units.length; });
     return '<div class="kr" data-src="' + esc(text) + '"' + '>' + html +
+      (multi ? '<div class="kr-vslot kr-vall">' + verdictAll(cp.ver, blocks, {}) + '</div>' : '') +
       (any ? '<div class="kr-disc small muted">Weryfikacja ma charakter pomocniczy i nie zastępuje oceny lekarza.</div>' : '') + '</div>';
   }
 
@@ -227,6 +240,8 @@
         var node = index[idn]; if (node && c) { li.style.setProperty('--n', c.n); li.style.setProperty('--m', c.m); }
       } else li.classList.toggle('done', !!st[idn]);
     });
+    var all = el.querySelector('.kr-vall');
+    if (all) all.innerHTML = verdictAll(cp.ver, blocks, st);
     blocks.forEach(function (b, bi) {
       var slot = el.querySelector('.kr-block[data-bi="' + bi + '"] .kr-vslot');
       if (slot) slot.innerHTML = verdictHtml(cp.ver[bi], b, multi, cp.touched);

@@ -127,7 +127,7 @@
   function head() {
     var r = rows(), s = SCHEMA[STATE.schema], mg = mgDay(), weeks = r.length * 2;
     return '<div class="dp-head"><div class="dp-facts">' +
-      '<p class="dp-lead">' + nb('Odstawienie po ok. <b>' + weeks + ' tygodniach</b> <span class="dp-dim">· ' + (r.length - 1) + ' okresów redukcji po 14 dni</span>') + '</p>' +
+      '<p class="dp-lead">' + nb('Odstawienie po ok. <b>' + weeks + ' tygodniach</b> <span class="dp-dim">| ' + (r.length - 1) + ' okresów redukcji po 14 dni</span>') + '</p>' +
       '<p class="dp-dim dp-sub">' + nb('Start: ' + doseTxt(STATE.dq) + ' tabl./dobę' + (mg ? ' (' + num(mg) + ' mg)' : '') + '. Zalety: ' + s.zalety + '. Wady: ' + s.wady + '.') + '</p></div>' +
       '<div class="dp-actions">' +
       '<button type="button" class="btn btn-sm dp-copy">' + icn('copy') + 'Kopiuj do zaleceń</button>' +

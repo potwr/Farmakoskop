@@ -294,9 +294,9 @@
   function item(r, kgGiven, orig) {
     var x = limits(r).map(function (t) { return !kgGiven && /kg/.test(t) ? '<mark>' + esc(t) + '</mark>' : esc(t); });
     if (r.uwaga) x.push(esc(r.uwaga));
-    var sub = [r.grupa, r.skladnik, r.dodatek].filter(Boolean).map(esc).join(' · ');
+    var sub = [r.grupa, r.skladnik, r.dodatek].filter(Boolean).map(esc).join(', ');
     return '<li class="pz-item">' + addBtn(orig || r) + '<b>' + esc(r.nazwa) + '</b>' + (r.opis ? esc(' ' + r.opis).replace(/^\s+/, ' ') : '') +
-      (sub ? ' <i>' + sub + '</i>' : '') + (x.length ? ' <span class="pz-x">' + x.join(' · ') + '</span>' : '') + '</li>';
+      (sub ? ' <i>' + sub + '</i>' : '') + (x.length ? ' <span class="pz-x">' + x.join(', ') + '</span>' : '') + '</li>';
   }
 
   /* filtr postaci: chip = kilka postaci naraz (np. „Aerozol / żel”, „Tabletki / kapsułki”); definicja w "postaci": [id, etykieta, [postacie]] */
@@ -625,7 +625,7 @@
     if (!sel.length) { $res.html('<div class="pz-empty">Zaznacz co najmniej jeden objaw.</div>'); return; }
 
     var anyMass = false, hiddenKg = 0;
-    var h = '<div class="pz-sum"><span class="pz-sum-who"><b>' + esc(fmtWiek(p.wiek)) + '</b>' + (p.kg ? ' · ' + esc(kg(p.kg)) + ' kg' : '') + '</span><!--nav--></div>', nav = [];
+    var h = '<div class="pz-sum"><span class="pz-sum-who"><b>' + esc(fmtWiek(p.wiek)) + '</b>' + (p.kg ? ', ' + esc(kg(p.kg)) + ' kg' : '') + '</span><!--nav--></div>', nav = [];
 
     // ostrzeżenia ze ściąg dla wybranych objawów (bez powtórzeń)
     var ost = [];

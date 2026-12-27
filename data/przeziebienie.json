@@ -371,42 +371,42 @@
         {
           "wiek": "od urodzenia",
           "kolumna": 1,
-          "info": "### Paracetamol · od urodzenia\n**10–15 mg/kg** co 4–6 h, maks. **60 mg/kg/d**\n- **Pedicetamol** 100 mg/ml: **0,1–0,15 ml/kg**\n  - do 4 kg: 0,6 ml (15 kropli)\n- **Paracetamol Hasco** zaw. 120 mg/5 ml: **0,4–0,6 ml/kg**\n- **Apap dla dzieci Forte** zaw. 200 mg/5 ml: **0,25–0,375 ml/kg**\n- **Paracetamol Farmina** czopki 50 mg (3,3–5 kg): **1 czopek** 3–4 × na dobę\n\n*Niemowlęta < 3 mies.: tylko na zlecenie lekarza.*"
+          "info": "### Paracetamol, od urodzenia\n**10–15 mg/kg** co 4–6 h, maks. **60 mg/kg/d**\n- **Pedicetamol** 100 mg/ml: **0,1–0,15 ml/kg**\n  - do 4 kg: 0,6 ml (15 kropli)\n- **Paracetamol Hasco** zaw. 120 mg/5 ml: **0,4–0,6 ml/kg**\n- **Apap dla dzieci Forte** zaw. 200 mg/5 ml: **0,25–0,375 ml/kg**\n- **Paracetamol Farmina** czopki 50 mg (3,3–5 kg): **1 czopek** 3–4 × na dobę\n\n*Niemowlęta < 3 mies.: tylko na zlecenie lekarza.*"
         },
         {
           "wiek": "od 3 mies.",
           "kolumna": 1,
-          "info": "### Paracetamol · od 3 mies.\n**10–15 mg/kg** co 4–6 h, maks. **60 mg/kg/d**, do 4 dawek na dobę\n- **Zawiesina 120 mg/5 ml** (Panadol, Paracetamol Aflofarm): **0,4–0,6 ml/kg**\n  - 6 kg ≈ 3,5 ml · 10 kg ≈ 6 ml · 15 kg ≈ 9 ml · 20 kg ≈ 12 ml\n- **Paracetamol Hasco** czopki 80 mg (3 mies.–1 rok): **1 czopek** co 4–6 h\n- Starsze dzieci: czopki 125 mg lub 250 mg dobrane do masy ciała"
+          "info": "### Paracetamol, od 3 mies.\n**10–15 mg/kg** co 4–6 h, maks. **60 mg/kg/d**, do 4 dawek na dobę\n- **Zawiesina 120 mg/5 ml** (Panadol, Paracetamol Aflofarm): **0,4–0,6 ml/kg**\n  - 6 kg ≈ 3,5 ml · 10 kg ≈ 6 ml · 15 kg ≈ 9 ml · 20 kg ≈ 12 ml\n- **Paracetamol Hasco** czopki 80 mg (3 mies.–1 rok): **1 czopek** co 4–6 h\n- Starsze dzieci: czopki 125 mg lub 250 mg dobrane do masy ciała"
         },
         {
           "wiek": "od 3 mies.",
           "kolumna": 2,
-          "info": "### Ibuprofen · od 3 mies.\n**5–10 mg/kg** co 6–8 h, maks. **30 mg/kg/d**\nTylko dzieci ≥ 5 kg; 3–6 mies.: maks. 3 dawki na dobę.\n- **Zawiesina 100 mg/5 ml**: **0,25–0,5 ml/kg**\n- **Zawiesina 200 mg/5 ml** (Forte): **0,125–0,25 ml/kg**\n- **Kidofen Max** 250 mg/5 ml: **0,1–0,2 ml/kg**\n- **Czopki 60 mg** (≥ 6 kg):\n  - 6–8 kg: 1 czopek co 6–8 h, maks. 3 na dobę\n  - 8–12,5 kg: 1 czopek co 6 h, maks. 4 na dobę"
+          "info": "### Ibuprofen, od 3 mies.\n**5–10 mg/kg** co 6–8 h, maks. **30 mg/kg/d**\nTylko dzieci ≥ 5 kg; 3–6 mies.: maks. 3 dawki na dobę.\n- **Zawiesina 100 mg/5 ml**: **0,25–0,5 ml/kg**\n- **Zawiesina 200 mg/5 ml** (Forte): **0,125–0,25 ml/kg**\n- **Kidofen Max** 250 mg/5 ml: **0,1–0,2 ml/kg**\n- **Czopki 60 mg** (≥ 6 kg):\n  - 6–8 kg: 1 czopek co 6–8 h, maks. 3 na dobę\n  - 8–12,5 kg: 1 czopek co 6 h, maks. 4 na dobę"
         },
         {
           "wiek": "od 2 lat",
           "kolumna": 2,
-          "info": "### Ibuprofen · od 2 lat\n**5–10 mg/kg** co 6–8 h, maks. **30 mg/kg/d**\n- **Ibum dla dzieci** czopki 125 mg (≥ 12,5 kg): **1 czopek** co 6–8 h\n\n*Dzieci < 12,5 kg: czopki 60 mg.*"
+          "info": "### Ibuprofen, od 2 lat\n**5–10 mg/kg** co 6–8 h, maks. **30 mg/kg/d**\n- **Ibum dla dzieci** czopki 125 mg (≥ 12,5 kg): **1 czopek** co 6–8 h\n\n*Dzieci < 12,5 kg: czopki 60 mg.*"
         },
         {
           "wiek": "od 6 lat",
           "kolumna": 1,
-          "info": "### Paracetamol · 6–11 lat\n- **Tabletki 500 mg**: **½–1 tabl.** (250–500 mg) nie częściej niż co 4 h\nMaks. 4 dawki na dobę i **60 mg/kg/d**."
+          "info": "### Paracetamol, 6–11 lat\n- **Tabletki 500 mg**: **½–1 tabl.** (250–500 mg) nie częściej niż co 4 h\nMaks. 4 dawki na dobę i **60 mg/kg/d**."
         },
         {
           "wiek": "od 6 lat",
           "kolumna": 2,
-          "info": "### Ibuprofen · 6–9 lat\n- **Ibufen Junior** 200 mg (20–29 kg): **1 kaps.**, w razie potrzeby co 8 h\nMaks. **3 kaps. (600 mg)** na dobę.\n\n*Lżejsze dzieci: zawiesina wg masy ciała.*"
+          "info": "### Ibuprofen, 6–9 lat\n- **Ibufen Junior** 200 mg (20–29 kg): **1 kaps.**, w razie potrzeby co 8 h\nMaks. **3 kaps. (600 mg)** na dobę.\n\n*Lżejsze dzieci: zawiesina wg masy ciała.*"
         },
         {
           "wiek": "od 12 lat",
           "kolumna": 1,
-          "info": "### Paracetamol · od 12 lat\n- **500–1000 mg** co 4–6 h\nMaks. **60 mg/kg/d**, nie więcej niż **4 g/d**.\n\n*Apap 500 mg jest przeciwwskazany < 12 lat.*"
+          "info": "### Paracetamol, od 12 lat\n- **500–1000 mg** co 4–6 h\nMaks. **60 mg/kg/d**, nie więcej niż **4 g/d**.\n\n*Apap 500 mg jest przeciwwskazany < 12 lat.*"
         },
         {
           "wiek": "od 12 lat",
           "kolumna": 2,
-          "info": "### Ibuprofen · od 12 lat\n- **200–400 mg** co 4–6 h\nMaks. **1200 mg/d** bez zalecenia lekarza."
+          "info": "### Ibuprofen, od 12 lat\n- **200–400 mg** co 4–6 h\nMaks. **1200 mg/d** bez zalecenia lekarza."
         }
       ],
       "uwagi": "Preparat znajduje się w wierszu wieku, od którego jest zarejestrowany. Dawkę liczyć na masę ciała, nie na wiek; najedź na komórkę, aby zobaczyć dawkowanie.",

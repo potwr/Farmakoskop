@@ -10,6 +10,10 @@
 (function () {
   /* dane pacjenta nie są zapamiętywane: czyści je każda zmiana adresu (reset), odświeżenie i „Wyczyść formularz” – stare dane przy nowym pacjencie groziłyby pomyłką */
   var STATE = {}, TOUCH = {};
+  /* jednostka cholesterolu to ustawienie pracowni, nie dane pacjenta – jako jedyna jest pamiętana */
+  var UNIT_KEY = 'farmakologia.sc2.chol';
+  var UNITS = { mgdl: { label: 'mg/dl', f: 1, tc: [70, 500], hdl: [10, 150] }, mmol: { label: 'mmol/l', f: 38.67, tc: [1.8, 13], hdl: [0.25, 4] } };
+  function savedUnit() { try { return localStorage.getItem(UNIT_KEY) === 'mmol' ? 'mmol' : 'mgdl'; } catch (e) { return 'mgdl'; } }
   var D = null;            // data/score2.json
   var loading = null;      // obietnica wczytywania
 
@@ -47,6 +51,7 @@
     var n = parseFloat(String(v).replace(',', '.'));
     return isFinite(n) ? n : null;
   }
+  function fmt2(n) { return String(Math.round(n * 100) / 100).replace('.', ','); }
   function fmt(n) { return String(Math.round(n * 10) / 10).replace('.', ','); }
 
   /* progi ESC 2021: <50 lat: 2,5 / 7,5%; 50–69: 5 / 10%; ≥70 (SCORE2-OP): 7,5 / 15% */
@@ -140,11 +145,21 @@
 
   /* ---------- odczyt formularza i wynik ---------- */
   function readState($root) {
-    return $.extend({}, DEF, STATE);
+    return $.extend({}, DEF, { unit: savedUnit() }, STATE);
   }
   function parse(st) {
     var out = { warn: [], errs: {}, missing: [], ok: false, s: null, nh: null, partial: false, dm: false, dmOp: false, egfr: null };
+    var u = UNITS[st.unit] || UNITS.mgdl, inne = UNITS[st.unit === 'mmol' ? 'mgdl' : 'mmol'];
     var age = num(st.age), sbp = num(st.sbp), tc = num(st.tc), hdl = num(st.hdl);
+    /* wartość spoza zakresu to zwykle pomylona jednostka */
+    var zakres = function (v, name) {
+      if (v === null) return null;
+      var r = u[name];
+      if (v >= r[0] && v <= r[1]) return v * u.f;
+      out.errs[name] = 'Zakres ' + fmt2(r[0]) + '–' + fmt2(r[1]) + ' ' + u.label + '.' + (v >= inne[name][0] && v <= inne[name][1] ? ' Czy to wynik w ' + inne.label + '?' : '');
+      return null;
+    };
+    tc = zakres(tc, 'tc'); hdl = zakres(hdl, 'hdl');
     if (st.age !== '') {
       if (age === null || age !== Math.floor(age)) { out.errs.age = 'Podaj wiek w pełnych latach.'; age = null; }
       else if (age < 40 || age > 89) { out.errs.age = 'Tabela obejmuje wiek 40–89 lat.'; age = null; }
@@ -153,6 +168,7 @@
     if (tc !== null && hdl !== null) {
       if (tc <= hdl) out.errs.hdl = 'Cholesterol całkowity musi być większy od HDL.';
       else out.nh = Math.round(tc - hdl);
+      if (out.nh !== null) out.nhTxt = st.unit === 'mmol' ? fmt2((tc - hdl) / u.f) + ' mmol/l (' + out.nh + ' mg/dl)' : out.nh + ' mg/dl';
     }
     if (!st.sex) out.missing.push('płeć');
     if (age === null) out.missing.push('wiek');
@@ -206,7 +222,8 @@
 
   function update($root) {
     var st = readState($root), p = parse(st);
-    $root.find('.sc2-nh').text(p.nh !== null ? p.nh + ' mg/dl' : '—');
+    $root.find('.sc2-nh').text(p.nhTxt || '—');
+    $root.find('.sc2-unit').text((UNITS[st.unit] || UNITS.mgdl).label + ' ⇄');
     $root.find('.sc2-stop').prop('hidden', st.smoke !== '1');
     $root.find('.sc2-dm').prop('hidden', !(st.dm === '1' && !p.dmOp));
     $root.find('.sc2-eg-in').prop('hidden', st.egm === 'cr');
@@ -229,7 +246,7 @@
     });
     var $meta = $root.find('.sc2-meta'), $tbl = $root.find('.sc2-tables'), $res = $root.find('.sc2-result'), $int = $root.find('.sc2-int-res');
     // błędy pokazujemy pod polem dopiero po zakończeniu wpisywania (pełna długość pola lub wyjście z pola)
-    ['age', 'sbp', 'hdl', 'dage', 'hba', 'egfr', 'cr'].forEach(function (n) {
+    ['age', 'sbp', 'tc', 'hdl', 'dage', 'hba', 'egfr', 'cr'].forEach(function (n) {
       var $in = $root.find('[name="' + n + '"]'), full = String(st[n]).length >= (+$in.attr('maxlength') || 99);
       var msg = p.errs[n] && (TOUCH[n] || full) ? p.errs[n] : '';
       $root.find('#sc2-err-' + n).text(msg);
@@ -244,12 +261,12 @@
     }
     var age = p.age, ai = Math.floor((age - 40) / 5), g, base = null, dm = p.dm;
     var op = age >= 70, name = dm ? 'SCORE2-Diabetes' : op ? 'SCORE2-OP' : 'SCORE2', cats = dm ? CATS_D : CATS;
-    var label = name + ' · ' + D.wiek[ai].replace('-', '–') + ' lat';
+    var label = name + ', ' + D.wiek[ai].replace('-', '–') + ' lat';
     if (!p.ok) {
       if (dm) $meta.html(legendDHtml());
       else {
         g = (st.sex === 'M' ? 2 : 0) + (st.smoke === '1' ? 1 : 0);
-        $tbl.html(tableHtml(g, ai, age, [], 'Wynik wyjściowy', label + ' · ' + groupLabel(g)));
+        $tbl.html(tableHtml(g, ai, age, [], 'Wynik wyjściowy', label + ', ' + groupLabel(g)));
         $meta.html(legendHtml(age));
       }
       $res.html('<div class="sc2-empty">' + nb('Do odczytu brakuje: ' + p.missing.join(', ') + '.') + '</div>');
@@ -264,10 +281,10 @@
     if (dm) { /* brak tabeli: wynik z wzoru */ }
     else if (fin && fin.g === base.g) {
       hl.push({ si: fin.si, ni: fin.ni, cls: 'is-target' });
-      html = tableHtml(g, ai, age, hl, fin ? 'Wynik wyjściowy i po interwencjach' : 'Wynik wyjściowy', label + ' · ' + groupLabel(g));
+      html = tableHtml(g, ai, age, hl, fin ? 'Wynik wyjściowy i po interwencjach' : 'Wynik wyjściowy', label + ', ' + groupLabel(g));
     } else {
-      html = tableHtml(g, ai, age, hl, 'Wynik wyjściowy', label + ' · ' + groupLabel(g));
-      if (fin) html += tableHtml(fin.g, ai, age, [{ si: fin.si, ni: fin.ni, cls: 'is-target' }], 'Wynik po interwencjach', label + ' · ' + groupLabel(fin.g));
+      html = tableHtml(g, ai, age, hl, 'Wynik wyjściowy', label + ', ' + groupLabel(g));
+      if (fin) html += tableHtml(fin.g, ai, age, [{ si: fin.si, ni: fin.ni, cls: 'is-target' }], 'Wynik po interwencjach', label + ', ' + groupLabel(fin.g));
     }
     var two = !dm && !(fin && fin.g === base.g) && !!fin;
     $tbl.html(html).toggleClass('sc2-two', two);
@@ -320,6 +337,10 @@
     return '<div class="sc2-f">' + (group ? '<span class="sc2-l" id="sc2-l-' + name + '">' + lbl + '</span>' : '<label class="sc2-l" for="sc2-' + name + '">' + lbl + '</label>') +
       ctrl + (group ? '' : '<div class="sc2-err" id="sc2-err-' + name + '" aria-live="polite"></div>') + '</div>';
   }
+  /* jednostka cholesterolu jest przyciskiem: klik przełącza mg/dl i mmol/l w obu polach */
+  function cholIn(name) {
+    return numIn(name, 'mg/dl', '', ' maxlength="4"').replace('<span class="sc2-u">mg/dl</span>', '<button type="button" class="sc2-u sc2-unit" title="Kliknij, aby zmienić jednostkę"></button>');
+  }
   function numIn(name, unit, ph, extra) {
     return '<span class="sc2-in"><input type="text" id="sc2-' + name + '" inputmode="decimal" autocomplete="off" name="' + name + '" placeholder="' + ph + '"' + (extra || '') + '><span class="sc2-u">' + unit + '</span></span>';
   }
@@ -337,8 +358,8 @@
         field('Cukrzyca typu 2', seg('dm', [['0', 'Nie'], ['1', 'Tak']]), 'dm', true) +
         field('Nikotynizm', seg('smoke', [['0', 'Nie'], ['1', 'Tak']]), 'smoke', true) +
         field('Ciśnienie skurczowe krwi', numIn('sbp', 'mmHg', '100–179', ' maxlength="3"'), 'sbp') +
-        field('Cholesterol całkowity', numIn('tc', 'mg/dl', '', ' maxlength="3"'), 'tc') +
-        field('Cholesterol HDL', numIn('hdl', 'mg/dl', '', ' maxlength="3"'), 'hdl') +
+        field('Cholesterol całkowity', cholIn('tc'), 'tc') +
+        field('Cholesterol HDL', cholIn('hdl'), 'hdl') +
         '<div class="sc2-f sc2-calc"><span class="sc2-l">Nie-HDL</span><b class="sc2-nh">—</b></div>' +
         '<div class="sc2-dm" hidden>' +
           field('Wiek rozpoznania cukrzycy', numIn('dage', 'lat', '', ' maxlength="2"'), 'dage') +
@@ -382,11 +403,18 @@
       st.smoke = $root.find('[name="smoke"]:checked').val() || '';
       st.dm = $root.find('[name="dm"]:checked').val() || '0';
       st.egm = $root.find('[name="egm"]:checked').val() || 'egfr';
+      st.unit = STATE.unit || savedUnit();
       ['age', 'sbp', 'tc', 'hdl', 'dage', 'hba', 'egfr', 'cr'].forEach(function (n) { st[n] = $.trim($root.find('[name="' + n + '"]').val()); });
       st.stop = $root.find('[name="stop"]').prop('checked');
       st.dsbp = +$root.find('[name="dsbp"]').val(); st.dnh = +$root.find('[name="dnh"]').val(); st.dhba = +$root.find('[name="dhba"]').val();
       STATE = st;
     }
+    $root.on('click', '.sc2-unit', function () {
+      save();
+      STATE.unit = STATE.unit === 'mmol' ? 'mgdl' : 'mmol';
+      try { localStorage.setItem(UNIT_KEY, STATE.unit); } catch (e) { /* bez pamięci jednostki */ }
+      update($root);
+    });
     $root.on('input change', 'input', function (ev) {
       if (ev.type === 'change') {
         /* „change” przychodzi przy opuszczeniu pola, czyli tuż przed kliknięciem np. „Kopiuj wynik”: przerysowanie wyniku w tym momencie

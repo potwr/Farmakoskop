@@ -1630,7 +1630,7 @@
           "nr": 1,
           "etykieta": "Wszystkie wskazania z ChPL",
           "tekst": "We wszystkich zarejestrowanych wskazaniach",
-          "tagi": []
+          "tagi": ["Ból ostry", "Ból nowotworowy"]
         },
         {
           "nr": 2,
@@ -1933,7 +1933,7 @@
           "nr": 1,
           "etykieta": "Wszystkie wskazania z ChPL",
           "tekst": "We wszystkich zarejestrowanych wskazaniach",
-          "tagi": []
+          "tagi": ["Ból ostry", "Ból nowotworowy"]
         },
         {
           "nr": 2,
@@ -3372,8 +3372,8 @@
       "tytul": "Proponowany wybór NLPZ do przewlekłego stosowania w chorobie zwyrodnieniowej stawów",
       "kolumny": [
         "Ryzyko powikłań ze strony przewodu pokarmowego",
-        "Ryzyko sercowo-naczyniowe · małe",
-        "Ryzyko sercowo-naczyniowe · duże"
+        "Ryzyko sercowo-naczyniowe: małe",
+        "Ryzyko sercowo-naczyniowe: duże"
       ],
       "wiersze": [
         [

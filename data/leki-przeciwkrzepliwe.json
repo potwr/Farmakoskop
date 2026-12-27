@@ -51,7 +51,7 @@
           "dawkowanie": "AF: 5 mg  2 × dz.\nŻChZZ: 2,5 mg  2 × dz.",
           "nerki": {
             "korekta": "zalezy",
-            "opis": "patrz ←"
+            "opis": "AF z ≥2 poniższymi zmniejsz do 2×2,5 mg\n- wiek ≥80 lat\n- m.c. ≤60 kg\n- kreat. ≥1,5 mg/dl"
           },
           "leki": [
             {
@@ -1770,37 +1770,37 @@
       "tytul": "Zasady odstawiania DOAC przed planowymi zabiegami",
       "kolumny": [
         "CrCl [ml/min]",
-        "Apiksaban · małe",
-        "Apiksaban · duże",
-        "Rywaroksaban · małe",
-        "Rywaroksaban · duże",
-        "Dabigatran · małe",
-        "Dabigatran · duże"
+        "Apiksaban",
+        "Rywaroksaban",
+        "Dabigatran",
+        "Apiksaban",
+        "Rywaroksaban",
+        "Dabigatran"
       ],
       "wiersze": [
         [
           "≥80",
           "≥24 h",
-          "≥48 h",
+          "≥24 h",
           "≥24 h",
           "≥48 h",
-          "≥24 h",
+          "≥48 h",
           "≥48 h"
         ],
         [
           "50-79",
           "≥24 h",
-          "≥48 h",
           "≥24 h",
-          "≥48 h",
           "≥36 h",
+          "≥48 h",
+          "≥48 h",
           "≥72 h"
         ],
         [
           "30-49",
           "≥24 h",
-          "≥48 h",
           "≥24 h",
+          "≥48 h",
           "≥48 h",
           "≥48 h",
           "≥96 h"
@@ -1808,10 +1808,10 @@
         [
           "15-29",
           "≥36 h",
-          "≥48 h",
           "≥36 h",
-          "≥48 h",
           "nie stosować",
+          "≥48 h",
+          "≥48 h",
           "nie stosować"
         ],
         [
@@ -1824,8 +1824,22 @@
           "bez wskazań do stosowania"
         ]
       ],
-      "uwagi": "Małe / duże = ryzyko krwawienia związane z zabiegiem",
-      "zrodlo": "Interna Szczeklika (mp.pl), grudzień 2026 r."
+      "zrodlo": "Interna Szczeklika (mp.pl), grudzień 2026 r.",
+      "nadNaglowek": "Ryzyko krwawienia związane z zabiegiem",
+      "grupyKolumn": [
+        {
+          "tekst": "",
+          "span": 1
+        },
+        {
+          "tekst": "Małe",
+          "span": 3
+        },
+        {
+          "tekst": "Duże",
+          "span": 3
+        }
+      ]
     }
   ]
 }

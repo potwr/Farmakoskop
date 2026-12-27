@@ -53,7 +53,7 @@ window.Wyroby = (function () {
   }
 
   function kto(it) {
-    if (it.poz && it.mr) return { txt: 'POZ · MED RODZ', cls: 'wm-ok', tip: 'Zlecenie może wystawić lekarz POZ oraz specjalista medycyny rodzinnej.' };
+    if (it.poz && it.mr) return { txt: ['POZ', 'MED RODZ'], cls: 'wm-ok', tip: 'Zlecenie może wystawić lekarz POZ oraz specjalista medycyny rodzinnej.' };
     if (it.poz) return { txt: 'POZ', cls: 'wm-ok', tip: 'Zlecenie może wystawić lekarz POZ. Specjalista medycyny rodzinnej nie jest tu wymieniony osobno.' };
     if (it.mr) return { txt: 'MED RODZ', cls: 'wm-ok', tip: 'Zlecenie może wystawić specjalista medycyny rodzinnej. Lekarz POZ bez tej specjalizacji nie jest tu wymieniony.' };
     return { txt: 'bez POZ', cls: 'wm-no', tip: 'Ani lekarz POZ, ani specjalista medycyny rodzinnej nie jest na liście osób uprawnionych. Pacjenta trzeba skierować do specjalisty z listy.' };
@@ -144,7 +144,7 @@ window.Wyroby = (function () {
       '<summary>' + kodHtml(w.kod) +
       '<span class="wm-nazwa">' + esc(pl(w.nazwa)) + '</span>' +
       '<span class="wm-limit">' + esc(pl(krotki)) + (wiecej ? ' <i>i&nbsp;więcej</i>' : '') + '</span>' +
-      '<span class="wm-kto ' + k.cls + '" data-tip="' + esc(k.tip) + '">' + esc(k.txt) + '</span>' + icn('chevron') + '</summary>' +
+      '<span class="wm-ktos">' + [].concat(k.txt).map(function (t) { return '<span class="wm-kto ' + k.cls + '" data-tip="' + esc(k.tip) + '">' + esc(t) + '</span>'; }).join('') + '</span>' + icn('chevron') + '</summary>' +
       '<div class="wm-body" style="--wm-cols:' + kolumnyPastylek(w.uprawnieni.length) + '">' +
         '<section class="wm-cell wm-who"><h3>Kto może wystawić zlecenie</h3>' + chips(it) + '</section>' +
         (kryteria(it) ? '<section class="wm-cell wm-crit">' + kryteria(it) + '</section>' : '') +

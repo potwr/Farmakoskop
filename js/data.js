@@ -314,7 +314,7 @@ DB.comboTokens = function () {
       // grupa z jedną substancją niczego nie dodaje – wystarczy sama substancja
       if (subs.length < 2) return;
       var slugs = uniq([].concat.apply([], subs.map(function (s) { return slugsOf(s.id); })));
-      list.push({ key: 'g.' + k.id + '.' + g.id, typ: 'grupa', name: g.skrot || g.nazwa, sub: (g.skrot !== g.nazwa ? g.nazwa + ' · ' : '') + k.nazwa,
+      list.push({ key: 'g.' + k.id + '.' + g.id, typ: 'grupa', name: g.skrot || g.nazwa, sub: (g.skrot !== g.nazwa ? g.nazwa + '\u00a0| ' : '') + k.nazwa,
         slugs: slugs, href: '#/k/' + k.id + '/' + g.id, n: nCombos(slugs), search: searchKey([g.skrot, g.nazwa].concat(g.aliasy || [])) });
     });
   });
@@ -322,7 +322,7 @@ DB.comboTokens = function () {
     if (se.kat.id === 'szczepionki' || (se.s.sklad && se.s.sklad.length) || seen[se.s.id]) return;
     seen[se.s.id] = true;
     var slugs = slugsOf(se.s.id);
-    list.push({ key: se.s.id, typ: 'substancja', name: se.s.nazwa, sub: (se.g.skrot || se.g.nazwa) + ' · ' + se.kat.nazwa,
+    list.push({ key: se.s.id, typ: 'substancja', name: se.s.nazwa, sub: (se.g.skrot || se.g.nazwa) + '\u00a0| ' + se.kat.nazwa,
       slugs: slugs, href: '#/k/' + se.kat.id + '/' + se.g.id + '/' + se.s.id, n: nCombos(slugs), search: searchKey([se.s.nazwa, se.s.id]) });
   });
   // składniki występujące tylko w połączeniach (bez monoterapii w bazie)
@@ -352,7 +352,7 @@ DB.comboTradeNames = function () {
     var sklad = e.s.sklad && e.s.sklad.length ? e.s.sklad : [e.s.id];
     var keys = uniq(sklad.map(function (c) { var t = DB.tokenForSklad(c); return t ? t.key : null; }).filter(Boolean));
     if (!keys.length) return;
-    list.push({ typ: 'lek', name: e.l.nazwa, subst: e.s.nazwa, sub: e.s.nazwa + ' · ' + e.kat.nazwa, keys: keys,
+    list.push({ typ: 'lek', name: e.l.nazwa, subst: e.s.nazwa, sub: e.s.nazwa + '\u00a0| ' + e.kat.nazwa, keys: keys,
       combo: sklad.length > 1, search: norm(e.l.nazwa) });
   });
   DB._cbTrade = list;
@@ -487,7 +487,6 @@ DB.SORTS = [
   ['nazwa', 'Alfabetycznie wg leku'],
   ['producent', 'Alfabetycznie wg producenta'],
   ['cena', 'Cena rosnąco'],
-  ['doplata', 'Najniższa dopłata pacjenta'],
   ['dostepnosc', 'Najlepiej dostępne']
 ];
 DB.sortLeki = function (entries, mode) {
@@ -510,13 +509,6 @@ DB.sortLeki = function (entries, mode) {
         // brak danych → na końcu
         d = (lb.dostepnosc ? lb.dostepnosc.poziom : -1) - (la.dostepnosc ? la.dostepnosc.poziom : -1);
         return d || pl(la.nazwa, lb.nazwa);
-      case 'doplata':
-        // brak ceny po refundacji → cena pełna (lek nierefundowany) → koniec
-        var pa = la.cenaPoRefundacji ? DB.priceValue(la.cenaPoRefundacji) : DB.priceValue(la.cena);
-        var pb = lb.cenaPoRefundacji ? DB.priceValue(lb.cenaPoRefundacji) : DB.priceValue(lb.cena);
-        d = pa - pb;
-        if (d) return d;
-        return pl(la.nazwa, lb.nazwa);
       case 'ref':
         d = DB.levelRank(DB.bestLevel(la)) - DB.levelRank(DB.bestLevel(lb));
         if (d) return d;
@@ -607,7 +599,7 @@ DB.buildSearch = function () {
   DB.leki.forEach(function (e) {
     var p = DB.prodById[e.l.producent];
     idx.push({ type: 'Lek', label: e.l.nazwa + (e.l.wariant ? ' (' + e.l.wariant + ')' : ''),
-      sub: e.s.nazwa + ' · ' + (p ? p.nazwa : '?'), key: norm(e.l.nazwa), uid: e.uid, rank: 1,
+      sub: e.s.nazwa + '\u00a0| ' + (p ? p.nazwa : '?'), key: norm(e.l.nazwa), uid: e.uid, rank: 1,
       href: '#/k/' + e.kat.id + '/' + e.g.id + '/' + e.s.id + '?lek=' + e.idx });
   });
   DB.producenci.forEach(function (p) {
@@ -656,7 +648,8 @@ DB.buildSearch = function () {
     ((DB.kat[k.id] || {}).grupy || []).forEach(function (g) {
       idx.push({ type: 'Grupa', label: g.nazwa, sub: k.nazwa, key: norm(g.nazwa + ' ' + g.skrot), href: '#/k/' + k.id + '/' + g.id, rank: 2 });
       (g.wskazania || []).forEach(function (w) {
-        idx.push({ type: 'Wskazanie', label: w.etykieta, nr: w.nr, sub: g.skrot + ' · ' + k.skrot, kat: k.id, tagi: w.tagi || [],
+        idx.push({ type: 'Wskazanie', label: w.etykieta, nr: w.nr, sub: g.skrot + '\u00a0| ' + k.skrot, kat: k.id, tagi: w.tagi || [],
+          nazwaKey: norm(w.etykieta + ' ' + (w.tagi || []).map(DB.tagKey).join(' ')),
           key: norm(w.etykieta + ' ' + K.plain(w.tekst) + ' ' + (w.tagi || []).map(DB.tagKey).join(' ')),
           href: '#/k/' + k.id + '/' + g.id + '?wsk=' + w.nr, rank: 4 });
       });
@@ -664,7 +657,7 @@ DB.buildSearch = function () {
   });
   (DB.icd.grupy || []).forEach(function (g) {
     (g.kody || []).forEach(function (c) {
-      idx.push({ type: 'ICD-10', label: c.kod + ' · ' + c.nazwa, sub: g.nazwa + (c.notatka ? ' · ' + c.notatka : ''),
+      idx.push({ type: 'ICD-10', label: c.kod + '\u00a0| ' + c.nazwa, sub: g.nazwa + (c.notatka ? '\u00a0| ' + c.notatka : ''),
         key: norm(c.kod + ' ' + c.kod.replace(/\./g, '') + ' ' + c.nazwa + ' ' + (c.notatka || '') + ' ' + (c.szukaj || '')),
         href: '#/icd?kod=' + encodeURIComponent(c.kod) + '&nazwa=' + encodeURIComponent(c.nazwa), icd: c.kod, rank: 3 });
     });
@@ -673,7 +666,7 @@ DB.buildSearch = function () {
   var wg = {};
   ((DB.wyroby || {}).grupy || []).forEach(function (g) { wg[g.id] = g; });
   ((DB.wyroby || {}).wyroby || []).forEach(function (w) {
-    idx.push({ type: 'Wyrób medyczny', label: w.kod + ' · ' + w.nazwa, sub: 'Wyroby medyczne · grupa ' + w.grupa,
+    idx.push({ type: 'Wyrób medyczny', label: w.kod + '\u00a0| ' + w.nazwa, sub: 'Wyroby medyczne\u00a0| grupa ' + w.grupa,
       key: norm(w.kod + ' ' + w.kod.replace(/\./g, '') + ' ' + w.nazwa + ' wyrob medyczny zlecenie'),
       href: '#/wyroby?kod=' + encodeURIComponent(w.kod), rank: 3 });
   });
@@ -688,7 +681,7 @@ function vocab() {
   VOCAB = [];
   DB.searchIndex.forEach(function (it) {
     if (it.type === 'Wskazanie') return;
-    String(it.label).toLowerCase().split(/[\s·,;:()\/+]+/).forEach(function (o) {
+    String(it.label).toLowerCase().split(/[\s|·,;:()\/+]+/).forEach(function (o) {
       var n = norm(o);
       if (n.length < 4 || seen[n]) return;
       seen[n] = 1;
@@ -808,7 +801,7 @@ DB.search = function (q, limit) {
       if (e) {
         doses.some(function (n) { hit = hasDose(e.l.dawki, n); return hit; });
         // z dawką preparat można znaleźć także po substancji („amlodypina 10”)
-        if (hit && (ok || has(it.key + ' ' + norm(e.s.nazwa)))) { ok = true; dose = e.s.sklad ? -14 : -15; it = $.extend({}, it, { sub: hit + ' · ' + it.sub }); }
+        if (hit && (ok || has(it.key + ' ' + norm(e.s.nazwa)))) { ok = true; dose = e.s.sklad ? -14 : -15; it = $.extend({}, it, { sub: hit + '\u00a0| ' + it.sub }); }
       } else if (doses.some(function (n) { return it.key.indexOf(n) >= 0; })) dose = -15;
     }
     var top = first ? first(it) : 0;
@@ -817,7 +810,9 @@ DB.search = function (q, limit) {
     var exact = norm(it.label) === terms.join(' ') ? -20 : 0;
     var q3 = terms.join(' ');
     var haslo = q3.length >= 3 && (it.hasla || []).some(function (h) { return h.indexOf(q3) === 0; }) ? -40 : 0;
-    res.push({ it: it, score: top || haslo + exact + dose + starts * 10 + it.rank });
+    /* wskazanie znalezione tylko w treści kryteriów schodzi poniżej trafień w nazwie */
+    var wTresci = it.nazwaKey && !terms.every(function (t) { return it.nazwaKey.indexOf(t) >= 0; }) ? 30 : 0;
+    res.push({ it: it, score: top || haslo + exact + dose + wTresci + starts * 10 + it.rank });
   });
   res.sort(function (a, b) { return a.score - b.score || a.it.label.localeCompare(b.it.label, 'pl'); });
   return res.slice(0, limit || 30).map(function (r) { return r.it; });

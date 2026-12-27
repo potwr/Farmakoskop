@@ -7,13 +7,13 @@ var THEME_KEY = 'farmakologia.motyw';
 
 /* filtry: domyślne + zapisane; stare klucze (hideAvoid, maxTier, sort 'pref') są porzucane */
 function App_initFilters() {
-  var f = $.extend({ refOnly: false, sOnly: false, kidneyOk: false, hlPL: true, producers: [], sort: 'pl' }, load(FILTER_KEY, {}));
+  var f = $.extend({ refOnly: false, sOnly: false, kidneyOk: false, hlPL: true, producers: [], sort: 'pl' }, load(FILTER_KEY, {}), { sOnly: false, kidneyOk: false }); // S i nerki to cechy pacjenta – nie przenoszą się na następnego
   delete f.hideAvoid; delete f.maxTier;
   if (!DB_SORT_IDS.test(f.sort)) f.sort = 'pl';
   if (!$.isArray(f.producers)) f.producers = [];
   return f;
 }
-var DB_SORT_IDS = /^(pl|ref|nazwa|producent|cena|doplata|dostepnosc)$/;
+var DB_SORT_IDS = /^(pl|ref|nazwa|producent|cena|dostepnosc)$/;
 
 var App = {
   route: { name: 'home', params: [], query: {} },
@@ -80,7 +80,7 @@ App.footer = '<footer class="page-foot" role="contentinfo">' +
       '<a href="{{HREF}}" target="_blank" rel="noopener">Obwieszczenie Ministra Zdrowia&nbsp;↗</a></p></section>' +
   '</div>' +
   '<div class="foot-bar">' +
-    '<span class="foot-copy"><b>Farmakoskop</b> · wersja&nbsp;' + App.version + '</span>' +
+    '<span class="foot-copy"><b>Farmakoskop</b> wersja&nbsp;' + App.version + '</span>' +
     '<nav class="foot-links" aria-label="Informacje dodatkowe">' +
       '<a href="#/regulamin">Regulamin</a><a href="#/prywatnosc">Polityka prywatności</a><a href="#/konflikt-interesow">Konflikt interesów</a>' +
     '</nav>' +
@@ -98,11 +98,16 @@ App.keepTyped = function (draw) {
   if (focused && val) App.renderSearch($(el));
 };
 
+/* błędny albo nieaktualny adres */
+App.notFound = function (msg) {
+  return '<div class="empty">' + msg + ' Wróć na <a href="#/">stronę startową</a> i wyszukaj lek lub rozpoznanie.</div>';
+};
 App.render = function (keepScroll) {
   App.route = App.parseHash();
   var r = App.route, html;
   var y = window.scrollY;
   var wskY = $('#wsk-panel').scrollTop(); // panel wskazań ma własny scroll – render go zeruje
+  var prodY = $('.prodf-list').scrollTop(); // lista producentów też
   try {
     if (r.name === 'k' && r.params.length >= 2) html = App.viewGroup(r.params[0], r.params[1], r.params[2], r.query);
     else if (r.name === 'k' && r.params.length === 1) html = App.viewCategory(r.params[0], r.query);
@@ -119,7 +124,8 @@ App.render = function (keepScroll) {
     else if (r.name === 'producent') html = App.viewProducer(r.params[0]);
     else if (r.name === 'ustawienia' && App.isDev) html = App.viewSettings();
     else if (r.name === 'sprawdz' && App.isDev) html = App.viewValidate();
-    else html = App.viewHome();
+    else if (r.name === 'home') html = App.viewHome();
+    else html = App.notFound('Nie ma takiej strony.');
   } catch (err) {
     console.error(err);
     html = '<div class="empty">Nie udało się wyświetlić tej strony. Odśwież ją lub wróć na <a href="#/">stronę startową</a>. Szczegóły: ' + esc(err.message) + '</div>';
@@ -137,6 +143,7 @@ App.render = function (keepScroll) {
   if (r.name === 'refundacja') App.tagPickerLayout();
   if (r.name === 'wyroby') Wyroby.layout();
   if (r.name === 'sanatorium') Sanatorium.start(); else Sanatorium.reset();
+  $('.prodf-list').scrollTop(prodY || 0);
   if (keepScroll) window.scrollTo(0, y);
   if (r.name === 'k') App.wskPanelScroll(keepScroll ? wskY : 0);
   if (keepScroll) { /* bez przewijania strony */ }
@@ -307,9 +314,9 @@ App.viewHome = function () {
   // 1. duże pole wyszukiwania na środku
   h += '<div class="home-search"><label for="home-search" class="sr-only">Szukaj w bazie</label>' +
     '<span class="hs-ico">' + icn('search') + '</span>' +
-    '<input id="home-search" class="js-search" data-results="#home-search-results" type="search" placeholder="Szukaj leku, kodu ICD-10, substancji, producenta, wskazania, ściągi…" autocomplete="off" spellcheck="false">' +
+    '<input id="home-search" class="js-search" data-results="#home-search-results" type="search" placeholder="Lek, substancja, rozpoznanie, kod ICD-10" autocomplete="off" spellcheck="false">' +
     App.kbdHint() + '<div id="home-search-results" class="search-results" hidden></div></div>' +
-    '<div class="home-stats">' + (App.ready ? 'W bazie: ' + plural(DB.leki.length, 'lek') + ' · ' + plural(DB.subst.length, 'substancja') + ' · ' + plural(DB.producenci.length, 'producent') : '&nbsp;') + '</div>';
+    '<div class="home-stats">' + (App.ready ? 'W bazie: ' + plural(DB.leki.length, 'lek') + '\u00a0| ' + plural(DB.subst.length, 'substancja') + '\u00a0| ' + plural(DB.producenci.length, 'producent') : '&nbsp;') + '</div>';
   // 2. ostatnio otwierane (localStorage); pusta historia = sama wyszukiwarka
   var recent = App.ready ? DB.recent() : [];
   App.recentRes = recent;
@@ -327,7 +334,7 @@ App.viewHome = function () {
 
 App.viewCategory = function (katId, q) {
   var k = DB.kategorie.find(function (x) { return x.id === katId; });
-  if (!k) return '<div class="empty">Nie ma takiej kategorii.</div>';
+  if (!k) return App.notFound('Nie ma takiej kategorii.');
   var d = DB.kat[k.id] || { grupy: [], sciagi: [] };
   // kategoria bez grup leków (np. Przeziębienie: tylko ściągi i narzędzia) otwiera się od narzędzi albo ściąg
   var mats = d.materialy || [];
@@ -375,12 +382,12 @@ App.viewCategory = function (katId, q) {
   var comb = d.grupy.filter(function (g) { return g.typ === 'zlozone'; });
   var left = mono.length ? mono.map(function (g) {
     var tk = g.odnosnik && DB.kategorie.find(function (x) { return x.id === g.odnosnik; });
-    if (tk) return '<section class="card mono-card mono-ref"><div class="mono-head"><a href="#/k/' + tk.id + '"><h3>' + esc(g.nazwa) + ' <span class="mono-arrow" aria-hidden="true">↗</span></h3></a></div></section>';
+    if (tk) return '<section class="card mono-card mono-ref"><div class="mono-head"><a href="#/k/' + tk.id + '"><h2>' + esc(g.nazwa) + ' <span class="mono-arrow" aria-hidden="true">↗</span></h2></a></div></section>';
     var meta = [];
     if (g.skrot !== g.nazwa) meta.push(esc(g.skrot));
     if (noRefund(g)) meta.push('<span class="no-ref">bez refundacji</span>');
-    return '<section class="card mono-card"><div class="mono-head"><a href="#/k/' + k.id + '/' + g.id + '"><h3>' + esc(g.nazwa) + '</h3></a>' +
-      (meta.length ? '<span class="mono-meta">' + meta.join(' · ') + '</span>' : '') + '</div>' +
+    return '<section class="card mono-card"><div class="mono-head"><a href="#/k/' + k.id + '/' + g.id + '"><h2>' + esc(g.nazwa) + '</h2></a>' +
+      (meta.length ? '<span class="mono-meta">' + meta.join('\u00a0| ') + '</span>' : '') + '</div>' +
       '<div class="mono-subst">' + substLinks(g) + '</div></section>';
   }).join('') : '<div class="cat-none">Brak leków w monoterapii w bazie.</div>';
   var right = comb.length ? '<ul class="card comb-list">' + comb.map(function (g) {
@@ -396,7 +403,7 @@ App.viewCategory = function (katId, q) {
 App.viewGroup = function (katId, gid, sid, q) {
   var k = DB.kategorie.find(function (x) { return x.id === katId; });
   var g = k && DB.groupOf(katId, gid);
-  if (!g) return '<div class="empty">Nie ma takiej grupy.</div>';
+  if (!g) return App.notFound('Nie ma takiej grupy.');
   if (g.odnosnik) { location.replace('#/k/' + g.odnosnik); return ''; }
   var hlNr = q.wsk ? parseInt(q.wsk, 10) : null;
   var tab = q.tab || 'leki';
@@ -407,7 +414,7 @@ App.viewGroup = function (katId, gid, sid, q) {
     '<button class="btn edit-only" data-act="edit-grupa">' + icn('edit') + 'Grupa</button><button class="btn edit-only" data-act="add-subst">+ Substancja</button></div>';
   h += '<div class="tabs"><div tabindex="0" role="button" class="tab' + (tab === 'leki' ? ' active' : '') + '" data-tab="leki">Leki</div>' +
     '<div tabindex="0" role="button" class="tab' + (tab === 'matryca' ? ' active' : '') + '" data-tab="matryca">Matryca refundacji</div></div>';
-  if (anyPartial) h += '<div class="banner"><b>⚠ S tylko w wybranych wskazaniach</b><span>Leki oznaczone <span class="badge s-badge s-part">S</span> są bezpłatne dla 65+ tylko w niektórych wskazaniach. Najedź na nie, aby zobaczyć, w których.</span></div>';
+  if (anyPartial) h += '<div class="banner"><b>⚠ S tylko w wybranych wskazaniach</b><span>Leki oznaczone <span class="badge s-badge s-part">S</span> są bezpłatne dla 65+ tylko w niektórych wskazaniach. Najedź lub dotknij, aby zobaczyć, w których.</span></div>';
   if (hlNr) {
     var w = DB.wskOf(g, hlNr);
     h += '<div class="banner info"><b>Podświetlone wskazanie ' + R.wskNo(hlNr) + '</b><span>' + esc(w ? w.etykieta : '') + ' – leki bez refundacji w tym wskazaniu są przygaszone.</span>' +
@@ -420,6 +427,8 @@ App.viewGroup = function (katId, gid, sid, q) {
     main = DB.substOrder(g).map(function (s) { return R.substCard(k, g, s, f, hlNr); }).join('');
     if (!main.trim()) main = '<div class="empty">Żaden lek nie spełnia wybranych filtrów. Poluzuj filtry (np. „tylko S” lub producentów).</div>';
   }
+  var ukryte = DB.leki.filter(function (e) { return e.g === g && !R.passes(e, f, tab === 'matryca' ? null : hlNr); }).length;
+  if (ukryte) main = '<div class="filtr-info">Filtry ukrywają preparaty: <b>' + ukryte + '</b> <button type="button" class="btn btn-sm" data-act="clear-filters">Pokaż wszystkie</button></div>' + main;
   return h + '<div class="group-layout" data-kat="' + k.id + '" data-g="' + g.id + '"><div>' + main + '</div>' + R.wskPanel(k, g, hlNr) + '</div>' +
     '<div style="margin-top:16px">' + R.tierLegend() + '</div>';
 };
@@ -455,9 +464,9 @@ App.viewByTag = function (q) {
   var sel = (q.tagi || '').split(',').filter(Boolean);
   var onlyS = q.s === '1';
   var counts = DB.tagCounts();
-  // sortowanie: wybrane na początku, dalej wg liczby wskazań (malejąco), potem alfabetycznie
+  // wg liczby wskazań (malejąco), potem alfabetycznie; wybór nie zmienia miejsca
   var tags = DB.allTags().filter(function (t) { return counts[t]; }).sort(function (a, b) {
-    return (sel.indexOf(b) >= 0) - (sel.indexOf(a) >= 0) || counts[b] - counts[a] || a.localeCompare(b, 'pl');
+    return counts[b] - counts[a] || a.localeCompare(b, 'pl');
   });
   var h = '<div class="page-head"><div class="grow"><h1>Refundacja wg rozpoznania</h1><div class="sub">Wybierz jedno lub kilka rozpoznań. Wyniki obejmują wszystkie kategorie i są posortowane wg preferencji producenta.</div></div></div>';
   // ta sama struktura i klasy co pole w „Lekach złożonych” – identyczny wygląd i rozmiar
@@ -476,25 +485,26 @@ App.viewByTag = function (q) {
   var any = false;
   DB.kategorie.forEach(function (k) {
     ((DB.kat[k.id] || {}).grupy || []).forEach(function (g) {
-      var ws = (g.wskazania || []).filter(function (w) { return (w.tagi || []).some(function (t) { return sel.indexOf(t) >= 0; }); });
+      var wybrany = function (t) { return sel.indexOf(t) >= 0; };
+      /* „Wszystkie z ChPL” pasuje też przez rozpoznania z ChPL danego preparatu (lek.tagiChpl) */
+      var pasuje = function (l, w) { return (w.tagi || []).some(wybrany) || (/^Wszystkie/.test(w.etykieta) && (l.tagiChpl || []).some(wybrany)); };
+      var lekiG = DB.leki.filter(function (e) { return e.g === g; });
+      var ws = (g.wskazania || []).filter(function (w) { return (w.tagi || []).some(wybrany) || lekiG.some(function (e) { return pasuje(e.l, w); }); });
       if (!ws.length) return;
-      var nrs = ws.map(function (w) { return w.nr; });
-      var entries = DB.leki.filter(function (e) {
-        if (e.g !== g) return false;
-        return nrs.some(function (n) { return DB.levelFor(e.l, n) && (!onlyS || DB.seniorFor(e.l, n)); });
+      var entries = lekiG.filter(function (e) {
+        return ws.some(function (w) { return pasuje(e.l, w) && DB.levelFor(e.l, w.nr) && (!onlyS || DB.seniorFor(e.l, w.nr)); });
       });
       if (!entries.length) return;
       any = true;
       entries = DB.sortLeki(entries, App.filters.sort);
       h += '<div class="card result-group"><div class="head"><div class="grow"><div class="crumbs" style="margin:0">' + esc(k.nazwa) + '</div>' +
-        '<h3><a href="#/k/' + k.id + '/' + g.id + '">' + esc(g.nazwa) + '</a></h3></div></div>' +
-        '<div class="table-wrap" style="border:0;border-radius:0"><table class="tbl matrix"><thead><tr><th class="sticky">Lek</th><th>Substancja</th><th>Producent</th>' +
+        '<h2><a href="#/k/' + k.id + '/' + g.id + '">' + esc(g.nazwa) + '</a></h2></div></div>' +
+        '<div class="table-wrap" style="border:0;border-radius:0"><table class="tbl matrix"><thead><tr><th class="sticky">Lek</th>' +
         ws.map(function (w) { return '<th class="wcol"' + tipAttr(R.wskTip(g, w)) + '>' + R.wskNo(w.nr) + ' ' + esc(w.etykieta) + '</th>'; }).join('') + '<th class="fill"></th></tr></thead><tbody>' +
         entries.map(function (e) {
-          return '<tr class="' + R.plCls(e.l).trim() + '" data-uid="' + esc(e.uid) + '" style="cursor:pointer"><td class="sticky"><b tabindex="0" role="button">' + esc(e.l.nazwa) + '</b>' + (e.l.wariant ? ' <span class="muted small">' + esc(e.l.wariant) + '</span>' : '') + '</td>' +
-            '<td class="small">' + esc(e.s.nazwa) + '</td><td class="small nowrap">' + R.prod(e.l.producent, true) + '</td>' +
+          return '<tr class="' + R.plCls(e.l).trim() + '" data-uid="' + esc(e.uid) + '" style="cursor:pointer">' + R.matrixLek(e) +
             ws.map(function (w) {
-              var lv = DB.levelFor(e.l, w.nr);
+              var lv = pasuje(e.l, w) && DB.levelFor(e.l, w.nr);
               if (!lv) return '<td class="cell muted">·</td>';
               return '<td class="cell">' + R.levelBadge(lv) + (DB.seniorFor(e.l, w.nr) ? ' <span class="badge s-full">S</span>' : (DB.seniorInfo(e.l).typ !== 'none' ? '<span class="no-s">bez S</span>' : '')) + '</td>';
             }).join('') + '<td class="fill"></td></tr>';
@@ -566,7 +576,7 @@ App.comboCard = function (se, tokens, extras) {
   var entries = DB.sortLeki(all.filter(function (e) { return R.passes(e, f); }), f.sort);
   if (!entries.length) return { html: '', n: 0, all: all.length };
   return { n: entries.length, all: all.length, html: '<section class="card subst-card cb-card"><div class="subst-head"><a class="subst-name" href="#/k/' + se.kat.id + '/' + se.g.id + '/' + se.s.id + '">' +
-    App.comboName(se.s, tokens) + '</a><span class="cb-where">' + esc(se.kat.nazwa) + ' · ' + esc(se.g.skrot || se.g.nazwa) + '</span>' +
+    App.comboName(se.s, tokens) + '</a><span class="cb-where">' + esc(se.kat.nazwa) + '\u00a0| ' + esc(se.g.skrot || se.g.nazwa) + '</span>' +
     (extras && extras.length ? '<span class="cb-extra"' + tipAttr('Ten preparat zawiera też substancje, których nie wybrano') + '>+ dodatkowo: ' + esc(extras.map(DB.skladName).join(', ')) + '</span>' : '') +
     '<span class="right">' + R.kidney(se.s) + '</span></div>' +
     '<div class="drug-list">' + R.drugHead(false) + entries.map(function (e) { return R.drugRow(e); }).join('') +
@@ -617,7 +627,7 @@ App.comboResults = function (sel) {
       return c.html;
     }).join('');
     var shown = plan.exact.length - hidden;
-    return '<div class="cb-summary">' + (shown ? plural(shown, 'polaczenie') + ' · ' + plural(nLek, 'lek') : 'Brak leków') +
+    return '<div class="cb-summary">' + (shown ? plural(shown, 'polaczenie') + ', ' + plural(nLek, 'lek') : 'Brak leków') +
       (hidden ? ' <span class="muted">(' + hidden + ' ukryte przez filtry)</span>' : '') + clear + '</div>' + cards;
   }
   if (plan.none) {
@@ -778,7 +788,7 @@ App.homeHints = function (on) {
   var $in = $('#home-search');
   if (!on || !$in.length) return;
   // wąski ekran: długi opis się nie mieści, zaczynamy od samego „Szukaj”
-  if (window.matchMedia('(max-width: 860px)').matches) $in.attr('placeholder', 'Szukaj');
+  if (window.matchMedia('(max-width: 860px)').matches) $in.attr('placeholder', 'Szukaj leku lub rozpoznania');
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   var base = $in.attr('placeholder'), last = -1,
     ex = ['amlodypina', 'I50', 'PChN', 'Co-Prestarium', 'metformina', 'N39', 'Adamed', 'eGFR', 'SCORE2', 'Eliquis', 'cukrzyca', 'kaszel', 'prednizolon', 'atorwastatyna'];
@@ -901,9 +911,11 @@ App.viewProducers = function () {
     '<button class="btn edit-only" data-act="add-prod">+ Producent</button></div>' + R.tierLegend() +
     '<div class="filters">' + R.plCheck(App.filters) + '</div>' +
     '<div class="prod-cols">';
+  var ile = function (p) { return DB.leki.filter(function (e) { return e.l.producent === p.id; }).length; };
+  if (!App.editing) list = list.filter(ile); // bez leków w bazie – widoczni tylko w trybie edycji
   var rows = list.map(function (p) {
     var c = DB.country(p.kraj);
-    var n = DB.leki.filter(function (e) { return e.l.producent === p.id; }).length;
+    var n = ile(p);
     return '<tr' + (App.filters.hlPL && DB.isPolish(p.id) ? ' class="pl"' : '') + '><td><a href="#/producent/' + p.id + '"><b>' + esc(p.nazwa) + '</b></a></td>' +
       '<td class="nowrap">' + DB.flag(p.kraj) + esc(c.nazwa) + R.ueTag(p.kraj) + '</td><td>' + n + '</td>' +
       '<td class="edit-only"><button class="btn btn-sm" data-act="edit-prod" data-pid="' + p.id + '" aria-label="Edytuj producenta">' + icn('edit') + '</button></td></tr>';
@@ -918,11 +930,11 @@ App.viewProducers = function () {
 
 App.viewProducer = function (pid) {
   var p = DB.prodById[pid];
-  if (!p) return '<div class="empty">Nie ma takiego producenta.</div>';
+  if (!p) return App.notFound('Nie ma takiego producenta.');
   var c = DB.country(p.kraj);
   var entries = DB.leki.filter(function (e) { return e.l.producent === pid; });
   var h = '<div class="crumbs"><a href="#/producenci">Producenci</a></div><div class="page-head"><div class="grow"><h1>' + esc(p.nazwa) + '</h1>' +
-    '<div class="sub">' + DB.flag(p.kraj) + esc(c.nazwa) + R.ueTag(p.kraj) + ' · ' + plural(entries.length, 'lek') + '</div></div>' +
+    '<div class="sub">' + DB.flag(p.kraj) + esc(c.nazwa) + R.ueTag(p.kraj) + '\u00a0| ' + plural(entries.length, 'lek') + '</div></div>' +
     '<button class="btn edit-only" data-act="edit-prod" data-pid="' + p.id + '">' + icn('edit') + 'Edytuj</button></div>';
   DB.kategorie.forEach(function (k) {
     var es = entries.filter(function (e) { return e.kat === k; });
@@ -1054,7 +1066,7 @@ App.renderSearch = function ($in) {
   }).join('') + (more ? '<div class="sr-more">Pokazano ' + LIMIT + ' – doprecyzuj zapytanie.</div>' : '')
     : '<div class="sr-empty"><div>Brak wyników dla „' + esc(q) + '”</div>' +
       '<div class="sr-hint">Wpisz nazwę leku, substancję, producenta, kod ICD-10, wskazanie lub ściągę.</div>' +
-      '<div class="sr-links"><a href="#/refundacja">Refundacja wg rozpoznania</a> · <a href="#/icd">Kody ICD-10</a> · ' +
+      '<div class="sr-links"><a href="#/refundacja">Refundacja wg rozpoznania</a>\u00a0| <a href="#/icd">Kody ICD-10</a>\u00a0| ' +
       '<a href="' + R.tallyUrl('feedback') + '" data-tally="feedback" target="_blank" rel="noopener noreferrer">Zgłoś brakujący lek</a></div></div>').prop('hidden', false).each(window.fitList);
 };
 App.pickSearch = function (i, $in) {
@@ -1288,7 +1300,7 @@ $(function () {
 
   // filtr producentów (lista wielokrotnego wyboru z wyszukiwarką)
   App.filtersChanged = function () { store(FILTER_KEY, App.filters); App.render(true); };
-  App.prodFocus = function () { var el = document.getElementById('prodf-q'); if (el) { el.focus(); el.setSelectionRange(el.value.length, el.value.length); } };
+  App.prodFocus = function () { var el = document.getElementById('prodf-q'); if (el) { el.focus({ preventScroll: true }); el.setSelectionRange(el.value.length, el.value.length); } };
   $(document).on('click', '[data-act="prodf-toggle"]', function (ev) {
     ev.stopPropagation();
     App.prodOpen = !App.prodOpen;
@@ -1328,6 +1340,10 @@ $(function () {
     App.filtersChanged();
     App.prodFocus();
   });
+  $(document).on('click', '[data-act="filters-toggle"]', function () {
+    App.filtersOpen = !App.filtersOpen;
+    $(this).attr('aria-expanded', App.filtersOpen).closest('.filters').toggleClass('open', App.filtersOpen);
+  });
   $(document).on('click', '[data-act="clear-filters"]', function () {
     $.extend(App.filters, { refOnly: false, sOnly: false, kidneyOk: false, producers: [] });
     App.prodQ = ''; App.prodOpen = false;
@@ -1358,7 +1374,7 @@ $(function () {
     if (k && g) App.openModal(R.wskModal(k, g, +$(this).data('nr')));
   });
   $(document).on('click', '.wsk-item', function (ev) {
-    if ($(ev.target).closest('button, a').length) return;
+    if ($(ev.target).closest('button, a, details').length) return;
     var nr = +$(this).data('nr');
     var q = $.extend({}, App.route.query);
     q.wsk = String(App.route.query.wsk) === String(nr) ? '' : nr;
