@@ -1,6 +1,16 @@
 [
   {
     "typ": "Nowość",
+    "tytul": "Leczenie uzdrowiskowe",
+    "data": "2026-12-28T01:57:00+01:00",
+    "opis": "Na nowej stronie „Sanatorium” można sprawdzić wskazania i&nbsp;przeciwwskazania do leczenia i&nbsp;rehabilitacji uzdrowiskowej według rozpoznań ICD-10.",
+    "link": {
+      "href": "#/sanatorium",
+      "tekst": "Otwórz stronę"
+    }
+  },
+  {
+    "typ": "Nowość",
     "tytul": "Przelicznik jednostek parametrów",
     "data": "2026-12-26T00:28:35+01:00",
     "opis": "W&nbsp;„Narzędziach” dodano przelicznik: glukoza, HbA1c, białka, bilirubina i&nbsp;lipidy w&nbsp;dwóch jednostkach.",
@@ -142,7 +152,8 @@
   {
     "typ": "Aktualizacja danych",
     "tytul": "Baza zaktualizowana do listy refundacyjnej od 1 stycznia 2027 r.",
-    "data": "2027-01-01T00:00:00+01:00",
+    "data": "2027-01-01T00:01:00+01:00",
+    "przypiete": "2027-01-08",
     "opis": "Leki, refundacje i&nbsp;wskazania refundacyjne zostały zaktualizowane zgodnie z&nbsp;obwieszczeniem Ministra Zdrowia obowiązującym od&nbsp;1&nbsp;stycznia 2027&nbsp;r.",
     "link": {
       "href": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-16-grudnia-2026-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-stycznia-2027-r",
@@ -153,6 +164,7 @@
     "typ": "Aktualizacja danych",
     "tytul": "Nowa lista refundacyjna od 1 stycznia 2027 r.",
     "data": "2026-12-17T22:30:00+01:00",
+    "przypiete": "2026-12-31T23:59:00+01:00",
     "opis": "Opublikowano obwieszczenie Ministra Zdrowia z&nbsp;16&nbsp;grudnia 2026&nbsp;r. Farmakoskop jest już przygotowany na&nbsp;nową listę refundacyjną obowiązującą od&nbsp;1&nbsp;stycznia 2027&nbsp;r. Zaktualizowana baza będzie dostępna od&nbsp;daty jej obowiązywania.",
     "link": {
       "href": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-16-grudnia-2026-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-stycznia-2027-r",
