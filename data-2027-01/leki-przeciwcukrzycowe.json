@@ -2286,6 +2286,28 @@
   ],
   "materialy": [
     {
+      "id": "dzienniczek-glikemii",
+      "pliki": [{"plik": "materialy/dzienniczek-glikemii-a5.pdf", "opis": "(książeczka A5, druk na A4, dwustronnie wzdłuż krótszej krawędzi)"}, {"plik": "materialy/dzienniczek-glikemii-a6.pdf", "opis": "(książeczka A6, druk na A5, dwustronnie wzdłuż krótszej krawędzi)"}],
+      "tytul": "Dzienniczek glikemii – skrócony profil glikemii",
+      "podtytul": "książeczka: A4 poziomo, druk dwustronny (krótsza krawędź)",
+      "poziomo": true,
+      "tresc": [
+        {
+          "typ": "dzienniczek",
+          "rodzaj": "glikemia",
+          "dni": 25,
+          "okladka": "Dzienniczek glikemii",
+          "podtytul": "Skrócony profil glikemii – raz w\u00a0tygodniu"
+        },
+        {
+          "typ": "dzienniczek",
+          "rodzaj": "glikemia",
+          "dni": 25,
+          "nowaStrona": true
+        }
+      ]
+    },
+    {
       "id": "dieta-cukrzyca-typu-2",
       "pliki": [
         {

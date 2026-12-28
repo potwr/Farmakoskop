@@ -1942,6 +1942,8 @@ textarea:focus, textarea:focus-visible, select:focus-visible,
 .dz-sheet { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px 28px; align-items: end; }
 .dz-title { font-size: 1.3em; font-weight: 700; margin-bottom: 8px; }
 .dz-table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.dz-sub { font-size: .65em; font-weight: 400; }
+.dz-table .dz-g { width: 20%; }
 .dz-table .dz-d { width: 18%; }
 .dz-table .dz-c { width: 25%; }
 .dz-table .dz-t { width: 16%; }
@@ -2088,6 +2090,12 @@ textarea:focus, textarea:focus-visible, select:focus-visible,
   #print-root .dz-title { font-size: 16pt; line-height: 1.2; height: 12.4mm; margin: 0; }
   #print-root .dz-table th, #print-root .dz-table td { border-color: #555; height: 6.2mm; }
   #print-root .dz-table th { height: 5mm; background: #ddd; font-size: 8pt; line-height: 1.1; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  #print-root .dz-sub { font-size: 9pt; }
+  /* A6 (druk na A5): tylko generator PDF (tools/materialy-pdf.mjs) nadaje klasę dz-a6 */
+  @page dzienniczek-a6 { size: A5 landscape; margin: 7mm 6mm; @bottom-center { content: none; } }
+  #print-root.dz-a6:has(.dz) { page: dzienniczek-a6; }
+  #print-root.dz-a6 .dz-sheet { width: 198mm; gap: 0 12mm; }
+  #print-root.dz-a6 .dz-table th { height: 4.5mm; }
   /* Safari: kartka zostaje pionowa (obszar ok. 173 × 250 mm), więc każda strona książeczki jest obracana o 90° */
   body.printing #print-root.rot:has(.dz) { width: auto; height: auto; overflow: visible; break-inside: auto; }
   body.printing #print-root.rot .mat-land:has(.dz) { position: static; width: auto; transform: none; }

@@ -672,7 +672,7 @@ R.cheat = function (c, i, open) {
      { "typ": "tabela", "kolumny", "wiersze", … }  – jak tabela ściągi
      { "typ": "ramka", "tytul"?, "tekst", "kolor"?: "uwaga|info" }
      { "typ": "linki", "tytul"?, "tekst"?, "linki": [{ "nazwa", "adres", "url", "qr"? (ścieżka do SVG) }] } – ramka info z odnośnikami i kodami QR
-     { "typ": "dzienniczek", "dni", "okladka"?, "nowaStrona"? } – strona książeczki (A4 poziomo, dwie połówki) z tabelami pomiarów ciśnienia; "okladka": tytuł nad prawą połówką (o 2 wiersze mniej)
+     { "typ": "dzienniczek", "dni", "okladka"?, "podtytul"?, "nowaStrona"?, "rodzaj"?: "glikemia" } – strona książeczki (A4 poziomo, dwie połówki) z tabelami pomiarów ciśnienia (lub skróconego profilu glikemii); "okladka": tytuł nad prawą połówką (o 2 wiersze mniej)
    Na wydruku tylko tytuł i treść (bez źródła i stopki). */
 R.matBlock = function (b) {
   var t = function (s) { return R.mdInline(s).replace(/\n/g, '<br>'); };
@@ -697,14 +697,18 @@ R.matBlock = function (b) {
   }
 };
 R.matDiary = function (b) {
-  var head = '<colgroup><col class="dz-d"><col class="dz-c"><col class="dz-t"><col class="dz-c"><col class="dz-t"></colgroup>' +
+  var gl = b.rodzaj === 'glikemia';
+  var head = gl ? '<colgroup><col span="5" class="dz-g"></colgroup>' +
+    '<thead><tr><th rowspan="2">Data</th><th rowspan="2" class="dz-sep">Na czczo</th><th colspan="3" class="dz-sep">2\u00a0godziny po posiłku</th></tr>' +
+    '<tr><th class="dz-sep">śniadaniu</th><th>obiedzie</th><th>kolacji</th></tr></thead>' : '<colgroup><col class="dz-d"><col class="dz-c"><col class="dz-t"><col class="dz-c"><col class="dz-t"></colgroup>' +
     '<thead><tr><th rowspan="2">Data</th><th colspan="2" class="dz-sep">Rano</th><th colspan="2" class="dz-sep">Wieczór</th></tr>' +
     '<tr><th class="dz-sep">Ciśnienie</th><th>Tętno</th><th class="dz-sep">Ciśnienie</th><th>Tętno</th></tr></thead>';
-  var row = '<tr><td></td><td class="dz-sep"></td><td></td><td class="dz-sep"></td><td></td></tr>';
+  var row = gl ? '<tr><td></td><td class="dz-sep"></td><td class="dz-sep"></td><td></td><td></td></tr>'
+    : '<tr><td></td><td class="dz-sep"></td><td></td><td class="dz-sep"></td><td></td></tr>';
   var table = function (n) { return '<table class="dz-table">' + head + '<tbody>' + new Array(n + 1).join(row) + '</tbody></table>'; };
   var n = b.dni || 0;
   // okładka: lewa połówka to tył książeczki, prawa – przód z tytułem
-  var right = b.okladka ? '<div><div class="dz-title">' + esc(b.okladka) + '</div>' + table(n - 2) + '</div>' : '<div>' + table(n) + '</div>';
+  var right = b.okladka ? '<div><div class="dz-title">' + esc(b.okladka) + (b.podtytul ? '<div class="dz-sub">' + esc(b.podtytul) + '</div>' : '') + '</div>' + table(n - 2) + '</div>' : '<div>' + table(n) + '</div>';
   return '<div class="dz' + (b.nowaStrona ? ' dz-new' : '') + '"><div class="dz-sheet"><div>' + table(n) + '</div>' + right + '</div></div>';
 };
 /* treść materiału – źródło gotowych PDF-ów; na stronie jej nie pokazujemy */
@@ -716,7 +720,7 @@ R.matDoc = function (m) {
 R.material = function (m, id, target) {
   var files = m.pliki && m.pliki.length ? m.pliki : [null];
   return files.map(function (f, i) {
-    var name = m.tytul + (f && f.opis ? ' – ' + f.opis : '');
+    var name = m.tytul + (f && f.opis ? (f.opis.charAt(0) === '(' ? ' ' : ' – ') + f.opis : '');
     var btns = f ? '<a class="btn btn-sm" href="' + esc(f.plik) + '" target="_blank" rel="noopener" aria-label="Otwórz: ' + esc(name) + '">Otwórz</a>' +
       '<a class="btn btn-sm" href="' + esc(f.plik) + '" download aria-label="Pobierz: ' + esc(name) + '">Pobierz</a>'
       : '<span class="muted small">PDF w przygotowaniu</span>';
