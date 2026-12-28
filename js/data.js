@@ -250,7 +250,7 @@ DB.reindex = function () {
   DB.kategorie.forEach(function (k) {
     var data = DB.kat[k.id];
     if (!data) return;
-    (data.grupy || []).forEach(function (g) {
+    DB.grupy(k.id).forEach(function (g) {
       (g.substancje || []).forEach(function (s) {
         var se = { kat: k, g: g, s: s, uid: k.id + '|' + g.id + '|' + s.id };
         DB.subst.push(se);
@@ -269,9 +269,12 @@ DB.reindex = function () {
   DB.buildSearch();
 };
 
+/* grupy widoczne w aplikacji; "ukryta": true zostaje w pliku, ale nie ma jej na listach, w wyszukiwarce ani pod adresem */
+DB.grupy = function (katId) {
+  return ((DB.kat[katId] || {}).grupy || []).filter(function (g) { return !g.ukryta; });
+};
 DB.groupOf = function (katId, gid) {
-  var d = DB.kat[katId];
-  return d ? (d.grupy || []).find(function (g) { return g.id === gid; }) : null;
+  return DB.grupy(katId).find(function (g) { return g.id === gid; }) || null;
 };
 DB.wskOf = function (g, nr) { return (g.wskazania || []).find(function (w) { return w.nr === nr; }); };
 
@@ -308,7 +311,7 @@ DB.comboTokens = function () {
   function slugsOf(id) { var base = id.replace(/-sr$/, ''); return base !== id ? [id, base] : [id]; }
   DB.kategorie.forEach(function (k) {
     if (k.id === 'szczepionki') return;
-    ((DB.kat[k.id] || {}).grupy || []).forEach(function (g) {
+    DB.grupy(k.id).forEach(function (g) {
       if (g.typ === 'zlozone' || g.typ === 'szczepionki') return;
       var subs = (g.substancje || []).filter(function (s) { return !(s.sklad && s.sklad.length); });
       // grupa z jedną substancją niczego nie dodaje – wystarczy sama substancja
@@ -537,7 +540,7 @@ DB.entriesOfSubst = function (katId, gid, sid) {
 DB.allTags = function () {
   var tags = (DB.ustawienia.tagi || []).slice();
   DB.kategorie.forEach(function (k) {
-    ((DB.kat[k.id] || {}).grupy || []).forEach(function (g) {
+    DB.grupy(k.id).forEach(function (g) {
       (g.wskazania || []).forEach(function (w) { (w.tagi || []).forEach(function (t) { if (tags.indexOf(t) < 0) tags.push(t); }); });
     });
   });
@@ -549,7 +552,7 @@ DB.tagKey = function (t) { return t + ' ' + DB.tagAlias(t); };
 DB.tagCounts = function () {
   var c = {};
   DB.kategorie.forEach(function (k) {
-    ((DB.kat[k.id] || {}).grupy || []).forEach(function (g) {
+    DB.grupy(k.id).forEach(function (g) {
       (g.wskazania || []).forEach(function (w) { (w.tagi || []).forEach(function (t) { c[t] = (c[t] || 0) + 1; }); });
     });
   });
@@ -645,7 +648,7 @@ DB.buildSearch = function () {
         hasla: (t.szukaj || []).map(norm), href: '#/narzedzia?narzedzie=' + encodeURIComponent(t.id), rank: 2 });
     });
     idx.push({ type: 'Kategoria', label: k.nazwa, sub: '', key: norm(k.nazwa + ' ' + k.skrot), href: '#/k/' + k.id, rank: 3, kat: k.id });
-    ((DB.kat[k.id] || {}).grupy || []).forEach(function (g) {
+    DB.grupy(k.id).forEach(function (g) {
       idx.push({ type: 'Grupa', label: g.nazwa, sub: k.nazwa, key: norm(g.nazwa + ' ' + g.skrot), href: '#/k/' + k.id + '/' + g.id, rank: 2 });
       (g.wskazania || []).forEach(function (w) {
         idx.push({ type: 'Wskazanie', label: w.etykieta, nr: w.nr, sub: g.skrot + '\u00a0| ' + k.skrot, kat: k.id, tagi: w.tagi || [],
@@ -826,7 +829,7 @@ DB.validate = function () {
   DB.kategorie.forEach(function (k) {
     var d = DB.kat[k.id];
     if (!d) { add('err', k.nazwa, 'Brak pliku ' + k.plik); return; }
-    (d.grupy || []).forEach(function (g) {
+    DB.grupy(k.id).forEach(function (g) {
       var href = '#/k/' + k.id + '/' + g.id;
       var where = k.skrot + ' › ' + g.nazwa;
       var nrs = (g.wskazania || []).map(function (w) { return w.nr; });

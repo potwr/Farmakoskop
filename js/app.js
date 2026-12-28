@@ -248,11 +248,12 @@ App.renderSidebar = function () {
       activeKat === k.id && !activeG, n || (nSciag || nNarz || nMat ? undefined : 0), true);
     if (activeKat === k.id && d.grupy.length) {
       h += '<div class="nav-sub">';
-      var mono = d.grupy.filter(function (g) { return g.typ !== 'zlozone'; });
-      var comb = d.grupy.filter(function (g) { return g.typ === 'zlozone'; });
+      var mono = DB.grupy(k.id).filter(function (g) { return g.typ !== 'zlozone'; });
+      var comb = DB.grupy(k.id).filter(function (g) { return g.typ === 'zlozone'; });
       mono.forEach(function (g) {
         if (g.odnosnik) { var tk = DB.kategorie.find(function (x) { return x.id === g.odnosnik; }); if (tk) { h += link('#/k/' + tk.id, sub('<b>' + esc(g.nazwa) + '</b> <span class="mono-arrow" aria-hidden="true">↗</span>'), false); return; } }
-        h += link('#/k/' + k.id + '/' + g.id, sub(g.skrot !== g.nazwa ? '<b>' + esc(g.skrot) + '</b> <span class="skrot">' + esc(g.nazwa) + '</span>' : '<b>' + esc(g.nazwa) + '</b>'), activeG === g.id);
+        var wip = (g.substancje || []).length ? '' : '<span class="nav-wip" role="img" title="W budowie" aria-label="W budowie">' + icn('budowa') + '</span> ';
+        h += link('#/k/' + k.id + '/' + g.id, sub(wip + (g.skrot !== g.nazwa ? '<b>' + esc(g.skrot) + '</b> <span class="skrot">' + esc(g.nazwa) + '</span>' : '<b>' + esc(g.nazwa) + '</b>')), activeG === g.id);
       });
       if (comb.length) {
         h += '<div class="nav-section" style="margin-left:4px">Preparaty złożone</div>';
@@ -378,14 +379,15 @@ App.viewCategory = function (katId, q) {
       return '<span class="subst-item"><a href="#/k/' + k.id + '/' + g.id + '/' + s.id + '">' + esc(s.nazwa) + '</a>' + (pct ? '<span class="subst-pct">100%</span>' : '') + '</span>';
     }).join('');
   }
-  var mono = d.grupy.filter(function (g) { return g.typ !== 'zlozone'; });
-  var comb = d.grupy.filter(function (g) { return g.typ === 'zlozone'; });
+  var mono = DB.grupy(k.id).filter(function (g) { return g.typ !== 'zlozone'; });
+  var comb = DB.grupy(k.id).filter(function (g) { return g.typ === 'zlozone'; });
   var left = mono.length ? mono.map(function (g) {
     var tk = g.odnosnik && DB.kategorie.find(function (x) { return x.id === g.odnosnik; });
     if (tk) return '<section class="card mono-card mono-ref"><div class="mono-head"><a href="#/k/' + tk.id + '"><h2>' + esc(g.nazwa) + ' <span class="mono-arrow" aria-hidden="true">↗</span></h2></a></div></section>';
     var meta = [];
     if (g.skrot !== g.nazwa) meta.push(esc(g.skrot));
     if (noRefund(g)) meta.push('<span class="no-ref">bez refundacji</span>');
+    if (!(g.substancje || []).length) meta.push('w budowie');
     return '<section class="card mono-card"><div class="mono-head"><a href="#/k/' + k.id + '/' + g.id + '"><h2>' + esc(g.nazwa) + '</h2></a>' +
       (meta.length ? '<span class="mono-meta">' + meta.join('\u00a0| ') + '</span>' : '') + '</div>' +
       '<div class="mono-subst">' + substLinks(g) + '</div></section>';
@@ -412,6 +414,8 @@ App.viewGroup = function (katId, gid, sid, q) {
   var h = '<div class="crumbs"><a href="#/">Start</a> › <a href="#/k/' + k.id + '">' + esc(k.nazwa) + '</a></div>' +
     '<div class="page-head"><div class="grow"><h1>' + esc(g.nazwa) + (g.skrot !== g.nazwa ? ' <span class="muted">(' + esc(g.skrot) + ')</span>' : '') + '</h1></div>' +
     '<button class="btn edit-only" data-act="edit-grupa">' + icn('edit') + 'Grupa</button><button class="btn edit-only" data-act="add-subst">+ Substancja</button></div>';
+  // grupa jeszcze bez treści: bez zakładek i filtrów (nie ma czego poluzować)
+  if (!(g.substancje || []).length) return h + '<div class="empty">Ta sekcja jest w budowie.</div>';
   h += '<div class="tabs"><div tabindex="0" role="button" class="tab' + (tab === 'leki' ? ' active' : '') + '" data-tab="leki">Leki</div>' +
     '<div tabindex="0" role="button" class="tab' + (tab === 'matryca' ? ' active' : '') + '" data-tab="matryca">Matryca refundacji</div></div>';
   if (anyPartial) h += '<div class="banner"><b>⚠ S tylko w wybranych wskazaniach</b><span>Leki oznaczone <span class="badge s-badge s-part">S</span> są bezpłatne dla 65+ tylko w niektórych wskazaniach. Najedź lub dotknij, aby zobaczyć, w których.</span></div>';
@@ -484,7 +488,7 @@ App.viewByTag = function (q) {
   if (!sel.length) return h + '<div class="empty">Wybierz rozpoznanie powyżej, np. ' + ['Niewydolność serca', 'Migotanie przedsionków', 'Cukrzyca'].map(App.exLink).join(', ') + '.</div>';
   var any = false;
   DB.kategorie.forEach(function (k) {
-    ((DB.kat[k.id] || {}).grupy || []).forEach(function (g) {
+    DB.grupy(k.id).forEach(function (g) {
       var wybrany = function (t) { return sel.indexOf(t) >= 0; };
       /* „Wszystkie z ChPL” pasuje też przez rozpoznania z ChPL danego preparatu (lek.tagiChpl) */
       var pasuje = function (l, w) { return (w.tagi || []).some(wybrany) || (/^Wszystkie/.test(w.etykieta) && (l.tagiChpl || []).some(wybrany)); };

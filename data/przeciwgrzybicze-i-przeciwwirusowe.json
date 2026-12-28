@@ -1127,6 +1127,7 @@
     },
     {
       "id": "prep",
+      "ukryta": true,
       "nazwa": "Nukleozydowe i nukleotydowe inhibitory odwrotnej transkryptazy (NRTI)",
       "skrot": "PrEP",
       "typ": "mono",
@@ -1189,7 +1190,10 @@
               ],
               "refundacja": [],
               "senior": false,
-              "cena": null
+              "cena": null,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/43192/characteristic"
+              }
             },
             {
               "nazwa": "Emtricitabine + Tenofovir disoproxil Tillomed",
@@ -1199,7 +1203,10 @@
               ],
               "refundacja": [],
               "senior": false,
-              "cena": null
+              "cena": null,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/40960/characteristic"
+              }
             },
             {
               "nazwa": "Emtricitabine/Tenofovir disoproxil Mylan",
@@ -1213,9 +1220,16 @@
               "dostepnosc": {
                 "poziom": 0,
                 "data": "2026-12-23"
+              },
+              "chpl": {
+                "url": "https://www.ema.europa.eu/pl/documents/product-information/emtricitabine-tenofovir-disoproxil-mylan-epar-product-information_pl.pdf"
               }
             }
-          ]
+          ],
+          "chpl": {
+            "tytul": "Zakażenie HIV-1 i profilaktyka przedekspozycyjna (PrEP)",
+            "tekst": "Leczenie zakażenia HIV-1:\n- skojarzona terapia przeciwretrowirusowa dorosłych zakażonych HIV-1;\n- młodzież zakażona HIV-1 z opornością na NRTI albo toksycznościami wykluczającymi stosowanie leków pierwszego rzutu.\n\nProfilaktyka przedekspozycyjna (PrEP):\n- w połączeniu z zasadami bezpiecznego seksu, aby zmniejszyć ryzyko zakażenia HIV-1 nabytego drogą płciową u dorosłych i młodzieży z grupy wysokiego ryzyka."
+          }
         },
         {
           "id": "emtrycytabina-tenofowir-alafenamid",
