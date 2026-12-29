@@ -499,7 +499,7 @@ R.substDose = function (s) {
 /* ---------- karta substancji ---------- */
 R.substCard = function (kat, g, s, f, hlNr) {
   var entries = DB.sortLeki(DB.entriesOfSubst(kat.id, g.id, s.id).filter(function (e) { return R.passes(e, f, hlNr); }), f.sort);
-  var all = (s.leki || []).length;
+  var src = DB.zrodlo(s), all = (src.leki || []).length;
   if (!entries.length && all && App.anyFilter()) return '';
   var combos = !s.sklad ? (DB.combosBySkladnik[s.id] || []) : [];
   var skladLinks = s.sklad ? s.sklad.map(function (c) {
@@ -509,9 +509,9 @@ R.substCard = function (kat, g, s, f, hlNr) {
   var dz = R.substDose(s);
   var h = '<section class="card subst-card" id="s-' + esc(s.id) + '" data-sid="' + esc(s.id) + '">' +
     '<div class="subst-head"><h2 class="subst-name">' + esc(s.patogen || s.nazwa) + '</h2>' + dz.inline +
-    '<span class="right">' + R.kidney(s) +
+    '<span class="right">' + R.kidney(src) +
     '<button class="btn btn-sm edit-only" data-act="edit-subst" data-sid="' + esc(s.id) + '" aria-label="Edytuj substancję">' + icn('edit') + '</button>' +
-    '<button class="btn btn-sm edit-only" data-act="add-lek" data-sid="' + esc(s.id) + '">+ lek</button></span></div>' + dz.strip;
+    (s.lekiZ ? '' : '<button class="btn btn-sm edit-only" data-act="add-lek" data-sid="' + esc(s.id) + '">+ lek</button>') + '</span></div>' + dz.strip;
   if (s.uwagi || skladLinks || combos.length) {
     h += '<div class="subst-extra">';
     if (s.uwagi) h += '<div class="pre">' + esc(s.uwagi) + '</div>';
@@ -588,7 +588,7 @@ R.wskSkrot = function (w) {
   }).join('') + '</div>';
 };
 R.wskPanel = function (kat, g, hlNr) {
-  var list = g.wskazania || [];
+  var list = DB.wskazania(g);
   var open = App.wskOpen || !!hlNr;
   var h = '<aside class="card wsk-panel' + (open ? ' open' : '') + '" id="wsk-panel"><h2 data-act="wsk-toggle">Wskazania refundacyjne <span class="muted small">' + list.length + '</span>' +
     '<span class="wsk-toggle">' + (open ? 'zwiń ▴' : 'pokaż ▾') + '</span>' +
@@ -596,14 +596,14 @@ R.wskPanel = function (kat, g, hlNr) {
     '<div class="hint">Kliknij wskazanie, aby podświetlić leki refundowane w tym wskazaniu.</div>';
   if (!list.length) h += '<div class="empty small">Brak wskazań w tej grupie</div>';
   list.forEach(function (w) {
-    var cnt = DB.leki.filter(function (e) { return e.g === g && DB.levelFor(e.l, w.nr); });
+    var cnt = DB.lekiGrupy(g).filter(function (e) { return DB.levelFor(e.l, w.nr); });
     h += '<div class="wsk-item' + (hlNr === w.nr ? ' on' : '') + '" data-nr="' + w.nr + '">' +
       '<div class="lbl" tabindex="0" role="button"><span class="nr">' + w.nr + '</span><span>' + esc(w.etykieta) + '</span>' +
       '<span class="cnt">' + plural(cnt.length, 'preparat') + '</span></div>' +
       R.wskSkrot(w) +
       ((w.tagi || []).length ? '<div class="tagchips">' + w.tagi.map(function (t) { return '<a class="tagchip" href="#/refundacja?tagi=' + encodeURIComponent(t) + '">' + esc(t) + '</a>'; }).join('') + '</div>' : '') +
       '<div class="acts"><button class="btn btn-sm" data-act="wsk-open" data-nr="' + w.nr + '">Szczegóły i checklista</button>' +
-      '<button class="btn btn-sm edit-only" data-act="edit-wsk" data-nr="' + w.nr + '">' + icn('edit') + 'Edytuj</button></div>' +
+      ((g.wskazania || []).indexOf(w) < 0 ? '' : '<button class="btn btn-sm edit-only" data-act="edit-wsk" data-nr="' + w.nr + '">' + icn('edit') + 'Edytuj</button>') + '</div>' +
       R.chplNote(w) + '</div>';
   });
   return h + '</aside>';
@@ -616,8 +616,8 @@ R.matrixLek = function (e) {
     '<div class="muted small">' + esc(e.s.nazwa) + '</div><div class="small">' + R.prod(e.l.producent, true) + '</div></td>';
 };
 R.matrix = function (kat, g, f) {
-  var ws = g.wskazania || [];
-  var entries = DB.leki.filter(function (e) { return e.g === g && R.passes(e, f); });
+  var ws = DB.wskazania(g);
+  var entries = DB.lekiGrupy(g).filter(function (e) { return R.passes(e, f); });
   entries = DB.sortLeki(entries, f.sort);
   if (!ws.length) return '<div class="empty">Ta grupa nie ma wskazań refundacyjnych.</div>';
   var h = '<div class="table-wrap"><table class="tbl matrix"><thead><tr><th class="sticky">Lek</th>' +
@@ -1007,7 +1007,7 @@ R.drugDetail = function (e) {
 R.wskModal = function (kat, g, nr) {
   var w = DB.wskOf(g, nr);
   if (!w) return '<h2>Brak wskazania</h2><div class="modal-actions"><button class="btn" data-act="close-modal">Zamknij</button></div>';
-  var entries = DB.sortLeki(DB.leki.filter(function (e) { return e.g === g && DB.levelFor(e.l, nr); }), 'pl');
+  var entries = DB.sortLeki(DB.lekiGrupy(g).filter(function (e) { return DB.levelFor(e.l, nr); }), 'pl');
   return '<div class="wsk-top"><div class="grow"><div class="crumbs">' + esc(kat.nazwa) + ' › ' + esc(g.nazwa) + '</div>' +
     '<h2 class="wsk-head">' + R.wskNo(w.nr) + '<span>' + esc(w.etykieta) + '</span></h2></div>' +
     '<button type="button" class="icon-btn modal-x" data-act="close-modal" aria-label="Zamknij">' + icn('close') + '</button></div>' +

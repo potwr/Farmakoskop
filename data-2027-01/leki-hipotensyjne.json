@@ -3104,6 +3104,207 @@
       ]
     },
     {
+      "id": "inne",
+      "nazwa": "Inne leki hipotensyjne",
+      "skrot": "Inne",
+      "typ": "mono",
+      "wskazaniaZ": "leki-urologiczne/alfa1-adrenolityki",
+      "wskazania": [
+        {
+          "nr": 4,
+          "etykieta": "Nadciśnienie tętnicze",
+          "tekst": "Nadciśnienie tętnicze",
+          "tagi": [
+            "Nadciśnienie tętnicze"
+          ],
+          "pozaChPL": false
+        },
+        {
+          "nr": 5,
+          "etykieta": "Nadciśnienie w ciąży",
+          "tekst": "Nadciśnienie tętnicze w ciąży",
+          "tagi": [
+            "Nadciśnienie tętnicze",
+            "Ciąża"
+          ],
+          "pozaChPL": false
+        }
+      ],
+      "substancje": [
+        {
+          "id": "doksazosyna",
+          "nazwa": "Doksazosyna",
+          "dawkowanie": "2 – 4 mg 1 × dz.\nSzczególne wskazania: rozrost gruczołu krokowego",
+          "lekiZ": "leki-urologiczne/alfa1-adrenolityki/doksazosyna",
+          "leki": []
+        },
+        {
+          "id": "terazosyna",
+          "nazwa": "Terazosyna",
+          "dawkowanie": "1 – 20 mg 1 × dz.\nSzczególne wskazania: rozrost gruczołu krokowego",
+          "lekiZ": "leki-urologiczne/alfa1-adrenolityki/terazosyna",
+          "leki": []
+        },
+        {
+          "id": "metylodopa",
+          "nazwa": "Metylodopa",
+          "dawkowanie": "0,25 – 1 g 2 × dz.\nSzczególne wskazania: nadciśnienie tętnicze u kobiet ciężarnych, należy stosować w skojarzeniu z diuretykiem",
+          "nerki": {
+            "korekta": "tak",
+            "opis": "Wydłużyć odstęp między dawkami:\nGFR 60–89: co 8 h\nGFR 30–59: co 8–12 h\nGFR <30: co 12–25 h\nPo hemodializie: dawka uzupełniająca 250 mg"
+          },
+          "leki": [
+            {
+              "nazwa": "Dopegyt",
+              "producent": "egis",
+              "dawki": [
+                "250 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    5
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": 48,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/2036/characteristic",
+                "tekst": "Nadciśnienie tętnicze.",
+                "tytul": "NT"
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-23"
+              }
+            }
+          ]
+        },
+        {
+          "id": "klonidyna",
+          "nazwa": "Klonidyna",
+          "dawkowanie": "0,075 – 0,15 mg 2 – 3 × dz.\nSzczególne wskazania: należy stosować w skojarzeniu z diuretykiem",
+          "nerki": {
+            "korekta": "ostroznie",
+            "opis": "Dawkę dobierać indywidualnie i ściśle monitorować (ChPL nie podaje progów GFR)\nPo hemodializie nie jest potrzebna dawka uzupełniająca"
+          },
+          "leki": [
+            {
+              "nazwa": "Iporel",
+              "producent": "bausch",
+              "dawki": [
+                "0,075 mg"
+              ],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    4
+                  ]
+                }
+              ],
+              "senior": false,
+              "cena": 27,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/20350/characteristic",
+                "tekst": "Nadciśnienie tętnicze pierwotne i wtórne wszystkich stopni ciężkości.",
+                "tytul": "NT"
+              },
+              "dostepnosc": {
+                "poziom": 3,
+                "data": "2026-12-23"
+              }
+            }
+          ]
+        },
+        {
+          "id": "moksonidyna",
+          "nazwa": "Moksonidyna",
+          "dawkowanie": "0,2 – 0,6 mg/d\nSzczególne wskazania: nadciśnienie łagodne i umiarkowane, szczególnie u młodych chorych z objawami zwiększonej aktywności układu współczulnego",
+          "nerki": {
+            "korekta": "tak",
+            "opis": "GFR 30–60: dawka pocz. 0,2 mg/d, maks. 0,4 mg/d\nGFR <30: dawka pocz. 0,2 mg/d, maks. 0,3 mg/d\nHemodializa: dawka pocz. 0,2 mg/d, maks. 0,4 mg/d"
+          },
+          "leki": [
+            {
+              "nazwa": "Physiotens",
+              "producent": "viatris",
+              "dawki": [
+                "0,2 mg",
+                "0,4 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 68,
+                "max": 88
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/8510/characteristic",
+                "tekst": "Moksonidyna jest wskazana w leczeniu nadciśnienia tętniczego pierwotnego.",
+                "tytul": "NT pierwotne"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
+              }
+            }
+          ]
+        },
+        {
+          "id": "rylmenidyna",
+          "nazwa": "Rylmenidyna",
+          "dawkowanie": "1 mg 1 – 2 × dz.\nSzczególne wskazania: nadciśnienie łagodne i umiarkowane, szczególnie u młodych chorych z objawami zwiększonej aktywności układu współczulnego",
+          "nerki": {
+            "korekta": "nie",
+            "opis": "Klirens kreatyniny >15 ml/min: bez modyfikacji dawki\nKlirens kreatyniny <15 ml/min: przeciwwskazana"
+          },
+          "leki": [
+            {
+              "nazwa": "Rilmenidine Grindeks",
+              "producent": "grindeks",
+              "dawki": [
+                "1 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 35,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/46965/characteristic",
+                "tekst": "Leczenie nadciśnienia tętniczego u dorosłych.",
+                "tytul": "NT"
+              },
+              "dostepnosc": {
+                "poziom": 0,
+                "data": "2026-12-23"
+              }
+            },
+            {
+              "nazwa": "Tenaxum",
+              "producent": "servier",
+              "dawki": [
+                "1 mg"
+              ],
+              "refundacja": [],
+              "senior": false,
+              "cena": 83,
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/7704/characteristic",
+                "tekst": "Nadciśnienie tętnicze pierwotne.",
+                "tytul": "NT pierwotne"
+              },
+            "dostepnosc": {
+              "poziom": 1,
+              "data": "2026-12-29"
+            }
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "acei-ccb",
       "nazwa": "ACEI + bloker kanału wapniowego",
       "skrot": "ACEI + CCB",

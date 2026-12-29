@@ -368,13 +368,13 @@ App.viewCategory = function (katId, q) {
   // dwie kolumny: monoterapia zawsze po lewej, preparaty złożone zawsze po prawej (także gdy ich brak)
   // bez refundacji: grupa ma leki, ale żaden nie jest refundowany
   function noRefund(g) {
-    var n = DB.leki.filter(function (e) { return e.g === g; });
+    var n = DB.lekiGrupy(g);
     return n.length > 0 && !n.some(function (e) { return DB.isRefunded(e.l); });
   }
   function substLinks(g) {
     var grpNo = noRefund(g);
     return DB.substOrder(g).map(function (s) {
-      var ls = DB.leki.filter(function (e) { return e.g === g && e.s.id === s.id; });
+      var ls = DB.lekiGrupy(g).filter(function (e) { return e.s.id === s.id; });
       var pct = !grpNo && ls.length && !ls.some(function (e) { return DB.isRefunded(e.l); });
       return '<span class="subst-item"><a href="#/k/' + k.id + '/' + g.id + '/' + s.id + '">' + esc(s.nazwa) + '</a>' + (pct ? '<span class="subst-pct">100%</span>' : '') + '</span>';
     }).join('');
@@ -410,7 +410,7 @@ App.viewGroup = function (katId, gid, sid, q) {
   var hlNr = q.wsk ? parseInt(q.wsk, 10) : null;
   var tab = q.tab || 'leki';
   var f = App.filters;
-  var anyPartial = DB.leki.some(function (e) { return e.g === g && DB.seniorInfo(e.l).typ === 'partial'; });
+  var anyPartial = DB.lekiGrupy(g).some(function (e) { return e.g === g && DB.seniorInfo(e.l).typ === 'partial'; });
   var h = '<div class="crumbs"><a href="#/">Start</a> › <a href="#/k/' + k.id + '">' + esc(k.nazwa) + '</a></div>' +
     '<div class="page-head"><div class="grow"><h1>' + esc(g.nazwa) + (g.skrot !== g.nazwa ? ' <span class="muted">(' + esc(g.skrot) + ')</span>' : '') + '</h1></div>' +
     '<button class="btn edit-only" data-act="edit-grupa">' + icn('edit') + 'Grupa</button><button class="btn edit-only" data-act="add-subst">+ Substancja</button></div>';
@@ -424,14 +424,14 @@ App.viewGroup = function (katId, gid, sid, q) {
     h += '<div class="banner info"><b>Podświetlone wskazanie ' + R.wskNo(hlNr) + '</b><span>' + esc(w ? w.etykieta : '') + ' – leki bez refundacji w tym wskazaniu są przygaszone.</span>' +
       '<button class="btn btn-sm" style="margin-left:auto" data-act="clear-wsk">Wyczyść</button></div>';
   }
-  h += R.filters(f, { noKidney: g.typ === 'szczepionki', prodIds: uniq(DB.leki.filter(function (e) { return e.g === g; }).map(function (e) { return e.l.producent; })) });
+  h += R.filters(f, { noKidney: g.typ === 'szczepionki', prodIds: uniq(DB.lekiGrupy(g).map(function (e) { return e.l.producent; })) });
   var main;
   if (tab === 'matryca') main = R.matrix(k, g, f);
   else {
     main = DB.substOrder(g).map(function (s) { return R.substCard(k, g, s, f, hlNr); }).join('');
     if (!main.trim()) main = '<div class="empty">Żaden lek nie spełnia wybranych filtrów. Poluzuj filtry (np. „tylko S” lub producentów).</div>';
   }
-  var ukryte = DB.leki.filter(function (e) { return e.g === g && !R.passes(e, f, tab === 'matryca' ? null : hlNr); }).length;
+  var ukryte = DB.lekiGrupy(g).filter(function (e) { return !R.passes(e, f, tab === 'matryca' ? null : hlNr); }).length;
   if (ukryte) main = '<div class="filtr-info">Filtry ukrywają preparaty: <b>' + ukryte + '</b> <button type="button" class="btn btn-sm" data-act="clear-filters">Pokaż wszystkie</button></div>' + main;
   return h + '<div class="group-layout" data-kat="' + k.id + '" data-g="' + g.id + '"><div>' + main + '</div>' + R.wskPanel(k, g, hlNr) + '</div>' +
     '<div style="margin-top:16px">' + R.tierLegend() + '</div>';

@@ -256,7 +256,7 @@ DB.reindex = function () {
         DB.subst.push(se);
         if (s.sklad && s.sklad.length) {
           s.sklad.forEach(function (c) { (DB.combosBySkladnik[c] = DB.combosBySkladnik[c] || []).push(se); });
-        } else if (!DB.monoBySlug[s.id]) {
+        } else if (!s.lekiZ && !DB.monoBySlug[s.id]) {
           DB.monoBySlug[s.id] = se;
         }
         (s.leki || []).forEach(function (l, i) {
@@ -276,7 +276,7 @@ DB.grupy = function (katId) {
 DB.groupOf = function (katId, gid) {
   return DB.grupy(katId).find(function (g) { return g.id === gid; }) || null;
 };
-DB.wskOf = function (g, nr) { return (g.wskazania || []).find(function (w) { return w.nr === nr; }); };
+DB.wskOf = function (g, nr) { return DB.wskazania(g).find(function (w) { return w.nr === nr; }); };
 
 /* ---------- leki złożone: wyszukiwanie po składnikach ---------- */
 /* nazwa składnika: z monoterapii, a gdy jej brak – z nazwy połączenia („A + B”) */
@@ -527,12 +527,36 @@ DB.sortLeki = function (entries, mode) {
     }
   });
 };
+/* Dane współdzielone między kategoriami – jedno źródło, dwa miejsca wyświetlania:
+   substancja „lekiZ”: „kategoria/grupa/substancja” (preparaty i nerki), grupa „wskazaniaZ”: „kategoria/grupa” (wskazania,
+   do których odnosi się refundacja tych preparatów). Wpisy w DB.leki należą tylko do źródła, więc nic się nie dubluje. */
+DB.zrodloGrupy = function (ref) {
+  var p = String(ref || '').split('/');
+  return ((DB.kat[p[0]] || {}).grupy || []).find(function (g) { return g.id === p[1]; }) || null;
+};
+DB.zrodlo = function (s) {
+  if (!s.lekiZ) return s;
+  var g = DB.zrodloGrupy(s.lekiZ), id = s.lekiZ.split('/')[2];
+  return (g && g.substancje.find(function (x) { return x.id === id; })) || s;
+};
+DB.wskazania = function (g) {
+  var z = g.wskazaniaZ && DB.zrodloGrupy(g.wskazaniaZ);
+  return z ? (z.wskazania || []).concat(g.wskazania || []) : g.wskazania || [];
+};
+/* preparaty widoczne w grupie: własne i pożyczone */
+DB.lekiGrupy = function (g) {
+  var obce = (g.substancje || []).filter(function (s) { return s.lekiZ; }).map(DB.zrodlo);
+  return DB.leki.filter(function (e) { return e.g === g || obce.indexOf(e.s) >= 0; });
+};
 /* substancje z preparatami przed pustymi (kolejność wewnątrz obu części bez zmian) */
 DB.substOrder = function (g) {
   var all = g.substancje || [];
-  return all.filter(function (s) { return (s.leki || []).length; }).concat(all.filter(function (s) { return !(s.leki || []).length; }));
+  var ma = function (s) { return (DB.zrodlo(s).leki || []).length; };
+  return all.filter(ma).concat(all.filter(function (s) { return !ma(s); }));
 };
 DB.entriesOfSubst = function (katId, gid, sid) {
+  var g = DB.groupOf(katId, gid), s = g && (g.substancje || []).find(function (x) { return x.id === sid; });
+  if (s && s.lekiZ) { var z = DB.zrodlo(s); return DB.leki.filter(function (e) { return e.s === z; }); }
   return DB.leki.filter(function (e) { return e.kat.id === katId && e.g.id === gid && e.s.id === sid; });
 };
 
@@ -838,9 +862,13 @@ DB.validate = function () {
         if (!w.etykieta) add('warn', where, 'Wskazanie {nr} bez etykiety', href, w.nr);
         if (!w.tagi || !w.tagi.length) add('warn', where, 'Wskazanie {nr} bez tagów rozpoznań', href, w.nr);
       });
+      if (g.wskazaniaZ) {
+        var nry = DB.wskazania(g).map(function (w) { return w.nr; });
+        if (nry.length !== uniq(nry).length) add('warn', where, 'Numery własnych wskazań powtarzają numery wskazań pożyczonych', href);
+      }
       if (!(g.substancje || []).length) add('info', where, 'Grupa bez substancji', href);
       (g.substancje || []).forEach(function (s) {
-        if (!(s.leki || []).length) add('info', where + ' › ' + s.nazwa, 'Substancja bez leków', href);
+        if (!s.lekiZ && !(s.leki || []).length) add('info', where + ' › ' + s.nazwa, 'Substancja bez leków', href);
         var names = {};
         (s.leki || []).forEach(function (l) {
           var w2 = where + ' › ' + s.nazwa + ' › ' + l.nazwa;

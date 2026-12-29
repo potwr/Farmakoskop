@@ -578,5 +578,10 @@
     "id": "ibsa",
     "nazwa": "IBSA",
     "kraj": "CH"
+  },
+  {
+    "id": "grindeks",
+    "nazwa": "Grindeks",
+    "kraj": "LV"
   }
 ]
