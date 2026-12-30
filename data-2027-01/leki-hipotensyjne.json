@@ -5129,6 +5129,25 @@
               }
             },
             {
+              "nazwa": "CoAramlessa",
+              "producent": "krka",
+              "dawki": ["5+1,25+5 mg", "10+2,5+5 mg", "10+2,5+10 mg"],
+              "refundacja": [],
+              "senior": false,
+              "cena": {
+                "min": 23,
+                "max": 33
+              },
+              "chpl": {
+                "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/46982/characteristic",
+                "tekst": "Produkt leczniczy CoAramlessa jest wskazany w leczeniu substytucyjnym nadciśnienia tętniczego samoistnego u dorosłych pacjentów, u których uzyskano kontrolę ciśnienia podczas stosowania peryndoprylu i indapamidu w produkcie złożonym oraz amlodypiny w oddzielnym produkcie, w takich samych dawkach jak w produkcie złożonym."
+              },
+              "dostepnosc": {
+                "poziom": 2,
+                "data": "2026-12-30"
+              }
+            },
+            {
               "nazwa": "POLTRIQ",
               "producent": "polpharma",
               "dawki": [
