@@ -3169,7 +3169,7 @@
                 }
               ],
               "senior": false,
-              "cena": 50,
+              "cena": 48,
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/2036/characteristic",
                 "tekst": "Nadciśnienie tętnicze.",
@@ -5180,8 +5180,15 @@
                 "10+2,5+5 mg",
                 "10+2,5+10 mg"
               ],
-              "refundacja": [],
-              "senior": false,
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
               "cena": {
                 "min": 48,
                 "max": 62

@@ -97,17 +97,7 @@
               "dawki": [
                 "zawiesina 100 mg/ml: 60 ml, 125 ml"
               ],
-              "refundacja": [
-                {
-                  "poziom": "R",
-                  "wskazania": [
-                    1,
-                    2,
-                    3,
-                    4
-                  ]
-                }
-              ],
+              "refundacja": [],
               "senior": false,
               "cena": {
                 "min": 22,

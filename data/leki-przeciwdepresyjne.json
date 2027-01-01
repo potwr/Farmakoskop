@@ -313,6 +313,7 @@
                 "min": 12,
                 "max": 23
               },
+              "uwagi": "50 mg bez refundacji",
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/17595/characteristic",
                 "tekst": "Sertralina jest wskazana w leczeniu:\nEpizodów dużej depresji. Zapobieganiu nawrotowi epizodów dużej depresji.\nLęku napadowego z towarzyszącą (lub nie) agorafobią.\nZaburzeń obsesyjno-kompulsywnych (ZO-K) u dorosłych oraz dzieci i młodzieży w wieku 6-17 lat.\nZespołu lęku społecznego.\nZespołu lęku pourazowego, tzw. Post-traumatic stress disorder (PTSD).",

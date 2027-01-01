@@ -267,6 +267,7 @@
                 "min": 12,
                 "max": 15
               },
+              "uwagi": "tabl. 10 mg i roztw. 1 mg/ml bez refundacji",
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/7485/characteristic",
                 "tekst": "Zyrtec, 10 mg, tabletki powlekane jest wskazany u dorosłych i dzieci w wieku 6 lat i starszych:\n- w łagodzeniu objawów dotyczących nosa i oczu, związanych z sezonowym i przewlekłym alergicznym zapaleniem błony śluzowej nosa.\n- w łagodzeniu objawów przewlekłej idiopatycznej pokrzywki.",

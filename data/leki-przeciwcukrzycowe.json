@@ -1123,6 +1123,14 @@
           "tagi": [
             "Cukrzyca"
           ]
+        },
+        {
+          "nr": 6,
+          "etykieta": "DM2 >10 r.ż., monoterapia lub skojarzenie",
+          "tekst": "Leczenie niewystarczająco kontrolowanej cukrzycy typu 2 u pacjentów w wieku powyżej 10 lat, jako leczenie wspomagające dietę i ćwiczenia fizyczne:\n- w monoterapii, gdy stosowanie metforminy nie jest właściwe ze względu na brak tolerancji lub\n- w skojarzeniu z innymi produktami leczniczymi przyjmowanymi w leczeniu cukrzycy typu 2",
+          "tagi": [
+            "Cukrzyca"
+          ]
         }
       ],
       "substancje": [
@@ -1217,11 +1225,14 @@
                 {
                   "poziom": "30%",
                   "wskazania": [
-                    1
+                    1,
+                    6
                   ]
                 }
               ],
-              "senior": "auto",
+              "senior": [
+                1
+              ],
               "cena": 73,
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/45838/characteristic"
@@ -1855,7 +1866,16 @@
       "nazwa": "Metformina + flozyna",
       "skrot": "MET + SGLT2",
       "typ": "zlozone",
-      "wskazania": [],
+      "wskazania": [
+        {
+          "nr": 1,
+          "etykieta": "Wszystkie z ChPL",
+          "tekst": "We wszystkich zarejestrowanych wskazaniach",
+          "tagi": [
+            "Cukrzyca"
+          ]
+        }
+      ],
       "substancje": [
         {
           "id": "metformina-dapagliflozyna",
@@ -1876,7 +1896,14 @@
                 "5 + 850 mg",
                 "5 + 1000 mg"
               ],
-              "refundacja": [],
+              "refundacja": [
+                {
+                  "poziom": "30%",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
               "senior": false,
               "cena": 75,
               "chpl": {
@@ -1981,8 +2008,7 @@
               "nazwa": "Jamesi",
               "producent": "zentiva",
               "dawki": [
-                "50 + 850 mg",
-                "50 + 1000 mg"
+                "50 + 850 mg"
               ],
               "refundacja": [
                 {
@@ -2201,6 +2227,14 @@
             "Cukrzyca",
             "Otyłość"
           ]
+        },
+        {
+          "nr": 2,
+          "etykieta": "DM2 dorośli, uzupełnienie metforminy ± SGLT-2",
+          "tekst": "Leczenie dorosłych pacjentów z niedostatecznie kontrolowaną cukrzycą typu 2 w celu poprawy kontroli glikemii, wspomagająco z dietą i ćwiczeniami fizycznymi, w uzupełnieniu leczenia metforminą lub metforminą stosowaną z inhibitorami kotransportera sodowo-glukozowego 2 (SGLT-2)",
+          "tagi": [
+            "Cukrzyca"
+          ]
         }
       ],
       "substancje": [
@@ -2224,11 +2258,14 @@
                 {
                   "poziom": "30%",
                   "wskazania": [
-                    1
+                    1,
+                    2
                   ]
                 }
               ],
-              "senior": "auto",
+              "senior": [
+                1
+              ],
               "cena": {
                 "min": 316,
                 "max": 406

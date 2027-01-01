@@ -316,12 +316,20 @@
                 "165 mg",
                 "330 mg"
               ],
-              "refundacja": [],
-              "senior": false,
+              "refundacja": [
+                {
+                  "poziom": "R",
+                  "wskazania": [
+                    1
+                  ]
+                }
+              ],
+              "senior": "auto",
               "cena": {
                 "min": 57,
                 "max": 106
               },
+              "uwagi": "82,5 mg i 165 mg bez refundacji",
               "chpl": {
                 "url": "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/47248/characteristic",
                 "tekst": "Produkt leczniczy Lynagex XR jest wskazany w leczeniu bólu neuropatycznego pochodzenia obwodowego i ośrodkowego u pacjentów dorosłych.",
